@@ -1,0 +1,15 @@
+{
+  "filename": "long 6(1).wav",
+  "duration": 229.01,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sha256": "6d79aff624ca5b155a06a063bd43cc8b3ce94f1aa7551e4ef8e83a9b0551bfe6",
+  "script_blob": "45bb31a3a26de3f5bb56bce0b71b57d5cf85eb73",
+  "sentence_count": 93,
+  "paragraph_count": 16,
+  "positive_durations": true,
+  "chronological_nonoverlap": true,
+  "within_original_audio": true,
+  "method": "overlapping Tamil ASR word timestamps + script-order matching + quiet-edge adjustment",
+  "timing_precision_note": "ASR-assisted cues; two decimals are formatting, not a 10 ms accuracy guarantee"
+}
