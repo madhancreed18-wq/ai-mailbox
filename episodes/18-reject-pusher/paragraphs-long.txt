@@ -1,0 +1,29 @@
+Bottle line-la oru reject pusher. Bad bottle varumbodhu sensor detect pannudhu, pusher adichu line-ai vittu thalli vidanum. Aanaa bad bottle line-laye thaandi pogudhu. Pusher konjam dhaan velila varudhu, udane thirumba ulla poyidudhu. Air pressure correct, valve nalla irukku, sensor-um detect pannudhu. Appo program-la dhaan thappu.
+
+Pusher enna pannanum-nu paarppom. X0, reject sensor. Bad bottle munnaadi varumbodhu mattum ON. Y0, pusher solenoid. Single solenoid, spring return valve. Y0 ON-na cylinder velila varum, Y0 OFF-na spring thirumba ulla izhukkum. X1, front reed switch. Cylinder full-aa velila vandhaa ON. Bad bottle vandhaa, pusher full stroke velila vandhu, appuram thirumba ulla poganum.
+
+Adhukku munnaadi, ungalukku oru quiz. Vera oru machine. Hopper gate, double solenoid valve. Y3 open coil, Y4 close coil. Program-la open button X3 press panna mattum Y3 ON, holding contact illa. Button vittadhum Y3 OFF aagidum. Aanaa gate full-aa open aagi, open-laye nikkudhu. Yen? A, double solenoid valve kadaisi position-ai nyabagam vechukkum, rendu coil-um OFF-na adhe position-la nikkum. B, PLC scan-la Y3 thaanaa latch aagidudhu. C, cylinder-kulla irukkura air cushion gate-ai pidichu vechirukku. Yosichu vechukonga. Answer video kadaisila.
+
+Ippo namma pusher. Thappaana program idhu. X0 NO contact, adhukku pinnaadi Y0 pusher coil. Avlo dhaan, oru rung.
+
+Indha program-ai line-oda serthu odavittu paarppom. Bad bottle sensor munnaadi varudhu. X0 ON. Power Y0-ku pogudhu. Valve maarudhu, cylinder velila vara aarambikkudhu.
+
+Aanaa bottle conveyor-la odikitte irukku. Konja millisecond-la sensor-ai thaandidudhu. X0 OFF. Ippo Y0-ku power enga irundhu varum? Rung-ai trace pannunga.
+
+Y0-ku vera vazhiye illa. X0 OFF aanadhum Y0 OFF. Spring cylinder-ai thirumba izhukkudhu. Pusher bottle-ai konjam thottadhu dhaan, full stroke varave illa. Front reed X1 ON aagave illa. Output, sensor pulse-ai mattum follow pannudhu. Bad bottle line-laye pogudhu.
+
+Fix. X0-ku parallel-aa Y0 holding contact podunga. Coil-ku munnaadi, series-la X1 front reed NC contact podunga. Start, sensor. Stop, end position feedback.
+
+Ippo adhe bottle. X0 ON, Y0 ON, holding close. Bottle sensor-ai thaandi X0 OFF aanaalum, holding vazhiyaa Y0 ON-la irukku. Cylinder full-aa velila vandhu bottle-ai thallidudhu.
+
+Cylinder front end-ai thottadhum X1 ON. NC contact open, power cut. Y0 OFF, holding-um open. Spring cylinder-ai ulla izhukkudhu. Adutha bad bottle-ku ready.
+
+Summary. Sensor signal oru chinna pulse. Single solenoid cylinder-ku, adhu podhaadhu. Holding vechu latch pannunga. Stop condition-aa, end position reed switch podunga.
+
+Ippo andha gate quiz. Answer A. Double solenoid valve-ku spring illa. Y3 oru pulse kuduthaa podhum, valve open position-ku maari, adhe edathula nikkum. Y4 pulse kudukkura varaikkum gate open-laye irukkum. Adhanaala double solenoid-ku holding thevai illa. Single solenoid-ku dhaan latch venum.
+
+B thappu. Holding contact illaama PLC thaanaa endha output-aiyum latch pannaadhu. C thappu. Air cushion stroke kadaisila speed-ai kammi pannum, position-ai pidichu vekkaadhu.
+
+Ungalukku oru kelvi. Namma fixed program dhaan. Aanaa front reed switch X1 loose aagi, signal varave illa-nu vechukonga. Pusher enna pannum? Line-la enna aagum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
