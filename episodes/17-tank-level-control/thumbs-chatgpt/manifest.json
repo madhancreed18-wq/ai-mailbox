@@ -1,0 +1,38 @@
+[
+  {
+    "name": "thumb-A.png",
+    "size": 345903,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "20e104898073d210d6394aa9fe5c603c317b4b96"
+  },
+  {
+    "name": "thumb-B.png",
+    "size": 270977,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "3eaa2ea48bce467e270f6e6b1841819b922db215"
+  },
+  {
+    "name": "thumb-C.png",
+    "size": 246996,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "9ee785466d270c6dc623e316c052a0153f53ee02"
+  },
+  {
+    "name": "thumb-short.png",
+    "size": 705268,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "sha": "0460df74b508010a221140b220b16e3642f5ca95"
+  }
+]
