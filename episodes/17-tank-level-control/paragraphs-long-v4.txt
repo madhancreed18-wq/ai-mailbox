@@ -1,0 +1,27 @@
+Oru factory-la overhead water tank. Pump-ai PLC control pannudhu. Program ezhudhi, download panni, test pannaachu. Oru error kooda illa. Night shift-la tank overflow aagi, floor fulla thanni. Pump nikkave illa.
+
+Sensor nalla dhaan irukku. Wiring-um correct. Program-la thappu. Aanaa enga?
+
+Veetla overhead tank-ai yosinga. Thanni kammi aanadhum motor podureenga. Full aanadhum off panreenga. Paadhi-la off panna maatteenga, paadhi-la thirumba poda maatteenga. Indha arivai PLC-ku kudukkanum-na, program-la ovvoru contact-um sariyaana edathula irukkanum. Oru contact edam maarinaa podhum, tank overflow.
+
+Mudhalla correct program paarppom. X0 low sensor, X1 high sensor. Rendum water thottaa ON aagum. Pump rung-la X0 NC contact, adhukku parallel-aa Y0 holding contact. Adhukku pinnaadi X1 NC contact. Kadaisila Y0 pump coil. Low-la start, high-la stop.
+
+Ippo oru quiz. Overflow aana andha program-la, indha moonu-la edho onnu dhaan thappu. A, Y0 holding contact thappaana edathula irukku. B, X1-ku NC badhila NO contact pottirukkaanga. C, Y0 coil program-la rendu dhadava irukku. Endha thappu overflow-ai kudukkum? Yosichu vechukonga.
+
+Program-la adhigam varra mistake onnu. Sensor contact type-ai kozhappikkuradhu. Low sensor-na, low aanaa ON aagum-nu ninaichu X0 NO contact poduvaanga. Aanaa float, water thottaa dhaan ON. Tank full-aa irukkumbodhu X0 ON, NO close, pump odum. Tank kaali aanaa X0 OFF, pump nikkum. Ellaame thalaikeezha. Program ezhudhura munnaadi, sensor endha nilaiyila ON-nu field-la check pannunga.
+
+Innoru mistake, double coil. Mudhalla auto rung-la Y0 coil irukku. Appuram manual button venum-nu keezha innoru rung-la X4, Y0 coil-nu podureenga. Ippo Y0 rendu edathula. PLC mela irundhu keezha scan pannum. Auto rung Y0-ai ON pannum, aanaa keezha irukkura manual rung, button press pannala-na, Y0-ai OFF pannidum. Kadaisi rung dhaan jeyikkum. Auto-la pump odave odaadhu. Program error kaattaadhu, warning mattum dhaan.
+
+Sari panna, ore rung-la auto vazhiyum manual vazhiyum parallel-aa pottu, Y0 coil-ai oru dhadava mattum podanum. Illa auto-ku M0, manual-ku M1 vechu, kadaisila M0 OR M1, Y0.
+
+Moonaavadhu mistake, SET, RESET. Silar holding-ku badhila, X0 low-la SET Y0, X1 high-la RST Y0-nu ezhudhuvaanga. Velai seyyum. Aanaa sump kaali aanaalo, overflow vandhaalo, yaar RST pannuvaanga? Andha conditions-ai RST-la serkalai-na, pump nikkaadhu. SET use panna, ovvoru stop condition-um RST rung-la irukkanum.
+
+Summary paarppom. Sensor endha nilaiyila ON-nu paathu dhaan NO, NC podanum. Oru output coil, oru dhadava mattum. SET use panna, ellaa stop condition-um RST-la. Ovvoru contact-um sariyaana edathula.
+
+Ippo andha quiz-ku varuvom. Answer A. Overflow aana program-la, Y0 holding contact X0-ku mattum parallel-aa illama, X0, X1 rendukkum serthu parallel-aa pottirundhaanga. Pump ON aanadhum, power holding vazhiyaa X1-ai suththi pogudhu. Water high-ai thottu X1 NC open aanaalum, Y0 coil-ku power varudhu. Pump nikkave nikkaadhu.
+
+B thappu illaya? X1-ku NO pottaa, pump high-la dhaan odum, kaali tank-la odave odaadhu. Overflow aagaadhu. C double coil-na, pump odaadhu. Overflow-ku kaaranam A mattum dhaan. Holding contact, start contact-ku mattum dhaan parallel. Stop contact eppavume holding-ku veliya, series-la.
+
+Ungalukku oru kelvi. Double coil program-la, auto rung-ai keezhayum manual rung-ai melayum maathi vechaa enna aagum? Manual button velai seyyumaa? Yen-nu comment-la explain pannunga. Answer pinned comment-la irukkum.
+
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.

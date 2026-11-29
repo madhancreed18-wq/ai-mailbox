@@ -1,0 +1,31 @@
+Oru factory-la overhead water tank. Pump-ai PLC control pannudhu. Program download panni test pannaachu, oru error kooda illa. Aanaa night shift-la tank overflow aagi, floor fulla thanni. Pump nikkave illa. Sensor nalla irukku, wiring-um correct. Program-la oru contact edam maari irundhadhu dhaan kaaranam.
+
+Adhai purinjukka, mudhalla pump enna pannanum-nu paarppom. Tank-la rendu float sensor. Keezha X0, low sensor. Mela X1, high sensor. Rendum, water thottaa dhaan ON aagum.
+
+Pump-oda velai simple. Water low-ku keezha poonaa pump start aaganum. Water mela yerumbodhu, naduvula pump odikitte irukkanum. Water high-ai thottaa pump nikkanum.
+
+Ippo correct program. Mudhal rung-la X0 NC contact, adhukku pinnaadi X1 NC contact, kadaisila Y0 pump coil. X0-ku mattum parallel-aa, Y0 holding contact.
+
+Tank kaali. X0 OFF, adhanaala NC close. X1 OFF, adhuvum close. Power Y0 varaikkum pogudhu. Pump start aagudhu.
+
+Water low-ai thaandudhu. X0 ON aagi, NC open aagudhu. Aanaa Y0 holding contact close-aa irukku. Power holding vazhiyaa pogudhu. Pump odikitte irukku.
+
+Water high-ai thodudhu. X1 ON aagi, NC open aagudhu. X1 holding-ku veliya, series-la irukku. Adhanaala power cut. Pump nikkudhu. Holding contact-um open aagidum.
+
+Thanni use aagi level keezha varudhu. X1 OFF aanaalum, X0 innum ON, holding open. Pump odaadhu. Low-ku keezha ponaa dhaan thirumba start. Idhu dhaan correct cycle.
+
+Ippo overflow aana program. Ellaame adhe dhaan. Oru vithyaasam mattum. Y0 holding contact-ai X0-ku mattum illama, X0, X1 rendukkum serthu parallel-aa pottirundhaanga.
+
+Pump start aagudhu. Holding close aagudhu. Ippo power holding vazhiyaa X0-aiyum X1-aiyum suththi pogudhu. Water high-ai thottu X1 open aanaalum, Y0-ku power varudhu. Pump nikkave nikkaadhu. Tank overflow. Program syntax correct, adhanaala PLC error kaattaadhu.
+
+Sari panna, holding contact start contact X0-ku mattum parallel. Stop contact X1 eppavume holding-ku veliya, series-la. Idhu dhaan rule.
+
+Summary. Start contact-ku parallel-aa holding. Stop contact holding-ku veliya. Stop contact holding-kulla vandhaa, machine nikkaadhu.
+
+Ippo oru quiz. Holding contact ippo sariyaa irukku. Aanaa innoru technician program-la oru contact maathittaar. Tank fulla kaali, aanaa pump start aagave illa. Enna maathiyirukkaar? A, X0-ku NC badhila NO contact. B, holding contact-ai delete pannittaar. C, X1-ai holding-ku veliya vechittaar. Yosichu vechukonga.
+
+Answer A. X0 water thottaa dhaan ON. Tank kaali-na X0 OFF, NO contact open. Power pogaadhu, pump start aagaadhu. B thappu, holding illama irundhaalum kaali tank-la pump start aagum, low thaandinadhum nikkum. C thappu, X1 holding-ku veliya irukkuradhu dhaan correct. Sensor endha nilaiyila ON-nu paathu dhaan NO, NC podanum.
+
+Ungalukku oru kelvi. Correct program-la, low sensor X0 wire cut aagi, eppavume OFF-nu vechukonga. Pump enna pannum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
