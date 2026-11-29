@@ -1,0 +1,31 @@
+Oru factory-la overhead water tank. Pump-ai PLC control pannudhu. Program download panni test pannaachu, oru error kooda illa. Aanaa night shift-la tank full aagiyum pump nikkala. Tank overflow aagi, floor fulla thanni. Sensor nalla irukku, wiring-um correct. Appo program-la dhaan thappu.
+
+Pump enna pannanum-nu paarppom. Tank-la rendu float sensor. Keezha X0, low sensor. Mela X1, high sensor. Rendum, water thottaa dhaan ON aagum. Water low-ku keezha poonaa pump start aaganum. Water high-ai thottaa pump nikkanum. Naduvula pump odikitte irukkanum.
+
+Ippo andha overflow aana program. X0 NC contact, adhukku pinnaadi X1 NC contact, kadaisila Y0 pump coil. Keezha oru Y0 holding contact, X0-kum X1-kum serthu parallel-aa irukku.
+
+Quiz. Indha program-la endha thappu dhaan overflow-ku kaaranam? A, Y0 holding branch X1 contact-aiyum serthu suththi pogudhu. B, high sensor X1-ku NC pottirukkaanga, NO podanum. C, low sensor X0 NC contact, tank full-aa irundhaalum pump-ai ON-la vechirukku. Yosichu vechukonga.
+
+Ippo correct program paarppom. X0 NC contact, X1 NC contact, Y0 pump coil. Holding contact Y0, X0-ku mattum parallel.
+
+Tank kaali. X0 OFF, adhanaala NC close. X1 OFF, adhuvum close. Power Y0 varaikkum pogudhu. Pump start aagudhu. Y0 holding contact-um close aagudhu.
+
+Water low-ai thaandudhu. X0 ON aagi, NC open aagudhu. Aanaa holding contact close-aa irukku. Power holding vazhiyaa pogudhu. Pump odikitte irukku.
+
+Water high-ai thodudhu. X1 ON aagi, NC open aagudhu. Power cut. Pump nikkudhu. Holding contact-um open aagidum.
+
+Thanni use aagi level keezha varudhu. X1 OFF aanaalum, X0 innum ON, holding open. Pump odaadhu. Low-ku keezha ponaa dhaan thirumba start.
+
+Ippo rendu program-aiyum pakkathula vechu paarunga. Rendulayum adhe contacts dhaan. Y0 holding branch enga start aagudhu, enga thirumba main line-la serudhu-nu, ungal viral-aala trace pannunga.
+
+Answer A. Wrong program-la holding branch X1-ku pinnaadi dhaan thirumba serudhu. Pump start aanadhum holding close. Water high-ai thottu X1 open aagudhu. Aanaa power holding vazhiyaa X1-ai bypass panni Y0-ku pogudhu. Stop contact velai seyyave illa. Pump nikkaadhu, tank overflow. Syntax correct, adhanaala PLC error kaattaadhu.
+
+B thappu. X1-ku NO pottaa, kaali tank-la pump start-e aagaadhu, overflow varaadhu. Float water thottaa dhaan ON, adhanaala stop-ku NC dhaan sari. C thappu. Tank full-aa irukkumbodhu X0 ON, adhanaala X0 NC open. Adhu pump-ai ON-la vekkaadhu.
+
+Fix. Holding branch-ai X1-ku munnaadi, X0-ku mattum parallel-aa maathunga. Adhe tank cycle. Kaali tank-la pump start. Low thaandinadhum holding vazhiyaa odudhu. Water high-ai thottadhum X1 open, power cut, pump nikkudhu. Overflow illa.
+
+Summary. Start contact-ku parallel-aa holding. Stop contact eppavume series-la, holding-ku veliya. Stop contact holding-kulla vandhaa, machine nikkaadhu.
+
+Ungalukku oru kelvi. Correct program dhaan. Aanaa low sensor X0 wire cut aagi, eppavume OFF-nu vechukonga. Pump enna pannum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
