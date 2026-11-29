@@ -1,79 +1,93 @@
-0|0|0.00|1.88|Oru factory-la overhead water tank
-0|1|2.29|3.70|Pump-ai PLC control pannudhu
-0|2|4.17|6.31|Program ezhudhi, download panni, test pannaachu
-0|3|6.75|7.71|Oru error kooda illa
-0|4|8.47|12.29|Night shift-la tank overflow aagi, floor
-0|5|12.83|13.88|Pump nikkave illa
-1|0|14.69|15.69|Sensor nalla dhaan irukku
-1|1|16.03|16.79|Wiring-um correct
-1|2|17.40|18.30|Program-la thappu
-1|3|18.72|19.41|Aanaa enga
-2|0|20.32|21.79|Veetla overhead tank-ai yosinga
-2|1|22.41|24.34|Thanni kammi aanadhum motor podureenga
-2|2|24.34|26.10|Full aanadhum off panreenga
-2|3|26.10|28.70|Paadhi-la off panna maatteenga, paadhi-la thirumba
-2|4|29.42|34.64|Indha arivai PLC-ku kudukkanum-na, program-la ovvoru
-2|5|34.64|37.00|Oru contact edam maarinaa podhum, tank
-3|0|37.91|39.29|Mudhalla correct program paarppom
-3|1|39.93|42.26|X0 low sensor, X1 high sensor
-3|2|42.26|44.40|Rendum water thottaa ON aagum
-3|3|45.05|49.24|Pump rung-la X0 NC contact, adhukku
-3|4|49.24|51.48|Adhukku pinnaadi X1 NC contact
-3|5|51.48|53.56|Kadaisila Y0 pump coil
-3|6|53.56|55.69|Low-la start, high-la stop
-4|0|56.51|57.12|Ippo oru quiz
-4|1|57.80|61.59|Overflow aana andha program-la, indha moonu-la
-4|2|62.22|65.29|A, Y0 holding contact thappaana edathula
-4|3|65.78|69.30|B, X1-ku NC badhila NO contact
-4|4|69.87|72.74|C, Y0 coil program-la rendu dhadava
-4|5|73.35|74.87|Endha thappu overflow-ai kudukkum
-4|6|75.48|76.06|Yosichu vechukonga
-5|0|76.84|78.78|Program-la adhigam varra mistake onnu
-5|1|78.78|80.78|Sensor contact type-ai kozhappikkuradhu
-5|2|80.78|85.26|Low sensor-na, low aanaa ON aagum-nu
-5|3|85.56|87.72|Aanaa float, water thottaa dhaan ON
-5|4|88.14|91.96|Tank full-aa irukkumbodhu X0 ON, NO
-5|5|92.34|95.05|Tank kaali aanaa X0 OFF, pump
-5|6|95.67|96.48|Ellaame thalaikeezha
-5|7|96.48|100.81|Program ezhudhura munnaadi, sensor endha nilaiyila
-6|0|101.68|102.88|Innoru mistake, double coil
-6|1|102.88|105.56|Mudhalla auto rung-la Y0 coil irukku
-6|2|105.56|110.50|Appuram manual button venum-nu keezha innoru
-6|3|110.50|112.46|Ippo Y0 rendu edathula
-6|4|112.46|114.94|PLC mela irundhu keezha scan pannum
-6|5|114.94|120.94|Auto rung Y0-ai ON pannum, aanaa
-6|6|120.94|122.78|Kadaisi rung dhaan jeyikkum
-6|7|122.78|124.84|Auto-la pump odave odaadhu
-6|8|124.84|126.90|Program error kaattaadhu, warning mattum dhaan
-7|0|127.89|134.94|Sari panna, ore rung-la auto vazhiyum
-7|1|134.94|141.34|Illa auto-ku M0, manual-ku M1 vechu,
-8|0|141.84|144.62|Moonaavadhu mistake, SET, RESET
-8|1|144.62|151.28|Silar holding-ku badhila, X0 low-la SET
-8|2|151.28|152.96|Velai seyyum
-8|3|152.96|157.08|Aanaa sump kaali aanaalo, overflow vandhaalo,
-8|4|157.08|160.24|Andha conditions-ai RST-la serkalai-na, pump nikkaadhu
-8|5|160.44|163.81|SET use panna, ovvoru stop condition-um
-9|0|164.57|165.19|Summary paarppom
-9|1|165.69|169.10|Sensor endha nilaiyila ON-nu paathu dhaan
-9|2|169.74|171.62|Oru output coil, oru dhadava mattum
-9|3|172.27|174.95|SET use panna, ellaa stop condition-um
-9|4|175.56|177.36|Ovvoru contact-um sariyaana edathula
-10|0|178.10|179.25|Ippo andha quiz-ku varuvom
-10|1|179.72|180.44|Answer A
-10|2|180.84|188.83|Overflow aana program-la, Y0 holding contact
-10|3|189.18|192.76|Pump ON aanadhum, power holding vazhiyaa
-10|4|193.01|196.90|Water high-ai thottu X1 NC open
-10|5|197.13|198.43|Pump nikkave nikkaadhu
-11|0|199.29|200.23|B thappu illaya
-11|1|200.74|204.91|X1-ku NO pottaa, pump high-la dhaan
-11|2|205.21|205.96|Overflow aagaadhu
-11|3|206.64|208.56|C double coil-na, pump odaadhu
-11|4|208.96|210.77|Overflow-ku kaaranam A mattum dhaan
-11|5|211.19|213.88|Holding contact, start contact-ku mattum dhaan
-11|6|214.12|216.86|Stop contact eppavume holding-ku veliya, series-la
-12|0|217.76|218.47|Ungalukku oru kelvi
-12|1|219.06|223.85|Double coil program-la, auto rung-ai keezhayum
-12|2|224.29|225.58|Manual button velai seyyumaa
-12|3|226.02|227.48|Yen-nu comment-la explain pannunga
-12|4|227.60|228.90|Answer pinned comment-la irukkum
-13|0|229.76|234.02|Video useful-aa irundhaa like pannunga, share
+0|0|0.00|2.00|Oru factory-la overhead water tank
+0|1|2.58|4.04|Pump-ai PLC control pannudhu
+0|2|4.42|7.22|Program download panni test pannaachu, oru
+0|3|7.76|10.80|Aanaa night shift-la tank full aagiyum
+0|4|11.37|13.84|Tank overflow aagi, floor fulla thanni
+0|5|14.45|16.48|Sensor nalla irukku, wiring-um correct
+0|6|16.93|18.07|Appo program-la dhaan thappu
+1|0|18.72|19.80|Pump enna pannanum-nu paarppom
+1|1|20.23|21.54|Tank-la rendu float sensor
+1|2|22.08|23.54|Keezha X0, low sensor
+1|3|24.06|25.52|Mela X1, high sensor
+1|4|26.15|27.70|Rendum, water thottaa dhaan ON aagum
+1|5|28.27|30.32|Water low-ku keezha poonaa pump start
+1|6|30.80|32.38|Water high-ai thottaa pump nikkanum
+1|7|32.82|34.25|Naduvula pump odikitte irukkanum
+2|0|34.82|35.82|Adhukku munnaadi, ungalukku oru quiz
+2|1|36.35|36.88|Vera oru machine
+2|2|37.31|37.82|Conveyor motor
+2|3|38.30|40.46|Start button X2, stop button X3
+2|4|41.13|48.28|Program-la X2 NO contact, adhukku parallel-aa
+2|5|48.93|52.16|Safety-kaaga, stop button-ai field-la NC contact-la
+2|6|52.68|55.00|Aanaa start button press pannaalum motor
+2|7|55.45|55.64|Yen
+2|8|56.34|60.81|A, stop button NC-la wire pannadhaala,
+2|9|61.31|64.98|B, holding contact-ai X2-ku parallel-aa podakoodaadhu,
+2|10|65.51|68.72|C, start button X2-ku NO badhila
+2|11|69.14|69.80|Yosichu vechukonga
+2|12|70.18|71.10|Answer video kadaisila
+3|0|71.67|72.24|Ippo namma tank
+3|1|72.91|74.12|Overflow aana program idhu
+3|2|74.61|79.22|X0 NC contact, adhukku pinnaadi X1
+3|3|79.84|84.12|Keezha oru Y0 holding contact, X0-kum
+4|0|84.68|86.89|Indha program-ai tank-oda serthu odavittu paarppom
+4|1|87.38|88.12|Tank kaali
+4|2|88.53|90.18|X0 OFF, NC close
+4|3|90.61|92.18|X1 OFF, adhuvum close
+4|4|92.63|94.01|Power Y0 varaikkum pogudhu
+4|5|94.24|94.66|Pump start
+4|6|95.26|96.97|Y0 holding contact-um close aagudhu
+5|0|97.47|98.56|Water low-ai thaandudhu
+5|1|98.89|100.44|X0 ON aagi, NC open
+5|2|100.90|102.04|Aanaa holding contact close-aa irukku
+5|3|102.78|103.24|Pump odikitte irukku
+5|4|103.42|105.08|Idhu varaikkum ellaame sari
+6|0|105.64|106.80|Ippo water high-ai thodudhu
+6|1|107.21|109.03|X1 ON aagi, NC open aagudhu
+6|2|109.39|110.26|Idhu dhaan stop signal
+6|3|110.67|111.85|Aanaa pump innum odudhu
+6|4|112.49|114.30|Power ippo endha vazhiyaa Y0-ku pogudhu
+6|5|114.72|115.85|Holding branch-ai trace pannunga
+7|0|116.48|119.37|Holding branch X1-ku pinnaadi dhaan thirumba
+7|1|119.76|125.83|Adhanaala X1 open aanaalum, power holding
+7|2|126.12|127.63|Stop contact velai seyyave illa
+7|3|127.97|129.14|Pump nikkaadhu, tank overflow
+7|4|129.98|132.29|Syntax correct, adhanaala PLC error kaattaadhu
+8|0|132.91|133.10|Fix
+8|1|133.73|138.49|Holding branch-ai X1-ku munnaadi kondu vandhu,
+8|2|139.05|141.17|Ippo adhe tank cycle-ai thirumba odavittu
+9|0|142.00|144.28|Tank kaali, pump start, holding close
+9|1|144.74|148.53|Water low-ai thaandudhu, X0 open, holding
+9|2|148.87|150.70|Water high-ai thodudhu, X1 open
+9|3|151.14|153.61|X1 ippo holding-ku veliya, series-la irukku
+9|4|153.94|154.42|Power cut
+9|5|154.79|155.33|Pump nikkudhu
+9|6|155.73|156.56|Holding-um open aagidum
+10|0|157.36|158.89|Thanni use aagi level keezha varudhu
+10|1|159.33|162.34|X1 OFF aanaalum, X0 innum ON,
+10|2|162.86|163.46|Pump odaadhu
+10|3|163.66|165.62|Low-ku keezha ponaa dhaan thirumba start
+10|4|166.06|166.76|Overflow illa
+11|0|167.48|167.86|Summary
+11|1|168.22|169.90|Start contact-ku parallel-aa holding
+11|2|170.33|173.14|Stop contact eppavume series-la, holding-ku veliya
+11|3|173.70|176.01|Stop contact holding-kulla vandhaa, machine nikkaadhu
+12|0|176.71|177.80|Ippo andha conveyor quiz
+12|1|178.46|179.25|Answer A
+12|2|179.87|184.68|Stop button NC-la wire pannadhaala, press
+12|3|185.33|187.94|Program-la NC contact, input ON-na open
+12|4|188.38|191.14|Adhanaala power pogave pogaadhu, motor start
+12|5|191.83|196.00|Field-la NC wire panna, program-la X3-ku
+12|6|196.30|199.20|Program-la NC contact-na, field wiring NC-nu
+12|7|199.71|201.73|Input ON-aa, OFF-aa-nu dhaan check pannudhu
+13|0|202.15|203.10|B thappu
+13|1|203.10|206.96|Holding X2-ku parallel dhaan correct, adhu
+13|2|207.40|208.18|C thappu
+13|3|208.46|211.12|Start-ku NC pottaa, button press pannaamaleye
+14|0|212.00|212.62|Ungalukku oru kelvi
+14|1|212.80|214.88|Namma tank-oda correct program dhaan
+14|2|215.19|219.40|Aanaa low sensor X0 wire cut
+14|3|219.82|220.46|Pump enna pannum
+14|4|220.84|221.72|Comment-la explain pannunga
+14|5|222.09|223.36|Answer pinned comment-la irukkum
+15|0|224.00|228.68|Video useful-aa irundhaa like pannunga, share
