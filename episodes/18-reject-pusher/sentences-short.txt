@@ -1,0 +1,16 @@
+0|0|0.00|1.56|Bad bottle detect aagudhu.
+0|1|1.70|2.80|Pusher velila varudhu.
+0|2|2.98|4.86|Aanaa udane thirumba ulla poyidudhu.
+0|3|5.04|6.54|Bottle line-laye pogudhu.
+1|0|6.93|8.25|Program ippadi irukku.
+1|1|8.68|13.64|X0 reject sensor NO contact, adhukku pinnaadi Y0 pusher coil.
+1|2|13.91|14.76|Avlo dhaan.
+1|3|14.76|16.58|Single solenoid, spring return valve.
+2|0|17.32|19.80|Sensor bottle-ai oru chinna nimisham dhaan paakkudhu.
+2|1|20.13|21.93|Cylinder full-aa vara konjam time aagum.
+3|0|22.24|23.79|Indha rung-la enna missing?
+3|1|24.10|24.73|Comment-la sollunga.
+4|0|25.26|27.98|Full answer keezha link-la irukkura full video-la paarunga.
+5|0|28.40|29.08|Like pannunga,
+5|1|29.10|29.86|share pannunga,
+5|2|29.96|31.72|Factory Decode Tamil-ai subscribe pannunga.

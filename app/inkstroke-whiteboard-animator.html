@@ -5653,6 +5653,10 @@ function e18sim(seq,mode,t0,t1,dt=.01){const out={X0:[[0,0]],Y0:[[0,0]],X1:[[0,0
     ext=Math.max(0,Math.min(1,ext+(y?dt/E18.TE:-dt/E18.TR)));x1=ext>.97?1:(x1&&ext>.7?1:0);
     push('X0',t,x0);push('Y0',t,y);push('X1',t,x1);out.ext.push([t,+ext.toFixed(3)])}
   return out}
+function e18lin(m,t){if(t<=m[0][0])return m[0][1]+(t-m[0][0]);for(let i=1;i<m.length;i++)if(t<m[i][0]){const[a,va]=m[i-1],[b,vb]=m[i];return va+(vb-va)*(t-a)/(b-a)}const l=m[m.length-1];return l[1]+(t-l[0])}
+function e18inv(m,v){if(v<=m[0][1])return m[0][0]+(v-m[0][1]);for(let i=1;i<m.length;i++)if(v<m[i][1]){const[a,va]=m[i-1],[b,vb]=m[i];return a+(b-a)*(v-va)/(vb-va)}const l=m[m.length-1];return l[0]+(v-l[1])}
+/* bottle sequence on a .75 s grid; bads[] = sim times at which X0 switches ON */
+function e18seq(t0,t1,bads){const lead=(E18.XS-.03-E18.ENT)/E18.V,b=bads.map(x=>x-lead),ref=b.length?b[0]:t0,out=[];for(let k=Math.floor((t0-3-ref)/.75);ref+k*.75<=t1;k++){const ts=ref+k*.75;if(!b.some(q=>Math.abs(q-ts)<.5))out.push([ts,false])}b.forEach(q=>out.push([q,true]));return out.sort((x,y)=>x[0]-y[0])}
 function g3Pusher(o={}){const B=g3Base('#e3e8ee'),{T,S,cam,M,box,cyl,label}=B;
   box(8,.04,4,M('#c3cad3',{r:.92}),0,-.02,0);box(8,3,.05,M('#e9edf2',{r:.95}),0,1.5,-1.2);
   const st=M('#c3c9cf',{m:.85,r:.28}),ss=M('#d7dce2',{m:.9,r:.22});const XP=E18.XP,XS=E18.XS;
@@ -5700,19 +5704,18 @@ function g3Pusher(o={}){const B=g3Base('#e3e8ee'),{T,S,cam,M,box,cyl,label}=B;
     if(!bad)cyl(.015,.015,.012,capM,0,.238,0,p,16);cyl(.0355,.0355,.05,bad?M('#ef4444',{r:.5}):labM,0,.08,0,p,24);g.visible=false;return{g,p}};
   const POOL=[...Array(12)].map(()=>({good:mk(false),bad:mk(true)}));
   const binSpots=[[-.08,-.06],[.07,.05],[-.02,.07],[.09,-.07],[0,0]];
-  return{B,update(tl,e){const seq=e.seq||[],EX=e.ext||[[0,0]];const ext=t=>{let lo=0,hi=EX.length-1;if(t<=EX[0][0])return EX[0][1];if(t>=EX[hi][0])return EX[hi][1];while(hi-lo>1){const m=(lo+hi)>>1;if(EX[m][0]<=t)lo=m;else hi=m}const[a,va]=EX[lo],[b2,vb]=EX[hi];return va+(vb-va)*(t-a)/(b2-a)};
+  return{B,update(tl,e){const tc=tl;tl=e.tmap?e18lin(e.tmap,tl):tl;const seq=e.seq||[],EX=e.ext||[[0,0]];const ext=t=>{let lo=0,hi=EX.length-1;if(t<=EX[0][0])return EX[0][1];if(t>=EX[hi][0])return EX[hi][1];while(hi-lo>1){const m=(lo+hi)>>1;if(EX[m][0]<=t)lo=m;else hi=m}const[a,va]=EX[lo],[b2,vb]=EX[hi];return va+(vb-va)*(t-a)/(b2-a)};
     const pos=tl*E18.V;bt.set(Math.round(pos*400)%32,0);rolls.forEach(r=>r.rotation.y=-pos/.05);(MO.spin||[]).forEach(q=>q.rotation.x=-pos*40);
     C.set(ext(tl));const on=(k)=>e15step(e[k],tl,0);
     VV.coils[0].emissiveIntensity=on('Y0')?2.6:0;C.reed.forEach(r=>{r.lm.emissiveIntensity=on('X1')?2.6:0});sL.emissiveIntensity=on('X0')?2.6:0;beamM.opacity=on('X0')?.35:(e.beam?.12:0);
     POOL.forEach(p=>{p.good.g.visible=p.bad.g.visible=false});let nb=0;
-    seq.forEach(([ts,bad],i)=>{if(tl<ts||i>=POOL.length)return;const ob=bad?POOL[i].bad:POOL[i].good;
-      /* integrate: belt moves x; plate face pushes z */
+    let slot=0;const rej=[];seq.forEach(([ts,bad],i)=>{if(tl<ts||tl-ts>12)return;
       let x=E18.ENT,z=0,off=-1,dt=.01;const tA=ts+(XP-.12-E18.ENT)/E18.V,tB=ts+(XP+.12-E18.ENT)/E18.V;if(tl<tA)x=E18.ENT+(tl-ts)*E18.V;else{x=XP-.12;for(let t=tA;t<=Math.min(tl,tB);t+=dt){x+=E18.V*dt;const fz=-.128+E18.ST*ext(t);if(Math.abs(x-XP)<.11&&fz>z-.035)z=fz+.035;if(z>.13){off=t;break}}if(off<0&&tl>tB)x=XP+.12+(tl-tB)*E18.V}
-      if(x>1.22&&off<0)return;ob.g.visible=true;ob.p.rotation.set(0,0,0);ob.p.position.set(0,0,0);
-      if(off<0){ob.g.position.set(x,.87,z);return}
+      if(off<0&&x>1.22)return;if(off>=0){rej.push([i,bad,x,off]);return}if(slot>=POOL.length)return;const ob=bad?POOL[slot].bad:POOL[slot].good;slot++;ob.g.visible=true;ob.p.rotation.set(0,0,0);ob.p.position.set(0,0,0);ob.g.position.set(x,.87,z)});
+    rej.slice(-5).forEach(([i,bad,x,off])=>{if(slot>=POOL.length)return;const ob=bad?POOL[slot].bad:POOL[slot].good;slot++;ob.g.visible=true;ob.p.rotation.set(0,0,0);ob.p.position.set(0,0,0);
       const u=tl-off;if(u<.18){const a=u/.18;ob.g.position.set(x,.87-.02*a,.13+.05*a);ob.p.rotation.x=a*1.2;return}
-      const s=Math.min(1,(u-.18)*(u-.18)*3.2),k=binSpots[nb++%binSpots.length];if(s<1){ob.g.position.set(x+(XP-x)*s,.85-.45*s,.18+.36*s);ob.p.rotation.x=1.2+.37*s}else{ob.g.position.set(XP+k[0],.06,.72+k[1]);ob.p.rotation.set(Math.PI/2,0,(i*1.7)%3);ob.p.position.y=.0}});
-    g3camKeys(cam,e.cam||[[0,XP-.35,1.75,2.35,XP-.05,.72,.12]],tl)}}}
+      const s=Math.min(1,(u-.18)*(u-.18)*3.2),k=binSpots[nb++%binSpots.length];if(s<1){ob.g.position.set(x+(XP-x)*s,.85-.45*s,.18+.36*s);ob.p.rotation.x=1.2+.37*s}else{ob.g.position.set(XP+k[0],.06,.72+k[1]);ob.p.rotation.set(Math.PI/2,0,(i*1.7)%3)}});
+    g3camKeys(cam,e.cam||[[0,XP-.35,1.75,2.35,XP-.05,.72,.12]],tc)}}}
 G3_BUILD.pusher18=g3Pusher;
 /* hopper with pneumatic slide gate driven by a DOUBLE-solenoid valve (EP18 quiz) */
 function g3Hopper(){const B=g3Base('#e3e8ee'),{T,S,cam,M,box,cyl,label}=B;
@@ -7556,6 +7559,139 @@ async function buildEp17(){
   presenter([PS(15)+.1,NARR+.3],{poses:EP17_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
   e16declutter(s);S.captions=false;S.showHand=true;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
 }
+const EP18_A=[[0.0, 1.94, 0], [2.49, 7.21, 0], [7.89, 10.17, 0], [10.45, 13.55, 0], [14.2, 17.91, 0], [18.47, 19.75, 0], [21.67, 22.82, 1], [23.76, 25.73, 1], [25.73, 28.17, 1], [28.99, 30.87, 1], [30.87, 32.91, 1], [32.91, 37.85, 1], [38.39, 40.27, 1], [40.27, 42.31, 1], [42.31, 47.57, 1], [48.59, 50.44, 2], [50.44, 51.9, 2], [51.9, 54.1, 2], [54.1, 57.4, 2], [57.4, 62.62, 2], [62.62, 64.86, 2], [64.86, 68.62, 2], [69.54, 70.22, 2], [70.22, 76.84, 2], [76.84, 80.22, 2], [80.22, 83.94, 2], [84.1, 85.28, 2], [85.64, 86.64, 2], [87.95, 88.95, 3], [89.47, 90.51, 3], [90.51, 95.81, 3], [95.81, 96.85, 3], [96.85, 100.85, 4], [100.85, 102.51, 4], [102.51, 103.53, 4], [103.53, 105.33, 4], [105.33, 108.07, 4], [108.07, 110.87, 5], [110.87, 113.33, 5], [113.33, 114.35, 5], [114.35, 116.85, 5], [116.85, 117.91, 5], [117.91, 120.27, 6], [120.27, 122.73, 6], [122.73, 124.63, 6], [124.63, 128.27, 6], [128.27, 131.19, 6], [131.19, 133.99, 6], [133.99, 136.25, 6], [136.78, 137.5, 7], [137.5, 141.58, 7], [141.58, 146.08, 7], [146.08, 148.1, 7], [148.1, 150.02, 7], [150.92, 151.9, 8], [152.62, 155.24, 8], [155.71, 160.45, 8], [160.98, 163.57, 8], [164.19, 166.67, 9], [167.07, 168.77, 9], [169.22, 171.09, 9], [171.52, 173.41, 9], [173.68, 175.22, 9], [176.67, 177.13, 10], [177.75, 179.73, 10], [180.11, 182.51, 10], [182.51, 184.31, 10], [184.6, 187.24, 10], [188.61, 189.76, 11], [190.4, 191.03, 11], [191.6, 193.54, 11], [194.04, 198.87, 11], [199.11, 202.2, 11], [202.81, 205.67, 11], [205.89, 207.48, 11], [208.16, 208.69, 12], [208.97, 213.1, 12], [213.1, 214.62, 12], [214.62, 218.38, 12], [218.83, 220.45, 13], [220.94, 222.1, 13], [222.47, 226.85, 13], [227.31, 228.22, 13], [228.46, 229.58, 13], [229.92, 230.83, 13], [231.26, 232.56, 13], [234.03, 238.75, 14]];
+const EP18_ON={"1": 21.69, "2": 49.0, "3": 88.11, "7": 137.34, "10": 176.67, "11": 188.66, "13": 219.69, "14": 234.02};
+const EP18_POSE=[[0.0, "talk_a"], [2.49, "explain_a"], [7.89, "talk_b"], [10.45, "point_level"], [14.2, "talk_c"], [18.47, "worry2"], [21.67, "talk_d"], [23.76, "talk_a"], [25.73, "explain_a"], [28.99, "talk_b"], [30.87, "point_level"], [32.91, "talk_c"], [38.39, "worry2"], [40.27, "talk_d"], [42.31, "talk_a"], [48.59, "explain_a"], [50.44, "talk_b"], [51.9, "point_level"], [54.1, "talk_c"], [57.4, "worry2"], [62.62, "talk_d"], [64.86, "talk_a"], [69.54, "explain_a"], [70.22, "talk_b"], [76.84, "point_level"], [80.22, "talk_c"], [84.1, "worry2"], [85.64, "talk_d"], [87.95, "talk_a"], [89.47, "explain_a"], [90.51, "talk_b"], [95.81, "point_level"], [96.85, "talk_c"], [100.85, "worry2"], [102.51, "talk_d"], [103.53, "talk_a"], [105.33, "explain_a"], [108.07, "talk_b"], [110.87, "point_level"], [113.33, "talk_c"], [114.35, "worry2"], [116.85, "talk_d"], [117.91, "talk_a"], [120.27, "explain_a"], [122.73, "talk_b"], [124.63, "point_level"], [128.27, "talk_c"], [131.19, "worry2"], [133.99, "talk_d"], [136.78, "talk_a"], [137.5, "explain_a"], [141.58, "talk_b"], [146.08, "point_level"], [148.1, "talk_c"], [150.92, "worry2"], [152.62, "talk_d"], [155.71, "talk_a"], [160.98, "explain_a"], [164.19, "talk_b"], [167.07, "point_level"], [169.22, "talk_c"], [171.52, "worry2"], [173.68, "talk_d"], [176.67, "talk_a"], [177.75, "explain_a"], [180.11, "talk_b"], [182.51, "point_level"], [184.6, "talk_c"], [188.61, "worry2"], [190.4, "talk_d"], [191.6, "talk_a"], [194.04, "explain_a"], [199.11, "talk_b"], [202.81, "point_level"], [205.89, "talk_c"], [208.16, "worry2"], [208.97, "talk_d"], [213.1, "talk_a"], [214.62, "explain_a"], [218.83, "talk_b"], [220.94, "point_level"], [222.47, "talk_c"], [227.31, "worry2"], [228.46, "talk_d"], [229.92, "talk_a"], [231.26, "explain_a"], [234.03, "talk_b"]];
+const EP18_NARR=238.99;
+const EP18_SA=[[0.0, 1.56, 0], [1.7, 2.8, 0], [2.98, 4.86, 0], [5.04, 6.54, 0], [6.93, 8.25, 1], [8.68, 13.64, 1], [13.91, 14.76, 1], [14.76, 16.58, 1], [17.32, 19.8, 2], [20.13, 21.93, 2], [22.82, 24.37, 3], [24.68, 25.31, 3], [25.84, 28.56, 4], [28.98, 29.66, 5], [29.68, 30.44, 5], [30.54, 32.3, 5]];
+const EP18_SON={"3": 23.14};
+const EP18_SPOSE=[[0.0, "talk_a"], [1.7, "explain_a"], [2.98, "talk_b"], [5.04, "point_level"], [6.93, "talk_c"], [8.68, "worry2"], [13.91, "talk_d"], [14.76, "talk_a"], [17.32, "explain_a"], [20.13, "talk_b"], [22.82, "point_level"], [24.68, "talk_c"], [25.84, "worry2"], [28.98, "talk_d"], [29.68, "talk_a"], [30.54, "explain_a"]];
+const EP18_SNARR=32.54;
+const E18_WRONG={num:0,items:[{t:'NO',tag:'X0',lab:'Reject sensor'},{t:'COIL',tag:'Y0',lab:'Pusher'}]};
+const E18_FIX={num:0,items:[{t:'NO',tag:'X0',lab:'Reject sensor'},{t:'NC',tag:'X1',lab:'Front reed'},{t:'COIL',tag:'Y0',lab:'Pusher'}],par:{from:0,to:0,t:'NO',tag:'Y0',lab:'Holding'}};
+const E18_GATE=[{num:0,items:[{t:'NO',tag:'X3',lab:'Open btn'},{t:'COIL',tag:'Y3',lab:'Open coil'}]},{num:1,items:[{t:'NO',tag:'X4',lab:'Close btn'},{t:'COIL',tag:'Y4',lab:'Close coil'}]}];
+/* run the plant in sim time and hand back 3D params + ladder states mapped to the timeline */
+function e18run(mode,bads,s0,s1,tmap){const seq=e18seq(s0,s1,bads),r=e18sim(seq,mode,s0-4,s1),mp=k=>k.map(([t,v])=>[tmap?e18inv(tmap,t):t,v]);
+  return{g:{seq,ext:r.ext,X0:r.X0,Y0:r.Y0,X1:r.X1,tmap},st:{X0:mp(r.X0),Y0:mp(r.Y0),X1:mp(r.X1)}}}
+async function buildEp18(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.E14_MOTOR_READY}catch(_){}
+  const A=EP18_A,NARR=EP18_NARR,END=NARR+15;S.g3q=.72;
+  const s=newScene({name:'EP18 – reject pusher',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,PS:PS0,card,presenter}=K,RED=NG.red,GRN=NG.grn,BLU=NG.blue,PUR='#7c3aed',ORG='#f59e0b',NAV=NG.navy;
+  const PS=k=>EP18_ON[k]!=null?EP18_ON[k]-.12:PS0(k),PE=k=>k>=14?END:PS(k+1),P=(a,b=a)=>[PS(a),PE(b)];
+  const chip=(t,win,bg=NAV,o={})=>card(o.x??28,o.y??22,Math.min(760,64+t.length*17),62,t,[win[0],win[1]-.45],{bg,size:28,...o});
+  const bg=(win,col='#e3e8ee')=>ng('fill',{x:0,y:0,w:W,h:H,col,noPop:true},win);
+  const erase=(t,col='#eef1f5')=>ng('erase',{ts:t-1.12,ed:1.0,pop:.01,x:0,y:0,w:W,h:H,col,noPop:true},[t-1.12,t+.08]);
+  const pus=(win,o)=>ng('g3',{shot:'pusher18',x:0,y:0,w:W,h:H,noPop:true,...o},win);
+  const hop=(win,o)=>ng('g3',{shot:'hopper18',x:0,y:0,w:W,h:H,noPop:true,...o},win);
+  const lad=(win,o)=>ng('lad17',{x:30,y:100,w:600,rh:150,noPop:true,...o},win);
+  const rc=(t,win,o={})=>card(o.x??40,o.y??470,o.w??560,o.h||80,t,win,{size:o.size||26,...o});
+  const c7=(t,v)=>[t,...v.slice(1)],XP=E18.XP,XS=E18.XS;
+  const WIDE=[0,XP-.35,1.75,2.35,XP-.05,.72,.12],SENS=[0,XS-.25,1.32,.75,XS,1.12,0],VALV=[0,XP+.5,1.16,-.32,XP+.27,1.0,-.66],REED=[0,XP+.28,1.13,-.26,XP,.96,-.52],
+    PUSH=[0,XP+.15,1.3,.85,XP,.9,-.05],SPL=[0,XP-.05,1.5,1.35,XP-.02,.9,.02],BIN=[0,XP-.3,1.4,1.6,XP,.5,.4];
+  const HW=[0,.3,1.45,3.4,.22,1.12,0],HSPL=[0,.35,1.35,3.0,.28,1.08,0],HV=[0,.62,1.55,.55,.55,1.42,-.3];
+  /* ---- P0 hook: wrong program, bad bottle passes ---- */
+  bg([0,PS(1)]);
+  const m0=[[0,0],[T(0,2)-1.2,T(0,2)-1.2],[T(0,3),T(0,2)-1.2+.25],[T(0,3)+2.5,T(0,2)-1.2+1.2],[PS(1),PS(1)-1.0]];
+  const r0=e18run('wrong',[T(0,2)-1.2+.06],-3,PS(1)+2,m0);
+  pus([0,PS(1)],{...r0.g,cam:[c7(0,WIDE),c7(T(0,2)-.2,PUSH),c7(T(0,4),WIDE)]});
+  chip('Bad bottle → push it OFF the line',[T(0,1),T(0,2)],NAV);chip('Bad bottle PASSED!',[T(0,2),T(0,3)],RED);chip('Pusher: out… straight back in',[T(0,3),T(0,4)],RED);
+  chip('Air ✓  Valve ✓  Sensor ✓',[T(0,4),T(0,5)],GRN);card(340,250,600,130,'Mistake in the PROGRAM?',[T(0,5),PS(1)],{size:46,bg:'#fef3c7'});
+  /* ---- P1 parts + what the pusher must do ---- */
+  erase(PS(1),'#e3e8ee');bg(P(1));
+  const e1=T(1,5)+.6;const dm=[[0,0],[e1,0],[e1+.35,1],[e1+2.2,1],[e1+2.5,0]];
+  pus([PS(1),T(1,8)],{seq:e18seq(PS(1)-4,T(1,8)+2,[]),ext:dm,Y0:[[0,0],[e1,1],[e1+2.2,0]],X1:[[0,0],[e1+.35,1],[e1+2.25,0]],beam:true,
+    cam:[c7(PS(1),WIDE),c7(T(1,1),SENS),c7(T(1,3),VALV),c7(T(1,6),REED)]});
+  const b1=T(1,8)+1.4,r1=e18run('fixed',[b1],T(1,8)-4,PE(1)+2,null);pus([T(1,8),PE(1)],{...r1.g,cam:[c7(0,WIDE)]});
+  chip('X0 = reject sensor',[T(1,1),T(1,2)],BLU);chip('ON only for a BAD bottle',[T(1,2),T(1,3)],BLU);
+  chip('Y0 = pusher solenoid',[T(1,3),T(1,4)],PUR);chip('Single solenoid · spring return',[T(1,4),T(1,5)],PUR);chip('Y0 ON → OUT · Y0 OFF → spring IN',[T(1,5),T(1,6)],PUR);
+  chip('X1 = front reed switch',[T(1,6),T(1,7)],ORG);chip('ON at full stroke',[T(1,7),T(1,8)],ORG);chip('Bad bottle → FULL stroke → back',[T(1,8),PE(1)],GRN);
+  /* ---- P2 hopper gate quiz (answer at the end) ---- */
+  erase(PS(2));bg(P(2));
+  const g2=T(2,4)+1.4;
+  hop([PS(2),T(2,4)],{gate:[[0,0]],cam:[c7(0,HW),c7(T(2,2),HV)]});
+  hop([T(2,4),PE(2)],{x:640,w:640,gate:[[0,0],[g2,0],[g2+.7,1]],Y3:[[0,0],[g2,1],[g2+.6,0]],Y4:[[0,0]],cam:[c7(0,HSPL)]});
+  chip('QUIZ · hopper gate',[PS(2),PE(2)],ORG);chip('Double solenoid valve',[T(2,2),T(2,3)],NAV,{y:96});chip('Y3 = OPEN coil · Y4 = CLOSE coil',[T(2,3),T(2,4)],NAV,{y:96});
+  lad([T(2,4),PE(2)],{title:'Gate program (no holding)',rh:120,rungs:E18_GATE,st:{X3:[[0,0],[g2,1],[g2+.6,0]],Y3:[[0,0],[g2,1],[g2+.6,0]],X4:[[0,0]],Y4:[[0,0]]}});
+  rc('Button released → Y3 OFF',[T(2,5),T(2,8)],{y:420,size:26,bg:'#dbeafe'});rc('…gate stays OPEN. Why?',[T(2,6),T(2,8)],{y:512,size:26,bg:'#fee2e2'});
+  [['A','Valve remembers its last position'],['B','PLC latches Y3 by itself'],['C','Air cushion holds the gate']].forEach(([l,t],i)=>{card(40,410+i*92,80,80,l,[T(2,8+i),PE(2)],{bg:[BLU,GRN,PUR][i],size:40});card(130,410+i*92,480,80,t,[T(2,8+i)+.15,PE(2)],{size:24})});
+  card(380,22,340,62,'Think!',[T(2,11),T(2,12)],{bg:'#fef3c7',size:30});card(380,22,420,62,'Answer at the end',[T(2,12),PE(2)-.45],{bg:'#fef3c7',size:28});
+  /* ---- P3–P6 wrong program, slow motion ---- */
+  erase(PS(3),'#e3e8ee');bg(P(3,6));
+  const S4=50;const m4=[[PS(3),S4-(T(4,1)-PS(3))-.6],[T(4,1),S4-.6],[T(4,2),S4],[T(4,4),S4+.06],[T(5,1),S4+.1],[T(5,2),S4+.125],[T(5,4),S4+.14],[T(6,1),S4+.16],[T(6,2),S4+.32],[T(6,3),S4+.6],[T(6,6),S4+1.6],[PE(6),S4+3]];
+  const r4=e18run('wrong',[S4],S4-30,S4+6,m4);
+  pus(P(3,6),{x:600,w:680,...r4.g,cam:[c7(0,SPL)]});
+  lad([PS(3),T(6,0)],{title:'Pusher program',rungs:[E18_WRONG],st:r4.st});lad([T(6,0),PE(6)],{title:'Pusher program',rungs:[{...E18_WRONG,bad:0}],st:r4.st});
+  chip('The pusher program',[PS(3),T(4,0)],RED);chip('Only ONE rung',[T(3,3),T(4,0)],RED,{y:470});chip('Run it – slow motion',[T(4,0),T(4,2)],NAV);
+  rc('X0 ON',[T(4,2),T(4,3)],{size:30,bg:'#dcfce7',w:300});rc('Power → Y0',[T(4,3),T(4,4)],{size:28,bg:'#dcfce7',w:340});rc('Valve shifts → cylinder starts OUT',[T(4,4),PS(5)],{size:26});
+  rc('Bottle keeps moving',[T(5,0),T(5,1)],{size:26});rc('Leaves the sensor in milliseconds',[T(5,1),T(5,2)],{size:26});rc('X0 OFF',[T(5,2),T(5,3)],{size:30,bg:'#fef3c7',w:300});
+  card(40,470,560,90,'Where does Y0 get power now?',[T(5,3),T(6,0)],{size:28,bg:'#fef3c7'});
+  presenter([T(5,3),T(6,0)-.05],{poses:EP18_POSE,size:170,x:60,y:H-176,facing:1,entrance:'draw',draw:.5});
+  chip('No other path to Y0',[T(6,0),T(6,1)],RED,{y:470});chip('X0 OFF → Y0 OFF',[T(6,1),T(6,2)],RED,{y:470});chip('Spring pulls it back',[T(6,2),T(6,3)],RED,{y:470});
+  chip('Only a touch – no full stroke',[T(6,3),T(6,4)],RED,{y:470});chip('X1 never turns ON',[T(6,4),T(6,5)],ORG,{y:470});chip('Output follows the sensor PULSE',[T(6,5),T(6,6)],RED,{y:470});chip('Bad bottle goes on',[T(6,6),PE(6)],RED,{y:470});
+  /* ---- P7 fix ---- */
+  erase(PS(7),'#e3e8ee');bg(P(7,9));
+  lad([PS(7),T(7,1)],{title:'Pusher program',rungs:[E18_WRONG],st:{X0:[[0,0]],Y0:[[0,0]],X1:[[0,0]]}});
+  const S8=90;const m8=[[PS(7),S8-(T(8,0)-PS(7))-.6],[T(8,0),S8-.6],[T(8,1),S8],[T(8,2),S8+.14],[T(8,3),S8+.22],[T(8,3)+2.2,S8+.32],[T(9,0),S8+.335],[T(9,1),S8+.34],[T(9,2),S8+.35],[T(9,3),S8+.6],[T(9,4),S8+1.2],[PE(9),S8+2.4]];
+  const r8=e18run('fixed',[S8],S8-30,S8+6,m8);
+  pus(P(7,9),{x:600,w:680,...r8.g,cam:[c7(0,SPL),c7(T(9,3)+.5,BIN),c7(PE(9)-1.5,SPL)]});
+  lad([T(7,1),T(7,2)],{title:'Fix: add holding',rungs:[{...E18_FIX,items:[E18_FIX.items[0],E18_FIX.items[2]]}],st:r8.st});
+  lad([T(7,2),PE(9)],{title:'Fixed pusher program',rungs:[E18_FIX],st:r8.st});
+  chip('FIX',[PS(7),T(7,1)],GRN);rc('Holding Y0 parallel to X0',[T(7,1),T(7,2)],{bg:'#dcfce7'});rc('X1 front reed NC in series',[T(7,2),T(7,3)],{bg:'#dcfce7'});
+  rc('START = sensor X0',[T(7,3),T(7,4)],{bg:'#dbeafe'});rc('STOP = end-position X1',[T(7,4),PE(7)],{bg:'#fee2e2'});
+  rc('X0 ON → Y0 ON → holding closes',[T(8,1),T(8,2)],{bg:'#dcfce7'});rc('X0 OFF – holding keeps Y0 ON',[T(8,2),T(8,3)],{bg:'#dcfce7'});rc('Full stroke → bottle pushed out',[T(8,3),PS(9)],{bg:'#dcfce7'});
+  rc('Front end → X1 ON',[T(9,0),T(9,1)],{bg:'#fef3c7'});rc('NC opens → power cut',[T(9,1),T(9,2)]);rc('Y0 OFF · holding opens',[T(9,2),T(9,3)]);rc('Spring pulls it back',[T(9,3),T(9,4)]);chip('Ready for the next one ✓',[T(9,4),PE(9)],GRN,{y:470});
+  /* ---- P10 summary ---- */
+  erase(PS(10));bg(P(10),'#eef1f5');chip('SUMMARY',[PS(10),PE(10)],NAV);
+  ['Sensor signal = a short pulse','Single solenoid → latch with holding','STOP = end-position reed switch'].forEach((t,i)=>card(330,140+i*120,880,96,(i+1)+'.  '+t,[T(10,1+i),PE(10)],{size:32,bg:'#ffffff'}));
+  presenter([PS(10)+.1,PE(10)-.05],{poses:EP18_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  /* ---- P11–P12 quiz answer ---- */
+  erase(PS(11));bg(P(11,12));
+  const g3o=T(11,3)+.9,g3c=T(11,4)+1.0;
+  hop(P(11,12),{x:640,w:640,gate:[[0,0],[g3o,0],[g3o+.7,1],[g3c,1],[g3c+.7,0]],Y3:[[0,0],[g3o,1],[g3o+.6,0]],Y4:[[0,0],[g3c,1],[g3c+.6,0]],cam:[c7(0,HSPL),c7(T(11,2),HV),c7(T(11,3),HSPL)]});
+  lad(P(11,12),{title:'Gate program (no holding)',rh:120,rungs:E18_GATE,st:{X3:[[0,0],[g3o,1],[g3o+.6,0]],Y3:[[0,0],[g3o,1],[g3o+.6,0]],X4:[[0,0],[g3c,1],[g3c+.6,0]],Y4:[[0,0],[g3c,1],[g3c+.6,0]]}});
+  chip('QUIZ ANSWER',[PS(11),T(11,1)+.6],ORG);card(40,420,250,90,'Answer: A',[T(11,1)+.6,PS(12)],{bg:GRN,size:40});
+  rc('No spring in a double solenoid valve',[T(11,2),T(11,3)],{x:305,y:420,w:325,h:90,size:22,bg:'#dbeafe'});
+  rc('Y3 pulse → valve shifts & STAYS',[T(11,3),T(11,4)],{x:40,y:530,w:590,bg:'#dcfce7'});rc('Open until a Y4 pulse',[T(11,4),T(11,5)],{x:40,y:530,w:590,bg:'#dcfce7'});
+  rc('Double solenoid → no holding needed',[T(11,5),PS(12)],{x:40,y:530,w:590,bg:'#fef3c7'});rc('Single solenoid → MUST latch',[T(11,6),PS(12)],{x:305,y:420,w:325,h:90,size:22,bg:'#fee2e2'});
+  rc('B ✗  PLC never latches an output by itself',[T(12,0),PE(12)],{x:40,y:420,w:590,size:22,bg:'#fee2e2'});rc('C ✗  Cushion only slows the stroke end',[T(12,2),PE(12)],{x:40,y:520,w:590,size:22,bg:'#fee2e2'});
+  /* ---- P13 audience question ---- */
+  erase(PS(13),'#e3e8ee');bg(P(13));
+  pus(P(13),{x:600,w:680,seq:e18seq(PS(13)-4,PE(13),[]),ext:[[0,0]],cam:[c7(0,SPL),c7(T(13,2),REED),c7(T(13,4),SPL)]});
+  lad(P(13),{title:'Fixed pusher program',rungs:[E18_FIX],st:{X0:[[0,0]],Y0:[[0,0]],X1:[[0,0]]}});
+  rc('X1 reed loose → NO signal',[T(13,2),PE(13)],{y:440,bg:'#fee2e2',size:28});rc('What will the pusher do?',[T(13,3),PE(13)],{y:540,w:420,bg:'#fef3c7'});rc('Explain in comments',[T(13,5),PE(13)],{y:640,w:420,h:64,size:24,bg:'#dbeafe'});
+  /* ---- P14 CTA ---- */
+  erase(PS(14));bg([PS(14),END],'#eef1f5');ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(14),NARR+.3]);
+  card(800,130,420,90,'LIKE',[PS(14),NARR+.3],{bg:BLU,size:40});card(800,240,420,90,'SHARE',[PS(14)+1.2,NARR+.3],{bg:NG.teal,size:40});card(800,350,420,100,'SUBSCRIBE',[PS(14)+2.4,END],{bg:RED,size:44});
+  card(140,280,560,110,'Thanks for watching!',[NARR+.5,END],{size:44,bg:'#ffffff'});
+  presenter([PS(14)+.1,NARR+.3],{poses:EP18_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  e16declutter(s);S.captions=false;S.showHand=true;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+async function buildEp18Short(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('9:16');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.E14_MOTOR_READY}catch(_){}
+  const A=EP18_SA,END=EP18_SNARR+.4;S.g3q=.72;
+  const s=newScene({name:'EP18 Short',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,END),{ng,T,PS:PS0,card,presenter}=K,RED=NG.red,GRN=NG.grn,BLU=NG.blue;
+  const PS=k=>EP18_SON[k]!=null?EP18_SON[k]-.1:PS0(k),PE=k=>k>=5?END:PS(k+1);
+  const bg=(win,col='#e3e8ee')=>ng('fill',{x:0,y:0,w:W,h:H,col,noPop:true},win);const c7=(t,v)=>[t,...v.slice(1)],XP=E18.XP;
+  bg([0,PE(3)]);
+  const S0=20,m=[[0,S0-(T(0,1)-.2)],[T(0,1)-.2,S0],[T(0,3)+.8,S0+.9],[PS(2),S0+.95],[T(2,0)+.5,S0+.95],[T(2,1)+1.6,S0+1.2],[PE(3),S0+4]];
+  const r=e18run('wrong',[S0+.08,S0+1.05],S0-20,S0+8,m);
+  ng('g3',{shot:'pusher18',x:0,y:0,w:W,h:H,noPop:true,...r.g,cam:[c7(0,[0,XP+.05,1.55,1.7,XP,.9,.05])]},[0,PS(1)]);ng('g3',{shot:'pusher18',x:0,y:H*.42,w:W,h:H*.58,noPop:true,...r.g,cam:[c7(0,[0,XP-.1,1.6,1.5,XP,.85,.1])]},[PS(1),PE(3)]);
+  ng('lad17',{x:30,y:170,w:W-60,rh:200,noPop:true,title:'The program',rungs:[E18_WRONG],st:r.st},[PS(1),PE(3)]);
+  const top=(t,win,bgc='#ffffff',sz=40)=>card(60,40,600,96,t,[win[0],win[1]-.45],{bg:bgc,size:sz});
+  top('Bad bottle detected',[.2,T(0,1)],'#ffffff',36);top('Pusher OUT…',[T(0,1),T(0,2)],'#dcfce7');top('…straight back IN',[T(0,2),T(0,3)],'#fee2e2');top('Bad bottle PASSED!',[T(0,3),PS(1)],RED,40);
+  top('Sensor X0 → Pusher Y0',[T(1,1),T(1,3)],'#dbeafe',36);top('Spring-return valve',[T(1,3),PS(2)],'#dbeafe',36);
+  top('Sensor sees it for ~0.1 s',[T(2,0),T(2,1)],'#fef3c7',34);top('Full stroke needs ~0.35 s',[T(2,1),PS(3)],'#fef3c7',34);
+  card(60,40,600,96,'What is MISSING?',[PS(3),PE(3)],{bg:'#fef3c7',size:44});
+  ng('erase',{ts:PS(4)-1.0,ed:.95,pop:.01,x:0,y:0,w:W,h:H,col:'#eef1f5',noPop:true},[PS(4)-1.0,PS(4)+.06]);bg([PS(4),END],'#eef1f5');
+  card(110,300,500,130,'ANSWER',[PS(4),PE(4)],{size:56,bg:GRN});ng('arrowdn',{x:260,y:560,w:200,h:560},[PS(4)+.6,PE(4)+.1]);card(150,450,420,100,'⬇ LINK BELOW',[PS(4)+.6,PE(4)],{bg:RED,size:40});
+  ng('eqv',{key:'hand-thumbs-up',x:400,y:320,w:300,h:340,noPop:true},[PS(5),END-.25]);card(110,180,500,110,'SUBSCRIBE',[PS(5),END-.25],{bg:RED,size:48});card(110,700,240,80,'LIKE',[PS(5)+.4,END-.25],{bg:BLU,size:34});card(370,700,240,80,'SHARE',[PS(5)+.8,END-.25],{bg:NG.teal,size:34});
+  presenter([PS(3),END],{poses:EP18_SPOSE,x:-20,y:H-356,size:340,entrance:'draw',draw:.6});
+  e16declutter(s);S.captions=false;S.showHand=true;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
 async function buildEp17Short(){
   stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('9:16');S.narrOff=0;S.art='sketch';
   try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.E14_MOTOR_READY}catch(_){}
@@ -7620,6 +7756,8 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep16test')return buildEp16Test();
   if(key==='ep17test')return buildEp17Test();
   if(key==='ep18test')return buildEp18Test();
+  if(key==='ep18')return buildEp18();
+  if(key==='ep18s')return buildEp18Short();
   if(key==='ep17')return buildEp17();
   if(key==='ep17s')return buildEp17Short();
   if(key==='ep16thumb')return buildEp16Thumb();
