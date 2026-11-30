@@ -1,0 +1,611 @@
+[
+  {
+    "section": 0,
+    "start": 0,
+    "end": 1.94,
+    "text": "Bottle line-la oru reject pusher.",
+    "index": 0
+  },
+  {
+    "section": 0,
+    "start": 2.49,
+    "end": 7.21,
+    "text": "Bad bottle varumbodhu sensor detect pannudhu, pusher adichu line-ai vittu thalli vidanum.",
+    "index": 1
+  },
+  {
+    "section": 0,
+    "start": 7.89,
+    "end": 10.17,
+    "text": "Aanaa bad bottle line-laye thaandi pogudhu.",
+    "index": 2
+  },
+  {
+    "section": 0,
+    "start": 10.45,
+    "end": 13.55,
+    "text": "Pusher konjam dhaan velila varudhu, udane thirumba ulla poyidudhu.",
+    "index": 3
+  },
+  {
+    "section": 0,
+    "start": 14.2,
+    "end": 17.91,
+    "text": "Air pressure correct, valve nalla irukku, sensor-um detect pannudhu.",
+    "index": 4
+  },
+  {
+    "section": 0,
+    "start": 18.47,
+    "end": 19.75,
+    "text": "Appo program-la dhaan thappu.",
+    "index": 5
+  },
+  {
+    "section": 1,
+    "start": 20.9,
+    "end": 22.05,
+    "text": "Pusher enna pannanum-nu paarppom.",
+    "index": 6
+  },
+  {
+    "section": 1,
+    "start": 22.99,
+    "end": 24.96,
+    "text": "X0, reject sensor.",
+    "index": 7
+  },
+  {
+    "section": 1,
+    "start": 24.96,
+    "end": 27.4,
+    "text": "Bad bottle munnaadi varumbodhu mattum ON.",
+    "index": 8
+  },
+  {
+    "section": 1,
+    "start": 28.22,
+    "end": 30.1,
+    "text": "Y0, pusher solenoid.",
+    "index": 9
+  },
+  {
+    "section": 1,
+    "start": 30.1,
+    "end": 32.14,
+    "text": "Single solenoid, spring return valve.",
+    "index": 10
+  },
+  {
+    "section": 1,
+    "start": 32.14,
+    "end": 37.08,
+    "text": "Y0 ON-na cylinder velila varum, Y0 OFF-na spring thirumba ulla izhukkum.",
+    "index": 11
+  },
+  {
+    "section": 1,
+    "start": 37.62,
+    "end": 39.5,
+    "text": "X1, front reed switch.",
+    "index": 12
+  },
+  {
+    "section": 1,
+    "start": 39.5,
+    "end": 41.54,
+    "text": "Cylinder full-aa velila vandhaa ON.",
+    "index": 13
+  },
+  {
+    "section": 1,
+    "start": 41.54,
+    "end": 46.8,
+    "text": "Bad bottle vandhaa, pusher full stroke velila vandhu, appuram thirumba ulla poganum.",
+    "index": 14
+  },
+  {
+    "section": 2,
+    "start": 47.45,
+    "end": 49.3,
+    "text": "Adhukku munnaadi, ungalukku oru quiz.",
+    "index": 15
+  },
+  {
+    "section": 2,
+    "start": 49.3,
+    "end": 50.76,
+    "text": "Vera oru machine.",
+    "index": 16
+  },
+  {
+    "section": 2,
+    "start": 50.76,
+    "end": 52.96,
+    "text": "Hopper gate, double solenoid valve.",
+    "index": 17
+  },
+  {
+    "section": 2,
+    "start": 52.96,
+    "end": 56.26,
+    "text": "Y3 open coil, Y4 close coil.",
+    "index": 18
+  },
+  {
+    "section": 2,
+    "start": 56.26,
+    "end": 61.48,
+    "text": "Program-la open button X3 press panna mattum Y3 ON, holding contact illa.",
+    "index": 19
+  },
+  {
+    "section": 2,
+    "start": 61.48,
+    "end": 63.72,
+    "text": "Button vittadhum Y3 OFF aagidum.",
+    "index": 20
+  },
+  {
+    "section": 2,
+    "start": 63.72,
+    "end": 67.48,
+    "text": "Aanaa gate full-aa open aagi, open-laye nikkudhu.",
+    "index": 21
+  },
+  {
+    "section": 2,
+    "start": 68.4,
+    "end": 69.08,
+    "text": "Yen?",
+    "index": 22
+  },
+  {
+    "section": 2,
+    "start": 69.08,
+    "end": 75.7,
+    "text": "A, double solenoid valve kadaisi position-ai nyabagam vechukkum, rendu coil-um OFF-na adhe position-la nikkum.",
+    "index": 23
+  },
+  {
+    "section": 2,
+    "start": 75.7,
+    "end": 79.08,
+    "text": "B, PLC scan-la Y3 thaanaa latch aagidudhu.",
+    "index": 24
+  },
+  {
+    "section": 2,
+    "start": 79.08,
+    "end": 82.8,
+    "text": "C, cylinder-kulla irukkura air cushion gate-ai pidichu vechirukku.",
+    "index": 25
+  },
+  {
+    "section": 2,
+    "start": 82.96,
+    "end": 84.14,
+    "text": "Yosichu vechukonga.",
+    "index": 26
+  },
+  {
+    "section": 2,
+    "start": 84.5,
+    "end": 85.5,
+    "text": "Answer video kadaisila.",
+    "index": 27
+  },
+  {
+    "section": 3,
+    "start": 86.3,
+    "end": 87.3,
+    "text": "Ippo namma pusher.",
+    "index": 28
+  },
+  {
+    "section": 3,
+    "start": 87.82,
+    "end": 88.86,
+    "text": "Thappaana program idhu.",
+    "index": 29
+  },
+  {
+    "section": 3,
+    "start": 88.86,
+    "end": 94.16,
+    "text": "X0 NO contact, adhukku pinnaadi Y0 pusher coil.",
+    "index": 30
+  },
+  {
+    "section": 3,
+    "start": 94.16,
+    "end": 95.2,
+    "text": "Avlo dhaan, oru rung.",
+    "index": 31
+  },
+  {
+    "section": 4,
+    "start": 95.2,
+    "end": 99.2,
+    "text": "Indha program-ai line-oda serthu odavittu paarppom.",
+    "index": 32
+  },
+  {
+    "section": 4,
+    "start": 99.2,
+    "end": 100.86,
+    "text": "Bad bottle sensor munnaadi varudhu.",
+    "index": 33
+  },
+  {
+    "section": 4,
+    "start": 100.86,
+    "end": 101.88,
+    "text": "X0 ON.",
+    "index": 34
+  },
+  {
+    "section": 4,
+    "start": 101.88,
+    "end": 103.68,
+    "text": "Power Y0-ku pogudhu.",
+    "index": 35
+  },
+  {
+    "section": 4,
+    "start": 103.68,
+    "end": 106.42,
+    "text": "Valve maarudhu, cylinder velila vara aarambikkudhu.",
+    "index": 36
+  },
+  {
+    "section": 5,
+    "start": 106.42,
+    "end": 109.22,
+    "text": "Aanaa bottle conveyor-la odikitte irukku.",
+    "index": 37
+  },
+  {
+    "section": 5,
+    "start": 109.22,
+    "end": 111.68,
+    "text": "Konja millisecond-la sensor-ai thaandidudhu.",
+    "index": 38
+  },
+  {
+    "section": 5,
+    "start": 111.68,
+    "end": 112.7,
+    "text": "X0 OFF.",
+    "index": 39
+  },
+  {
+    "section": 5,
+    "start": 112.7,
+    "end": 115.2,
+    "text": "Ippo Y0-ku power enga irundhu varum?",
+    "index": 40
+  },
+  {
+    "section": 5,
+    "start": 115.2,
+    "end": 116.26,
+    "text": "Rung-ai trace pannunga.",
+    "index": 41
+  },
+  {
+    "section": 6,
+    "start": 116.26,
+    "end": 118.62,
+    "text": "Y0-ku vera vazhiye illa.",
+    "index": 42
+  },
+  {
+    "section": 6,
+    "start": 118.62,
+    "end": 121.08,
+    "text": "X0 OFF aanadhum Y0 OFF.",
+    "index": 43
+  },
+  {
+    "section": 6,
+    "start": 121.08,
+    "end": 122.98,
+    "text": "Spring cylinder-ai thirumba izhukkudhu.",
+    "index": 44
+  },
+  {
+    "section": 6,
+    "start": 122.98,
+    "end": 126.62,
+    "text": "Pusher bottle-ai konjam thottadhu dhaan, full stroke varave illa.",
+    "index": 45
+  },
+  {
+    "section": 6,
+    "start": 126.62,
+    "end": 129.54,
+    "text": "Front reed X1 ON aagave illa.",
+    "index": 46
+  },
+  {
+    "section": 6,
+    "start": 129.54,
+    "end": 132.34,
+    "text": "Output, sensor pulse-ai mattum follow pannudhu.",
+    "index": 47
+  },
+  {
+    "section": 6,
+    "start": 132.34,
+    "end": 134.6,
+    "text": "Bad bottle line-laye pogudhu.",
+    "index": 48
+  },
+  {
+    "section": 7,
+    "start": 134.6,
+    "end": 135.32,
+    "text": "Fix.",
+    "index": 49
+  },
+  {
+    "section": 7,
+    "start": 135.32,
+    "end": 139.4,
+    "text": "X0-ku parallel-aa Y0 holding contact podunga.",
+    "index": 50
+  },
+  {
+    "section": 7,
+    "start": 139.4,
+    "end": 143.9,
+    "text": "Coil-ku munnaadi, series-la X1 front reed NC contact podunga.",
+    "index": 51
+  },
+  {
+    "section": 7,
+    "start": 143.9,
+    "end": 145.92,
+    "text": "Start, sensor.",
+    "index": 52
+  },
+  {
+    "section": 7,
+    "start": 145.92,
+    "end": 147.84,
+    "text": "Stop, end position feedback.",
+    "index": 53
+  },
+  {
+    "section": 8,
+    "start": 148.74,
+    "end": 149.72,
+    "text": "Ippo adhe bottle.",
+    "index": 54
+  },
+  {
+    "section": 8,
+    "start": 150.44,
+    "end": 153.06,
+    "text": "X0 ON, Y0 ON, holding close.",
+    "index": 55
+  },
+  {
+    "section": 8,
+    "start": 153.53,
+    "end": 158.27,
+    "text": "Bottle sensor-ai thaandi X0 OFF aanaalum, holding vazhiyaa Y0 ON-la irukku.",
+    "index": 56
+  },
+  {
+    "section": 8,
+    "start": 158.8,
+    "end": 161.39,
+    "text": "Cylinder full-aa velila vandhu bottle-ai thallidudhu.",
+    "index": 57
+  },
+  {
+    "section": 9,
+    "start": 162.01,
+    "end": 164.49,
+    "text": "Cylinder front end-ai thottadhum X1 ON.",
+    "index": 58
+  },
+  {
+    "section": 9,
+    "start": 164.89,
+    "end": 166.59,
+    "text": "NC contact open, power cut.",
+    "index": 59
+  },
+  {
+    "section": 9,
+    "start": 167.04,
+    "end": 168.91,
+    "text": "Y0 OFF, holding-um open.",
+    "index": 60
+  },
+  {
+    "section": 9,
+    "start": 169.34,
+    "end": 171.23,
+    "text": "Spring cylinder-ai ulla izhukkudhu.",
+    "index": 61
+  },
+  {
+    "section": 9,
+    "start": 171.5,
+    "end": 173.04,
+    "text": "Adutha bad bottle-ku ready.",
+    "index": 62
+  },
+  {
+    "section": 10,
+    "start": 173.74,
+    "end": 174.2,
+    "text": "Summary.",
+    "index": 63
+  },
+  {
+    "section": 10,
+    "start": 174.82,
+    "end": 176.8,
+    "text": "Sensor signal oru chinna pulse.",
+    "index": 64
+  },
+  {
+    "section": 10,
+    "start": 177.18,
+    "end": 179.58,
+    "text": "Single solenoid cylinder-ku, adhu podhaadhu.",
+    "index": 65
+  },
+  {
+    "section": 10,
+    "start": 179.58,
+    "end": 181.38,
+    "text": "Holding vechu latch pannunga.",
+    "index": 66
+  },
+  {
+    "section": 10,
+    "start": 181.67,
+    "end": 184.31,
+    "text": "Stop condition-aa, end position reed switch podunga.",
+    "index": 67
+  },
+  {
+    "section": 11,
+    "start": 184.91,
+    "end": 186.06,
+    "text": "Ippo andha gate quiz.",
+    "index": 68
+  },
+  {
+    "section": 11,
+    "start": 186.7,
+    "end": 187.33,
+    "text": "Answer A.",
+    "index": 69
+  },
+  {
+    "section": 11,
+    "start": 187.9,
+    "end": 189.84,
+    "text": "Double solenoid valve-ku spring illa.",
+    "index": 70
+  },
+  {
+    "section": 11,
+    "start": 190.34,
+    "end": 195.17,
+    "text": "Y3 oru pulse kuduthaa podhum, valve open position-ku maari, adhe edathula nikkum.",
+    "index": 71
+  },
+  {
+    "section": 11,
+    "start": 195.41,
+    "end": 198.5,
+    "text": "Y4 pulse kudukkura varaikkum gate open-laye irukkum.",
+    "index": 72
+  },
+  {
+    "section": 11,
+    "start": 199.11,
+    "end": 201.97,
+    "text": "Adhanaala double solenoid-ku holding thevai illa.",
+    "index": 73
+  },
+  {
+    "section": 11,
+    "start": 202.19,
+    "end": 203.78,
+    "text": "Single solenoid-ku dhaan latch venum.",
+    "index": 74
+  },
+  {
+    "section": 12,
+    "start": 204.46,
+    "end": 204.99,
+    "text": "B thappu.",
+    "index": 75
+  },
+  {
+    "section": 12,
+    "start": 205.27,
+    "end": 209.4,
+    "text": "Holding contact illaama PLC thaanaa endha output-aiyum latch pannaadhu.",
+    "index": 76
+  },
+  {
+    "section": 12,
+    "start": 209.4,
+    "end": 210.92,
+    "text": "C thappu.",
+    "index": 77
+  },
+  {
+    "section": 12,
+    "start": 210.92,
+    "end": 214.68,
+    "text": "Air cushion stroke kadaisila speed-ai kammi pannum, position-ai pidichu vekkaadhu.",
+    "index": 78
+  },
+  {
+    "section": 13,
+    "start": 214.68,
+    "end": 216.3,
+    "text": "Ungalukku oru kelvi.",
+    "index": 79
+  },
+  {
+    "section": 13,
+    "start": 216.79,
+    "end": 217.95,
+    "text": "Namma fixed program dhaan.",
+    "index": 80
+  },
+  {
+    "section": 13,
+    "start": 218.32,
+    "end": 222.7,
+    "text": "Aanaa front reed switch X1 loose aagi, signal varave illa-nu vechukonga.",
+    "index": 81
+  },
+  {
+    "section": 13,
+    "start": 223.16,
+    "end": 224.07,
+    "text": "Pusher enna pannum?",
+    "index": 82
+  },
+  {
+    "section": 13,
+    "start": 224.31,
+    "end": 225.43,
+    "text": "Line-la enna aagum?",
+    "index": 83
+  },
+  {
+    "section": 13,
+    "start": 225.77,
+    "end": 226.68,
+    "text": "Comment-la explain pannunga.",
+    "index": 84
+  },
+  {
+    "section": 13,
+    "start": 227.11,
+    "end": 228.41,
+    "text": "Answer pinned comment-la irukkum.",
+    "index": 85
+  },
+  {
+    "section": 14,
+    "start": 229.07,
+    "end": 233.79,
+    "text": "Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.",
+    "index": 86
+  }
+]

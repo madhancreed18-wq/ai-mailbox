@@ -1,0 +1,38 @@
+[
+  {
+    "section": 0,
+    "title": "Failed reject hook",
+    "start": 0.0,
+    "end": 6.54
+  },
+  {
+    "section": 1,
+    "title": "Wrong rung + valve type",
+    "start": 6.93,
+    "end": 16.58
+  },
+  {
+    "section": 2,
+    "title": "Short sensor pulse versus cylinder travel",
+    "start": 17.32,
+    "end": 21.93
+  },
+  {
+    "section": 3,
+    "title": "Question + comment",
+    "start": 22.24,
+    "end": 24.73
+  },
+  {
+    "section": 4,
+    "title": "Full-video invitation",
+    "start": 25.26,
+    "end": 27.98
+  },
+  {
+    "section": 5,
+    "title": "Like/share/subscribe",
+    "start": 28.4,
+    "end": 31.72
+  }
+]

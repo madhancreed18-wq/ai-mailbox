@@ -1,0 +1,92 @@
+[
+  {
+    "section": 0,
+    "title": "Failed reject: pressure/valve/sensor work",
+    "start": 0,
+    "end": 19.75
+  },
+  {
+    "section": 1,
+    "title": "Required pusher cycle + I/O",
+    "start": 20.9,
+    "end": 46.8
+  },
+  {
+    "section": 2,
+    "title": "Early hopper-gate A/B/C quiz — no reveal",
+    "start": 47.45,
+    "end": 85.5
+  },
+  {
+    "section": 3,
+    "title": "Wrong one-rung program",
+    "start": 86.3,
+    "end": 95.2
+  },
+  {
+    "section": 4,
+    "title": "Sensor ON: solenoid energizes",
+    "start": 95.2,
+    "end": 106.42
+  },
+  {
+    "section": 5,
+    "title": "Bottle clears sensor: X0 OFF",
+    "start": 106.42,
+    "end": 116.26
+  },
+  {
+    "section": 6,
+    "title": "Why cylinder retracts before full stroke",
+    "start": 116.26,
+    "end": 134.6
+  },
+  {
+    "section": 7,
+    "title": "Fix: Y0 holding + X1 NC in series",
+    "start": 134.6,
+    "end": 147.84
+  },
+  {
+    "section": 8,
+    "title": "Fixed cycle: hold through sensor OFF",
+    "start": 148.74,
+    "end": 161.39
+  },
+  {
+    "section": 9,
+    "title": "Front reed trips: output OFF + spring return",
+    "start": 162.01,
+    "end": 173.04
+  },
+  {
+    "section": 10,
+    "title": "Summary",
+    "start": 173.74,
+    "end": 184.31
+  },
+  {
+    "section": 11,
+    "title": "Return to gate quiz + reveal A",
+    "start": 184.91,
+    "end": 203.78
+  },
+  {
+    "section": 12,
+    "title": "Why B and C are wrong",
+    "start": 204.46,
+    "end": 214.68
+  },
+  {
+    "section": 13,
+    "title": "New comment question: X1 signal missing",
+    "start": 214.68,
+    "end": 228.41
+  },
+  {
+    "section": 14,
+    "title": "Like/share/subscribe",
+    "start": 229.07,
+    "end": 233.79
+  }
+]

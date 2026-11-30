@@ -1,0 +1,12 @@
+{
+  "source_filename": "long 6-1.wav",
+  "duration_seconds": 234.03,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sha256": "2e4c78b216bb5593a5c69848c62678ec0c9b2234014c227362326c03776d037a",
+  "cue_count": 87,
+  "section_count": 15,
+  "timing_method": "ASR-assisted semantic mapping with measured acoustic pause checks. Approximate production cues; not sample-accurate forced alignment. Text from repository script; not certified verbatim transcription. No audio speed change or offset.",
+  "clock": "original supplied WAV, zero-based seconds",
+  "raw_audio_transferred": false
+}

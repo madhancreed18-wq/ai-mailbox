@@ -1,0 +1,347 @@
+1
+00:00:00,000 --> 00:00:01,940
+Bottle line-la oru reject pusher.
+
+2
+00:00:02,490 --> 00:00:07,210
+Bad bottle varumbodhu sensor detect pannudhu, pusher adichu line-ai vittu thalli vidanum.
+
+3
+00:00:07,890 --> 00:00:10,170
+Aanaa bad bottle line-laye thaandi pogudhu.
+
+4
+00:00:10,450 --> 00:00:13,550
+Pusher konjam dhaan velila varudhu, udane thirumba ulla poyidudhu.
+
+5
+00:00:14,200 --> 00:00:17,910
+Air pressure correct, valve nalla irukku, sensor-um detect pannudhu.
+
+6
+00:00:18,470 --> 00:00:19,750
+Appo program-la dhaan thappu.
+
+7
+00:00:20,900 --> 00:00:22,050
+Pusher enna pannanum-nu paarppom.
+
+8
+00:00:22,990 --> 00:00:24,960
+X0, reject sensor.
+
+9
+00:00:24,960 --> 00:00:27,400
+Bad bottle munnaadi varumbodhu mattum ON.
+
+10
+00:00:28,220 --> 00:00:30,100
+Y0, pusher solenoid.
+
+11
+00:00:30,100 --> 00:00:32,140
+Single solenoid, spring return valve.
+
+12
+00:00:32,140 --> 00:00:37,080
+Y0 ON-na cylinder velila varum, Y0 OFF-na spring thirumba ulla izhukkum.
+
+13
+00:00:37,620 --> 00:00:39,500
+X1, front reed switch.
+
+14
+00:00:39,500 --> 00:00:41,540
+Cylinder full-aa velila vandhaa ON.
+
+15
+00:00:41,540 --> 00:00:46,800
+Bad bottle vandhaa, pusher full stroke velila vandhu, appuram thirumba ulla poganum.
+
+16
+00:00:47,450 --> 00:00:49,300
+Adhukku munnaadi, ungalukku oru quiz.
+
+17
+00:00:49,300 --> 00:00:50,760
+Vera oru machine.
+
+18
+00:00:50,760 --> 00:00:52,960
+Hopper gate, double solenoid valve.
+
+19
+00:00:52,960 --> 00:00:56,260
+Y3 open coil, Y4 close coil.
+
+20
+00:00:56,260 --> 00:01:01,480
+Program-la open button X3 press panna mattum Y3 ON, holding contact illa.
+
+21
+00:01:01,480 --> 00:01:03,720
+Button vittadhum Y3 OFF aagidum.
+
+22
+00:01:03,720 --> 00:01:07,480
+Aanaa gate full-aa open aagi, open-laye nikkudhu.
+
+23
+00:01:08,400 --> 00:01:09,080
+Yen?
+
+24
+00:01:09,080 --> 00:01:15,700
+A, double solenoid valve kadaisi position-ai nyabagam vechukkum, rendu coil-um OFF-na adhe position-la nikkum.
+
+25
+00:01:15,700 --> 00:01:19,080
+B, PLC scan-la Y3 thaanaa latch aagidudhu.
+
+26
+00:01:19,080 --> 00:01:22,800
+C, cylinder-kulla irukkura air cushion gate-ai pidichu vechirukku.
+
+27
+00:01:22,960 --> 00:01:24,140
+Yosichu vechukonga.
+
+28
+00:01:24,500 --> 00:01:25,500
+Answer video kadaisila.
+
+29
+00:01:26,300 --> 00:01:27,300
+Ippo namma pusher.
+
+30
+00:01:27,820 --> 00:01:28,860
+Thappaana program idhu.
+
+31
+00:01:28,860 --> 00:01:34,160
+X0 NO contact, adhukku pinnaadi Y0 pusher coil.
+
+32
+00:01:34,160 --> 00:01:35,200
+Avlo dhaan, oru rung.
+
+33
+00:01:35,200 --> 00:01:39,200
+Indha program-ai line-oda serthu odavittu paarppom.
+
+34
+00:01:39,200 --> 00:01:40,860
+Bad bottle sensor munnaadi varudhu.
+
+35
+00:01:40,860 --> 00:01:41,880
+X0 ON.
+
+36
+00:01:41,880 --> 00:01:43,680
+Power Y0-ku pogudhu.
+
+37
+00:01:43,680 --> 00:01:46,420
+Valve maarudhu, cylinder velila vara aarambikkudhu.
+
+38
+00:01:46,420 --> 00:01:49,220
+Aanaa bottle conveyor-la odikitte irukku.
+
+39
+00:01:49,220 --> 00:01:51,680
+Konja millisecond-la sensor-ai thaandidudhu.
+
+40
+00:01:51,680 --> 00:01:52,700
+X0 OFF.
+
+41
+00:01:52,700 --> 00:01:55,200
+Ippo Y0-ku power enga irundhu varum?
+
+42
+00:01:55,200 --> 00:01:56,260
+Rung-ai trace pannunga.
+
+43
+00:01:56,260 --> 00:01:58,620
+Y0-ku vera vazhiye illa.
+
+44
+00:01:58,620 --> 00:02:01,080
+X0 OFF aanadhum Y0 OFF.
+
+45
+00:02:01,080 --> 00:02:02,980
+Spring cylinder-ai thirumba izhukkudhu.
+
+46
+00:02:02,980 --> 00:02:06,620
+Pusher bottle-ai konjam thottadhu dhaan, full stroke varave illa.
+
+47
+00:02:06,620 --> 00:02:09,540
+Front reed X1 ON aagave illa.
+
+48
+00:02:09,540 --> 00:02:12,340
+Output, sensor pulse-ai mattum follow pannudhu.
+
+49
+00:02:12,340 --> 00:02:14,600
+Bad bottle line-laye pogudhu.
+
+50
+00:02:14,600 --> 00:02:15,320
+Fix.
+
+51
+00:02:15,320 --> 00:02:19,400
+X0-ku parallel-aa Y0 holding contact podunga.
+
+52
+00:02:19,400 --> 00:02:23,900
+Coil-ku munnaadi, series-la X1 front reed NC contact podunga.
+
+53
+00:02:23,900 --> 00:02:25,920
+Start, sensor.
+
+54
+00:02:25,920 --> 00:02:27,840
+Stop, end position feedback.
+
+55
+00:02:28,740 --> 00:02:29,720
+Ippo adhe bottle.
+
+56
+00:02:30,440 --> 00:02:33,060
+X0 ON, Y0 ON, holding close.
+
+57
+00:02:33,530 --> 00:02:38,270
+Bottle sensor-ai thaandi X0 OFF aanaalum, holding vazhiyaa Y0 ON-la irukku.
+
+58
+00:02:38,800 --> 00:02:41,390
+Cylinder full-aa velila vandhu bottle-ai thallidudhu.
+
+59
+00:02:42,010 --> 00:02:44,490
+Cylinder front end-ai thottadhum X1 ON.
+
+60
+00:02:44,890 --> 00:02:46,590
+NC contact open, power cut.
+
+61
+00:02:47,040 --> 00:02:48,910
+Y0 OFF, holding-um open.
+
+62
+00:02:49,340 --> 00:02:51,230
+Spring cylinder-ai ulla izhukkudhu.
+
+63
+00:02:51,500 --> 00:02:53,040
+Adutha bad bottle-ku ready.
+
+64
+00:02:53,740 --> 00:02:54,200
+Summary.
+
+65
+00:02:54,820 --> 00:02:56,800
+Sensor signal oru chinna pulse.
+
+66
+00:02:57,180 --> 00:02:59,580
+Single solenoid cylinder-ku, adhu podhaadhu.
+
+67
+00:02:59,580 --> 00:03:01,380
+Holding vechu latch pannunga.
+
+68
+00:03:01,670 --> 00:03:04,310
+Stop condition-aa, end position reed switch podunga.
+
+69
+00:03:04,910 --> 00:03:06,060
+Ippo andha gate quiz.
+
+70
+00:03:06,700 --> 00:03:07,330
+Answer A.
+
+71
+00:03:07,900 --> 00:03:09,840
+Double solenoid valve-ku spring illa.
+
+72
+00:03:10,340 --> 00:03:15,170
+Y3 oru pulse kuduthaa podhum, valve open position-ku maari, adhe edathula nikkum.
+
+73
+00:03:15,410 --> 00:03:18,500
+Y4 pulse kudukkura varaikkum gate open-laye irukkum.
+
+74
+00:03:19,110 --> 00:03:21,970
+Adhanaala double solenoid-ku holding thevai illa.
+
+75
+00:03:22,190 --> 00:03:23,780
+Single solenoid-ku dhaan latch venum.
+
+76
+00:03:24,460 --> 00:03:24,990
+B thappu.
+
+77
+00:03:25,270 --> 00:03:29,400
+Holding contact illaama PLC thaanaa endha output-aiyum latch pannaadhu.
+
+78
+00:03:29,400 --> 00:03:30,920
+C thappu.
+
+79
+00:03:30,920 --> 00:03:34,680
+Air cushion stroke kadaisila speed-ai kammi pannum, position-ai pidichu vekkaadhu.
+
+80
+00:03:34,680 --> 00:03:36,300
+Ungalukku oru kelvi.
+
+81
+00:03:36,790 --> 00:03:37,950
+Namma fixed program dhaan.
+
+82
+00:03:38,320 --> 00:03:42,700
+Aanaa front reed switch X1 loose aagi, signal varave illa-nu vechukonga.
+
+83
+00:03:43,160 --> 00:03:44,070
+Pusher enna pannum?
+
+84
+00:03:44,310 --> 00:03:45,430
+Line-la enna aagum?
+
+85
+00:03:45,770 --> 00:03:46,680
+Comment-la explain pannunga.
+
+86
+00:03:47,110 --> 00:03:48,410
+Answer pinned comment-la irukkum.
+
+87
+00:03:49,070 --> 00:03:53,790
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
