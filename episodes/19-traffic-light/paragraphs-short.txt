@@ -1,9 +1,9 @@
-Red, yellow, green. Moonum ore nerathula eriyudhu! Indha signal-ai paatha driver, nippaaraa? Poovaaraa?
+Indha 4-way junction-ai konjam kavaninga.
 
-Junction-la rendu road. Main road, side road. Aarambathula ellaame correct. Main green, side red.
+Indha signal red. Appuram yellow. Thirumba red. Pakkathu road signal correct-aa maarudhu. Green vandhadhum, vandigal ozhunga pogudhu. Ellaame correct-aa move aagudhu.
 
-Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu second-la red-um vandhududhu. Main road-la moonu colour-um eriyudhu. Side road-la red-um green-um serndhu eriyudhu. Rendu road vandigalum junction-kulla varudhu.
+Thideernu, sequence thappudhu. Green-um yellow-um serndhu eriyudhu. Red-um green-um ore nerathula. Signal maathi maathi kaattudhu. Ellaa pakkamum vandigal junction-kulla varudhu.
 
 Lamp nalla irukku. Wiring-um correct. Appo enga thappu?
 
-Indha problem-ai PLC-la naama solve panni paarppom. Keezha link-la irukkura full video-la paarunga.
+Indha 4-way traffic junction-ai, PLC-la eppadi solve panna porom-nu, keezha link-la irukkura full video-la paarunga.
