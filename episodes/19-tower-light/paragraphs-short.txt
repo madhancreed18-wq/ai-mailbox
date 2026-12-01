@@ -1,0 +1,11 @@
+Emergency stop press pannaachu. Machine nikkudhu. Aanaa tower light-la red eriyala. PLC-la Y0 LED-um OFF.
+
+Red-ku program-la rendu rung irukku. Rung onnu, X1 emergency stop, Y0 coil. Rung rendu, X2 overload, adhe Y0 coil.
+
+Emergency stop press pannumbodhu, rung onnu true dhaan. Aanaa red eriyala.
+
+Red yen eriyala? Comment-la sollunga.
+
+Full answer keezha link-la irukkura full video-la paarunga.
+
+Like pannunga, share pannunga, Factory Decode Tamil-ai subscribe pannunga.
