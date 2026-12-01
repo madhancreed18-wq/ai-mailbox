@@ -1,10 +1,10 @@
-PLC-la traffic signal program. Side road-ku green. Aanaa main road-la red eriyala. Y0 LED-um OFF.
+Traffic signal demo board. Main road signal-la red, yellow, green moonum ore nerathula eriyudhu.
 
-Main red-ku program-la rendu rung irukku. Rung onnu, T1 NO, T2 NC, Y0 coil. Rung rendu, T2 NO, T3 NC, adhe Y0 coil.
+Main green rung-la X0 RUN contact mattum dhaan irukku. Main yellow-ku T0 DONE. Main red-ku T1 DONE.
 
-Side green time-la, rung onnu true dhaan. Aanaa red eriyala.
+Timer adutha step-ku poyiduchu. Aanaa green innum eriyudhu.
 
-Red yen eriyala? Comment-la sollunga.
+Indha rung-la enna missing? Comment-la sollunga.
 
 Full answer keezha link-la irukkura full video-la paarunga.
 
