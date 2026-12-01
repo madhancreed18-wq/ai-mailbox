@@ -1,11 +1,9 @@
-Traffic signal demo board. Main road signal-la red, yellow, green moonum ore nerathula eriyudhu.
+Red-um eriyudhu. Green-um eriyudhu. Yellow-um eriyudhu. Moonum ore nerathula!
 
-Main green rung-la M0 run contact mattum dhaan irukku. Main yellow-ku T0 DONE. Main red-ku T1 DONE.
+Namma PLC traffic signal-la idhu dhaan nadakkudhu. Lamp nalla irukku. Wiring correct. PLC error-um kaattala.
 
-Timer adutha step-ku poyiduchu. Aanaa green innum eriyudhu.
+Aanaa main road-la moonu colour-um, side road-la red-um green-um serndhu eriyudhu. Driver nikkanumaa, poganumaa?
 
-Indha rung-la enna missing? Comment-la sollunga.
-
-Full answer keezha link-la irukkura full video-la paarunga.
+Program-la enna nadandhuchu-nu, keezha link-la irukkura full video-la paarunga.
 
 Like pannunga, share pannunga, Factory Decode Tamil-ai subscribe pannunga.
