@@ -1,29 +1,29 @@
-Factory-la oru packing machine. Operator emergency stop press pannaaru. Machine nikkudhu. Aanaa machine mela irukkura tower light-la, red eriyala. Light full dark. Maintenance paiyan, machine sumaa nikkudhu-nu nenachu, guard-ai thirandhu kai vekka poraan. Supervisor kathi niruthinaaru. Idhai sari pannanum.
+PLC-la oru traffic signal program ezhudhi, trainer panel-la test pannurom. Junction model-la, main road-ku moonu light, side road-ku moonu light. Program download aagidudhu, error illa. Aanaa test pannumbodhu, side road-ku green varudhu, main road-la red eriyala. Main road signal full dark. Nijamaana junction-la idhu nadandhaa, accident. Enna nadakkudhu-nu kandupidichu sari pannuvom.
 
-Technician mudhalla check pannaaru. Lamp test panna, red lamp nalla eriyudhu. Wiring-um correct. Appuram PLC-la Y0 output LED-ai paathaaru. Emergency stop press pannumbodhu, Y0 LED OFF. Appo PLC dhaan Y0-ai ON pannala. Program-la enna pannirukaanga-nu open panni paarppom.
-
-Adhukku munnaadi, tower light eppadi velai seyyanum-nu paarppom. Y2 green, machine odumbodhu. Y1 yellow, packing material kammi-aa irundhaa, blink aaganum. Y0 red, machine fault-la nikkumbodhu. Red-ku rendu kaaranam. X1, emergency stop press pannaa ON. X2, motor overload trip aanaa ON. Rendula edhu vandhaalum, red ON aaganum.
+Mudhalla signal eppadi velai seyyanum-nu paarppom. Main road-ku Y0 red, Y1 yellow, Y2 green. Side road-ku Y3 red, Y4 yellow, Y5 green. Oru cycle-la naalu stage. Stage onnu, main green, pathu second. Stage rendu, main yellow, moonu second. Stage moonu, side green, pathu second. Stage naalu, side yellow, moonu second. Rule onnu dhaan. Oru road odumbodhu, innoru road red-la irukkanum. Adhanaala stage moonu-lum, stage naalu-lum, main red Y0 ON-la irukkanum.
 
 Inga oru quiz. Vera oru machine. Air compressor. X6 pressure switch, tank pressure set point-ai thottaa ON. Program-la X6 NC contact, Y6 compressor motor. Set point kitta, motor ON, OFF, ON, OFF-nu nimishathula pala thadava maarudhu. Yen? A, pressure set point kitta switch maari maari varudhu, program-la delay illa. B, Y6-ku holding contact illa. C, Y6 output-ai SET pannala. Yosichu vechukonga. Answer video kadaisila.
 
-Ippo program. Green rung, M0 machine run, Y2. Yellow rung, X3 material low, M8013, Y1. M8013 oru second clock, adhanaala yellow blink aagum. Ippo red. Programmer kaaranathukku oru rung-nu, rendu rung ezhudhinaaru. Rung onnu, X1 emergency stop, Y0 coil. Rung rendu, X2 overload, adhe Y0 coil. Paakka correct-aa dhaan theriyudhu.
+Ippo namma program. Naalu stage-ku naalu timer. T0 pathu second, T1 moonu second, T2 pathu second, T3 moonu second. Relay race maadhiri, onnu mudinjaa adutha timer start. T3 mudinjaa, T0 input-la irukkura T3 NC open aagi, ellaa timer-um reset. Cycle thirumba stage onnu-la irundhu.
 
-Ippo program-ai machine-oda odavittu paarppom. Machine odudhu. Green ON. Material kammi aagudhu. Yellow blink aagudhu. Ippo operator emergency stop press pannaaru. X1 ON. Rung onnu true. Aanaa red eriyala, Y0 LED OFF. Rung rendu-ai trace pannunga.
+Stage moonu-na, T1 mudinjirukkum, T2 innum mudiyala. Stage naalu-na, T2 mudinjirukkum, T3 innum mudiyala. Main red-ku, stage-ku oru rung-nu, rendu rung ezhudhirukkom. Rung onnu, T1 NO, T2 NC, Y0 coil. Rung rendu, T2 NO, T3 NC, adhe Y0 coil. Paakka correct-aa dhaan theriyudhu.
 
-PLC program-ai mela irundhu keezha, ovvoru rung-aa scan pannudhu. Output-ai scan kadaisila dhaan anuppudhu. Rung onnu Y0-ai ON-nu ezhudhudhu. Aanaa rung rendu-la X2 OFF, overload trip aagala. Adhanaala adhe Y0-ai OFF-nu thirumba ezhudhudhu. Kadaisiya ezhudhinadhu dhaan output-ku pogum. Y0 OFF. Emergency stop-ku red eriyaadhu. Overload trip aanaa mattum dhaan red eriyum. Idhu dhaan complaint. Idhai double coil-nu solluvaanga. PLC download aagidum, error kaattaadhu.
+Ippo program-ai monitor mode-la odavittu paarppom. Stage onnu, main green. Stage rendu, main yellow. T1 mudiyudhu. Stage moonu, side green ON. Rung onnu-la T1 close, T2 NC close. Rung onnu true. Aanaa PLC-la Y0 LED OFF, main red eriyala. Rung rendu-ai trace pannunga.
 
-Solution. Y0 coil-ai oru rung-la, oru thadava mattum podunga. X1-aiyum X2-aiyum, adhe rung-la parallel-aa podunga. Rendula edhu ON-aa irundhaalum, Y0 ON.
+PLC program-ai mela irundhu keezha, ovvoru rung-aa scan pannudhu. Output-ai scan kadaisila dhaan anuppudhu. Rung onnu Y0-ai ON-nu ezhudhudhu. Aanaa rung rendu-la, T2 innum mudiyala, adhanaala adhe Y0-ai OFF-nu thirumba ezhudhudhu. Kadaisiya ezhudhinadhu dhaan output-ku pogum. Y0 OFF. Stage moonu muzhusaa main road dark. Stage naalu-la mattum rung rendu true, appo mattum red eriyudhu. Idhai double coil-nu solluvaanga. PLC download aagidum, error kaattaadhu.
 
-Ippo adhe test. Emergency stop press. X1 ON. Mela branch true. Red ON. Emergency stop release panni, overload trip pannudhom. X2 ON. Keezha branch true. Red ON.
+Solution. Y0 coil-ai oru rung-la, oru thadava mattum podunga. Rendu condition-aiyum, adhe rung-la parallel branch-aa podunga. Mela branch, T1 NO, T2 NC. Keezha branch, T2 NO, T3 NC. Rendula edhu true-aa irundhaalum, Y0 ON.
 
-Rendum normal aanadhum, rendu branch-um false. Red OFF. Machine start, green ON. Y0 LED ippo correct-aa varudhu. Fault-la nikkura machine, eppavume red kaattum. Complaint solved.
+Ippo thirumba test pannuvom. Stage moonu, side green. Mela branch true. Main red ON. Stage naalu, side yellow. Mela branch false, aanaa keezha branch true. Main red ON-laye irukku.
 
-Summary. Oru output-ku, oru coil mattum. Andha output-ku pala kaaranam irundhaa, adhe rung-la parallel branch-aa podunga. Rendu rung-la adhe coil pottaa, kadaisi rung mattum dhaan velai seyyum.
+T3 mudiyudhu. Timer reset, stage onnu. Rendu branch-um false. Main red OFF, main green ON. Y0 LED pathimoonu second sariyaa ON. Ovvoru nimishamum, oru road red-la irukku. Program correct.
+
+Summary. Oru output-ku, oru coil mattum. Andha output-ku pala condition irundhaa, adhe rung-la parallel branch-aa podunga. Rendu rung-la adhe coil pottaa, kadaisi rung mattum dhaan velai seyyum.
 
 Ippo andha compressor quiz. Answer A. Pressure set point kitta irukkumbodhu, konjam pressure maarinaalum, X6 ON, OFF-nu maarudhu. Program X6-ai direct-aa follow pannudhu. Motor-um contactor-um seekiram kettupogum. Sari panna, rendu pressure switch vechu, low-la start, high-la stop pannunga. Illa-na, X6 konja second stable-aa irundhaa mattum maaruradhukku TON timer podunga.
 
 B thappu. Holding pottaa motor ON aagi, pressure yerinaalum nikkaadhu. C thappu. SET pannaalum, RST eppo-nu thirumba adhe X6-ai dhaan nambanum, adhe flicker varum.
 
-Ungalukku oru kelvi. Namma fixed program dhaan. Aanaa yaaro yellow rung-la M8013 badhila M8000 pottuttaanga. Material kammi aanaa, yellow enna pannum? Operator-ku enna puriyaama pogum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+Ungalukku oru kelvi. Namma fixed program dhaan. Aanaa main yellow timer T1 K30 badhila K0 pottaa, signal enna pannum? Junction-la enna aagum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
 
 Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.

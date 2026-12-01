@@ -1,8 +1,8 @@
-Emergency stop press pannaachu. Machine nikkudhu. Aanaa tower light-la red eriyala. PLC-la Y0 LED-um OFF.
+PLC-la traffic signal program. Side road-ku green. Aanaa main road-la red eriyala. Y0 LED-um OFF.
 
-Red-ku program-la rendu rung irukku. Rung onnu, X1 emergency stop, Y0 coil. Rung rendu, X2 overload, adhe Y0 coil.
+Main red-ku program-la rendu rung irukku. Rung onnu, T1 NO, T2 NC, Y0 coil. Rung rendu, T2 NO, T3 NC, adhe Y0 coil.
 
-Emergency stop press pannumbodhu, rung onnu true dhaan. Aanaa red eriyala.
+Side green time-la, rung onnu true dhaan. Aanaa red eriyala.
 
 Red yen eriyala? Comment-la sollunga.
 
