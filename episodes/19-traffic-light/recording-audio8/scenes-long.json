@@ -1,0 +1,218 @@
+[
+  {
+    "start": 0,
+    "end": 25.5,
+    "title": "Hook: normal North green becomes conflicting lamps",
+    "section": 0,
+    "text": "Indha 4-way junction-ai konjam kavaninga. North signal green. Matha moonu signal-um red. North pakkam vandigal ozhunga pogudhu. Mudhal paththu second, ellaame correct. Thideernu, sequence thappudhu. North signal-la green-um yellow-um serndhu eriyudhu. Konja nerathula red-um serndhudhu. East signal-la red-um green-um ore nerathula. Naalu pakkamum vandigal junction-kulla varudhu. Ellaam correct-aa odina signal, yen thideernu kozhambichu? Indha junction-ai PLC-la naama build panni, solve panni paarppom.",
+    "first_words": "Indha 4-way junction-ai konjam kavaninga. North signal green. Matha"
+  },
+  {
+    "start": 26.26,
+    "end": 37.18,
+    "title": "Junction and 12 lamps / 12 outputs",
+    "section": 1,
+    "text": "Mudhalla junction eppadi velai seyyanum-nu paarppom. Naalu road. North, East, South, West. Ovvoru road-kum oru signal, moonu lamp. Red, yellow, green. Mothamaa panniranda lamp, panniranda PLC output.",
+    "first_words": "Mudhalla junction eppadi velai seyyanum-nu paarppom. Naalu road. North,"
+  },
+  {
+    "start": 37.9,
+    "end": 47.36,
+    "title": "START / STOP and M0 holding",
+    "section": 2,
+    "text": "X0 START button, X1 STOP button. START press pannaa M0 run memory ON aagi, holding-la nikkum. STOP press pannaa M0 OFF, ellaa lamp-um OFF.",
+    "first_words": "X0 START button, X1 STOP button. START press pannaa"
+  },
+  {
+    "start": 48.0,
+    "end": 56.25,
+    "title": "North–East–South–West cycle",
+    "section": 3,
+    "text": "Ovvoru road-um oru oru turn-aa pogum. North green paththu second, North yellow moonu second. Appuram East green, East yellow. Appuram South. Appuram West. Thirumba North.",
+    "first_words": "Ovvoru road-um oru oru turn-aa pogum. North green paththu"
+  },
+  {
+    "start": 56.87,
+    "end": 64.69,
+    "title": "One colour per signal; other roads red",
+    "section": 4,
+    "text": "Rendu rule. Ovvoru signal-layum, ore nerathula oru colour mattum dhaan eriyanum. Oru road green-o yellow-o-la irundhaa, matha moonu road-um kandippaa red-la irukkanum.",
+    "first_words": "Rendu rule. Ovvoru signal-layum, ore nerathula oru colour mattum"
+  },
+  {
+    "start": 65.45,
+    "end": 78.72,
+    "title": "Eight non-retentive ON-delay timers",
+    "section": 5,
+    "text": "Ippo program. Ovvoru road-kum rendu timer. Green-ku paththu second, yellow-ku moonu second. North-ku T0, T1. East-ku T2, T3. South-ku T4, T5. West-ku T6, T7. Mothamaa ettu non-retentive ON-delay timer.",
+    "first_words": "Ippo program. Ovvoru road-kum rendu timer. Green-ku paththu second,"
+  },
+  {
+    "start": 79.62,
+    "end": 95.1,
+    "title": "Timer rungs in top-to-bottom order",
+    "section": 6,
+    "text": "Mudhal rung-la START, STOP, M0 holding. Adutha rung-la M0, adhukku pinnaadi T7 NC, kadaisila T0 timer. Appuram T0 DONE vechu T1. T1 DONE vechu T2. Ippadiye T6 DONE vechu T7. Relay race maadhiri, onnu mudinjaa adutha timer.",
+    "first_words": "Mudhal rung-la START, STOP, M0 holding. Adutha rung-la M0,"
+  },
+  {
+    "start": 95.56,
+    "end": 103.0,
+    "title": "T7 DONE resets chain",
+    "section": 7,
+    "text": "Kadaisi timer T7 DONE aanaa, T0 rung-la irukkura T7 NC open aagum. Timer chain reset aagi, cycle thirumba North-la irundhu aarambikkum.",
+    "first_words": "Kadaisi timer T7 DONE aanaa, T0 rung-la irukkura T7"
+  },
+  {
+    "start": 103.56,
+    "end": 126.87,
+    "title": "Early timer-chain A/B/C quiz — answer hidden",
+    "section": 8,
+    "text": "Inga ungalukku oru quiz. Indha timer chain-la, T7 DONE aanadhukku appuram, PLC scan-la enna nadakkum? A, adutha scan-la ettu timer-um reset aagum. Adhukku adutha scan-la dhaan T0 thirumba count aaga aarambikkum. B, adutha scan-la ettu timer-um reset aagum. Adhe scan-laye T0 thirumba count aaga aarambikkum. C, ovvoru scan-kkum oru timer-aa reset aagum. Ettu scan aagum. Yosichu vechukonga. Answer video kadaisila.",
+    "first_words": "Inga ungalukku oru quiz. Indha timer chain-la, T7 DONE"
+  },
+  {
+    "start": 127.48,
+    "end": 147.98,
+    "title": "Wrong lamp rungs",
+    "section": 9,
+    "text": "Ippo lamp rungs. Neraya peru mudhalla ippadi dhaan ezhudhuvaanga. North green-ku M0 mattum. North yellow-ku T0 DONE. North red-ku T1 DONE. East red-ku M0 mattum. East green-ku T1 DONE. East yellow-ku T2 DONE. South, West-um adhe pattern, adutha timers-oda. Idea simple. Mundhina timer mudinjaa, adutha lamp ON.",
+    "first_words": "Ippo lamp rungs. Neraya peru mudhalla ippadi dhaan ezhudhuvaanga."
+  },
+  {
+    "start": 148.74,
+    "end": 156.36,
+    "title": "Run wrong program: initial state",
+    "section": 10,
+    "text": "Ippo run pannuvom. START press. M0 ON. North green. Matha moonu-um red. North vandigal pogudhu. Idhu varaikkum sari.",
+    "first_words": "Ippo run pannuvom. START press. M0 ON. North green."
+  },
+  {
+    "start": 157.15,
+    "end": 171.09,
+    "title": "T0 DONE: North green + yellow; trace rung",
+    "section": 11,
+    "text": "Paththu second mudinjiduchu. T0 DONE ON. North yellow eriyudhu. Aanaa North green-um innum eriyudhu. Green-um yellow-um serndhu eriyudhu. North green rung-ai trace pannunga. T0 mudinjadhum, indha rung-la endha contact open aagudhu?",
+    "first_words": "Paththu second mudinjiduchu. T0 DONE ON. North yellow eriyudhu."
+  },
+  {
+    "start": 171.91,
+    "end": 178.97,
+    "title": "Why North green remains ON",
+    "section": 12,
+    "text": "Endha contact-um illa. North green rung-la M0 mattum dhaan irukku. M0 innum ON. Adhanaala green-um ON.",
+    "first_words": "Endha contact-um illa. North green rung-la M0 mattum dhaan"
+  },
+  {
+    "start": 179.7,
+    "end": 191.5,
+    "title": "T1 DONE: North red + East green overlap",
+    "section": 13,
+    "text": "Innum moonu second. T1 DONE ON. North red-um eriyudhu. East green-um eriyudhu. North signal-la moonu colour-um. East signal-la red-um green-um. Cycle poga poga, naalu signal-um kozhappam.",
+    "first_words": "Innum moonu second. T1 DONE ON. North red-um eriyudhu."
+  },
+  {
+    "start": 191.5,
+    "end": 205.74,
+    "title": "DONE stays ON while enabled",
+    "section": 14,
+    "text": "T1 mudinjadhum T0 DONE OFF aagidumaa? Aagaadhu. ON-delay timer preset-ai reach panninaa DONE aagum. Timer enable ON-la irukkura varaikkum, DONE-um ON-la dhaan irukkum. Adutha timer start aanadhunaala, mundhina timer thaanaa reset aagaadhu.",
+    "first_words": "T1 mudinjadhum T0 DONE OFF aagidumaa? Aagaadhu. ON-delay timer"
+  },
+  {
+    "start": 206.38,
+    "end": 216.18,
+    "title": "Missing OFF conditions; no syntax error",
+    "section": 15,
+    "text": "Inga ovvoru lamp-kum ON aagura condition irukku. Aanaa eppo OFF aaganum-ngra condition illa. Idhu dhaan thappu. Syntax error illa, adhanaala PLC error kaattaadhu.",
+    "first_words": "Inga ovvoru lamp-kum ON aagura condition irukku. Aanaa eppo"
+  },
+  {
+    "start": 216.62,
+    "end": 246.81,
+    "title": "Fix North lamp time windows",
+    "section": 16,
+    "text": "Ippo solve pannuvom. Rule simple. Ovvoru lamp-um, adhoda timer count pannumbodhu mattum ON. North green rung-la, M0-kku pinnaadi T0 DONE NC. T0 count pannumbodhu green ON. T0 mudinjadhum green OFF. North yellow rung-la, T0 DONE NO-kku pinnaadi T1 DONE NC. T0 mudinjirukkanum, T1 innum mudinjirukkakoodaadhu. Appo mattum yellow ON. North red, T1 DONE NO. North turn mudinjadhula irundhu, cycle reset aagura varaikkum red.",
+    "first_words": "Ippo solve pannuvom. Rule simple. Ovvoru lamp-um, adhoda timer"
+  },
+  {
+    "start": 247.6,
+    "end": 263.67,
+    "title": "Fix East green / yellow / red",
+    "section": 17,
+    "text": "East-um adhe maadhiri. East green, T1 DONE NO, T2 DONE NC. East yellow, T2 DONE NO, T3 DONE NC. East red-ku rendu vazhi. Onnu, T1 DONE NC. East turn varradhukku munnaadi red. Rendu, T3 DONE NO. East turn mudinjadhukku appuram red. Rendum parallel.",
+    "first_words": "East-um adhe maadhiri. East green, T1 DONE NO, T2"
+  },
+  {
+    "start": 264.68,
+    "end": 272.76,
+    "title": "Apply South and West windows",
+    "section": 18,
+    "text": "South-um West-um, adhe pattern, adhoda timers-oda. South red, T3 NC parallel T5 DONE. West red, T5 NC parallel T7 DONE.",
+    "first_words": "South-um West-um, adhe pattern, adhoda timers-oda. South red, T3"
+  },
+  {
+    "start": 273.6,
+    "end": 288.42,
+    "title": "Verify North-to-East transition",
+    "section": 19,
+    "text": "Ippo thirumba run pannuvom. START press. North green mattum. Matha moonu-um red. Paththu second. North green OFF, North yellow mattum ON. Moonu second. North yellow OFF, North red ON. East red OFF, East green mattum ON.",
+    "first_words": "Ippo thirumba run pannuvom. START press. North green mattum."
+  },
+  {
+    "start": 289.38,
+    "end": 296.96,
+    "title": "Continue East / South / West",
+    "section": 20,
+    "text": "East yellow, appuram South green, South yellow, appuram West. Ovvoru nimishamum, oru road mattum odudhu. Matha moonu-um red.",
+    "first_words": "East yellow, appuram South green, South yellow, appuram West."
+  },
+  {
+    "start": 297.93,
+    "end": 308.0,
+    "title": "T7 DONE and cycle restart",
+    "section": 21,
+    "text": "T7 DONE. West yellow OFF. West red, T7 DONE vazhiyaa udane ON. Timer chain reset. North red OFF, North green ON. Pudhu cycle. Junction solved.",
+    "first_words": "T7 DONE. West yellow OFF. West red, T7 DONE"
+  },
+  {
+    "start": 309.0,
+    "end": 325.33,
+    "title": "Summary",
+    "section": 22,
+    "text": "Summary. Timer DONE-na, oru nodi vandhuttu pogura pulse illa. Enable OFF aagura varaikkum DONE ON-la irukkum. Adutha step start aaguradhu mattum podhaadhu. Mundhina output OFF aagura condition-um venum. Repeat aagura sequence-na, kadaisi step-la irundhu mudhal step-ku eppadi thirumba varudhu-ngradha check pannunga.",
+    "first_words": "Summary. Timer DONE-na, oru nodi vandhuttu pogura pulse illa."
+  },
+  {
+    "start": 326.81,
+    "end": 350.33,
+    "title": "Return to quiz; Answer A and reset explanation",
+    "section": 23,
+    "text": "Ippo andha timer chain quiz. Answer A. PLC mela irundhu keezha, ovvoru rung-aa scan pannudhu. T7 DONE aana scan-la, T0 rung already scan aagiduchu. Adhanaala adutha scan-la dhaan T0 rung T7 NC open-ai paakkudhu. T0 reset. Adhe scan-la keezha pogumbodhu, T1 rung T0 DONE OFF-ai paakkudhu, T1 reset. Ippadiye T7 varaikkum, ettu timer-um ore scan-la reset.",
+    "first_words": "Ippo andha timer chain quiz. Answer A. PLC mela"
+  },
+  {
+    "start": 351.2,
+    "end": 371.47,
+    "title": "Why B and C are wrong",
+    "section": 24,
+    "text": "B yen thappu? T0 rung-ai PLC andha scan-la already thaandiduchu. T7 reset aanadhu, andha rung-ku keezha. Adhanaala T7 NC close aanadhai, T0 rung adutha scan-la dhaan paakkum. C yen thappu? Rungs mela irundhu keezha order-la irukku. Mela irukkura timer reset aanadhai, keezha irukkura rung adhe scan-la paathudum. Oru scan-ku oru timer illa.",
+    "first_words": "B yen thappu? T0 rung-ai PLC andha scan-la already"
+  },
+  {
+    "start": 372.36,
+    "end": 385.26,
+    "title": "New STOP / START comment question",
+    "section": 25,
+    "text": "Ungalukku oru kelvi. Namma solve panna program dhaan. East green eriyumbodhu STOP press panni, appuram START press panrom. Cycle East-la irundhu continue aagumaa? Illa North-la irundhu pudhusaa start aagumaa? Yen? Comment-la explain pannunga. Answer pinned comment-la irukkum.",
+    "first_words": "Ungalukku oru kelvi. Namma solve panna program dhaan. East"
+  },
+  {
+    "start": 385.56,
+    "end": 389.02,
+    "title": "Like / share / subscribe",
+    "section": 26,
+    "text": "Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.",
+    "first_words": "Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode"
+  }
+]

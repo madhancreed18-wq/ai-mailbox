@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:25,500
+Indha 4-way junction-ai konjam kavaninga. North signal green. Matha moonu signal-um red. North pakkam vandigal ozhunga pogudhu. Mudhal paththu second, ellaame correct. Thideernu, sequence thappudhu. North signal-la green-um yellow-um serndhu eriyudhu. Konja nerathula red-um serndhudhu. East signal-la red-um green-um ore nerathula. Naalu pakkamum vandigal junction-kulla varudhu. Ellaam correct-aa odina signal, yen thideernu kozhambichu? Indha junction-ai PLC-la naama build panni, solve panni paarppom.
+
+2
+00:00:26,260 --> 00:00:37,180
+Mudhalla junction eppadi velai seyyanum-nu paarppom. Naalu road. North, East, South, West. Ovvoru road-kum oru signal, moonu lamp. Red, yellow, green. Mothamaa panniranda lamp, panniranda PLC output.
+
+3
+00:00:37,900 --> 00:00:47,360
+X0 START button, X1 STOP button. START press pannaa M0 run memory ON aagi, holding-la nikkum. STOP press pannaa M0 OFF, ellaa lamp-um OFF.
+
+4
+00:00:48,000 --> 00:00:56,250
+Ovvoru road-um oru oru turn-aa pogum. North green paththu second, North yellow moonu second. Appuram East green, East yellow. Appuram South. Appuram West. Thirumba North.
+
+5
+00:00:56,870 --> 00:01:04,690
+Rendu rule. Ovvoru signal-layum, ore nerathula oru colour mattum dhaan eriyanum. Oru road green-o yellow-o-la irundhaa, matha moonu road-um kandippaa red-la irukkanum.
+
+6
+00:01:05,450 --> 00:01:18,720
+Ippo program. Ovvoru road-kum rendu timer. Green-ku paththu second, yellow-ku moonu second. North-ku T0, T1. East-ku T2, T3. South-ku T4, T5. West-ku T6, T7. Mothamaa ettu non-retentive ON-delay timer.
+
+7
+00:01:19,620 --> 00:01:35,100
+Mudhal rung-la START, STOP, M0 holding. Adutha rung-la M0, adhukku pinnaadi T7 NC, kadaisila T0 timer. Appuram T0 DONE vechu T1. T1 DONE vechu T2. Ippadiye T6 DONE vechu T7. Relay race maadhiri, onnu mudinjaa adutha timer.
+
+8
+00:01:35,560 --> 00:01:43,000
+Kadaisi timer T7 DONE aanaa, T0 rung-la irukkura T7 NC open aagum. Timer chain reset aagi, cycle thirumba North-la irundhu aarambikkum.
+
+9
+00:01:43,560 --> 00:02:06,870
+Inga ungalukku oru quiz. Indha timer chain-la, T7 DONE aanadhukku appuram, PLC scan-la enna nadakkum? A, adutha scan-la ettu timer-um reset aagum. Adhukku adutha scan-la dhaan T0 thirumba count aaga aarambikkum. B, adutha scan-la ettu timer-um reset aagum. Adhe scan-laye T0 thirumba count aaga aarambikkum. C, ovvoru scan-kkum oru timer-aa reset aagum. Ettu scan aagum. Yosichu vechukonga. Answer video kadaisila.
+
+10
+00:02:07,480 --> 00:02:27,980
+Ippo lamp rungs. Neraya peru mudhalla ippadi dhaan ezhudhuvaanga. North green-ku M0 mattum. North yellow-ku T0 DONE. North red-ku T1 DONE. East red-ku M0 mattum. East green-ku T1 DONE. East yellow-ku T2 DONE. South, West-um adhe pattern, adutha timers-oda. Idea simple. Mundhina timer mudinjaa, adutha lamp ON.
+
+11
+00:02:28,740 --> 00:02:36,360
+Ippo run pannuvom. START press. M0 ON. North green. Matha moonu-um red. North vandigal pogudhu. Idhu varaikkum sari.
+
+12
+00:02:37,150 --> 00:02:51,090
+Paththu second mudinjiduchu. T0 DONE ON. North yellow eriyudhu. Aanaa North green-um innum eriyudhu. Green-um yellow-um serndhu eriyudhu. North green rung-ai trace pannunga. T0 mudinjadhum, indha rung-la endha contact open aagudhu?
+
+13
+00:02:51,910 --> 00:02:58,970
+Endha contact-um illa. North green rung-la M0 mattum dhaan irukku. M0 innum ON. Adhanaala green-um ON.
+
+14
+00:02:59,700 --> 00:03:11,500
+Innum moonu second. T1 DONE ON. North red-um eriyudhu. East green-um eriyudhu. North signal-la moonu colour-um. East signal-la red-um green-um. Cycle poga poga, naalu signal-um kozhappam.
+
+15
+00:03:11,500 --> 00:03:25,740
+T1 mudinjadhum T0 DONE OFF aagidumaa? Aagaadhu. ON-delay timer preset-ai reach panninaa DONE aagum. Timer enable ON-la irukkura varaikkum, DONE-um ON-la dhaan irukkum. Adutha timer start aanadhunaala, mundhina timer thaanaa reset aagaadhu.
+
+16
+00:03:26,380 --> 00:03:36,180
+Inga ovvoru lamp-kum ON aagura condition irukku. Aanaa eppo OFF aaganum-ngra condition illa. Idhu dhaan thappu. Syntax error illa, adhanaala PLC error kaattaadhu.
+
+17
+00:03:36,620 --> 00:04:06,810
+Ippo solve pannuvom. Rule simple. Ovvoru lamp-um, adhoda timer count pannumbodhu mattum ON. North green rung-la, M0-kku pinnaadi T0 DONE NC. T0 count pannumbodhu green ON. T0 mudinjadhum green OFF. North yellow rung-la, T0 DONE NO-kku pinnaadi T1 DONE NC. T0 mudinjirukkanum, T1 innum mudinjirukkakoodaadhu. Appo mattum yellow ON. North red, T1 DONE NO. North turn mudinjadhula irundhu, cycle reset aagura varaikkum red.
+
+18
+00:04:07,600 --> 00:04:23,670
+East-um adhe maadhiri. East green, T1 DONE NO, T2 DONE NC. East yellow, T2 DONE NO, T3 DONE NC. East red-ku rendu vazhi. Onnu, T1 DONE NC. East turn varradhukku munnaadi red. Rendu, T3 DONE NO. East turn mudinjadhukku appuram red. Rendum parallel.
+
+19
+00:04:24,680 --> 00:04:32,760
+South-um West-um, adhe pattern, adhoda timers-oda. South red, T3 NC parallel T5 DONE. West red, T5 NC parallel T7 DONE.
+
+20
+00:04:33,600 --> 00:04:48,420
+Ippo thirumba run pannuvom. START press. North green mattum. Matha moonu-um red. Paththu second. North green OFF, North yellow mattum ON. Moonu second. North yellow OFF, North red ON. East red OFF, East green mattum ON.
+
+21
+00:04:49,380 --> 00:04:56,960
+East yellow, appuram South green, South yellow, appuram West. Ovvoru nimishamum, oru road mattum odudhu. Matha moonu-um red.
+
+22
+00:04:57,930 --> 00:05:08,000
+T7 DONE. West yellow OFF. West red, T7 DONE vazhiyaa udane ON. Timer chain reset. North red OFF, North green ON. Pudhu cycle. Junction solved.
+
+23
+00:05:09,000 --> 00:05:25,330
+Summary. Timer DONE-na, oru nodi vandhuttu pogura pulse illa. Enable OFF aagura varaikkum DONE ON-la irukkum. Adutha step start aaguradhu mattum podhaadhu. Mundhina output OFF aagura condition-um venum. Repeat aagura sequence-na, kadaisi step-la irundhu mudhal step-ku eppadi thirumba varudhu-ngradha check pannunga.
+
+24
+00:05:26,810 --> 00:05:50,330
+Ippo andha timer chain quiz. Answer A. PLC mela irundhu keezha, ovvoru rung-aa scan pannudhu. T7 DONE aana scan-la, T0 rung already scan aagiduchu. Adhanaala adutha scan-la dhaan T0 rung T7 NC open-ai paakkudhu. T0 reset. Adhe scan-la keezha pogumbodhu, T1 rung T0 DONE OFF-ai paakkudhu, T1 reset. Ippadiye T7 varaikkum, ettu timer-um ore scan-la reset.
+
+25
+00:05:51,200 --> 00:06:11,470
+B yen thappu? T0 rung-ai PLC andha scan-la already thaandiduchu. T7 reset aanadhu, andha rung-ku keezha. Adhanaala T7 NC close aanadhai, T0 rung adutha scan-la dhaan paakkum. C yen thappu? Rungs mela irundhu keezha order-la irukku. Mela irukkura timer reset aanadhai, keezha irukkura rung adhe scan-la paathudum. Oru scan-ku oru timer illa.
+
+26
+00:06:12,360 --> 00:06:25,260
+Ungalukku oru kelvi. Namma solve panna program dhaan. East green eriyumbodhu STOP press panni, appuram START press panrom. Cycle East-la irundhu continue aagumaa? Illa North-la irundhu pudhusaa start aagumaa? Yen? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+
+27
+00:06:25,560 --> 00:06:29,020
+Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.

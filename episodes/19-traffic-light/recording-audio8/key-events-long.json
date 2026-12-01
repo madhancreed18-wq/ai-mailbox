@@ -1,0 +1,188 @@
+[
+  {
+    "start": 103.56,
+    "end": 104.36,
+    "event": "Quiz introduction",
+    "note": "Keep answer styling hidden."
+  },
+  {
+    "start": 109.0,
+    "end": 114.64,
+    "event": "Option A",
+    "note": "Next scan resets all eight; T0 starts on the following scan."
+  },
+  {
+    "start": 115.4,
+    "end": 120.56,
+    "event": "Option B",
+    "note": "Incorrect option: T0 restarts during the same reset scan."
+  },
+  {
+    "start": 120.56,
+    "end": 124.78,
+    "event": "Option C",
+    "note": "Incorrect option: one timer reset per scan."
+  },
+  {
+    "start": 124.78,
+    "end": 126.87,
+    "event": "Think; answer later",
+    "note": "Continue to the signal lesson. No added silence in this source."
+  },
+  {
+    "start": 148.74,
+    "end": 156.36,
+    "event": "Run wrong program",
+    "note": "North green, other three red initially."
+  },
+  {
+    "start": 158.4,
+    "end": 159.48,
+    "event": "T0 DONE spoken",
+    "note": "Wrong program still keeps North green ON."
+  },
+  {
+    "start": 160.18,
+    "end": 165.42,
+    "event": "North yellow plus green",
+    "note": "Show simultaneous lights, not replacement."
+  },
+  {
+    "start": 165.42,
+    "end": 171.09,
+    "event": "Trace North green rung",
+    "note": "Point out that M0 has no OFF-window contact; preserve spoken pause."
+  },
+  {
+    "start": 180.88,
+    "end": 184.84,
+    "event": "T1 DONE / North red / East green",
+    "note": "Wrong signal overlap becomes visible."
+  },
+  {
+    "start": 191.5,
+    "end": 205.74,
+    "event": "DONE persistence explanation",
+    "note": "Enable stays true; earlier DONE stays ON."
+  },
+  {
+    "start": 216.62,
+    "end": 218.72,
+    "event": "Begin solution",
+    "note": "Do not show the corrected rungs during earlier fault scenes."
+  },
+  {
+    "start": 224.0,
+    "end": 230.84,
+    "event": "North green NC window",
+    "note": "T0 DONE NC ends North green."
+  },
+  {
+    "start": 230.84,
+    "end": 239.18,
+    "event": "North yellow window",
+    "note": "T0 NO in series with T1 NC."
+  },
+  {
+    "start": 247.6,
+    "end": 251.3,
+    "event": "East green window",
+    "note": "T1 NO in series with T2 NC."
+  },
+  {
+    "start": 254.14,
+    "end": 263.67,
+    "event": "East red two paths",
+    "note": "Before East turn: T1 NC; after East turn: T3 NO; parallel."
+  },
+  {
+    "start": 264.68,
+    "end": 272.76,
+    "event": "South / West pattern",
+    "note": "Use the recorded T3/T5 and T5/T7 red-window pairs."
+  },
+  {
+    "start": 273.6,
+    "end": 277.78,
+    "event": "Run corrected program",
+    "note": "START; North green, other roads red."
+  },
+  {
+    "start": 280.48,
+    "end": 281.9,
+    "event": "Correct North yellow ON",
+    "note": "North green must already be OFF."
+  },
+  {
+    "start": 285.0,
+    "end": 288.42,
+    "event": "North red / East green",
+    "note": "Switch the matching red permissions with the active road."
+  },
+  {
+    "start": 289.38,
+    "end": 296.96,
+    "event": "Remaining roads",
+    "note": "Continue East yellow, South green/yellow and West; other roads red."
+  },
+  {
+    "start": 297.93,
+    "end": 302.42,
+    "event": "T7 DONE / West yellow OFF / West red ON",
+    "note": "West red uses T7 DONE path before reset."
+  },
+  {
+    "start": 302.9,
+    "end": 305.84,
+    "event": "Chain reset / North restart",
+    "note": "Keep scan reset animation separate from long traffic-stage durations."
+  },
+  {
+    "start": 309.0,
+    "end": 325.33,
+    "event": "Summary",
+    "note": "No quiz-answer highlight yet."
+  },
+  {
+    "start": 326.81,
+    "end": 328.28,
+    "event": "Return to quiz",
+    "note": "Bring back the same A/B/C choices."
+  },
+  {
+    "start": 328.56,
+    "end": 329.34,
+    "event": "Answer A spoken",
+    "note": "Reveal/highlight A at 329.45 seconds, after the label is spoken."
+  },
+  {
+    "start": 330.15,
+    "end": 350.33,
+    "event": "Why A is correct",
+    "note": "Top-to-bottom order; next scan resets all eight, following scan restarts T0."
+  },
+  {
+    "start": 351.2,
+    "end": 363.08,
+    "event": "Why B is wrong",
+    "note": "T0 rung has already been scanned when lower T7 resets."
+  },
+  {
+    "start": 363.08,
+    "end": 371.47,
+    "event": "Why C is wrong",
+    "note": "Lower rungs see reset DONE bits during that same scan."
+  },
+  {
+    "start": 372.36,
+    "end": 385.26,
+    "event": "New comment question",
+    "note": "STOP during East green, then START. Keep its answer for pinned comment."
+  },
+  {
+    "start": 385.56,
+    "end": 389.02,
+    "event": "Like / share / subscribe",
+    "note": "Like about 386.38; share about 386.80; subscribe about 388.44. Preserve tail to 389.24."
+  }
+]

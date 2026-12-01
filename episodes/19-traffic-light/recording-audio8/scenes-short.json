@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.49,
+    "title": "Junction hook",
+    "section": 0,
+    "text": "Indha 4-way junction-ai konjam kavaninga.",
+    "first_words": "Indha 4-way junction-ai konjam kavaninga."
+  },
+  {
+    "start": 2.04,
+    "end": 8.65,
+    "title": "Initially normal North green",
+    "section": 1,
+    "text": "North signal green. Matha moonu signal-um red. North pakkam vandigal ozhunga pogudhu. Mudhal paththu second, ellaame correct.",
+    "first_words": "North signal green. Matha moonu signal-um red. North pakkam"
+  },
+  {
+    "start": 8.89,
+    "end": 20.99,
+    "title": "Fault: overlapping lamp colours + conflicting traffic",
+    "section": 2,
+    "text": "Thideernu, sequence thappudhu. North signal-la green-um yellow-um serndhu eriyudhu. Konja nerathula red-um serndhudhu. East signal-la red-um green-um ore nerathula. Signal maathi maathi kaattudhu. Naalu pakkamum vandigal junction-kulla varudhu.",
+    "first_words": "Thideernu, sequence thappudhu. North signal-la green-um yellow-um serndhu eriyudhu."
+  },
+  {
+    "start": 21.79,
+    "end": 24.28,
+    "title": "Why did the sequence fail?",
+    "section": 3,
+    "text": "Ellaam correct-aa odina signal, yen thideernu kozhambichu?",
+    "first_words": "Ellaam correct-aa odina signal, yen thideernu kozhambichu?"
+  },
+  {
+    "start": 24.9,
+    "end": 30.08,
+    "title": "Full-video invitation",
+    "section": 4,
+    "text": "Indha 4-way traffic junction-ai, PLC-la eppadi solve panna porom-nu, keezha link-la irukkura full video-la paarunga.",
+    "first_words": "Indha 4-way traffic junction-ai, PLC-la eppadi solve panna porom-nu,"
+  }
+]

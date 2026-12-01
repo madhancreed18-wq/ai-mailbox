@@ -1,0 +1,5 @@
+0|0.00|1.49|Indha 4-way junction-ai konjam kavaninga.
+1|2.04|8.65|North signal green. Matha moonu signal-um red. North pakkam
+2|8.89|20.99|Thideernu, sequence thappudhu. North signal-la green-um yellow-um serndhu eriyudhu.
+3|21.79|24.28|Ellaam correct-aa odina signal, yen thideernu kozhambichu?
+4|24.90|30.08|Indha 4-way traffic junction-ai, PLC-la eppadi solve panna porom-nu,

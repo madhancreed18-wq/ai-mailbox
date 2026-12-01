@@ -1,0 +1,16 @@
+{
+  "source_filename": "long 8.wav",
+  "duration_seconds": 389.24,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sha256": "71d85435de557914ce309020830f0ef0ebf45b1ee884d271d0c39bb21d385213",
+  "section_count": 27,
+  "alignment_scope": "ASR-assisted semantic scene boundaries with acoustic-pause checks. Approximate production cues, not word-by-word forced alignment. Text is the matching repository script; not certified verbatim subtitles.",
+  "clock": "original owner-supplied WAV, zero-based seconds",
+  "audio_uploaded": false,
+  "checks": {
+    "positive_durations": true,
+    "ordered_nonoverlapping_scenes": true,
+    "all_scene_times_within_source": true
+  }
+}

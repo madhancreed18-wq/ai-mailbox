@@ -1,0 +1,32 @@
+start,end,event,note
+103.56,104.36,Quiz introduction,Keep answer styling hidden.
+109.0,114.64,Option A,Next scan resets all eight; T0 starts on the following scan.
+115.4,120.56,Option B,Incorrect option: T0 restarts during the same reset scan.
+120.56,124.78,Option C,Incorrect option: one timer reset per scan.
+124.78,126.87,Think; answer later,Continue to the signal lesson. No added silence in this source.
+148.74,156.36,Run wrong program,"North green, other three red initially."
+158.4,159.48,T0 DONE spoken,Wrong program still keeps North green ON.
+160.18,165.42,North yellow plus green,"Show simultaneous lights, not replacement."
+165.42,171.09,Trace North green rung,Point out that M0 has no OFF-window contact; preserve spoken pause.
+180.88,184.84,T1 DONE / North red / East green,Wrong signal overlap becomes visible.
+191.5,205.74,DONE persistence explanation,Enable stays true; earlier DONE stays ON.
+216.62,218.72,Begin solution,Do not show the corrected rungs during earlier fault scenes.
+224.0,230.84,North green NC window,T0 DONE NC ends North green.
+230.84,239.18,North yellow window,T0 NO in series with T1 NC.
+247.6,251.3,East green window,T1 NO in series with T2 NC.
+254.14,263.67,East red two paths,Before East turn: T1 NC; after East turn: T3 NO; parallel.
+264.68,272.76,South / West pattern,Use the recorded T3/T5 and T5/T7 red-window pairs.
+273.6,277.78,Run corrected program,"START; North green, other roads red."
+280.48,281.9,Correct North yellow ON,North green must already be OFF.
+285.0,288.42,North red / East green,Switch the matching red permissions with the active road.
+289.38,296.96,Remaining roads,"Continue East yellow, South green/yellow and West; other roads red."
+297.93,302.42,T7 DONE / West yellow OFF / West red ON,West red uses T7 DONE path before reset.
+302.9,305.84,Chain reset / North restart,Keep scan reset animation separate from long traffic-stage durations.
+309.0,325.33,Summary,No quiz-answer highlight yet.
+326.81,328.28,Return to quiz,Bring back the same A/B/C choices.
+328.56,329.34,Answer A spoken,"Reveal/highlight A at 329.45 seconds, after the label is spoken."
+330.15,350.33,Why A is correct,"Top-to-bottom order; next scan resets all eight, following scan restarts T0."
+351.2,363.08,Why B is wrong,T0 rung has already been scanned when lower T7 resets.
+363.08,371.47,Why C is wrong,Lower rungs see reset DONE bits during that same scan.
+372.36,385.26,New comment question,"STOP during East green, then START. Keep its answer for pinned comment."
+385.56,389.02,Like / share / subscribe,Like about 386.38; share about 386.80; subscribe about 388.44. Preserve tail to 389.24.
