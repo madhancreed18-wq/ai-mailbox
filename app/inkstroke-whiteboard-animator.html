@@ -5799,7 +5799,7 @@ function e19veh(B,type,col){const{T,M}=B;const g=new T.Group(),body=new T.Group(
   g.userData={L,W};return g}
 /* ---------- junction shot ---------- */
 function g3Junction(){const B=g3Base('#dfe6ee'),{T,S,cam,M,box,cyl,tex,label}=B;cam.fov=14;cam.far=400;cam.updateProjectionMatrix();
-  B.key.position.set(30,60,22);B.key.intensity=2.2;['left','bottom'].forEach(k=>B.key.shadow.camera[k]=-34);['right','top'].forEach(k=>B.key.shadow.camera[k]=34);B.key.shadow.camera.far=200;B.key.shadow.mapSize.set(2048,2048);B.key.shadow.camera.updateProjectionMatrix();
+  B.key.position.set(30,60,22);B.key.intensity=2.2;['left','bottom'].forEach(k=>B.key.shadow.camera[k]=-34);['right','top'].forEach(k=>B.key.shadow.camera[k]=34);B.key.shadow.camera.far=200;B.key.shadow.mapSize.set(2048,2048);B.key.shadow.bias=-0.0004;B.key.shadow.normalBias=0.05;B.key.shadow.camera.updateProjectionMatrix();
   const RW=7,ARM=40,SW=2.6;
   box(160,.1,160,M('#c9cfc4',{r:.95}),0,-.06,0);
   const asphalt=M('#4a4e54',{r:.92}),kerb=M('#b9bdc2',{r:.8}),walk=M('#d4cfc6',{r:.9}),white=M('#f2f2ee',{r:.6}),yel=M('#e8c547',{r:.6});
@@ -5847,11 +5847,21 @@ function g3Junction(){const B=g3Base('#dfe6ee'),{T,S,cam,M,box,cyl,tex,label}=B;
   const pools={};const getV=(type,i)=>{pools[type]=pools[type]||[];const P=pools[type];while(P.length<=i){const v=e19veh(B,type,type==='bus'?['#d9622b','#1d4ed8','#0f766e'][P.length%3]:COLS[(P.length*3+type.length)%COLS.length]);v.visible=false;S.add(v);P.push(v)}return P[i]};
   /* approach geometry */
   const AP={N:{d:[0,1],o:[1.75,0]},E:{d:[-1,0],o:[0,1.75]},S:{d:[0,-1],o:[-1.75,0]},W:{d:[1,0],o:[0,-1.75]}},STOP=-SL-.3,BOX=RW/2+.2,S0=-46;
+  const LFT=d=>[d[1],-d[0]],PATH={};
+  E19R.forEach(a=>{const f=AP[a].d,o=AP[a].o;PATH[a]=[null];[1,2].forEach(tp=>{const l=LFT(f),d2=tp===1?l:[-l[0],-l[1]],ld=LFT(d2),o2=[ld[0]*1.75,ld[1]*1.75],sx=o2[0]*f[0]+o2[1]*f[1];
+    const P0=[o[0]-f[0]*BOX,o[1]-f[1]*BOX],X=[o[0]+f[0]*sx,o[1]+f[1]*sx],P2=[o2[0]+d2[0]*BOX,o2[1]+d2[1]*BOX];
+    const bz=t=>[0,1].map(i=>(1-t)*(1-t)*P0[i]+2*(1-t)*t*X[i]+t*t*P2[i]),bd=t=>[0,1].map(i=>2*(1-t)*(X[i]-P0[i])+2*t*(P2[i]-X[i]));
+    const N=40,cum=[0];let pr=bz(0);for(let i=1;i<=N;i++){const q=bz(i/N);cum.push(cum[i-1]+Math.hypot(q[0]-pr[0],q[1]-pr[1]));pr=q}
+    PATH[a][tp]={d2,o2,bz,bd,cum,N,L:cum[N]}})});
+  const pose=(a,tp,s)=>{const ap=AP[a],f=ap.d,o=ap.o,P=PATH[a][tp];if(!P||s<=-BOX)return[o[0]+f[0]*s,o[1]+f[1]*s,f];const c=s+BOX;
+    if(c<P.L){let i=1;while(i<P.N&&P.cum[i]<c)i++;const t=(i-1+(c-P.cum[i-1])/Math.max(1e-6,P.cum[i]-P.cum[i-1]))/P.N,p=P.bz(t),dv=P.bd(t),n=Math.hypot(dv[0],dv[1])||1;return[p[0],p[1],[dv[0]/n,dv[1]/n]]}
+    const u=BOX+(c-P.L);return[P.o2[0]+P.d2[0]*u,P.o2[1]+P.d2[1]*u,P.d2]};
+  const outS=(a,tp)=>tp?48-BOX+(PATH[a][tp].L-BOX):48,exS=(a,tp)=>tp?-BOX+PATH[a][tp].L:BOX;
   const simCache=new WeakMap();
   const simulate=e=>{const r0=e.simRange||[0,60],dt=.05,L=(k,t)=>e15step(e.lamp&&e.lamp[k],t,0);const V=[];const spawnEvery=e.spawn||2.6;
-    E19R.forEach((a,ai)=>{for(let k=0;k<200;k++){const ts=r0[0]-14+k*spawnEvery*(1+.35*Math.sin(k*1.7+ai*2.1))+ai*.6;if(ts>r0[1])break;const type=TYPES[(k*3+ai*5)%TYPES.length];V.push({a,ts,type,len:type==='bus'?10.5:type==='bike'||type==='scooter'?2:type==='auto'?2.7:type==='sedan'?4.4:4,s:S0,v:0,inBox:false,tr:[]})}});
+    E19R.forEach((a,ai)=>{for(let k=0;k<200;k++){const ts=r0[0]-14+k*spawnEvery*(1+.35*Math.sin(k*1.7+ai*2.1))+ai*.6;if(ts>r0[1])break;const type=TYPES[(k*3+ai*5)%TYPES.length],tp=[0,1,0,2,1,0,2][(k*5+ai*3)%7]*(type==='bus'&&[0,1,0,2,1,0,2][(k*5+ai*3)%7]===2?0:1);V.push({a,ts,type,tp,ex:exS(a,tp),out:outS(a,tp),len:type==='bus'?10.5:type==='bike'||type==='scooter'?2:type==='auto'?2.7:type==='sedan'?4.4:4,s:S0,v:0,inBox:false,tr:[]})}});
     const byA={};E19R.forEach(a=>byA[a]=V.filter(v=>v.a===a).sort((p,q)=>p.ts-q.ts));
-    for(let t=r0[0]-14;t<=r0[1]+dt;t+=dt){const boxOcc=E19R.map(a=>byA[a].some(v=>v.s>-BOX&&v.s-v.len<BOX&&v.inBox));
+    for(let t=r0[0]-14;t<=r0[1]+dt;t+=dt){const boxOcc=E19R.map(a=>byA[a].some(v=>v.s>-BOX&&v.s-v.len<v.ex&&v.inBox));
       E19R.forEach((a,ai)=>{const arr=byA[a];let lead=null;arr.forEach(v=>{if(t<v.ts){v.tr.push(null);return}
         const g=L(a+'G',t),y=L(a+'Y',t);let lim=v.s<STOP-.2&&!(g||(y&&STOP-v.s<3))?STOP-v.s:1e3;
         if(!v.inBox&&v.s<-BOX+.5&&v.s>STOP-6){const perp=E19R.filter((b,bi)=>bi%2!==ai%2).some(b=>boxOcc[E19R.indexOf(b)]);if(perp)lim=Math.min(lim,(-BOX-.3)-v.s)}
@@ -5865,9 +5875,9 @@ function g3Junction(){const B=g3Base('#dfe6ee'),{T,S,cam,M,box,cyl,tex,label}=B;
     const YM=['NR','NY','NG','ER','EY','EG','SR','SY','SG','WR','WY','WG'];yLeds.forEach((m,i)=>m.emissiveIntensity=on(YM[i])?3:0);
     Object.values(pools).forEach(P=>P.forEach(v=>v.visible=false));
     if(e.traffic!==false){let C=simCache.get(e);if(!C){C=simulate(e);simCache.set(e,C)}const idx=Math.max(0,Math.round((tl-C.t0)/C.dt));const used={};
-      C.V.forEach(v=>{const s=v.tr[Math.min(idx,v.tr.length-1)];if(s==null||s>48)return;const ap=AP[v.a];used[v.type]=(used[v.type]||0);const m=getV(v.type,used[v.type]++);m.visible=true;
-        const cx=ap.o[0]+ap.d[0]*(s-v.len/2),cz=ap.o[1]+ap.d[1]*(s-v.len/2);m.position.set(cx,.02,cz);m.rotation.y=Math.atan2(-ap.d[1],ap.d[0])})}
-    g3camKeys(cam,e.cam||[[0,50,47,50,0,0,0]],tc)}}}
+      C.V.forEach(v=>{const s=v.tr[Math.min(idx,v.tr.length-1)];if(s==null||s>v.out)return;used[v.type]=(used[v.type]||0);const m=getV(v.type,used[v.type]++);m.visible=true;
+        const P=pose(v.a,v.tp,s-v.len/2);m.position.set(P[0],.02,P[1]);m.rotation.y=Math.atan2(-P[2][1],P[2][0])})}
+    g3camKeys(cam,e.cam||[[0,50,47,50,0,0,0]],tc);cam.near=Math.max(.3,cam.position.length()*.04);cam.updateProjectionMatrix()}}}
 G3_BUILD.junction19=g3Junction;
 /* ---------- motor nameplate close-up (EP14 CAD motor + riveted plate) ---------- */
 function g3Plate(){const B=g3Base('#dfe5ec'),{T,S,cam,M,box}=B;box(6,.04,4,M('#c3cad3',{r:.9}),0,-.02,0);
