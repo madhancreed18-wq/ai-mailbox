@@ -1,9 +1,9 @@
-Red-um eriyudhu. Green-um eriyudhu. Yellow-um eriyudhu. Moonum ore nerathula!
+Indha signal-la neenga driver-na, poveengala? Nippeengala? Red, yellow, green, moonum ore nerathula eriyudhu! PLC program-la oru error kooda illa.
 
 Namma PLC traffic signal demo board-la idhu dhaan nadakkudhu. START press pannadhum, main green, side red. Correct-aa dhaan aarambikkudhu.
 
 Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu second-la red-um vandhududhu. Main road-la moonu colour-um eriyudhu. Side road-la red-um green-um serndhu eriyudhu.
 
-Lamp nalla irukku. Wiring correct. Timer order-um sari. PLC error-um kaattala. Nijamaana junction-la idhu nadandhaa, driver nikkanumaa, poganumaa?
+Lamp nalla irukku. Wiring correct. Timer order-um sari. Nijamaana junction-la idhu nadandhaa, accident nichayam.
 
 Program-la enna nadandhuchu-nu, keezha link-la irukkura full video-la paarunga.
