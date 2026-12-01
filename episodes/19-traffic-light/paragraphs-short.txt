@@ -1,8 +1,8 @@
-Side road-ku green. Aanaa main road signal-la endha light-um eriyala. Full dark.
+Side road-ku green. Aanaa main road signal-la red eriyala. Full dark. PLC-la Y0 LED-um OFF.
 
-Main red-ku program-la rendu rung irukku. Rung onnu, T1 done, T2 NC, Y0. Rung rendu, T2 done, T3 NC, Y0.
+Main red-ku program-la rendu rung irukku. Rung onnu, T1 NO, T2 NC, Y0 coil. Rung rendu, T2 NO, T3 NC, adhe Y0 coil.
 
-Side green time-la rung onnu true dhaan. Aanaa red eriyala.
+Side green time-la, rung onnu true dhaan. Aanaa red eriyala.
 
 Main red yen eriyala? Comment-la sollunga.
 

@@ -1,31 +1,31 @@
-Oru junction. Side road-ku green. Aanaa main road signal-la, endha light-um eriyala. Full dark. Main road vandigal nikkaama junction-kulla varudhu. Side road vandigal-um green-nu pogudhu. Konjam la accident. Lamp nalla irukku, wiring-um correct. Program-la enna pannirukaanga-nu paarppom.
+Oru junction-la complaint. Side road-ku green podumbodhu, main road signal-la red eriyala. Signal full dark. Main road driver-ku signal illa-nu nenachu, junction-kulla vandhudraanga. Rendu vandi mothura maadhiri vandhu, kadaisi nimishathula brake. Idhai sari pannanum.
 
-Signal enna pannanum-nu paarppom. Main road-ku Y0 red, Y1 yellow, Y2 green. Side road-ku Y3 red, Y4 yellow, Y5 green. Main green pathu second, main yellow moonu second. Appuram side green pathu second, side yellow moonu second. Thirumba aarambam. Oru road green-o yellow-o irundhaa, innoru road kandippaa red-la irukkanum.
+Technician mudhalla check pannaaru. Lamp test panna, red bulb nalla eriyudhu. Wiring-um correct. Appuram PLC-la Y0 output LED-ai paathaaru. Side green time-la, Y0 LED OFF. Appo PLC dhaan Y0-ai ON pannala. Program-la enna pannirukaanga-nu open panni paarppom.
 
-Adhukku munnaadi, ungalukku oru quiz. Vera oru machine. Street light. X6 light sensor, irutta aanaa ON. Program-la X6 NO contact, Y6 street light. Saayangaalam, light ON, OFF, ON, OFF-nu nimishakanakkula flicker aagudhu. Yen? A, sensor threshold kitta signal maari maari varudhu, time delay illa. B, Y6-ku holding contact illa. C, Y6 output-ai SET pannala. Yosichu vechukonga. Answer video kadaisila.
+Adhukku munnaadi, signal eppadi velai seyyanum-nu paarppom. Oru cycle-la naalu stage. Stage onnu, main green, pathu second. Stage rendu, main yellow, moonu second. Stage moonu, side green, pathu second. Stage naalu, side yellow, moonu second. Rule onnu dhaan. Oru road odumbodhu, innoru road red-la irukkanum. Adhanaala stage moonu-lum, stage naalu-lum, main red Y0 ON-la irukkanum.
 
-Ippo signal program. Mudhalla timer chain. T0 K100, pathu second. T0 input-la T3 NC contact. T0 done aanaa T1 K30 start. T1 done aanaa T2 K100. T2 done aanaa T3 K30. T3 done aanadhum, T0 input-la T3 NC open, ellaa timer-um reset, cycle thirumba start.
+Inga oru quiz. Vera oru machine. Street light. X6 light sensor, irutta aanaa ON. Program-la X6 NO contact, Y6 street light. Saayangaalam, light ON, OFF, ON, OFF-nu flicker aagudhu. Yen? A, sensor threshold kitta signal maari maari varudhu, time delay illa. B, Y6-ku holding contact illa. C, Y6 output-ai SET pannala. Yosichu vechukonga. Answer video kadaisila.
 
-Appuram lights. Main green, T0 done aagura varaikkum. Main yellow, T0 done, T1 innum illa. Side green, T1 done, T2 innum illa. Side yellow, T2 done, T3 innum illa. Side red, T1 done aagura varaikkum. Ippo main red. Side green-kum, side yellow-kum main red venum. Programmer rendu rung pottaaru. Rung onnu, T1 done, T2 NC, Y0. Rung rendu, T2 done, T3 NC, Y0.
+Ippo program. Naalu stage-ku naalu timer. T0 pathu second, T1 moonu second, T2 pathu second, T3 moonu second. Relay race maadhiri, onnu mudinjaa adutha timer start. T3 mudinjaa, ellaa timer-um reset, cycle thirumba stage onnu-la irundhu.
 
-Indha program-ai junction-oda odavittu paarppom. Main green. Side red. Vandigal main road-la pogudhu. Pathu second-la T0 done. Main yellow. Moonu second-la T1 done.
+Stage moonu-na, T1 mudinjirukkum, T2 innum mudiyala. Stage naalu-na, T2 mudinjirukkum, T3 innum mudiyala. Main red-ku, programmer stage-ku oru rung-nu, rendu rung ezhudhinaaru. Rung onnu, T1 NO, T2 NC, Y0 coil. Rung rendu, T2 NO, T3 NC, adhe Y0 coil. Paakka correct-aa dhaan theriyudhu.
 
-Ippo side green aaganum, main red aaganum. Side green ON aagudhu. Main red rung onnu-la, T1 done, T2 NC close. Rung onnu sariyaa irukku. Aanaa main road signal-la red eriyala. Yen? Rendaavadhu Y0 rung-ai trace pannunga.
+Ippo program-ai junction-oda odavittu paarppom. Stage onnu, main green. Stage rendu, main yellow. T1 mudiyudhu. Stage moonu, side green ON. Rung onnu-la T1 close, T2 NC close. Rung onnu true. Aanaa main red eriyala, Y0 LED OFF. Rung rendu-ai trace pannunga.
 
-PLC program-ai mela irundhu keezha scan pannudhu. Rung onnu Y0-ai ON pannudhu. Aanaa adhe scan-la, rung rendu-la T2 innum done aagala. Adhanaala rung rendu Y0-ai OFF pannudhu. Kadaisila ezhudhina rung dhaan jeyikkum. Y0 OFF. Main road full dark. Side yellow time-la mattum dhaan rung rendu ON, appo mattum red eriyum. Idhu double coil. PLC download aagidum, error kaattaadhu.
+PLC program-ai mela irundhu keezha, ovvoru rung-aa scan pannudhu. Output-ai scan kadaisila dhaan anuppudhu. Rung onnu Y0-ai ON-nu ezhudhudhu. Aanaa rung rendu-la, T2 innum mudiyala, adhanaala adhe Y0-ai OFF-nu thirumba ezhudhudhu. Kadaisiya ezhudhinadhu dhaan output-ku pogum. Y0 OFF. Stage moonu muzhusaa main road dark. Stage naalu-la mattum rung rendu true, appo mattum red eriyudhu. Idhu dhaan complaint. Idhai double coil-nu solluvaanga. PLC download aagidum, error kaattaadhu.
 
-Fix. Y0 coil oru thadava mattum. Rendu condition-aiyum, adhe rung-la parallel-aa podunga. T1 done, T2 NC oru branch. T2 done, T3 NC innoru branch. Rendula edhu true-aa irundhaalum, Y0 ON.
+Solution. Y0 coil-ai oru rung-la, oru thadava mattum podunga. Rendu condition-aiyum, adhe rung-la parallel branch-aa podunga. Mela branch, T1 NO, T2 NC. Keezha branch, T2 NO, T3 NC. Rendula edhu true-aa irundhaalum, Y0 ON.
 
-Ippo adhe cycle. Main green, main yellow. T1 done. Side green ON. Mudhal branch true, main red ON. T2 done, side yellow. Mudhal branch false, aanaa rendaavadhu branch true. Main red ON-laye irukku.
+Ippo adhe cycle-ai odavittu paarppom. Stage moonu, side green. Mela branch true. Main red ON. Stage naalu, side yellow. Mela branch false, aanaa keezha branch true. Main red ON-laye irukku.
 
-T3 done. Timer chain reset. Main green thirumba. Side red ON. Ovvoru nimishamum, oru road red-la irukku. Junction safe.
+T3 mudiyudhu. Timer reset, stage onnu. Rendu branch-um false. Main red OFF, main green ON. Y0 LED pathimoonu second sariyaa ON. Main road-ku eppavume signal irukku. Complaint solved.
 
-Summary. Oru output-ku, oru coil mattum. Pala condition irundhaa, adhe rung-la parallel branch podunga. Rendu rung-la adhe coil pottaa, kadaisi rung mattum dhaan velai seyyum.
+Summary. Oru output-ku, oru coil mattum. Andha output-ku pala condition irundhaa, adhe rung-la parallel branch-aa podunga. Rendu rung-la adhe coil pottaa, kadaisi rung mattum dhaan velai seyyum.
 
-Ippo andha street light quiz. Answer A. Saayangaalam light level sensor threshold kitta irukku. Konjam velicham maarinaalum, X6 ON, OFF-nu maarudhu. Program X6-ai direct-aa follow pannudhu. Sari panna, X6 ON-aagi, oru TON timer konja second stable-aa irundhaa mattum light ON pannunga.
+Ippo andha street light quiz. Answer A. Saayangaalam velicham, sensor threshold kitta irukku. Konjam velicham maarinaalum, X6 ON, OFF-nu maarudhu. Program X6-ai direct-aa follow pannudhu. Sari panna, X6 konja second stable-aa ON-la irundhaa mattum light ON aagura maadhiri, oru TON timer podunga.
 
 B thappu. Holding pottaa light ON aagi, kaalaiyila OFF-e aagaadhu. C thappu. SET pannaalum adhe pirachanai, RST eppo-nu thirumba sensor-ai dhaan nambanum.
 
-Ungalukku oru kelvi. Namma fixed program dhaan. Aanaa yaaro main yellow timer T1 K30 badhila K0 pottuttaanga. Signal enna pannum? Junction-la enna aabathu? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+Ungalukku oru kelvi. Namma fixed program dhaan. Aanaa yaaro main yellow timer T1 K30 badhila K0 pottuttaanga. Signal enna pannum? Junction-la enna aagum? Comment-la explain pannunga. Answer pinned comment-la irukkum.
 
 Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
