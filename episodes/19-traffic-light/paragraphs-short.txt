@@ -1,6 +1,6 @@
 Traffic signal demo board. Main road signal-la red, yellow, green moonum ore nerathula eriyudhu.
 
-Main green rung-la X0 RUN contact mattum dhaan irukku. Main yellow-ku T0 DONE. Main red-ku T1 DONE.
+Main green rung-la M0 run contact mattum dhaan irukku. Main yellow-ku T0 DONE. Main red-ku T1 DONE.
 
 Timer adutha step-ku poyiduchu. Aanaa green innum eriyudhu.
 
