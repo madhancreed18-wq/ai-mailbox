@@ -4,7 +4,7 @@ Main red-ku program-la rendu rung irukku. Rung onnu, T1 done, T2 NC, Y0. Rung re
 
 Side green time-la rung onnu true dhaan. Aanaa red eriyala.
 
-Indha program-la enna thappu? Comment-la sollunga.
+Main red yen eriyala? Comment-la sollunga.
 
 Full answer keezha link-la irukkura full video-la paarunga.
 

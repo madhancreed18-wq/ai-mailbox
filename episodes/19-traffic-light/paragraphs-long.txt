@@ -1,4 +1,4 @@
-Oru junction. Side road-ku green. Aanaa main road signal-la, endha light-um eriyala. Full dark. Main road vandigal nikkaama junction-kulla varudhu. Side road vandigal-um green-nu pogudhu. Konjam la accident. Lamp nalla irukku, wiring-um correct. Appo program-la dhaan thappu.
+Oru junction. Side road-ku green. Aanaa main road signal-la, endha light-um eriyala. Full dark. Main road vandigal nikkaama junction-kulla varudhu. Side road vandigal-um green-nu pogudhu. Konjam la accident. Lamp nalla irukku, wiring-um correct. Program-la enna pannirukaanga-nu paarppom.
 
 Signal enna pannanum-nu paarppom. Main road-ku Y0 red, Y1 yellow, Y2 green. Side road-ku Y3 red, Y4 yellow, Y5 green. Main green pathu second, main yellow moonu second. Appuram side green pathu second, side yellow moonu second. Thirumba aarambam. Oru road green-o yellow-o irundhaa, innoru road kandippaa red-la irukkanum.
 
