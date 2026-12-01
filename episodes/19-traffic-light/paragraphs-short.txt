@@ -1,9 +1,9 @@
-Traffic signal-ai PLC-la panni paarppom. START press pannuvom. Red, yellow, green, moonum ore nerathula eriyudhu!
+Red, yellow, green. Moonum ore nerathula eriyudhu! Indha signal-ai paatha driver, nippaaraa? Poovaaraa?
 
-Demo board-la main road, side road, rendu signal. START pannadhum main green, side red. Correct-aa dhaan aarambikkudhu.
+Junction-la rendu road. Main road, side road. Aarambathula ellaame correct. Main green, side red.
 
-Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu second-la red-um vandhududhu. Main road-la moonu colour-um eriyudhu. Side road-la red-um green-um serndhu eriyudhu.
+Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu second-la red-um vandhududhu. Main road-la moonu colour-um eriyudhu. Side road-la red-um green-um serndhu eriyudhu. Rendu road vandigalum junction-kulla varudhu.
 
-Lamp nalla irukku. Wiring correct. Timer order-um sari. Nijamaana junction-la idhu nadandhaa, accident nichayam.
+Lamp nalla irukku. Wiring-um correct. Appo enga thappu?
 
-Enga thappu nadandhuchu-nu, keezha link-la irukkura full video-la paarunga.
+Indha problem-ai PLC-la naama solve panni paarppom. Keezha link-la irukkura full video-la paarunga.
