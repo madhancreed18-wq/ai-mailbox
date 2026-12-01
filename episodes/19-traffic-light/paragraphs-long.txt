@@ -1,71 +1,55 @@
-Main road signal-la red eriyudhu. Adhe nerathula green-um, yellow-um eriyudhu. Side road signal-la red-um green-um serndhu eriyudhu. Rendu road driver-um, nikkanumaa, poganumaa-nu theriyaama junction-kulla varaanga. Road-la ippadi nadandhaa, accident. Namma traffic signal demo board-la ippo idhe problem.
+Indha 4-way junction-ai konjam kavaninga. Main road-la green. Side road-la red. Vandigal ozhunga pogudhu. Mudhal paththu second, ellaame correct. Thideernu, sequence thappudhu. Main road signal-la green-um yellow-um serndhu eriyudhu. Konja nerathula red-um serndhudhu. Moonu colour-um ore nerathula. Side road-la red-um green-um serndhu eriyudhu. Ellaa pakkamum vandigal junction-kulla varudhu. Lamp nalla irukku. Wiring-um correct. Appo enga thappu? Indha junction-ai PLC-la naama build panni, solve panni paarppom.
 
-Ovvoru lamp-aiyum thaniyaa test pannaa, nalla eriyudhu. Wiring check pannaachu. Output wire maari connect aagala. PLC-la paathaa, red output-um green output-um ore nerathula ON-la irukku. Program-la enna pannirukkaanga-nu paarppom.
+Mudhalla junction eppadi velai seyyanum-nu paarppom. Naalu pakkamum oru signal. North, south rendum main road. East, west rendum side road. Main road-oda rendu signal-um ore maadhiri dhaan eriyum. Adhanaala avai rendukkum ore PLC output. Side road-kum adhe maadhiri.
 
-Mudhalla signal eppadi velai seyyanum? Namma demo board-la oru junction. Main road, side road. Rendu road-kum oru signal pole. Ovvoru pole-layum moonu lamp. Red, yellow, green.
+Main road-ku Y0 red, Y1 yellow, Y2 green. Side road-ku Y3 red, Y4 yellow, Y5 green. X0 START button, X1 STOP button. START press pannaa M0 run memory ON aagi, holding-la nikkum. STOP press pannaa M0 OFF, ellaa lamp-um OFF.
 
-X0 START button, X1 STOP button. START press pannaa M0 run memory ON aagi, holding-la nikkum. Cycle start. STOP press pannaa M0 OFF. Cycle stop, lamps ellaam OFF.
+Cycle-la naalu stage. Stage onnu, main green paththu second. Stage rendu, main yellow moonu second. Stage moonu, side green paththu second. Stage naalu, side yellow moonu second. Appuram thirumba stage onnu.
 
-Main road-ku Y0 red, Y1 yellow, Y2 green. Side road-ku Y3 red, Y4 yellow, Y5 green.
+Rendu rule. Ovvoru signal-layum, ore nerathula oru colour mattum dhaan eriyanum. Oru road green-o yellow-o-la irundhaa, innoru road kandippaa red-la irukkanum.
 
-Cycle-la naalu stage. Stage onnu, main green paththu second. Stage rendu, main yellow moonu second. Stage moonu, side green paththu second. Stage naalu, side yellow moonu second. Appuram thirumba stage onnu. Indha timings namma demonstration-ku.
+Ippo program. Naalu stage-ku naalu non-retentive ON-delay timer. T0 paththu second. T1 moonu second. T2 paththu second. T3 moonu second.
 
-Rendu mukkiyamaana rule. Ovvoru pole-layum, ore nerathula oru colour mattum dhaan eriyanum. Oru road green-o yellow-o-la irundhaa, innoru road kandippaa red-la irukkanum.
+Mudhal rung-la START, STOP, M0 holding. Adutha rung-la M0, adhukku pinnaadi T3 NC, kadaisila T0 timer. Adutha rung-la T0 DONE vechu T1 start. Appuram T1 DONE vechu T2. T2 DONE vechu T3. Relay race maadhiri, onnu mudinjaa adutha timer.
 
-Ippo namma signal program. Programmer naalu non-retentive ON-delay timers vechirukkaaru. T0 paththu second. T1 moonu second. T2 paththu second. T3 moonu second.
-
-Mudhal rung-la START, STOP, M0 holding. Adutha rung-la M0 contact, adhukku pinnaadi T3 NC contact, kadaisila T0 timer. Adutha rung-la T0 DONE vechu T1 start. Adhukku adutha rung-la T1 DONE vechu T2 start. Appuram T2 DONE vechu T3 start.
-
-Kadaisi timer T3 DONE aanaa, T0 rung-la irukkura T3 NC open aagum. Timer chain reset aagi, cycle thirumba aarambikkum. Timer sequence paakka sariyaa dhaan irukku.
+Kadaisi timer T3 DONE aanaa, T0 rung-la irukkura T3 NC open aagum. Timer chain reset aagi, cycle thirumba aarambikkum.
 
 Inga ungalukku oru quiz. Indha timer chain-la, T3 DONE aanadhukku appuram, PLC scan-la enna nadakkum? A, adutha scan-la naalu timer-um reset aagum. Adhukku adutha scan-la dhaan T0 thirumba count aaga aarambikkum. B, adutha scan-la naalu timer-um reset aagum. Adhe scan-laye T0 thirumba count aaga aarambikkum. C, ovvoru scan-kkum oru timer-aa reset aagum. Naalu scan aagum. Yosichu vechukonga. Answer video kadaisila.
 
-Ippo lamp rungs. Main green-ku M0 contact mattum. Main yellow-ku M0, T0 DONE NO. Main red-ku M0, T1 DONE NO. Side red-ku M0 mattum. Side green-ku M0, T1 DONE NO. Side yellow-ku M0, T2 DONE NO, T3 DONE NC.
+Ippo lamp rungs. Neraya peru mudhalla ippadi dhaan ezhudhuvaanga. Main green-ku M0 mattum. Main yellow-ku M0, T0 DONE. Main red-ku M0, T1 DONE. Side red-ku M0 mattum. Side green-ku M0, T1 DONE. Side yellow-ku M0, T2 DONE, T3 NC. Idea simple. Start pannadhum main green, side red. T0 mudinjaa main yellow. T1 mudinjaa main red, side green. T2 mudinjaa side yellow.
 
-Programmer-oda idea enna? Start pannadhum main green, side red. T0 mudinjaa main yellow. T1 mudinjaa main red, side green. T2 mudinjaa side yellow. T3 mudinjaa repeat.
+Ippo run pannuvom. START press. M0 ON. Main green. Side red. Vandigal main road-la pogudhu. Idhu varaikkum sari.
 
-Ippo isometric view-la junction-ai paathukitte run pannuvom. START press. M0 ON. Main green eriyudhu. Side red eriyudhu. Main road vandigal pogudhu. Idhu varaikkum sari.
-
-Paththu second mudinjiduchu. T0 DONE ON. Main yellow eriya aarambikkudhu. Aanaa main green-um innum eriyudhu.
-
-Main green rung-ai trace pannunga. T0 mudinjadhum, indha rung-la endha contact open aagudhu?
+Paththu second mudinjiduchu. T0 DONE ON. Main yellow eriyudhu. Aanaa main green-um innum eriyudhu. Hook-la paatha adhe problem. Main green rung-ai trace pannunga. T0 mudinjadhum, indha rung-la endha contact open aagudhu?
 
 Endha contact-um illa. Main green rung-la M0 mattum dhaan irukku. M0 innum ON. Adhanaala green-um ON.
 
-Sari, innum moonu second pogattum. T1 DONE ON. Main red eriyudhu. Side green eriyudhu.
+Innum moonu second. T1 DONE ON. Main red-um eriyudhu. Side green-um eriyudhu. Main signal-la moonu colour-um. Side signal-la red-um green-um. Naalu pakkamum kozhappam.
 
-Main pole-la moonu colour-um eriyudhu. Side pole-la red-um green-um serndhu eriyudhu.
+T1 mudinjadhum T0 DONE OFF aagidumaa? Aagaadhu. ON-delay timer preset-ai reach panninaa DONE aagum. Timer enable ON-la irukkura varaikkum, DONE-um ON-la dhaan irukkum. Adutha timer start aanadhunaala, mundhina timer thaanaa reset aagaadhu.
 
-T1 mudinjadhum T0 DONE OFF aagidumaa? Aagaadhu. ON-delay timer preset-ai reach panninaa DONE aagum. Timer enable condition ON-la irukkura varaikkum, DONE-um ON-la dhaan irukkum. Adutha timer start aanadhunaala, mundhina timer thaanaa reset aagaadhu.
+Inga ovvoru lamp-kum ON aagura condition irukku. Aanaa eppo OFF aaganum-ngra condition illa. Idhu dhaan thappu. Syntax error illa, adhanaala PLC error kaattaadhu.
 
-Inga T0 DONE main yellow-ai ON pannudhu. Aanaa main green-ai eppo OFF pannanum-ngra condition, andha rung-la illa. Side red-kum adhe kadhai. Timer order sari. Lamp ON aagura conditions-um irukku. Aanaa ovvoru lamp-um eppo OFF aaganum-ngradhu missing. Idhu syntax error illa. PLC error kaattaadhu.
+Ippo solve pannuvom. Rule simple. Ovvoru lamp-um, adhoda stage timer count pannumbodhu mattum ON. Main green rung-la, M0-kku pinnaadi T0 DONE NC contact. T0 count pannumbodhu NC close, green ON. T0 mudinjadhum NC open, green OFF.
 
-Ippo fix pannuvom. Rule simple. Ovvoru lamp-um, adhoda stage timer count pannumbodhu mattum ON. Main green rung-la, M0-kku pinnaadi T0 DONE NC contact poduvom. T0 count pannumbodhu NC close, green ON. T0 mudinjadhum NC open, green OFF.
+Main yellow rung-la, T0 DONE NO-kku pinnaadi T1 DONE NC. T0 mudinjirukkanum, T1 innum mudinjirukkakoodaadhu. Appo mattum yellow ON. Side green rung-la, T1 DONE NO-kku pinnaadi T2 DONE NC. Side yellow-la T2 DONE NO, T3 DONE NC already irukku. Main red, M0, T1 DONE NO. T1 mudinjadhula irundhu, cycle reset aagura varaikkum main red ON.
 
-Main yellow rung-la T0 DONE NO irukkattum. Adhukku pinnaadi T1 DONE NC add pannuvom. T0 mudinjirukkanum, aanaa T1 innum mudinjirukkakoodaadhu. Appo mattum yellow ON.
+Side red-ku, M0-kku pinnaadi T1 DONE NC. Main green-um main yellow-um odumbodhu, side red ON. Aanaa T3 DONE aagura nerathula, side red udane ON aaganum. Adhanaala T1 NC-kku parallel-aa oru T3 DONE NO contact.
 
-Side green rung-la T1 DONE NO-kku pinnaadi T2 DONE NC. Side yellow rung-la T2 DONE NO, T3 DONE NC. Adhu already irukku. Main red rung-la M0, T1 DONE NO. T1 mudinjadhula irundhu, cycle reset aagura varaikkum main red ON.
+Ippo thirumba run pannuvom. START press. Main green mattum. Side red mattum.
 
-Side red-ku, M0-kku pinnaadi T1 DONE NC poduvom. Main green-um main yellow-um odumbodhu, side red ON. Aanaa kadaisi timer T3 DONE aagura nerathula, side red udane ON aaganum. Adhanaala T1 NC-kku parallel-aa oru T3 DONE NO contact poduvom. M0 contact rendu vazhikkum common-aa irukkattum.
+Paththu second. T0 DONE. Main green OFF. Main yellow mattum ON. Moonu second. T1 DONE. Main yellow OFF, main red ON. Side red OFF, side green mattum ON.
 
-Ippo adhe cycle-ai thirumba run panni paarppom. START press. T0 count pannudhu. Main green mattum ON. Side red mattum ON.
+Paththu second. T2 DONE. Side green OFF, side yellow ON. Main red innum ON. Moonu second. T3 DONE. Side yellow OFF. Side red, T3 NO vazhiyaa udane ON. Timer chain reset. Main red OFF, main green ON. Pudhu cycle.
 
-Paththu second mudiyudhu. T0 DONE ON. Main green rung-la NC open, green OFF. Main yellow rung-la T0 NO close, T1 NC close. Main yellow mattum ON.
+Ippo naalu signal-layum, ore nerathula oru colour mattum. Oru road odumbodhu, innoru road red. Junction solved.
 
-Moonu second mudiyudhu. T1 DONE ON. Main yellow OFF. Main red ON. Side red rung-la T1 NC open, side red OFF. Side green rung-la T1 NO close, T2 NC close. Side green mattum ON.
-
-Paththu second mudiyudhu. T2 DONE ON. Side green OFF. Side yellow ON. Main red innum ON.
-
-Moonu second mudiyudhu. T3 DONE ON. Side yellow OFF. Side red T3 NO vazhiyaa udane ON. Timer chain reset aagudhu. T1 DONE OFF aanadhum, side red-oda T1 NC vazhi close aagudhu. Side red ON-la thodarudhu. Main red OFF, main green ON. Pudhu cycle aarambikkudhu.
-
-Ippo oru pole-la rendu colour serndhu eriyala. Rendu road-um ore nerathula pogala. Ovvoru lamp-kum adhukku undaana time mattum kidaikkudhu.
-
-Summary. Timer DONE-na, oru nodi vandhuttu pogura pulse-nu nenachukkaadheenga. Non-retentive ON-delay timer-la, enable OFF aagura varaikkum DONE ON-la irukkum. Adutha step start aaguradhu mattum podhaadhu. Mundhina output OFF aagura condition-um venum. Repeat aagura sequence-na, kadaisi step-la irundhu mudhal step-ku eppadi thirumba varudhu-ngradha check pannunga.
+Summary. Timer DONE-na, oru nodi vandhuttu pogura pulse illa. Enable OFF aagura varaikkum DONE ON-la irukkum. Adutha step start aaguradhu mattum podhaadhu. Mundhina output OFF aagura condition-um venum. Repeat aagura sequence-na, kadaisi step-la irundhu mudhal step-ku eppadi thirumba varudhu-ngradha check pannunga.
 
 Ippo andha timer chain quiz. Answer A. PLC mela irundhu keezha, ovvoru rung-aa scan pannudhu. T3 DONE aana scan-la, T0 rung already scan aagiduchu. Adhanaala adutha scan-la dhaan T0 rung T3 NC open-ai paakkudhu. T0 reset. Adhe scan-la keezha pogumbodhu, T1 rung T0 DONE OFF-ai paakkudhu, T1 reset. Appuram T2, T3-um adhe scan-la reset. Naalu timer-um ore scan-la reset.
 
 B yen thappu? T0 rung-ai PLC andha scan-la already thaandiduchu. T3 reset aanadhu, andha rung-ku keezha. Adhanaala T3 NC close aanadhai, T0 rung adutha scan-la dhaan paakkum. C yen thappu? Rungs mela irundhu keezha order-la irukku. Mela irukkura timer reset aanadhai, keezha irukkura rung adhe scan-la paathudum. Oru scan-ku oru timer illa.
 
-Ungalukku oru kelvi. Namma fixed traffic signal program dhaan. Side green eriyumbodhu STOP press panni, appuram START press panrom. Cycle side green-la irundhu continue aagumaa? Illa main green-la irundhu pudhusaa start aagumaa? Yen? Comment-la explain pannunga. Answer pinned comment-la irukkum.
+Ungalukku oru kelvi. Namma solve panna program dhaan. Side green eriyumbodhu STOP press panni, appuram START press panrom. Cycle side green-la irundhu continue aagumaa? Illa main green-la irundhu pudhusaa start aagumaa? Yen? Comment-la explain pannunga. Answer pinned comment-la irukkum.
 
 Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
