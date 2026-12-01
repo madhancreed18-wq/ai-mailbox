@@ -1,6 +1,6 @@
-Indha signal-la neenga driver-na, poveengala? Nippeengala? Red, yellow, green, moonum ore nerathula eriyudhu! PLC program-la oru error kooda illa.
+Traffic signal program ezhudhi, PLC-ku download pannen. Oru error kooda illa. START press pannen. Red, yellow, green, moonum ore nerathula eriyudhu!
 
-Namma PLC traffic signal demo board-la idhu dhaan nadakkudhu. START press pannadhum, main green, side red. Correct-aa dhaan aarambikkudhu.
+Demo board-la main road, side road, rendu signal. START pannadhum main green, side red. Correct-aa dhaan aarambikkudhu.
 
 Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu second-la red-um vandhududhu. Main road-la moonu colour-um eriyudhu. Side road-la red-um green-um serndhu eriyudhu.
 
