@@ -1,4 +1,4 @@
-Traffic signal program ezhudhi, PLC-ku download pannen. Oru error kooda illa. START press pannen. Red, yellow, green, moonum ore nerathula eriyudhu!
+Traffic signal-ai PLC-la panni paarppom. START press pannuvom. Red, yellow, green, moonum ore nerathula eriyudhu!
 
 Demo board-la main road, side road, rendu signal. START pannadhum main green, side red. Correct-aa dhaan aarambikkudhu.
 
@@ -6,4 +6,4 @@ Paththu second kazhichu yellow varudhu. Aanaa green OFF aagala. Innum moonu seco
 
 Lamp nalla irukku. Wiring correct. Timer order-um sari. Nijamaana junction-la idhu nadandhaa, accident nichayam.
 
-Program-la enna nadandhuchu-nu, keezha link-la irukkura full video-la paarunga.
+Enga thappu nadandhuchu-nu, keezha link-la irukkura full video-la paarunga.
