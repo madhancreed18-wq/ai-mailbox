@@ -5892,9 +5892,9 @@ function e20cr(P,n=24){/* centripetal Catmull-Rom -> dense polyline */const Q=[P
     for(let k=0;k<n;k++){const t=t1+(t2-t1)*k/n,L=(a,b,ta,tb)=>a.map((v,j)=>((tb-t)*v+(t-ta)*b[j])/(tb-ta));const A1=L(p0,p1,t0,t1),A2=L(p1,p2,t1,t2),A3=L(p2,p3,t2,t3),B1=L(A1,A2,t0,t2),B2=L(A2,A3,t1,t3);out.push(L(B1,B2,t1,t2))}}
   out.push(P[P.length-1]);return out}
 function e20path(kind,slot){const xs=E20.SL(slot),key=kind+slot;e20path.C=e20path.C||{};if(e20path.C[key])return e20path.C[key];let pts,rev=0;
-  if(kind==='in'){const mx=(xs+E20.EX)/2;pts=e20cr([[E20.EX,24],[E20.EX,8.3],[E20.EX,1.5],[E20.EX+(xs-E20.EX)*.18,-1.6],[mx,-2.9],[xs-(xs-E20.EX)*.12,-3.6],[xs,-5.6],[xs,E20.PZ]])}
+  if(kind==='in'){const mx=(xs+E20.EX)/2;pts=e20cr([[-46,11.3],[-17,11.3],[-10.2,11.15],[-7.2,10.2],[E20.EX,8.3],[E20.EX,1.5],[E20.EX+(xs-E20.EX)*.18,-1.6],[mx,-2.9],[xs-(xs-E20.EX)*.12,-3.6],[xs,-5.6],[xs,E20.PZ]])}
   else{const d=xs<E20.XX?1:-1;const r=e20cr([[xs,E20.PZ],[xs,-5.4],[xs-d*.9,-3.2],[xs-d*3.2,-2.4]]);rev=r.length;
-    const f=e20cr([[xs-d*3.2,-2.4],[xs-d*1.2,-2.3],[E20.XX-d*2.6,-2.1],[E20.XX,-.2],[E20.XX,2.6],[E20.XX,10],[E20.XX,24]]);pts=r.concat(f.slice(1))}
+    const f=e20cr([[xs-d*3.2,-2.4],[xs-d*1.2,-2.3],[E20.XX-d*2.6,-2.1],[E20.XX,-.2],[E20.XX,2.6],[E20.XX,8.6],[E20.XX+.9,10.4],[E20.XX+3.2,11.25],[E20.XX+10,11.3],[50,11.3]]);pts=r.concat(f.slice(1))}
   const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
   const Lr=rev?cum[rev-1]:0,L=cum[cum.length-1];
   const at=u=>{u=Math.max(0,Math.min(L,u));let lo=0,hi=cum.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(cum[m]<=u)lo=m;else hi=m}const f=(u-cum[lo])/Math.max(1e-6,cum[hi]-cum[lo]),a=pts[lo],b=pts[hi];
@@ -8218,7 +8218,7 @@ async function buildEp20(){
   const rc=(t,win,o={})=>card(o.x??680,o.y??600,o.w??570,o.h||80,t,win,{size:o.size||26,...o});
   const c7=(t,v)=>[t,...v.slice(1)];
   const WIDE=[0,30,44,74,-3,0,-3],ENT=[0,-2,15,30,-9,1.6,5],EXT=[0,16,11,22,5,1,4],BRD=[0,-5,6,18,-12.4,3,6.6],LOT=[0,2,38,26,-1,0,-5];
-  const HW=[0,24,38,62,-5,0,-2],HENT=[0,-4,14,28,-7.5,1.4,5],HBRD=[0,-14,9,34,-12.4,3,6.6],HEXT=[0,14,10,20,5.5,1,4.5];
+  const HW=[0,24,38,62,-5,0,-2],HENT=[0,-4,14,28,-7.5,1.4,5],HBRD=[0,-14,9,34,-12.4,3,6.6],HEXT=[0,22,15,32,6,1,5];
   const Dk=(v)=>[[-1e3,v]],rowsDF=k=>[{lab:'D0',keys:k},{lab:'FREE',keys:k,mul:-1,add:10,warn:[0,10]}];
   /* ======== P0 hook ======== */
   bg([0,PS(1)]);
