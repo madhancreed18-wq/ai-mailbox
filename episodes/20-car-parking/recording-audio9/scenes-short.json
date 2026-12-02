@@ -1,0 +1,47 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 1.84,
+    "heading": "Parking mystery hook",
+    "first_words": "Indha mall parking-ai konjam kavaninga.",
+    "last_words": "Indha mall parking-ai konjam kavaninga.",
+    "reference_text": "Indha mall parking-ai konjam kavaninga."
+  },
+  {
+    "paragraph": 1,
+    "start": 2.58,
+    "end": 10.8,
+    "heading": "Ten slots; first car enters",
+    "first_words": "Mothamaa paththu slot. Kaalaila board-la FREE paththu. Mudhal car",
+    "last_words": "Mudhal car ticket button press panni, medhuvaa ulla varudhu.",
+    "reference_text": "Mothamaa paththu slot. Kaalaila board-la FREE paththu. Mudhal car ticket button press panni, medhuvaa ulla varudhu."
+  },
+  {
+    "paragraph": 2,
+    "start": 11.65,
+    "end": 23.51,
+    "heading": "FREE -70 / FULL / second car blocked despite nine empty slots",
+    "first_words": "Thideernu board maarudhu. FREE minus ezhubadhu. Red FULL lamp",
+    "last_words": "barrier open aagave illa. Ulla ombadhu slot kaali-aa irukku.",
+    "reference_text": "Thideernu board maarudhu. FREE minus ezhubadhu. Red FULL lamp eriyudhu. Rendaavadhu car vandhu nikkudhu, barrier open aagave illa. Ulla ombadhu slot kaali-aa irukku."
+  },
+  {
+    "paragraph": 3,
+    "start": 24.37,
+    "end": 30.57,
+    "heading": "First car exits; FREE 30 contradiction",
+    "first_words": "Mudhal car veliya pona appuram, board-la FREE muppadhu. Paththu",
+    "last_words": "appuram, board-la FREE muppadhu. Paththu slot parking-la, muppadhu free-aa?",
+    "reference_text": "Mudhal car veliya pona appuram, board-la FREE muppadhu. Paththu slot parking-la, muppadhu free-aa?"
+  },
+  {
+    "paragraph": 4,
+    "start": 31.41,
+    "end": 36.48,
+    "heading": "Full-video invitation",
+    "first_words": "Indha car parking-ai, PLC-la eppadi solve panna porom-nu, keezha",
+    "last_words": "solve panna porom-nu, keezha link-la irukkura full video-la paarunga.",
+    "reference_text": "Indha car parking-ai, PLC-la eppadi solve panna porom-nu, keezha link-la irukkura full video-la paarunga."
+  }
+]

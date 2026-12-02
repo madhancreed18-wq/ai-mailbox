@@ -1,0 +1,39 @@
+start,end,event,note
+0,30.7,Hook display failure,"Ten physical slots, FREE -70 after entry, FREE 30 after exit. These are story values."
+34.9,43.86,Gate and sensor assignment,Entry X0/Y0/X1; exit X2/Y1/X3.
+61.56,69.79,SUB display arithmetic,D1 = K10 - D0. Keep occupied D0 distinct from free D1.
+71.72,80.58,Entry barrier,SET on ticket/space permissive; RESET on X1 falling edge.
+83.16,86.95,Exit barrier,"Y1 SET, then X3 falling-edge RESET."
+87.64,98.44,SPACE / FULL comparison,FULL at D0 >= 10; SPACE below capacity.
+99.36,109.0,Early quiz scenario,"Seven cars inside, power interruption; keep all options neutral."
+109.0,112.26,Option A,Recorded choice: count retained at seven / FREE three.
+112.7,115.7,Option B,Recorded choice: D0 zero / FREE ten. No correct-answer styling yet.
+115.7,119.5,Option C,Recorded choice: seven retained but FULL lit.
+119.5,121.4,Think / answer later,No extra silence inserted into the WAV.
+122.07,134.1,Wrong count rungs,X1 level executes INC; X3 level executes DEC.
+140.88,145.46,Entry sensor ON; watch D0,Count begins changing while the same car occupies X1.
+145.46,150.96,Repeated INC,"Reference progression 1, 2, 5, 20, 50; ASR number tokens are noisy. Match script and source audio."
+150.96,155.99,D0 80 / FREE -70 / FULL,Keep occupancy 80 separate from free-slot display -70.
+156.71,160.0,Why eighty increments?,Preserve the spoken question before explaining the scan.
+165.0,168.66,10 ms scan / 100 scans per second,"Illustrative narration assumption, not measured PLC scan performance."
+173.86,178.32,0.8 s sensor / 80 scans / 80 INC,Use the same illustrative scan assumption.
+182.0,188.0,Exit: 100 DEC; D0 -20; FREE 30,Animate occupied count and subtraction as distinct values.
+199.39,213.36,Level versus edge,Distinguish sustained ON from OFF-to-ON transition.
+214.24,220.76,INCP / P means pulse,One increment on the rising condition.
+223.34,228.44,DECP / LDP alternative,"Present the contact-edge approach as an alternative, not a second count operation."
+229.76,234.66,Correct first car: D0 1 / FREE 9,One car occupies sensor for 0.8 s; do not count every frame.
+234.66,236.56,Second car: D0 2,Advance once per new car.
+238.38,241.25,Ten cars: D0 10 / FREE 0 / FULL,Reach capacity and enable FULL.
+241.71,245.8,Eleventh car blocked,No entry barrier opening while FULL.
+246.44,253.4,One car exits: D0 9 / FREE 1 / SPACE,One decrement while X3 is occupied; space indication returns.
+253.76,258.36,Waiting car allowed,Ticket press opens entry barrier after space is available.
+258.94,275.35,Summary,Do not reveal the earlier quiz yet.
+276.02,280.12,Return to quiz,"Seven cars, power cut, RUN again."
+280.16,280.76,Answer B spoken,"Reveal/highlight B at 280.80 s, after the answer label."
+281.2,283.01,D0 zero / FREE ten,Recorded quiz result; see retention-assumption note.
+283.76,304.4,Recorded retention explanation / A and C,Keep model and configuration assumptions explicit.
+305.13,311.79,New comment question,Which register would retain count? No answer spoken here.
+312.48,318.61,Closing CTA,"Full closing range, separately checked in a short clip."
+313.44,313.98,Like ask,ASR-assisted phrase boundary.
+314.02,314.52,Share ask,ASR-assisted phrase boundary.
+318.08,318.6,Subscribe ask,ASR-assisted phrase boundary.

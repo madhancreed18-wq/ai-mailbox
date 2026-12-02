@@ -1,0 +1,200 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 30.7,
+    "heading": "Hook: FREE -70 then FREE 30",
+    "first_words": "Indha mall parking-ai konjam kavaninga. Mothamaa paththu slot. Kaalaila",
+    "last_words": "Indha parking-ai PLC-la naama build panni, solve panni paarppom.",
+    "reference_text": "Indha mall parking-ai konjam kavaninga. Mothamaa paththu slot. Kaalaila parking open aagudhu. Board-la FREE paththu. Mudhal car vandhu ticket button press pannudhu. Barrier open aagudhu. Car medhuvaa ulla varudhu. Thideernu board maarudhu. FREE paththu illa. FREE minus ezhubadhu. Red FULL lamp eriyudhu. Rendaavadhu car vandhu nikkudhu. Barrier open aagave illa. Aanaa ulla ombadhu slot kaali. Konja nerathula andha mudhal car veliya pogudhu. Ippo board-la FREE muppadhu. Paththu slot parking-la, muppadhu free-aa? Board-la number yen ippadi kozhambudhu? Indha parking-ai PLC-la naama build panni, solve panni paarppom."
+  },
+  {
+    "paragraph": 1,
+    "start": 31.39,
+    "end": 48.79,
+    "heading": "Entry/exit gates, sensors and display I/O",
+    "first_words": "Mudhalla parking eppadi velai seyyanum-nu paarppom. Oru entry gate,",
+    "last_words": "Y2, red FULL lamp Y3, adhoda free slot number.",
+    "reference_text": "Mudhalla parking eppadi velai seyyanum-nu paarppom. Oru entry gate, oru exit gate. Entry-la ticket button X0, barrier Y0. Barrier thaandi oru car sensor X1. Exit-la ticket button X2, barrier Y1, car sensor X3. Board-la green SPACE lamp Y2, red FULL lamp Y3, adhoda free slot number."
+  },
+  {
+    "paragraph": 2,
+    "start": 49.44,
+    "end": 57.3,
+    "heading": "Count and full-capacity rules",
+    "first_words": "Moonu rule. Car ulla pona, count onnu koodanum. Car",
+    "last_words": "ulla irundhaa FULL. Appo entry barrier open aagave koodadhu.",
+    "reference_text": "Moonu rule. Car ulla pona, count onnu koodanum. Car veliya pona, count onnu kuraiyanum. Paththu car ulla irundhaa FULL. Appo entry barrier open aagave koodadhu."
+  },
+  {
+    "paragraph": 3,
+    "start": 58.08,
+    "end": 69.79,
+    "heading": "D0 occupancy; D1 = 10 minus D0",
+    "first_words": "Count-ai vaikka oru data register, D0. Ulla irukkura car",
+    "last_words": "irundhu D0-ai kazhichu, D1-la podum. D1 dhaan board-la varudhu.",
+    "reference_text": "Count-ai vaikka oru data register, D0. Ulla irukkura car count. Board-la free slot, paththu minus D0. Adhukku SUB instruction. K10-la irundhu D0-ai kazhichu, D1-la podum. D1 dhaan board-la varudhu."
+  },
+  {
+    "paragraph": 4,
+    "start": 70.34,
+    "end": 86.95,
+    "heading": "Barrier SET and falling-edge RESET rungs",
+    "first_words": "Ippo barrier rung. Entry button X0 press pannaa, FULL",
+    "last_words": "press pannaa Y1 SET. X3 falling edge-la Y1 RESET.",
+    "reference_text": "Ippo barrier rung. Entry button X0 press pannaa, FULL lamp OFF-aa irundhaa mattum, Y0 barrier SET. Car sensor X1-ai thaandi pona udane, adhoda falling edge-la Y0 RESET. Barrier close. Exit-um adhe maadhiri. X2 press pannaa Y1 SET. X3 falling edge-la Y1 RESET."
+  },
+  {
+    "paragraph": 5,
+    "start": 87.64,
+    "end": 98.44,
+    "heading": "SPACE/FULL comparison",
+    "first_words": "Board lamp rung. D0 paththu-ku samam, illa adhukku mela-na,",
+    "last_words": "Idhukku compare contact. D0 greater than or equal K10.",
+    "reference_text": "Board lamp rung. D0 paththu-ku samam, illa adhukku mela-na, Y3 FULL ON. Paththu-ku keezha-na, Y2 SPACE ON. Idhukku compare contact. D0 greater than or equal K10."
+  },
+  {
+    "paragraph": 6,
+    "start": 99.36,
+    "end": 121.4,
+    "heading": "Early power-cut A/B/C quiz — answer hidden",
+    "first_words": "Inga oru quiz. Indha parking-la ezhu car ulla irukku.",
+    "last_words": "FULL lamp ON aagum. Yosichi vachukkonga. Answer kadaisila paarppom.",
+    "reference_text": "Inga oru quiz. Indha parking-la ezhu car ulla irukku. D0 ezhu. Thideernu current cut. Konja nerathula current vandhu, PLC thirumba RUN aagudhu. Board enna kaattum? Option A. D0 ezhu-aave irukkum, FREE moonu. Option B. D0 zero aagidum, FREE paththu. Option C. D0 ezhu-aave irukkum, aanaa FULL lamp ON aagum. Yosichi vachukkonga. Answer kadaisila paarppom."
+  },
+  {
+    "paragraph": 7,
+    "start": 122.07,
+    "end": 134.1,
+    "heading": "Wrong count rungs: INC / DEC",
+    "first_words": "Ippo count rung. Entry sensor X1 ON aanaa, INC",
+    "last_words": "plus one, veliya pona minus one. Paakka simple-aa theriyudhu.",
+    "reference_text": "Ippo count rung. Entry sensor X1 ON aanaa, INC D0. D0 onnu koodum. Exit sensor X3 ON aanaa, DEC D0. D0 onnu kuraiyum. Car ulla pona plus one, veliya pona minus one. Paakka simple-aa theriyudhu."
+  },
+  {
+    "paragraph": 8,
+    "start": 134.51,
+    "end": 155.99,
+    "heading": "Wrong-program run: repeated increments",
+    "first_words": "Run pannuvom. Board FREE paththu. D0 zero. Mudhal car",
+    "last_words": "pona appuram, D0 enbadhu. FREE minus ezhubadhu. FULL ON.",
+    "reference_text": "Run pannuvom. Board FREE paththu. D0 zero. Mudhal car vandhu X0 press pannudhu. FULL illa, barrier open. Car medhuvaa sensor X1 mela varudhu. X1 ON. Ippo D0-ai paarunga. Onnu, rendu, anju, irubadhu, aimbadhu. Car sensor mela irukkura varaikkum, D0 eri kittae pogudhu. Car thaandi pona appuram, D0 enbadhu. FREE minus ezhubadhu. FULL ON."
+  },
+  {
+    "paragraph": 9,
+    "start": 156.71,
+    "end": 160.0,
+    "heading": "Why eighty increments for one car?",
+    "first_words": "Oru car-ku, oru INC dhaane ezhudhinom. Appuram yen enbadhu",
+    "last_words": "oru INC dhaane ezhudhinom. Appuram yen enbadhu thadava koodudhu?",
+    "reference_text": "Oru car-ku, oru INC dhaane ezhudhinom. Appuram yen enbadhu thadava koodudhu?"
+  },
+  {
+    "paragraph": 10,
+    "start": 160.7,
+    "end": 178.32,
+    "heading": "PLC scan: 10 ms example and eighty INC executions",
+    "first_words": "PLC program-ai mel-la irundhu keezha varaikkum oru thadava padichu",
+    "last_words": "mela point eight second nikkudhu. Enbadhu scan. Enbadhu INC.",
+    "reference_text": "PLC program-ai mel-la irundhu keezha varaikkum oru thadava padichu mudikka, adhu oru scan. Indha program-ku oru scan sumaar paththu millisecond. Appo oru second-la nooru scan. INC instruction, X1 ON-aa irukkura ovvoru scan-layum execute aagum. Car sensor mela point eight second nikkudhu. Enbadhu scan. Enbadhu INC."
+  },
+  {
+    "paragraph": 11,
+    "start": 179.02,
+    "end": 187.95,
+    "heading": "Exit repeats DEC: D0 -20, FREE 30",
+    "first_words": "Exit-layum adhe kadhai. Car ore second sensor X3 mela.",
+    "last_words": "irundhu minus irubadhu. Paththu minus, minus irubadhu. FREE muppadhu.",
+    "reference_text": "Exit-layum adhe kadhai. Car ore second sensor X3 mela. Nooru scan, nooru DEC. D0 enbadhu-la irundhu minus irubadhu. Paththu minus, minus irubadhu. FREE muppadhu."
+  },
+  {
+    "paragraph": 12,
+    "start": 188.61,
+    "end": 199.16,
+    "heading": "Signed register and syntax explanation",
+    "first_words": "D0 oru sixteen-bit signed register. Minus value-um vaikkum, periya",
+    "last_words": "varudhu. PLC error edhuvum kaattala. Instruction ellaam correct syntax.",
+    "reference_text": "D0 oru sixteen-bit signed register. Minus value-um vaikkum, periya value-um vaikkum. Adhanaala dhaan board-la minus number-um, paththu-ku mela number-um varudhu. PLC error edhuvum kaattala. Instruction ellaam correct syntax."
+  },
+  {
+    "paragraph": 13,
+    "start": 199.39,
+    "end": 213.36,
+    "heading": "Level versus rising edge",
+    "first_words": "Prachanai INC-um DEC-um velai seyyura vidham. Input ON-aa irukkura",
+    "last_words": "OFF-la irundhu ON aagura andha oru edge. Rising edge.",
+    "reference_text": "Prachanai INC-um DEC-um velai seyyura vidham. Input ON-aa irukkura varaikkum, ovvoru scan-um execute aagudhu. Adhu level. Namakku vendiyadhu, car vandha andha oru moment mattum. Sensor OFF-la irundhu ON aagura andha oru edge. Rising edge."
+  },
+  {
+    "paragraph": 14,
+    "start": 214.24,
+    "end": 229.18,
+    "heading": "Fix with INCP / DECP or LDP",
+    "first_words": "Adhukku INCP. P-na pulse. X1 OFF-la irundhu ON aagura",
+    "last_words": "rising edge contact LDP X1-aa maathalaam. Rendum adhe velai.",
+    "reference_text": "Adhukku INCP. P-na pulse. X1 OFF-la irundhu ON aagura andha oru scan-la mattum, D0 onnu koodum. Car sensor mela evlo neram nindraalum, oru car, oru count. Exit-ku DECP. Illa, contact-aiye rising edge contact LDP X1-aa maathalaam. Rendum adhe velai."
+  },
+  {
+    "paragraph": 15,
+    "start": 229.76,
+    "end": 241.25,
+    "heading": "Correct run: one count per car; reach capacity",
+    "first_words": "Thirumba run pannuvom. FREE paththu. Mudhal car sensor mela",
+    "last_words": "car, paththu car. D0 paththu. FREE zero. FULL ON.",
+    "reference_text": "Thirumba run pannuvom. FREE paththu. Mudhal car sensor mela point eight second. D0 onnu. FREE ombadhu. Rendaavadhu car, D0 rendu. Car mela car, paththu car. D0 paththu. FREE zero. FULL ON."
+  },
+  {
+    "paragraph": 16,
+    "start": 241.71,
+    "end": 258.36,
+    "heading": "Eleventh car blocked; exit frees one slot",
+    "first_words": "Paththonnaavadhu car vandhu X0 press pannudhu. FULL ON-la irukku.",
+    "last_words": "X0 press pannudhu, barrier open. Parking correct-aa ozhunga odudhu.",
+    "reference_text": "Paththonnaavadhu car vandhu X0 press pannudhu. FULL ON-la irukku. Barrier open aagala. Correct. Ippo oru car veliya pogudhu. Sensor X3 mela ore second. D0 ombadhu. FREE onnu. Green SPACE eriyudhu. Wait panna car X0 press pannudhu, barrier open. Parking correct-aa ozhunga odudhu."
+  },
+  {
+    "paragraph": 17,
+    "start": 258.94,
+    "end": 275.35,
+    "heading": "Summary",
+    "first_words": "Summary. Onnu, INC, DEC maadhiri instruction, input ON-aa irukkura",
+    "last_words": "limit thaandiyum pogum. Monitor mode-la D0 value-ai kandippaa paarunga.",
+    "reference_text": "Summary. Onnu, INC, DEC maadhiri instruction, input ON-aa irukkura ovvoru scan-layum execute aagum. Rendu, count panna edge vendum. INCP, DECP, illa LDP contact. Moonu, D register minus-um pogum, limit thaandiyum pogum. Monitor mode-la D0 value-ai kandippaa paarunga."
+  },
+  {
+    "paragraph": 18,
+    "start": 276.02,
+    "end": 283.01,
+    "heading": "Return to quiz and recorded Answer B",
+    "first_words": "Ippo quiz answer. Ezhu car ulla, current cut, thirumba",
+    "last_words": "thirumba RUN. Answer B. D0 zero aagidum, FREE paththu.",
+    "reference_text": "Ippo quiz answer. Ezhu car ulla, current cut, thirumba RUN. Answer B. D0 zero aagidum, FREE paththu."
+  },
+  {
+    "paragraph": 19,
+    "start": 283.76,
+    "end": 304.4,
+    "heading": "Recorded FX register explanation / reject A and C",
+    "first_words": "FX PLC-la D0 mudhal D199 varaikkum general data register.",
+    "last_words": "Option C-la FULL varaadhu. D0 zero-na, FULL eppadi varum?",
+    "reference_text": "FX PLC-la D0 mudhal D199 varaikkum general data register. Power OFF aanaa, illa STOP-la irundhu RUN-ku pona, ellaam zero aagidum. Ulla ezhu car irundhaalum, board FREE paththu kaattum. Innum paththu car-ai ulla vidum. Option A, value ezhu-aave irukkum-nu sonnadhu, latched register-ku mattum dhaan unmai. D0 latched illa. Option C-la FULL varaadhu. D0 zero-na, FULL eppadi varum?"
+  },
+  {
+    "paragraph": 20,
+    "start": 305.13,
+    "end": 311.79,
+    "heading": "New retentive-register comment question",
+    "first_words": "Ippo unga turn. Current cut aanaalum, parking count marakkaama",
+    "last_words": "irukka, D0-ku badhila endha register use pannuveenga? Comment-la sollunga.",
+    "reference_text": "Ippo unga turn. Current cut aanaalum, parking count marakkaama irukka, D0-ku badhila endha register use pannuveenga? Comment-la sollunga."
+  },
+  {
+    "paragraph": 21,
+    "start": 312.48,
+    "end": 318.61,
+    "heading": "Like/share/subscribe",
+    "first_words": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum",
+    "last_words": "build panni solve panna, Factory Decode Tamil-ai subscribe pannunga.",
+    "reference_text": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum idhu maadhiri PLC program-ai build panni solve panna, Factory Decode Tamil-ai subscribe pannunga."
+  }
+]

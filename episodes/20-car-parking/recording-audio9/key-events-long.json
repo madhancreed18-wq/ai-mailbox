@@ -1,0 +1,230 @@
+[
+  {
+    "start": 0,
+    "end": 30.7,
+    "event": "Hook display failure",
+    "note": "Ten physical slots, FREE -70 after entry, FREE 30 after exit. These are story values."
+  },
+  {
+    "start": 34.9,
+    "end": 43.86,
+    "event": "Gate and sensor assignment",
+    "note": "Entry X0/Y0/X1; exit X2/Y1/X3."
+  },
+  {
+    "start": 61.56,
+    "end": 69.79,
+    "event": "SUB display arithmetic",
+    "note": "D1 = K10 - D0. Keep occupied D0 distinct from free D1."
+  },
+  {
+    "start": 71.72,
+    "end": 80.58,
+    "event": "Entry barrier",
+    "note": "SET on ticket/space permissive; RESET on X1 falling edge."
+  },
+  {
+    "start": 83.16,
+    "end": 86.95,
+    "event": "Exit barrier",
+    "note": "Y1 SET, then X3 falling-edge RESET."
+  },
+  {
+    "start": 87.64,
+    "end": 98.44,
+    "event": "SPACE / FULL comparison",
+    "note": "FULL at D0 >= 10; SPACE below capacity."
+  },
+  {
+    "start": 99.36,
+    "end": 109.0,
+    "event": "Early quiz scenario",
+    "note": "Seven cars inside, power interruption; keep all options neutral."
+  },
+  {
+    "start": 109.0,
+    "end": 112.26,
+    "event": "Option A",
+    "note": "Recorded choice: count retained at seven / FREE three."
+  },
+  {
+    "start": 112.7,
+    "end": 115.7,
+    "event": "Option B",
+    "note": "Recorded choice: D0 zero / FREE ten. No correct-answer styling yet."
+  },
+  {
+    "start": 115.7,
+    "end": 119.5,
+    "event": "Option C",
+    "note": "Recorded choice: seven retained but FULL lit."
+  },
+  {
+    "start": 119.5,
+    "end": 121.4,
+    "event": "Think / answer later",
+    "note": "No extra silence inserted into the WAV."
+  },
+  {
+    "start": 122.07,
+    "end": 134.1,
+    "event": "Wrong count rungs",
+    "note": "X1 level executes INC; X3 level executes DEC."
+  },
+  {
+    "start": 140.88,
+    "end": 145.46,
+    "event": "Entry sensor ON; watch D0",
+    "note": "Count begins changing while the same car occupies X1."
+  },
+  {
+    "start": 145.46,
+    "end": 150.96,
+    "event": "Repeated INC",
+    "note": "Reference progression 1, 2, 5, 20, 50; ASR number tokens are noisy. Match script and source audio."
+  },
+  {
+    "start": 150.96,
+    "end": 155.99,
+    "event": "D0 80 / FREE -70 / FULL",
+    "note": "Keep occupancy 80 separate from free-slot display -70."
+  },
+  {
+    "start": 156.71,
+    "end": 160.0,
+    "event": "Why eighty increments?",
+    "note": "Preserve the spoken question before explaining the scan."
+  },
+  {
+    "start": 165.0,
+    "end": 168.66,
+    "event": "10 ms scan / 100 scans per second",
+    "note": "Illustrative narration assumption, not measured PLC scan performance."
+  },
+  {
+    "start": 173.86,
+    "end": 178.32,
+    "event": "0.8 s sensor / 80 scans / 80 INC",
+    "note": "Use the same illustrative scan assumption."
+  },
+  {
+    "start": 182.0,
+    "end": 188.0,
+    "event": "Exit: 100 DEC; D0 -20; FREE 30",
+    "note": "Animate occupied count and subtraction as distinct values."
+  },
+  {
+    "start": 199.39,
+    "end": 213.36,
+    "event": "Level versus edge",
+    "note": "Distinguish sustained ON from OFF-to-ON transition."
+  },
+  {
+    "start": 214.24,
+    "end": 220.76,
+    "event": "INCP / P means pulse",
+    "note": "One increment on the rising condition."
+  },
+  {
+    "start": 223.34,
+    "end": 228.44,
+    "event": "DECP / LDP alternative",
+    "note": "Present the contact-edge approach as an alternative, not a second count operation."
+  },
+  {
+    "start": 229.76,
+    "end": 234.66,
+    "event": "Correct first car: D0 1 / FREE 9",
+    "note": "One car occupies sensor for 0.8 s; do not count every frame."
+  },
+  {
+    "start": 234.66,
+    "end": 236.56,
+    "event": "Second car: D0 2",
+    "note": "Advance once per new car."
+  },
+  {
+    "start": 238.38,
+    "end": 241.25,
+    "event": "Ten cars: D0 10 / FREE 0 / FULL",
+    "note": "Reach capacity and enable FULL."
+  },
+  {
+    "start": 241.71,
+    "end": 245.8,
+    "event": "Eleventh car blocked",
+    "note": "No entry barrier opening while FULL."
+  },
+  {
+    "start": 246.44,
+    "end": 253.4,
+    "event": "One car exits: D0 9 / FREE 1 / SPACE",
+    "note": "One decrement while X3 is occupied; space indication returns."
+  },
+  {
+    "start": 253.76,
+    "end": 258.36,
+    "event": "Waiting car allowed",
+    "note": "Ticket press opens entry barrier after space is available."
+  },
+  {
+    "start": 258.94,
+    "end": 275.35,
+    "event": "Summary",
+    "note": "Do not reveal the earlier quiz yet."
+  },
+  {
+    "start": 276.02,
+    "end": 280.12,
+    "event": "Return to quiz",
+    "note": "Seven cars, power cut, RUN again."
+  },
+  {
+    "start": 280.16,
+    "end": 280.76,
+    "event": "Answer B spoken",
+    "note": "Reveal/highlight B at 280.80 s, after the answer label."
+  },
+  {
+    "start": 281.2,
+    "end": 283.01,
+    "event": "D0 zero / FREE ten",
+    "note": "Recorded quiz result; see retention-assumption note."
+  },
+  {
+    "start": 283.76,
+    "end": 304.4,
+    "event": "Recorded retention explanation / A and C",
+    "note": "Keep model and configuration assumptions explicit."
+  },
+  {
+    "start": 305.13,
+    "end": 311.79,
+    "event": "New comment question",
+    "note": "Which register would retain count? No answer spoken here."
+  },
+  {
+    "start": 312.48,
+    "end": 318.61,
+    "event": "Closing CTA",
+    "note": "Full closing range, separately checked in a short clip."
+  },
+  {
+    "start": 313.44,
+    "end": 313.98,
+    "event": "Like ask",
+    "note": "ASR-assisted phrase boundary."
+  },
+  {
+    "start": 314.02,
+    "end": 314.52,
+    "event": "Share ask",
+    "note": "ASR-assisted phrase boundary."
+  },
+  {
+    "start": 318.08,
+    "end": 318.6,
+    "event": "Subscribe ask",
+    "note": "ASR-assisted phrase boundary."
+  }
+]
