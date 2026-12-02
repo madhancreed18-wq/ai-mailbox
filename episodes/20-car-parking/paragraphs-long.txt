@@ -1,0 +1,43 @@
+Indha mall parking-ai konjam kavaninga. Mothamaa paththu slot. Kaalaila parking open aagudhu. Board-la FREE paththu. Mudhal car vandhu ticket button press pannudhu. Barrier open aagudhu. Car medhuvaa ulla varudhu. Thideernu board maarudhu. FREE paththu illa. FREE minus ezhubadhu. Red FULL lamp eriyudhu. Rendaavadhu car vandhu nikkudhu. Barrier open aagave illa. Aanaa ulla ombadhu slot kaali. Konja nerathula andha mudhal car veliya pogudhu. Ippo board-la FREE muppadhu. Paththu slot parking-la, muppadhu free-aa? Board-la number yen ippadi kozhambudhu? Indha parking-ai PLC-la naama build panni, solve panni paarppom.
+
+Mudhalla parking eppadi velai seyyanum-nu paarppom. Oru entry gate, oru exit gate. Entry-la ticket button X0, barrier Y0. Barrier thaandi oru car sensor X1. Exit-la ticket button X2, barrier Y1, car sensor X3. Board-la green SPACE lamp Y2, red FULL lamp Y3, adhoda free slot number.
+
+Moonu rule. Car ulla pona, count onnu koodanum. Car veliya pona, count onnu kuraiyanum. Paththu car ulla irundhaa FULL. Appo entry barrier open aagave koodadhu.
+
+Count-ai vaikka oru data register, D0. Ulla irukkura car count. Board-la free slot, paththu minus D0. Adhukku SUB instruction. K10-la irundhu D0-ai kazhichu, D1-la podum. D1 dhaan board-la varudhu.
+
+Ippo barrier rung. Entry button X0 press pannaa, FULL lamp OFF-aa irundhaa mattum, Y0 barrier SET. Car sensor X1-ai thaandi pona udane, adhoda falling edge-la Y0 RESET. Barrier close. Exit-um adhe maadhiri. X2 press pannaa Y1 SET. X3 falling edge-la Y1 RESET.
+
+Board lamp rung. D0 paththu-ku samam, illa adhukku mela-na, Y3 FULL ON. Paththu-ku keezha-na, Y2 SPACE ON. Idhukku compare contact. D0 greater than or equal K10.
+
+Inga oru quiz. Indha parking-la ezhu car ulla irukku. D0 ezhu. Thideernu current cut. Konja nerathula current vandhu, PLC thirumba RUN aagudhu. Board enna kaattum? Option A. D0 ezhu-aave irukkum, FREE moonu. Option B. D0 zero aagidum, FREE paththu. Option C. D0 ezhu-aave irukkum, aanaa FULL lamp ON aagum. Yosichi vachukkonga. Answer kadaisila paarppom.
+
+Ippo count rung. Entry sensor X1 ON aanaa, INC D0. D0 onnu koodum. Exit sensor X3 ON aanaa, DEC D0. D0 onnu kuraiyum. Car ulla pona plus one, veliya pona minus one. Paakka simple-aa theriyudhu.
+
+Run pannuvom. Board FREE paththu. D0 zero. Mudhal car vandhu X0 press pannudhu. FULL illa, barrier open. Car medhuvaa sensor X1 mela varudhu. X1 ON. Ippo D0-ai paarunga. Onnu, rendu, anju, irubadhu, aimbadhu. Car sensor mela irukkura varaikkum, D0 eri kittae pogudhu. Car thaandi pona appuram, D0 enbadhu. FREE minus ezhubadhu. FULL ON.
+
+Oru car-ku, oru INC dhaane ezhudhinom. Appuram yen enbadhu thadava koodudhu?
+
+PLC program-ai mel-la irundhu keezha varaikkum oru thadava padichu mudikka, adhu oru scan. Indha program-ku oru scan sumaar paththu millisecond. Appo oru second-la nooru scan. INC instruction, X1 ON-aa irukkura ovvoru scan-layum execute aagum. Car sensor mela point eight second nikkudhu. Enbadhu scan. Enbadhu INC.
+
+Exit-layum adhe kadhai. Car ore second sensor X3 mela. Nooru scan, nooru DEC. D0 enbadhu-la irundhu minus irubadhu. Paththu minus, minus irubadhu. FREE muppadhu.
+
+D0 oru sixteen-bit signed register. Minus value-um vaikkum, periya value-um vaikkum. Adhanaala dhaan board-la minus number-um, paththu-ku mela number-um varudhu. PLC error edhuvum kaattala. Instruction ellaam correct syntax.
+
+Prachanai INC-um DEC-um velai seyyura vidham. Input ON-aa irukkura varaikkum, ovvoru scan-um execute aagudhu. Adhu level. Namakku vendiyadhu, car vandha andha oru moment mattum. Sensor OFF-la irundhu ON aagura andha oru edge. Rising edge.
+
+Adhukku INCP. P-na pulse. X1 OFF-la irundhu ON aagura andha oru scan-la mattum, D0 onnu koodum. Car sensor mela evlo neram nindraalum, oru car, oru count. Exit-ku DECP. Illa, contact-aiye rising edge contact LDP X1-aa maathalaam. Rendum adhe velai.
+
+Thirumba run pannuvom. FREE paththu. Mudhal car sensor mela point eight second. D0 onnu. FREE ombadhu. Rendaavadhu car, D0 rendu. Car mela car, paththu car. D0 paththu. FREE zero. FULL ON.
+
+Paththonnaavadhu car vandhu X0 press pannudhu. FULL ON-la irukku. Barrier open aagala. Correct. Ippo oru car veliya pogudhu. Sensor X3 mela ore second. D0 ombadhu. FREE onnu. Green SPACE eriyudhu. Wait panna car X0 press pannudhu, barrier open. Parking correct-aa ozhunga odudhu.
+
+Summary. Onnu, INC, DEC maadhiri instruction, input ON-aa irukkura ovvoru scan-layum execute aagum. Rendu, count panna edge vendum. INCP, DECP, illa LDP contact. Moonu, D register minus-um pogum, limit thaandiyum pogum. Monitor mode-la D0 value-ai kandippaa paarunga.
+
+Ippo quiz answer. Ezhu car ulla, current cut, thirumba RUN. Answer B. D0 zero aagidum, FREE paththu.
+
+FX PLC-la D0 mudhal D199 varaikkum general data register. Power OFF aanaa, illa STOP-la irundhu RUN-ku pona, ellaam zero aagidum. Ulla ezhu car irundhaalum, board FREE paththu kaattum. Innum paththu car-ai ulla vidum. Option A, value ezhu-aave irukkum-nu sonnadhu, latched register-ku mattum dhaan unmai. D0 latched illa. Option C-la FULL varaadhu. D0 zero-na, FULL eppadi varum?
+
+Ippo unga turn. Current cut aanaalum, parking count marakkaama irukka, D0-ku badhila endha register use pannuveenga? Comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. Innum idhu maadhiri PLC program-ai build panni solve panna, Factory Decode Tamil-ai subscribe pannunga.
