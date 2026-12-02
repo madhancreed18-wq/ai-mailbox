@@ -1,0 +1,38 @@
+[
+  {
+    "name": "thumb-A.png",
+    "size": 312487,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "f190958ff8949dc0fe3c4fa989779587f86be7de"
+  },
+  {
+    "name": "thumb-B.png",
+    "size": 128997,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "4689f97f1c8fbe0afc02c2a3561a4c72f9a8e0eb"
+  },
+  {
+    "name": "thumb-C.png",
+    "size": 383634,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "sha": "c112800d818b8d6db1a93f1989f43e60d7552932"
+  },
+  {
+    "name": "thumb-short.png",
+    "size": 704069,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "sha": "667a10b284b54eb0e9af7210091b219c2f944e2e"
+  }
+]
