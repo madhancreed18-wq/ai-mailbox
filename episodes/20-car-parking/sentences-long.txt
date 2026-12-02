@@ -1,0 +1,159 @@
+0|0|0.00|1.36|Indha mall parking-ai konjam kavaninga.
+1|0|1.68|2.70|Mothamaa paththu slot.
+2|0|3.09|4.32|Kaalaila parking open aagudhu.
+3|0|4.61|5.63|Board-la FREE paththu.
+4|0|6.10|8.93|Mudhal car vandhu ticket button press pannudhu.
+5|0|9.17|10.31|Barrier open aagudhu.
+6|0|10.68|11.73|Car medhuvaa ulla varudhu.
+7|0|11.95|12.19|Thideernu board maarudhu.
+8|0|12.19|13.80|FREE paththu illa.
+9|0|14.16|15.40|FREE minus ezhubadhu.
+10|0|15.96|16.03|Red FULL lamp eriyudhu.
+11|0|16.03|18.31|Rendaavadhu car vandhu nikkudhu.
+12|0|18.57|18.79|Barrier open aagave illa.
+13|0|18.79|19.98|Aanaa ulla ombadhu slot kaali.
+14|0|20.35|23.45|Konja nerathula andha mudhal car veliya pogudhu.
+15|0|24.15|24.15|Ippo board-la FREE muppadhu.
+16|0|24.15|25.97|Paththu slot parking-la, muppadhu free-aa?
+17|0|26.44|27.77|Board-la number yen ippadi kozhambudhu?
+18|0|28.21|30.70|Indha parking-ai PLC-la naama build panni, solve panni paarppom.
+19|1|31.39|34.92|Mudhalla parking eppadi velai seyyanum-nu paarppom.
+20|1|35.21|37.78|Oru entry gate, oru exit gate.
+21|1|38.02|39.85|Entry-la ticket button X0, barrier Y0.
+22|1|40.14|41.41|Barrier thaandi oru car sensor X1.
+23|1|41.41|43.87|Exit-la ticket button X2, barrier Y1, car sensor X3.
+24|1|44.35|48.79|Board-la green SPACE lamp Y2, red FULL lamp Y3, adhoda free slot number.
+25|2|49.44|49.79|Moonu rule.
+26|2|50.29|51.77|Car ulla pona, count onnu koodanum.
+27|2|52.10|53.68|Car veliya pona, count onnu kuraiyanum.
+28|2|54.15|55.27|Paththu car ulla irundhaa FULL.
+29|2|55.65|57.30|Appo entry barrier open aagave koodadhu.
+30|3|58.08|60.28|Count-ai vaikka oru data register, D0.
+31|3|60.64|61.89|Ulla irukkura car count.
+32|3|61.89|63.97|Board-la free slot, paththu minus D0.
+33|3|64.60|65.56|Adhukku SUB instruction.
+34|3|66.07|68.10|K10-la irundhu D0-ai kazhichu, D1-la podum.
+35|3|68.10|69.79|D1 dhaan board-la varudhu.
+36|4|70.34|71.49|Ippo barrier rung.
+37|4|71.76|76.34|Entry button X0 press pannaa, FULL lamp OFF-aa irundhaa mattum, Y0 barrier SET.
+38|4|76.57|80.67|Car sensor X1-ai thaandi pona udane, adhoda falling edge-la Y0 RESET.
+39|4|80.94|81.62|Barrier close.
+40|4|82.13|83.15|Exit-um adhe maadhiri.
+41|4|83.48|84.98|X2 press pannaa Y1 SET.
+42|4|84.98|86.95|X3 falling edge-la Y1 RESET.
+43|5|87.64|88.24|Board lamp rung.
+44|5|88.75|92.22|D0 paththu-ku samam, illa adhukku mela-na, Y3 FULL ON.
+45|5|92.59|94.74|Paththu-ku keezha-na, Y2 SPACE ON.
+46|5|95.39|96.35|Idhukku compare contact.
+47|5|96.70|98.44|D0 greater than or equal K10.
+48|6|99.36|100.00|Inga oru quiz.
+49|6|100.49|102.97|Indha parking-la ezhu car ulla irukku.
+50|6|103.21|103.52|D0 ezhu.
+51|6|103.52|104.70|Thideernu current cut.
+52|6|105.37|107.57|Konja nerathula current vandhu, PLC thirumba RUN aagudhu.
+53|6|107.98|108.75|Board enna kaattum?
+54|6|109.56|110.00|Option A.
+55|6|110.37|112.40|D0 ezhu-aave irukkum, FREE moonu.
+56|6|112.72|113.39|Option B.
+57|6|113.68|115.57|D0 zero aagidum, FREE paththu.
+58|6|115.83|116.67|Option C.
+59|6|116.90|119.33|D0 ezhu-aave irukkum, aanaa FULL lamp ON aagum.
+60|6|119.79|120.36|Yosichi vachukkonga.
+61|6|120.67|121.40|Answer kadaisila paarppom.
+62|7|122.07|122.80|Ippo count rung.
+63|7|123.13|125.58|Entry sensor X1 ON aanaa, INC D0.
+64|7|125.81|126.64|D0 onnu koodum.
+65|7|126.99|128.46|Exit sensor X3 ON aanaa, DEC D0.
+66|7|128.46|130.19|D0 onnu kuraiyum.
+67|7|130.63|132.57|Car ulla pona plus one, veliya pona minus one.
+68|7|132.96|134.10|Paakka simple-aa theriyudhu.
+69|8|134.51|134.91|Run pannuvom.
+70|8|135.34|136.38|Board FREE paththu.
+71|8|136.67|137.36|D0 zero.
+72|8|137.87|139.45|Mudhal car vandhu X0 press pannudhu.
+73|8|139.78|141.09|FULL illa, barrier open.
+74|8|141.46|144.04|Car medhuvaa sensor X1 mela varudhu.
+75|8|144.31|145.48|X1 ON.
+76|8|145.78|146.06|Ippo D0-ai paarunga.
+77|8|146.06|147.68|Onnu, rendu, anju, irubadhu, aimbadhu.
+78|8|148.12|151.11|Car sensor mela irukkura varaikkum, D0 eri kittae pogudhu.
+79|8|151.50|153.53|Car thaandi pona appuram, D0 enbadhu.
+80|8|153.87|154.88|FREE minus ezhubadhu.
+81|8|155.28|155.99|FULL ON.
+82|9|156.71|158.37|Oru car-ku, oru INC dhaane ezhudhinom.
+83|9|158.37|160.00|Appuram yen enbadhu thadava koodudhu?
+84|10|160.70|164.62|PLC program-ai mel-la irundhu keezha varaikkum oru thadava padichu mudikka, adhu oru scan.
+85|10|165.10|168.82|Indha program-ku oru scan sumaar paththu millisecond.
+86|10|169.34|170.07|Appo oru second-la nooru scan.
+87|10|170.07|173.28|INC instruction, X1 ON-aa irukkura ovvoru scan-layum execute aagum.
+88|10|173.92|176.06|Car sensor mela point eight second nikkudhu.
+89|10|176.46|177.15|Enbadhu scan.
+90|10|177.47|178.32|Enbadhu INC.
+91|11|179.02|179.98|Exit-layum adhe kadhai.
+92|11|180.31|181.87|Car ore second sensor X3 mela.
+93|11|182.11|183.47|Nooru scan, nooru DEC.
+94|11|183.89|185.54|D0 enbadhu-la irundhu minus irubadhu.
+95|11|185.98|186.93|Paththu minus, minus irubadhu.
+96|11|186.93|187.95|FREE muppadhu.
+97|12|188.61|190.70|D0 oru sixteen-bit signed register.
+98|12|191.21|192.98|Minus value-um vaikkum, periya value-um vaikkum.
+99|12|193.43|195.98|Adhanaala dhaan board-la minus number-um, paththu-ku mela number-um varudhu.
+100|12|196.48|197.43|PLC error edhuvum kaattala.
+101|12|197.43|199.16|Instruction ellaam correct syntax.
+102|13|199.39|201.75|Prachanai INC-um DEC-um velai seyyura vidham.
+103|13|201.99|205.09|Input ON-aa irukkura varaikkum, ovvoru scan-um execute aagudhu.
+104|13|205.38|205.91|Adhu level.
+105|13|206.46|209.09|Namakku vendiyadhu, car vandha andha oru moment mattum.
+106|13|209.52|212.05|Sensor OFF-la irundhu ON aagura andha oru edge.
+107|13|212.50|213.36|Rising edge.
+108|14|214.24|215.25|Adhukku INCP.
+109|14|215.74|216.36|P-na pulse.
+110|14|216.88|220.34|X1 OFF-la irundhu ON aagura andha oru scan-la mattum, D0 onnu koodum.
+111|14|220.72|223.56|Car sensor mela evlo neram nindraalum, oru car, oru count.
+112|14|223.89|224.98|Exit-ku DECP.
+113|14|225.46|228.24|Illa, contact-aiye rising edge contact LDP X1-aa maathalaam.
+114|14|228.50|229.18|Rendum adhe velai.
+115|15|229.76|231.14|Thirumba run pannuvom.
+116|15|231.49|233.01|FREE paththu.
+117|15|233.43|234.02|Mudhal car sensor mela point eight second.
+118|15|234.28|234.95|D0 onnu.
+119|15|235.45|236.68|FREE ombadhu.
+120|15|237.05|237.60|Rendaavadhu car, D0 rendu.
+121|15|237.92|238.35|Car mela car, paththu car.
+122|15|238.74|239.61|D0 paththu.
+123|15|239.91|240.50|FREE zero.
+124|15|240.71|241.25|FULL ON.
+125|16|241.71|244.32|Paththonnaavadhu car vandhu X0 press pannudhu.
+126|16|244.66|245.45|FULL ON-la irukku.
+127|16|245.69|245.98|Barrier open aagala.
+128|16|246.52|247.78|Correct.
+129|16|248.30|249.93|Ippo oru car veliya pogudhu.
+130|16|250.35|251.18|Sensor X3 mela ore second.
+131|16|251.53|252.09|D0 ombadhu.
+132|16|252.52|253.28|FREE onnu.
+133|16|253.79|254.00|Green SPACE eriyudhu.
+134|16|254.00|256.39|Wait panna car X0 press pannudhu, barrier open.
+135|16|256.96|258.36|Parking correct-aa ozhunga odudhu.
+136|17|258.94|260.06|Summary.
+137|17|260.42|264.41|Onnu, INC, DEC maadhiri instruction, input ON-aa irukkura ovvoru scan-layum execute aagum.
+138|17|264.94|266.76|Rendu, count panna edge vendum.
+139|17|267.12|269.42|INCP, DECP, illa LDP contact.
+140|17|269.81|272.76|Moonu, D register minus-um pogum, limit thaandiyum pogum.
+141|17|273.18|275.35|Monitor mode-la D0 value-ai kandippaa paarunga.
+142|18|276.02|276.80|Ippo quiz answer.
+143|18|277.53|279.78|Ezhu car ulla, current cut, thirumba RUN.
+144|18|280.24|280.76|Answer B.
+145|18|281.20|283.01|D0 zero aagidum, FREE paththu.
+146|19|283.76|287.70|FX PLC-la D0 mudhal D199 varaikkum general data register.
+147|19|288.23|291.26|Power OFF aanaa, illa STOP-la irundhu RUN-ku pona, ellaam zero aagidum.
+148|19|291.79|293.84|Ulla ezhu car irundhaalum, board FREE paththu kaattum.
+149|19|294.26|295.27|Innum paththu car-ai ulla vidum.
+150|19|295.80|299.40|Option A, value ezhu-aave irukkum-nu sonnadhu, latched register-ku mattum dhaan unmai.
+151|19|299.82|300.84|D0 latched illa.
+152|19|301.35|302.55|Option C-la FULL varaadhu.
+153|19|302.92|304.40|D0 zero-na, FULL eppadi varum?
+154|20|305.13|305.71|Ippo unga turn.
+155|20|306.22|310.83|Current cut aanaalum, parking count marakkaama irukka, D0-ku badhila endha register use pannuveenga?
+156|20|311.26|311.79|Comment-la sollunga.
+157|21|312.48|314.57|Indha video useful-aa irundhaa like pannunga, share pannunga.
+158|21|314.89|318.61|Innum idhu maadhiri PLC program-ai build panni solve panna, Factory Decode Tamil-ai subscribe pannunga.

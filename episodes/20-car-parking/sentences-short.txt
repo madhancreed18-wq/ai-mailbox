@@ -1,0 +1,12 @@
+0|0|0.00|1.84|Indha mall parking-ai konjam kavaninga.
+1|1|2.58|4.08|Mothamaa paththu slot.
+2|1|4.32|6.76|Kaalaila board-la FREE paththu.
+3|1|7.23|10.80|Mudhal car ticket button press panni, medhuvaa ulla varudhu.
+4|2|11.65|12.81|Thideernu board maarudhu.
+5|2|13.30|14.82|FREE minus ezhubadhu.
+6|2|15.19|16.90|Red FULL lamp eriyudhu.
+7|2|17.33|20.60|Rendaavadhu car vandhu nikkudhu, barrier open aagave illa.
+8|2|21.51|23.51|Ulla ombadhu slot kaali-aa irukku.
+9|3|24.37|27.45|Mudhal car veliya pona appuram, board-la FREE muppadhu.
+10|3|28.35|30.57|Paththu slot parking-la, muppadhu free-aa?
+11|4|31.41|36.48|Indha car parking-ai, PLC-la eppadi solve panna porom-nu, keezha link-la irukkura full video-la paarunga.
