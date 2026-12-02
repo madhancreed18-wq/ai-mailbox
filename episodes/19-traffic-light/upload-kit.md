@@ -1,6 +1,6 @@
 # EP19 – upload kit (4-way traffic junction – PLC timer chain)
 
-## Long – EP19-traffic-junction-long.mp4 (~7:05)
+## Long – EP19-traffic-junction-long.mp4 (~7:11)
 **Title** (put all three in Test & Compare)
 1. PLC Traffic Light Program Tamil | 4 Way Junction Signal Yen Kozhambudhu?
 2. 4 Way Traffic Signal PLC Ladder Logic in Tamil | Timer Chain Explained
@@ -25,9 +25,10 @@
 2:39 Running it – colours mix
 3:48 The fix – OFF condition for every lamp
 4:46 Re-run – junction solved
-5:22 Summary
-5:39 Quiz answer – A vs B
-6:25 Question for you
+5:21 Full ladder program (pause & copy)
+5:34 Summary
+5:51 Quiz answer – A vs B
+6:37 Question for you
 
 #PLC #LadderLogic #TrafficLight #PLCTamil #FactoryDecodeTamil
 
