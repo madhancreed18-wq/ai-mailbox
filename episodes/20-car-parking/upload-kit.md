@@ -1,6 +1,6 @@
 # EP20 – upload kit (car parking counter – INC vs INCP)
 
-## Long – EP20-car-parking-long.mp4 (~5:56)
+## Long – EP20-car-parking-long.mp4 (~6:02)
 **Title** (put all three in Test & Compare)
 1. PLC Car Parking Program Tamil | INC vs INCP – Count Yen Thappa Varudhu?
 2. Car Parking Counter PLC Ladder Logic in Tamil | FULL Board Explained
@@ -29,9 +29,10 @@ Car parking counter PLC program in Tamil. Paththu slot parking – mudhal car ul
 3:31 Level vs edge
 3:46 The fix – INCP / DECP / LDP
 4:02 Re-run – parking solved
-4:32 Summary
-4:51 Quiz answer
-5:20 Question for you
+4:32 Full ladder program (pause & copy)
+4:44 Summary
+5:03 Quiz answer
+5:32 Question for you
 
 #PLC #LadderLogic #PLCTamil #CarParking #FactoryDecodeTamil
 
