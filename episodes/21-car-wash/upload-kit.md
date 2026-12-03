@@ -28,10 +28,10 @@ Automatic car wash PLC program in Tamil. START press panna spray, appuram brush�
 3:49 The real problem
 4:03 The fix – M2 · T1 · X2
 4:23 Re-run – clean car
-4:45 Full ladder program (pause & copy)
-4:58 Summary
-5:17 Quiz answer
-6:01 Question for you
+4:46 Summary
+5:05 Quiz answer
+5:49 Question for you
+5:58 Full ladder program (pause & copy)
 
 #PLC #LadderLogic #PLCTamil #CarWash #FactoryDecodeTamil
 
