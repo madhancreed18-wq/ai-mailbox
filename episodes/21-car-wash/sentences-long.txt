@@ -1,0 +1,162 @@
+0|0|0.00|1.62|Indha automatic car wash-ai konjam kavaninga.
+1|0|2.13|4.43|Oru car road-la irundhu thirumbi, wash bay-kulla vandhu nikkudhu.
+2|0|5.05|6.40|Driver START button press pannudhu.
+3|0|7.08|7.96|Mudhalla water spray.
+4|0|8.45|9.53|Car muzhukka soap nurai.
+5|0|9.79|10.34|Paththu second.
+6|0|11.11|12.32|Ippo brush vandhu car-ai thaeikkanum.
+7|0|12.63|14.81|Aanaa brush nagaravae illa.
+8|0|15.45|16.75|Suthavum illa.
+9|0|17.23|17.91|Neradiyaa dryer kaathu adikkudhu.
+10|0|18.42|19.17|Green light eriyudhu.
+11|0|19.64|20.41|Wash mudinjadhu.
+12|0|20.90|21.18|Car veliya varudhu.
+13|0|21.18|22.46|Soap nurai apdiye car mela irukku.
+14|0|23.05|24.44|Brush yen velai seyyave illa?
+15|0|25.21|27.76|Indha car wash-ai PLC-la naama build panni, solve panni paarppom.
+16|1|28.51|30.05|Mudhalla car wash-la enna irukku-nu paarppom.
+17|1|30.53|32.85|Car correct position-la vandhaa, car sensor X1.
+18|1|33.42|37.08|Driver press panra START button X0.
+19|1|37.48|38.46|Spray pipe Y0.
+20|1|39.04|40.59|Rendu pakkamum brush arm.
+21|1|41.18|42.54|Arm-ai car pakkam kondu pora Y1.
+22|1|43.32|43.72|Brush suththura motor Y2.
+23|1|43.72|45.55|Arm veliya home-la irundhaa, home sensor X2.
+24|1|46.18|47.63|Mela dryer blower Y3.
+25|1|48.32|50.55|Wash mudinjadhu-nu green GO light Y4.
+26|2|51.28|52.27|Wash-ku moonu step.
+27|2|52.82|53.72|Spray paththu second.
+28|2|54.21|55.25|Brush padhinanju second.
+29|2|55.66|56.52|Dryer paththu second.
+30|2|57.19|58.81|Ore neram ore step mattum dhaan nadakkanum.
+31|3|59.58|60.99|Ovvoru step-kum oru M bit.
+32|3|61.58|62.58|M1 spray step.
+33|3|63.13|64.12|M2 brush step.
+34|3|64.82|65.97|M3 dryer step.
+35|3|66.55|67.65|M4 wash mudinjadhu.
+36|3|68.41|71.35|Car X1 mela irukkumbodhu START press pannaa, SET M1.
+37|4|72.05|72.71|Spray rung.
+38|4|73.42|77.15|M1 ON-aa irundhaa, Y0 spray ON, timer T0 K100.
+39|4|77.99|79.74|T0 DONE aanaa, SET M2, RST M1.
+40|4|79.94|82.79|Spray mudinju, brush step start.
+41|5|83.51|83.97|Brush rung.
+42|5|84.62|89.88|M2 ON, T1 count pannumbodhu, Y1 arm car pakkam pogudhu, Y2 brush suthudhu.
+43|5|90.48|91.64|T1 K150, padhinanju second.
+44|5|92.18|94.41|Brush step eppadi mudiyum?
+45|5|95.13|97.84|Padhinanju second mudinju, arm thirumba veliya home-ku varum.
+46|5|98.22|100.45|Home sensor X2 ON aagum.
+47|5|100.78|104.34|Adhanaala, M2-um X2-um ON aanaa, SET M3, RST M2.
+48|6|105.31|105.79|Dryer rung.
+49|6|106.44|109.92|M3 ON, Y3 dryer ON, timer T2 K100.
+50|6|110.58|112.34|T2 DONE aanaa, RST M3, SET M4.
+51|6|112.70|116.32|M4 green GO light Y4-ai on pannum.
+52|6|116.66|119.09|Car veliya pona, X1 OFF, M4 RST.
+53|7|119.85|120.39|Inga oru quiz.
+54|7|121.01|125.44|Program-ai fix pannaama, brush step-oda transition rung-ai, spray transition rung-ku mela move pannrom.
+55|7|125.99|127.07|Rung order mattum maarudhu.
+56|7|127.61|128.27|Ippo enna aagum?
+57|7|128.99|129.37|Option A.
+58|7|129.97|134.18|M2 oru scan mattum ON, brush output-um oru scan mattum ON, brush suthaadhu.
+59|7|134.60|135.06|Option B.
+60|7|135.63|138.75|M2 oru scan mattum ON, aanaa brush padhinanju second suthum.
+61|7|139.62|140.10|Option C.
+62|7|140.57|142.51|Brush correct-aa padhinanju second velai seyyum.
+63|7|143.22|143.21|Yosichi vachukkonga.
+64|7|143.21|144.89|Answer kadaisila paarppom.
+65|8|145.71|146.39|Ippo run pannuvom.
+66|8|146.87|149.07|Car vandhu X1 mela nikkudhu.
+67|8|149.78|150.39|START.
+68|8|150.82|151.25|M1 ON.
+69|8|151.87|152.70|Spray ON.
+70|8|153.36|153.88|T0 count pannudhu.
+71|8|154.59|155.23|Paththu second.
+72|8|155.87|155.90|T0 DONE.
+73|8|155.90|158.31|Ippo M1, M2, M3 moonaiyum kavaninga.
+74|8|158.89|159.63|M1 OFF.
+75|8|160.12|160.48|M2 ON aaganum.
+76|8|160.48|162.45|Aanaa M2 ON aagave illa.
+77|8|162.94|163.84|Neradiyaa M3 ON.
+78|8|164.16|164.85|Dryer ON.
+79|8|165.37|167.10|Brush Y1, Y2 rendum OFF-laye irukku.
+80|9|167.94|169.00|T0 DONE aachu.
+81|9|169.25|170.97|SET M2 rung-um execute aachu.
+82|9|171.39|172.49|Appuram M2 enga pochu?
+83|9|173.07|175.08|Monitor-la oru thadava kooda M2 eriyala.
+84|10|175.56|177.05|Scan-ai slow motion-la paarppom.
+85|10|177.69|179.29|PLC mel-la irundhu keezha padikkudhu.
+86|10|179.94|181.96|Spray transition rung.
+87|10|182.24|182.79|M1 ON, T0 DONE.
+88|10|183.31|183.99|SET M2, RST M1.
+89|10|184.23|184.96|Ippo M2 ON.
+90|10|185.45|188.17|Adutha rung, brush transition.
+91|10|188.69|189.20|M2 ON.
+92|10|189.76|190.48|X2-ai paarunga.
+93|10|190.96|192.00|Brush arm ippo enga irukku?
+94|10|192.67|194.11|Arm innum car pakkam pogave illa.
+95|10|194.40|196.03|Home-la dhaan irukku.
+96|10|196.58|197.72|X2 ON.
+97|10|197.96|198.56|Appo SET M3, RST M2.
+98|10|199.15|200.70|Idhellaam ore scan-la nadandhudhu.
+99|10|201.33|204.16|Keezha irukkura brush output rung varumbodhu, M2 already OFF.
+100|10|204.75|206.62|Y1, Y2 oru scan kooda ON aagala.
+101|11|207.34|209.96|Monitor screen, scan-ai vida romba medhuvaa refresh aagum.
+102|11|210.48|211.99|Oru scan paththu millisecond kooda illa.
+103|11|212.50|215.04|Adhanaala M2 ON aanadhu monitor-ku theriyave theriyadhu.
+104|11|215.76|216.71|Program-la error illa.
+105|11|217.21|218.10|PLC error kaattala.
+106|12|218.70|220.30|Prachanai transition condition-la.
+107|12|220.85|223.62|Arm home-la irukkradhu, brush mudinja appuram mattum true illa.
+108|12|224.07|225.57|Brush start aagura munnaadiyum true.
+109|12|226.22|231.46|Step start aagum bodhe, adhoda mudiyura condition already true-aa irundhaa, andha step ore scan-la skip aagidum.
+110|13|232.24|232.55|Fix.
+111|13|233.11|237.30|Brush step mudiyura condition, step-kulla nadakkura oru event-aa irukkanum.
+112|13|237.72|242.67|T1 DONE, adhaavadhu padhinanju second brush mudinjadhu, adhukku appuram arm home X2.
+113|13|242.88|246.48|So M2, T1, X2 moonum ON aanaa dhaan, SET M3, RST M2.
+114|13|247.11|250.04|T1 DONE aagura varaikkum, X2 ON-aa irundhaalum step nagaraadhu.
+115|14|250.67|252.05|Thirumba run pannuvom.
+116|14|252.74|253.55|START.
+117|14|254.13|254.63|Spray paththu second.
+118|14|255.31|255.94|T0 DONE.
+119|14|256.45|256.55|M2 ON.
+120|14|256.55|258.46|Ippo transition-la T1 innum DONE illa.
+121|14|258.98|259.58|M2 nikkudhu.
+122|14|260.34|262.00|Arm car pakkam pogudhu, X2 OFF.
+123|14|262.66|263.20|Brush suthudhu.
+124|14|263.78|264.37|Padhinanju second.
+125|14|265.03|265.43|T1 DONE.
+126|14|266.06|266.73|Arm thirumba home.
+127|14|267.33|267.75|X2 ON.
+128|14|268.38|268.88|M3 ON.
+129|14|269.50|270.34|Dryer paththu second.
+130|14|270.83|270.94|Green light.
+131|14|270.94|272.59|Car clean-aa veliya varudhu.
+132|15|273.25|273.52|Summary.
+133|15|274.14|277.77|Onnu, PLC oru scan-la mel-la irundhu keezha ellaa rung-aiyum padikkum.
+134|15|278.22|280.61|Oru rung SET panna bit, adutha rung-la udane use aagum.
+135|15|281.40|286.62|Rendu, step transition condition, step start aagum bodhe true-aa irundhaa, step ore scan-la skip aagum.
+136|15|287.25|289.75|Moonu, transition-ku step-kulla nadakkura event use pannunga.
+137|15|289.75|291.23|Timer DONE maadhiri.
+138|16|292.03|292.76|Ippo quiz answer.
+139|16|293.43|296.77|Brush transition rung-ai spray transition-ku mela move pannaa enna aagum?
+140|16|297.86|298.28|Answer A.
+141|16|298.75|302.88|M2 oru scan mattum ON, brush output-um oru scan mattum ON, brush suthaadhu.
+142|17|303.51|305.74|Scan n-la, brush transition rung mela irukku.
+143|17|306.09|307.60|M2 OFF, adhanaala onnum nadakkala.
+144|17|308.05|309.91|Keezha spray transition, SET M2.
+145|17|310.31|313.11|Keezha brush output rung, M2 ON, Y1, Y2 ON.
+146|17|313.90|316.38|Scan n plus one-la, brush transition rung mudhalla.
+147|17|316.84|317.41|M2 ON, arm innum home-la, X2 ON.
+148|17|317.83|319.49|SET M3, RST M2.
+149|17|319.85|321.44|Brush output paththu millisecond kooda ON-aa illa.
+150|17|322.03|323.91|Motor nagaraadhu.
+151|17|324.13|327.32|Option B-la padhinanju second suthum-nu sonnadhu thappu.
+152|17|327.85|329.75|M2 OFF aana udane Y1, Y2-um OFF.
+153|17|330.33|332.73|Option C, rung order maathinaa prachanai pogaadhu.
+154|17|332.97|334.23|Transition condition dhaan prachanai.
+155|18|334.95|335.51|Ippo unga turn.
+156|18|336.00|339.54|Wash nadakkumbodhu, driver car-ai munnaadi nagarthitaanga, X1 OFF aagidudhu.
+157|18|339.84|340.80|Appo machine enna pannanum?
+158|18|341.25|342.62|Program-la endha rung add pannuveenga?
+159|18|342.97|343.50|Comment-la sollunga.
+160|19|344.43|346.64|Indha video useful-aa irundhaa like pannunga, share pannunga.
+161|19|346.92|350.78|Innum idhu maadhiri PLC program-ai build panni solve panna, Factory Decode Tamil-ai subscribe pannunga.

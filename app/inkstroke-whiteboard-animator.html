@@ -1618,6 +1618,7 @@ function drawNgd(e,l,st,tl){
   else if(K==='lad19')drawLad19(e,c,tl);
   else if(K==='num20')drawNum20(e,c,tl);
   else if(K==='wave20')drawWave20(e,c,tl);
+  else if(K==='bits21')drawBits21(e,c,tl);
   else if(K==='dcmeter')drawDCMeter(e,c,tl);
   else if(K==='tray')drawTray(e,c,tl);
   else if(K==='wave')drawWave(e,c,tl);
@@ -2330,6 +2331,8 @@ const TPL={
  ep20:{name:'EP20 – car parking',desc:'Parking counter PLC',style:'white',scenes:[]},
  ep20s:{name:'EP20 Short',desc:'Parking count hook',style:'white',scenes:[]},
  ep21test:{name:'EP21 test',desc:'wash test',style:'white',scenes:[]},
+ ep21:{name:'EP21 – car wash',desc:'Step skip in one scan',style:'white',scenes:[]},
+ ep21s:{name:'EP21 Short',desc:'Brush skipped hook',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
  ep16s:{name:'EP16 Short',desc:'Motor not running hook',style:'white',scenes:[]},
  ep15:{name:'EP15 – VFD wiring (4:46)',desc:'3D VFD terminals, wiring mistakes',style:'white',scenes:[]},
@@ -6074,7 +6077,7 @@ function g3Wash(){const B=g3Base('#dde4eb'),{T,S,cam,M,box,cyl,tex,label}=B;cam.
   [-3.6,3.6].forEach(x=>[-2.75,2.75].forEach(z=>{box(.28,3.4,.28,steel,x,1.7,z);box(.5,.08,.5,steelD,x,.04,z)}));
   [-2.75,2.75].forEach(z=>box(7.5,.26,.26,steel,0,3.37,z));[-3.6,3.6].forEach(x=>box(.26,.26,5.8,steel,x,3.37,0));
   const sign=tex((c,w,h)=>{const g=c.createLinearGradient(0,0,w,0);g.addColorStop(0,'#0ea5e9');g.addColorStop(1,'#2563eb');c.fillStyle=g;c.fillRect(0,0,w,h);c.fillStyle='#fff';c.font='900 92px "IBM Plex Sans",Arial';c.textAlign='center';c.fillText('SPARKLE',w/2,100);c.font='800 54px "IBM Plex Sans",Arial';c.fillText('CAR WASH',w/2,168)},768,200);
-  [-1,1].forEach(sd=>{const sm=new T.Mesh(new T.BoxGeometry(3.6,.95,.12),[steelD,steelD,steelD,steelD,new T.MeshStandardMaterial({map:sign,roughness:.4}),new T.MeshStandardMaterial({map:sign,roughness:.4})]);sm.position.set(0,3.98,sd*2.75);sm.castShadow=true;S.add(sm)});
+  [-1,1].forEach(sd=>{const sm=new T.Mesh(new T.BoxGeometry(3.4,.9,.12),[steelD,steelD,steelD,steelD,new T.MeshStandardMaterial({map:sign,roughness:.4}),new T.MeshStandardMaterial({map:sign,roughness:.4})]);sm.position.set(sd*3.6,3.95,0);sm.rotation.y=Math.PI/2;sm.castShadow=true;S.add(sm)});
   /* spray arch */
   const pipe=new T.MeshStandardMaterial({color:'#1d4ed8',roughness:.3,metalness:.4}),noz=M('#d1d5db',{m:.8,r:.25});const SX=-2.1;
   [-1,1].forEach(sd=>{cyl(.07,.07,2.9,pipe,SX,1.6,sd*2.35,S,16)});const tp=cyl(.07,.07,4.7,pipe,SX,3.05,0,S,16);tp.rotation.x=Math.PI/2;
@@ -6260,7 +6263,7 @@ function drawLad19(e,c,tl){const{x,y,w}=e,RH=e.rh||74,sc=e.sc||.72,F=(s,wt=800)=
   e.rungs.forEach((r,ri)=>{const rh=rows[ri],cy=yy;const shown=!r.show||(tl>=r.show[0]&&tl<(r.show[1]??1e9));
     if(shown){
       if(r.hl&&tl>=r.hl[0]&&tl<r.hl[1]){c.save();c.globalAlpha=.5+.5*Math.sin((tl-r.hl[0])*6);c.strokeStyle='#f59e0b';c.lineWidth=5;c.strokeRect(L+6,cy-RH*.46,R-L-12,rh-8);c.restore()}
-      if(e.scan){const S=e.scan;if(tl>=S[0]&&tl<S[1]){const per=(S[1]-S[0])/(S[2]||1),f=((tl-S[0])%per)/per,cur=Math.floor(f*e.rungs.length);if(cur===ri){c.save();c.fillStyle='rgba(59,130,246,.16)';c.fillRect(L+4,cy-RH*.46,R-L-8,rh-8);c.fillStyle='#2563eb';c.beginPath();c.moveTo(x+6,cy-10);c.lineTo(x+22,cy);c.lineTo(x+6,cy+10);c.fill();c.restore()}}}
+      if(e.scan||e.cur){const S=e.scan||[-1e9,1e9,1];if(tl>=S[0]&&tl<S[1]){const per=(S[1]-S[0])/(S[2]||1),f=((tl-S[0])%per)/per,cur=e.cur?e15step(e.cur,tl,-1):Math.floor(f*e.rungs.length);if(cur===ri){c.save();c.fillStyle='rgba(59,130,246,.16)';c.fillRect(L+4,cy-RH*.46,R-L-8,rh-8);c.fillStyle='#2563eb';c.beginPath();c.moveTo(x+6,cy-10);c.lineTo(x+22,cy);c.lineTo(x+6,cy+10);c.fill();c.restore()}}}
       if(r.num!=null){c.font=F(16,800);c.fillStyle='#94a3b8';c.textAlign='center';c.fillText(r.num,x+24,cy+6)}
       const n=r.items.length,wts=r.items.map(it=>it.w||(it.t==='TMR'?1.6:it.t==='FN'?1.7:it.t==='CMP'?1.5:1)),tot=wts.reduce((a,b)=>a+b,0)+1,seg=(R-L)/tot;let acc=.5;const X=r.items.map((it,i)=>{acc+=wts[i]/2;const v=L+seg*(acc+.25);acc+=wts[i]/2;return v});
       if(r.coilRight){X[n-1]=R-60*G}
@@ -8518,6 +8521,184 @@ async function buildEp20Short(){
   card(60,1040,600,120,'Solve it in the PLC ⬇',[T(4,0),END],{bg:RED,size:40});
   S.captions=false;S.showHand=false;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
 }
+const EP21_A=[[0.0, 1.62, 0], [2.13, 4.43, 0], [5.05, 6.4, 0], [7.08, 7.96, 0], [8.45, 9.53, 0], [9.79, 10.34, 0], [11.11, 12.32, 0], [12.63, 14.81, 0], [15.45, 16.75, 0], [17.23, 17.91, 0], [18.42, 19.17, 0], [19.64, 20.41, 0], [20.9, 21.18, 0], [21.18, 22.46, 0], [23.05, 24.44, 0], [25.21, 27.76, 0], [29.22, 30.76, 1], [31.24, 33.56, 1], [34.13, 37.79, 1], [38.19, 39.17, 1], [39.75, 41.3, 1], [41.89, 43.25, 1], [44.03, 44.43, 1], [44.43, 46.26, 1], [46.89, 48.34, 1], [49.03, 51.26, 1], [52.68, 53.67, 2], [54.22, 55.12, 2], [55.61, 56.65, 2], [57.06, 57.92, 2], [58.59, 60.21, 2], [60.98, 62.39, 3], [62.98, 63.98, 3], [64.53, 65.52, 3], [66.22, 67.37, 3], [67.95, 69.05, 3], [69.81, 72.75, 3], [74.1, 74.76, 4], [75.47, 79.2, 4], [80.04, 81.79, 4], [81.99, 84.84, 4], [85.56, 86.02, 5], [86.67, 91.93, 5], [92.53, 93.69, 5], [94.23, 96.46, 5], [97.18, 99.89, 5], [100.27, 102.5, 5], [102.83, 106.39, 5], [107.36, 107.84, 6], [108.49, 111.97, 6], [112.63, 114.39, 6], [114.75, 118.37, 6], [118.71, 121.14, 6], [122.59, 123.13, 7], [123.75, 128.18, 7], [128.73, 129.81, 7], [130.35, 131.01, 7], [131.73, 132.11, 7], [132.71, 136.92, 7], [137.34, 137.8, 7], [138.37, 141.49, 7], [142.36, 142.84, 7], [143.31, 145.25, 7], [145.96, 145.95, 7], [145.95, 147.63, 7], [149.06, 149.74, 8], [150.22, 152.42, 8], [153.13, 153.74, 8], [154.17, 154.6, 8], [155.22, 156.05, 8], [156.71, 157.23, 8], [157.94, 158.58, 8], [159.22, 159.25, 8], [159.25, 161.66, 8], [162.24, 162.98, 8], [163.47, 163.83, 8], [163.83, 165.8, 8], [166.29, 167.19, 8], [167.51, 168.2, 8], [168.72, 170.45, 8], [171.29, 172.35, 9], [172.6, 174.32, 9], [174.74, 175.84, 9], [176.42, 178.43, 9], [179.72, 181.21, 10], [181.85, 183.45, 10], [184.1, 186.12, 10], [186.4, 186.95, 10], [187.47, 188.15, 10], [188.39, 189.12, 10], [189.61, 192.33, 10], [192.85, 193.36, 10], [193.92, 194.64, 10], [195.12, 196.16, 10], [196.83, 198.27, 10], [198.56, 200.19, 10], [200.74, 201.88, 10], [202.12, 202.72, 10], [203.31, 204.86, 10], [205.49, 208.32, 10], [208.91, 210.78, 10], [211.5, 214.12, 11], [214.64, 216.15, 11], [216.66, 219.2, 11], [219.92, 220.87, 11], [221.37, 222.26, 11], [223.73, 225.33, 12], [225.88, 228.65, 12], [229.1, 230.6, 12], [231.25, 236.49, 12], [237.92, 238.23, 13], [238.79, 242.98, 13], [243.4, 248.35, 13], [248.56, 252.16, 13], [252.79, 255.72, 13], [257.18, 258.56, 14], [259.25, 260.06, 14], [260.64, 261.14, 14], [261.82, 262.45, 14], [262.96, 263.06, 14], [263.06, 264.97, 14], [265.49, 266.09, 14], [266.85, 268.51, 14], [269.17, 269.71, 14], [270.29, 270.88, 14], [271.54, 271.94, 14], [272.57, 273.24, 14], [273.84, 274.26, 14], [274.89, 275.39, 14], [276.01, 276.85, 14], [277.34, 277.45, 14], [277.45, 279.1, 14], [292.55, 292.82, 15], [293.44, 297.07, 15], [297.52, 299.91, 15], [300.7, 305.92, 15], [306.55, 309.05, 15], [309.05, 310.53, 15], [311.96, 312.69, 16], [313.36, 316.7, 16], [317.79, 318.21, 16], [318.68, 322.81, 16], [323.44, 325.67, 17], [326.02, 327.53, 17], [327.98, 329.84, 17], [330.24, 333.04, 17], [333.83, 336.31, 17], [336.77, 337.34, 17], [337.76, 339.42, 17], [339.78, 341.37, 17], [341.96, 343.84, 17], [344.06, 347.25, 17], [347.78, 349.68, 17], [350.26, 352.66, 17], [352.9, 354.16, 17], [355.63, 356.19, 18], [356.68, 360.22, 18], [360.52, 361.48, 18], [361.93, 363.3, 18], [363.65, 364.18, 18], [365.66, 367.87, 19], [368.15, 372.01, 19]];
+const EP21_ON={"1": 29.21, "2": 52.68, "4": 74.19, "7": 122.58, "8": 149.05, "10": 179.86, "12": 223.71, "13": 237.94, "14": 257.17, "15": 292.56, "16": 311.99, "18": 355.62, "19": 365.65};
+const EP21_POSE=[[0.0, "talk_a"], [2.13, "explain_a"], [5.05, "talk_b"], [7.08, "point_level"], [8.45, "talk_c"], [9.79, "worry2"], [11.11, "talk_d"], [12.63, "talk_a"], [15.45, "explain_a"], [17.23, "talk_b"], [18.42, "point_level"], [19.64, "talk_c"], [20.9, "worry2"], [21.18, "talk_d"], [23.05, "talk_a"], [25.21, "explain_a"], [29.22, "talk_b"], [31.24, "point_level"], [34.13, "talk_c"], [38.19, "worry2"], [39.75, "talk_d"], [41.89, "talk_a"], [44.03, "explain_a"], [44.43, "talk_b"], [46.89, "point_level"], [49.03, "talk_c"], [52.68, "worry2"], [54.22, "talk_d"], [55.61, "talk_a"], [57.06, "explain_a"], [58.59, "talk_b"], [60.98, "point_level"], [62.98, "talk_c"], [64.53, "worry2"], [66.22, "talk_d"], [67.95, "talk_a"], [69.81, "explain_a"], [74.1, "talk_b"], [75.47, "point_level"], [80.04, "talk_c"], [81.99, "worry2"], [85.56, "talk_d"], [86.67, "talk_a"], [92.53, "explain_a"], [94.23, "talk_b"], [97.18, "point_level"], [100.27, "talk_c"], [102.83, "worry2"], [107.36, "talk_d"], [108.49, "talk_a"], [112.63, "explain_a"], [114.75, "talk_b"], [118.71, "point_level"], [122.59, "talk_c"], [123.75, "worry2"], [128.73, "talk_d"], [130.35, "talk_a"], [131.73, "explain_a"], [132.71, "talk_b"], [137.34, "point_level"], [138.37, "talk_c"], [142.36, "worry2"], [143.31, "talk_d"], [145.96, "talk_a"], [145.95, "explain_a"], [149.06, "talk_b"], [150.22, "point_level"], [153.13, "talk_c"], [154.17, "worry2"], [155.22, "talk_d"], [156.71, "talk_a"], [157.94, "explain_a"], [159.22, "talk_b"], [159.25, "point_level"], [162.24, "talk_c"], [163.47, "worry2"], [163.83, "talk_d"], [166.29, "talk_a"], [167.51, "explain_a"], [168.72, "talk_b"], [171.29, "point_level"], [172.6, "talk_c"], [174.74, "worry2"], [176.42, "talk_d"], [179.72, "talk_a"], [181.85, "explain_a"], [184.1, "talk_b"], [186.4, "point_level"], [187.47, "talk_c"], [188.39, "worry2"], [189.61, "talk_d"], [192.85, "talk_a"], [193.92, "explain_a"], [195.12, "talk_b"], [196.83, "point_level"], [198.56, "talk_c"], [200.74, "worry2"], [202.12, "talk_d"], [203.31, "talk_a"], [205.49, "explain_a"], [208.91, "talk_b"], [211.5, "point_level"], [214.64, "talk_c"], [216.66, "worry2"], [219.92, "talk_d"], [221.37, "talk_a"], [223.73, "explain_a"], [225.88, "talk_b"], [229.1, "point_level"], [231.25, "talk_c"], [237.92, "worry2"], [238.79, "talk_d"], [243.4, "talk_a"], [248.56, "explain_a"], [252.79, "talk_b"], [257.18, "point_level"], [259.25, "talk_c"], [260.64, "worry2"], [261.82, "talk_d"], [262.96, "talk_a"], [263.06, "explain_a"], [265.49, "talk_b"], [266.85, "point_level"], [269.17, "talk_c"], [270.29, "worry2"], [271.54, "talk_d"], [272.57, "talk_a"], [273.84, "explain_a"], [274.89, "talk_b"], [276.01, "point_level"], [277.34, "talk_c"], [277.45, "worry2"], [292.55, "talk_d"], [293.44, "talk_a"], [297.52, "explain_a"], [300.7, "talk_b"], [306.55, "point_level"], [309.05, "talk_c"], [311.96, "worry2"], [313.36, "talk_d"], [317.79, "talk_a"], [318.68, "explain_a"], [323.44, "talk_b"], [326.02, "point_level"], [327.98, "talk_c"], [330.24, "worry2"], [333.83, "talk_d"], [336.77, "talk_a"], [337.76, "explain_a"], [339.78, "talk_b"], [341.96, "point_level"], [344.06, "talk_c"], [347.78, "worry2"], [350.26, "talk_d"], [352.9, "talk_a"], [355.63, "explain_a"], [356.68, "talk_b"], [360.52, "point_level"], [361.93, "talk_c"], [363.65, "worry2"], [365.66, "talk_d"], [368.15, "talk_a"]];
+const EP21_NARR=372.26;
+const EP21_SA=[[0.0, 2.7, 0], [3.11, 4.91, 1], [5.26, 5.96, 1], [6.34, 8.55, 1], [9.32, 10.1, 2], [10.38, 11.58, 2], [11.79, 13.79, 2], [13.79, 15.65, 2], [16.15, 16.65, 3], [16.94, 18.61, 3], [18.61, 19.84, 3], [20.54, 22.09, 3], [22.54, 27.73, 4]];
+const EP21_SON={};
+const EP21_SPOSE=[[0.0, "talk_a"], [3.11, "explain_a"], [5.26, "talk_b"], [6.34, "point_level"], [9.32, "talk_c"], [10.38, "worry2"], [11.79, "talk_d"], [13.79, "talk_a"], [16.15, "explain_a"], [16.94, "talk_b"], [18.61, "point_level"], [20.54, "talk_c"], [22.54, "worry2"]];
+const EP21_SNARR=27.98;
+const EP21_HOLD=[279.83,12.0];
+function e21lad(mode,quiz){const fx=mode==='fixed',num=(r,i)=>({...r,num:i});
+  const tr0={items:[{t:'NO',tag:'X1'},{t:'NO',tag:'X0'},{t:'FN',txt:'SET M1'}]},
+    trS={items:[{t:'NO',tag:'M1'},{t:'NO',tag:'T0'},{t:'FN',txt:'SET M2  RST M1',bw:250,w:2.3}]},
+    trB={items:fx?[{t:'NO',tag:'M2'},{t:'NO',tag:'T1'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3  RST M2',bw:250,w:2.3}]:[{t:'NO',tag:'M2'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3  RST M2',bw:250,w:2.3}]},
+    trD={items:[{t:'NO',tag:'M3'},{t:'NO',tag:'T2'},{t:'FN',txt:'SET M4  RST M3',bw:250,w:2.3}]},trE={items:[{t:'NO',tag:'M4'},{t:'NC',tag:'X1'},{t:'FN',txt:'RST M4'}]};
+  const C=(tag,lab,col)=>({t:'COIL',tag,lab,col,lamp:col});
+  const outs=[{items:[{t:'NO',tag:'M1'},C('Y0','Spray','#0ea5e9')]},{items:[{t:'NO',tag:'M1'},{t:'TMR',tag:'T0',k:'K100'}]},
+    {items:[{t:'NO',tag:'M2'},{t:'NC',tag:'T1'},C('Y1','Arm in','#7c3aed')]},{items:[{t:'NO',tag:'M2'},{t:'NC',tag:'T1'},C('Y2','Brush','#2563eb')]},{items:[{t:'NO',tag:'M2'},{t:'TMR',tag:'T1',k:'K150'}]},
+    {items:[{t:'NO',tag:'M3'},C('Y3','Dryer','#f59e0b')]},{items:[{t:'NO',tag:'M3'},{t:'TMR',tag:'T2',k:'K100'}]},{items:[{t:'NO',tag:'M4'},C('Y4','GO','#16a34a')]}];
+  return (quiz?[tr0,trB,trS,trD,trE]:[tr0,trS,trB,trD,trE]).concat(outs).map(num)}
+function e21inv(tm,s){if(s<=tm[0][1])return tm[0][0]+(s-tm[0][1]);for(let i=1;i<tm.length;i++)if(s<=tm[i][1]){const[a,va]=tm[i-1],[b,vb]=tm[i];return a+(b-a)*(s-va)/Math.max(1e-6,vb-va)}const l=tm[tm.length-1];return l[0]+(s-l[1])}
+/* wash cycle in sim seconds (0 = START), mapped to timeline */
+function e21plan(mode,tm,o={}){const I=s=>e21inv(tm,s),fx=mode==='fixed',S=[],step=(pairs,init=0)=>[[-1e3,init]].concat(pairs.map(([s,v])=>[I(s),v]));
+  const A=fx?{m2:[10,26.2],y1:[10,25],arm:[[10,0],[11.2,1],[25,1],[26.2,0]],m3:[26.2,36.2],m4:36.2}:{m2:null,y1:null,arm:[[0,0]],m3:[10,20],m4:20};
+  const leave=o.leave??(A.m4+2.2);const st={X1:step([[leave+.8,0]],o.x1init??1),X0:step([[0,1],[.6,0]]),M1:step([[0,1],[10,0]]),T0:step([[10,1],[10.3,0]]),Y0:step([[0,1],[10,0]]),
+    M2:A.m2?step([[A.m2[0],1],[A.m2[1],0]]):[[-1e3,0]],Y1:A.y1?step([[A.y1[0],1],[A.y1[1],0]]):[[-1e3,0]],T1:fx?step([[25,1],[26.2,0]]):[[-1e3,0]],
+    M3:step([[A.m3[0],1],[A.m3[1],0]]),Y3:step([[A.m3[0],1],[A.m3[1],0]]),T2:step([[A.m3[1],1],[A.m3[1]+.3,0]]),M4:step([[A.m4,1],[leave+.8,0]]),Y4:step([[A.m4,1],[leave+.8,0]])};
+  st.Y2=st.Y1;const armK=A.arm.map(([s,v])=>[I(s),v]);armK.unshift([-1e3,0]);st.X2=fx?step([[10.05,0],[26.15,1]],1):[[-1e3,1]];
+  const cv={T0:[[I(0),0],[I(10),1],[I(10.3),0]],T1:fx?[[I(10),0],[I(25),1],[I(26.2),0]]:[[-1e3,0]],T2:[[I(A.m3[0]),0],[I(A.m3[1]),1],[I(A.m3[1]+.3),0]]};
+  const foam=fx?[[-1e3,0],[I(.4),0],[I(4),1],[I(11.5),1],[I(24),.04]]:[[-1e3,0],[I(.4),0],[I(4),1]];
+  const Pi=e21path('in'),Po=e21path('out'),tA=o.tArr??I(-1.5);
+  const car={kind:'in',type:o.type||'sedan',col:o.col||'#b91c1c',keys:o.parked?[[-1e3,Pi.L]]:[[-1e3,0],[tA-o.ad-0,0],[tA-1.4,Pi.L-4.5],[tA,Pi.L,'o']],vis:[-1e3,I(leave)],foam};
+  const out={kind:'out',type:car.type,col:car.col,keys:[[-1e3,0],[I(leave),0],[I(leave)+1.2,1.4,'i'],[I(leave)+1.2+ (Po.L-1.4)/(o.vo||7),Po.L]],vis:[I(leave),1e9],foam:fx?[[-1e3,0]]:[[-1e3,1]]};
+  return{st,cv,arm:armK,y0:st.Y0,y2:st.Y2,y3:st.Y3,y4:st.Y4,x0:st.X0,cars:[car,out],I,A,leave}}
+function drawBits21(e,c,tl){const{x,y}=e,tags=e.tags||[],n=tags.length,gw=e.gw||76,w=n*gw+24,h=96;c.save();c.fillStyle='#0f172a';c.strokeStyle='#1d1d1f';c.lineWidth=4;ngRR(c,x,y,w,h,14);c.fill();c.stroke();
+  c.font='800 16px "IBM Plex Sans",Arial';c.fillStyle='#94a3b8';c.textAlign='left';c.fillText(e.title||'PLC monitor',x+14,y+22);
+  tags.forEach((t,i)=>{const on=e.st&&e.st[t]?e15step(e.st[t],tl,0):0,cx=x+12+gw*i+gw/2,cy=y+52;c.beginPath();c.arc(cx,cy,15,0,7);c.fillStyle=on?(e.col||'#22c55e'):'#1e293b';c.fill();c.lineWidth=2;c.strokeStyle=on?'#bbf7d0':'#475569';c.stroke();
+    c.font='900 17px "IBM Plex Mono",monospace';c.fillStyle=on?'#fff':'#94a3b8';c.textAlign='center';c.fillText(t,cx,cy+36)});c.restore()}
+async function buildEp21(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}
+  const A=EP21_A,NARR=EP21_NARR,END=NARR+15;S.g3q=.9;
+  const s=newScene({name:'EP21 – car wash',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,PS:PS0,card,presenter}=K,RED=NG.red,GRN=NG.grn,BLU=NG.blue,PUR='#7c3aed',ORG='#f59e0b',NAV=NG.navy;
+  const PS=k=>EP21_ON[k]!=null?EP21_ON[k]-.12:PS0(k),HS=EP21_HOLD[0],HE=HS+EP21_HOLD[1],PE=k=>k>=19?END:k===14?HS:PS(k+1),P=(a,b=a)=>[PS(a),PE(b)];
+  const chip=(t,win,bg=NAV,o={})=>card(o.x??28,o.y??22,o.w||Math.min(760,64+t.length*17),62,t,[win[0],win[1]-.45],{bg,size:28,...o});
+  const bg=(win,col='#dde4eb')=>ng('fill',{x:0,y:0,w:W,h:H,col,noPop:true},win);
+  const erase=(t,col='#eef1f5')=>ng('erase',{ts:t-1.12,ed:1.0,pop:.01,x:0,y:0,w:W,h:H,col,noPop:true},[t-1.12,t+.08]);
+  const wash=(win,pl,o={})=>ng('g3',{shot:'wash21',x:0,y:0,w:W,h:H,noPop:true,cars:pl.cars,y0:pl.y0,arm:pl.arm,y2:pl.y2,y3:pl.y3,y4:pl.y4,x0:pl.x0,...o},win);
+  const lad=(win,o)=>ng('lad19',{x:10,y:4,w:655,rh:52,sc:.64,noPop:true,...o},win);
+  const bits=(win,st,o={})=>ng('bits21',{x:o.x??28,y:o.y??600,tags:o.tags||['M1','M2','M3','M4'],st,title:o.title||'PLC monitor',gw:o.gw,noPop:true},win);
+  const rc=(t,win,o={})=>card(o.x??680,o.y??610,o.w??570,o.h||76,t,win,{size:o.size||25,...o});
+  const c7=(t,v)=>[t,...v.slice(1)];
+  const WIDE=[0,-10,13,15,.5,.6,0],ENT=[0,-12,9,18,-4,1,3],KIO=[0,.4,2.7,-.7,.55,1.15,1.98],EXIT=[0,-2,14,22,9,0,6],SPR=[0,-8,4,6,-2.1,1.8,0],X1C=[0,7,3,2,2.65,.5,0],HOME=[0,5.6,4.4,5.6,3.2,2.6,2.3],DRY=[0,-3,7,-6,-.6,2.8,0],GO=[0,-1,3,-4.5,4.25,2.4,-2.6];
+  const HWIDE=[0,-10,13,16,.6,.6,0],HBRU=[0,5,4.5,6.5,1.6,1.2,1.5];
+  /* ===== P0 hook (wrong, real-ish time) ===== */
+  bg([0,PS(1)]);
+  const h=e21plan('wrong',[[T(0,2)+.6,0],[T(0,6)-.3,10],[T(0,9),10.3],[T(0,10),20],[PS(1),30]],{tArr:T(0,2)-.4,ad:5,leave:20.3,vo:3.5});
+  wash([0,PS(1)],h,{cam:[c7(0,WIDE),c7(T(0,2),KIO),c7(T(0,4),WIDE),c7(T(0,7),HBRU),c7(T(0,10),WIDE),c7(T(0,13),EXIT),c7(T(0,15),WIDE)]});
+  chip('Car in the wash bay',[T(0,1),T(0,2)],NAV);chip('START',[T(0,2),T(0,3)],GRN);chip('Step 1: Spray – 10 s',[T(0,3),T(0,6)],BLU);chip('Step 2: Brush…?',[T(0,6),T(0,7)],PUR);
+  chip("Brushes don't move!",[T(0,7),T(0,9)],RED);chip('Step 3: Dryer',[T(0,9),T(0,10)],ORG);chip('GO – wash done',[T(0,10),T(0,12)],GRN);chip('Still covered in soap!',[T(0,12),T(0,14)],RED);
+  card(330,250,620,120,'Why did the brush skip?',[T(0,14),T(0,15)],{size:42,bg:'#fef3c7'});chip('Build it & solve it in the PLC',[T(0,15),PS(1)],NAV);
+  /* ===== P1 layout ===== */
+  erase(PS(1),'#dde4eb');bg(P(1));
+  const pr=e21plan('fixed',[[1e5,0],[1e5+1,1]],{parked:true});pr.cars[0].vis=[-1e3,1e9];pr.cars[0].foam=[[-1e3,0]];
+  const lay={...pr,x0:[[-1e3,0],[T(1,2)+.5,1],[T(1,2)+1.2,0]],y0:[[-1e3,0],[T(1,3),1],[T(1,4),0]],arm:[[-1e3,0],[T(1,5),0],[T(1,5)+1.2,1],[T(1,7)-.6,1],[T(1,7)+.6,0]],y2:[[-1e3,0],[T(1,6),1],[T(1,7)-.6,0]],y3:[[-1e3,0],[T(1,8),1],[T(1,9),0]],y4:[[-1e3,0],[T(1,9),1]]};
+  wash(P(1),lay,{cam:[c7(0,WIDE),c7(T(1,1),X1C),c7(T(1,2),KIO),c7(T(1,3),SPR),c7(T(1,5)+.5,[0,-1,7,9,1.5,1.5,0]),c7(T(1,8)+.3,WIDE)]});
+  [['X1  car position sensor',1],['X0  START button',2],['Y0  spray',3],['Two brush arms',4],['Y1  arm in',5],['Y2  brush motor',6],['X2  arm home sensor',7],['Y3  dryer blower',8],['Y4  green GO light',9]].forEach(([t,i])=>chip(t,[T(1,i),i<9?T(1,i+1):PE(1)],i<3?'#0f766e':NAV));
+  /* ===== P2 steps ===== */
+  erase(PS(2),'#eef1f5');bg(P(2),'#eef1f5');
+  [['1 · SPRAY','10 s','#0ea5e9'],['2 · BRUSH','15 s','#7c3aed'],['3 · DRYER','10 s','#f59e0b']].forEach(([a,b,col],i)=>{card(120+i*360,200,320,110,a,[T(2,1+i),PE(2)],{size:36,bg:col});card(200+i*360,330,160,70,b,[T(2,1+i)+.3,PE(2)],{size:30,bg:'#ffffff'})});
+  rc('One step at a time',[T(2,4),PE(2)],{x:380,y:480,w:520,bg:'#fef3c7',size:30});
+  /* ===== P3 M bits ===== */
+  erase(PS(3),'#eef1f5');bg(P(3),'#eef1f5');
+  [['M1','Spray step','#0ea5e9'],['M2','Brush step','#7c3aed'],['M3','Dryer step','#f59e0b'],['M4','Wash done','#16a34a']].forEach(([a,b,col],i)=>{card(80+i*290,150,250,90,a,[T(3,1+i),PE(3)],{size:44,bg:col});card(80+i*290,250,250,62,b,[T(3,1+i)+.2,PE(3)],{size:24})});
+  lad([T(3,5),PE(3)],{x:240,y:400,w:800,rh:100,sc:.8,title:'Start the wash',rungs:[e21lad('wrong')[0]],st:{X1:[[-1e3,1]],X0:[[-1e3,0],[T(3,5)+1,1],[T(3,5)+1.6,0]]}});
+  /* ===== P4–P6 rungs with 3D demo ===== */
+  erase(PS(4),'#dde4eb');bg(P(4,6));
+  const dm=e21plan('fixed',[[T(4,1)-.5,0],[T(4,2),10],[T(5,1),10.2],[T(5,6),26.4],[T(6,1),26.6],[T(6,2),36.2],[T(6,4),38.3],[PE(6),44]],{parked:true,leave:38.3});
+  const LW=e21lad('wrong');const hl=(set,a,b)=>LW.map((r,i)=>set.includes(i)?{...r,hl:[a,b]}:r);
+  lad([PS(4),PS(5)],{title:'Spray rungs',rungs:hl([1,5,6],T(4,1),PS(5)),st:dm.st,cv:dm.cv});
+  lad([PS(5),PS(6)],{title:'Brush rungs',rungs:hl([2,7,8,9],T(5,1),PS(6)),st:dm.st,cv:dm.cv});
+  lad([PS(6),PE(6)],{title:'Dryer rungs',rungs:hl([3,4,10,11,12],T(6,1),PE(6)),st:dm.st,cv:dm.cv});
+  wash(P(4,6),dm,{x:660,w:620,cam:[c7(0,HWIDE),c7(T(5,1),HBRU),c7(T(5,4),[0,6,5,8,3,2,2]),c7(T(6,0),HWIDE)]});
+  rc('M1 → Y0 spray + T0 10 s',[T(4,1),T(4,2)],{bg:'#dbeafe'});rc('T0 DONE → SET M2, RST M1',[T(4,2),PS(5)],{bg:'#dcfce7'});
+  rc('M2 & T1 counting → Y1 arm in, Y2 brush',[T(5,1),T(5,3)],{bg:'#ede9fe',size:23});rc('How does the brush step end?',[T(5,3),T(5,4)],{bg:'#fef3c7'});rc('Arm back home → X2 ON',[T(5,4),T(5,6)],{bg:'#dbeafe'});rc('M2 & X2 → SET M3, RST M2',[T(5,6),PS(6)],{bg:'#fee2e2'});
+  rc('M3 → Y3 dryer + T2 10 s',[T(6,1),T(6,2)],{bg:'#fef3c7'});rc('T2 DONE → SET M4 → GO light',[T(6,2),T(6,4)],{bg:'#dcfce7'});rc('Car leaves → X1 OFF → RST M4',[T(6,4),PE(6)],{bg:'#dbeafe'});
+  /* ===== P7 quiz ===== */
+  erase(PS(7),'#eef1f5');bg(P(7),'#eef1f5');
+  lad([PS(7),T(7,2)],{title:'Original order',rungs:LW.map((r,i)=>i===2?{...r,hl:[T(7,1),T(7,2)]}:r),st:{}});
+  lad([T(7,2),PE(7)],{title:'Quiz: brush transition moved up',rungs:e21lad('wrong',1).map((r,i)=>i===1?{...r,hl:[T(7,2),PE(7)]}:r),st:{}});
+  chip('QUIZ',[PS(7),PE(7)],ORG,{x:680});
+  const OPT=[['A','M2 ON one scan · outputs ON one scan','brush does NOT turn'],['B','M2 ON one scan','brush turns 15 s'],['C','Rung order fixes it','brush works 15 s']];
+  OPT.forEach(([l,a,b],i)=>{const tt=T(7,4+i*2);card(680,110+i*150,80,120,l,[tt,PE(7)],{bg:[BLU,GRN,PUR][i],size:44});card(770,110+i*150,490,58,a,[tt+.1,PE(7)],{size:21});card(770,172+i*150,490,58,b,[tt+.4,PE(7)],{size:23,bg:'#fef3c7'})});
+  card(680,580,580,62,'Think! Answer at the end',[T(7,10),PE(7)],{size:28,bg:'#fef3c7'});
+  /* ===== P8–P9 run wrong ===== */
+  erase(PS(8),'#dde4eb');bg(P(8,9));
+  const w8=e21plan('wrong',[[T(8,2)+.3,0],[T(8,7),10],[T(8,12)+.2,10.6],[T(8,14)+1.5,13],[PE(9),18]],{tArr:T(8,1)+.4,ad:4,leave:1e4});w8.cars[0].vis=[-1e3,1e9];
+  lad(P(8,9),{title:'Running – first attempt',rungs:LW,st:w8.st,cv:w8.cv});
+  wash(P(8,9),w8,{x:660,w:620,cam:[c7(0,HWIDE),c7(T(8,9),HBRU),c7(T(9,0),HWIDE)]});
+  bits(P(8,9),w8.st,{x:690,y:20});chip('M2 never ON!',[T(8,11),T(8,14)],RED,{x:690,y:130});chip('Y1, Y2 stay OFF',[T(8,14),PE(8)],RED,{x:690,y:130});
+  rc('SET M2 ran… so where did M2 go?',[T(9,1),PE(9)],{bg:'#fee2e2'});
+  /* ===== P10 scan slow motion ===== */
+  erase(PS(10));bg(P(10),'#eef1f5');
+  const sc={M1:[[-1e3,1],[T(10,4),0]],T0:[[-1e3,1]],M2:[[-1e3,0],[T(10,4),1],[T(10,13),0]],M3:[[-1e3,0],[T(10,13),1]],X2:[[-1e3,1]],X1:[[-1e3,1]]};
+  const cur=[[-1e3,-1],[T(10,1),0],[T(10,2),1],[T(10,6),2],[T(10,14),3],[T(10,14)+.5,4],[T(10,15),7],[T(10,16)+1.2,8],[T(10,16)+1.8,-1]];
+  lad(P(10),{title:'One scan in slow motion',rungs:LW,st:sc,cur});
+  bits(P(10),sc,{x:690,y:20,tags:['M1','M2','M3','X2','Y1','Y2']});
+  rc('Rung 1: SET M2 → M2 ON',[T(10,4),T(10,6)],{y:150,bg:'#dcfce7'});rc('Rung 2: M2 ON & X2 ON (arm home)',[T(10,7),T(10,13)],{y:150,bg:'#fef3c7'});
+  rc('→ SET M3, RST M2 – same scan!',[T(10,13),T(10,15)],{y:150,bg:'#fee2e2'});rc('Output rungs: M2 already OFF',[T(10,15),PE(10)],{y:150,bg:'#fee2e2'});
+  wash([T(10,8),T(10,12)],{...pr,arm:[[-1e3,0]]},{x:690,y:250,w:560,h:315,rr:16,frame:'#1d1d1f',cam:[c7(0,[0,5,5,6,3.4,2.9,2.6])]});
+  /* ===== P11 monitor ===== */
+  erase(PS(11));bg(P(11),'#eef1f5');
+  rc('1 scan < 10 ms',[T(11,1),PE(11)],{x:120,y:170,w:480,bg:'#dbeafe',size:30});rc('Monitor refresh ≈ 100–200 ms',[T(11,0),PE(11)],{x:680,y:170,w:520,bg:'#fef3c7',size:28});
+  const mpulse={M2:[[-1e3,0]]};bits(P(11),mpulse,{x:440,y:300,tags:['M1','M2','M3'],title:'Monitor: M2 never shows'});
+  rc('No program error · no PLC error',[T(11,3),PE(11)],{x:330,y:480,w:620,bg:'#fee2e2',size:28});
+  /* ===== P12 problem ===== */
+  erase(PS(12),'#dde4eb');bg(P(12));
+  wash(P(12),{...pr,arm:[[-1e3,0]]},{x:640,w:640,cam:[c7(0,[0,6,6,9,2.6,1.6,1.2])]});
+  rc('Problem: the transition condition',[T(12,0),PE(12)],{x:30,y:110,w:580,bg:'#ffffff',size:27});rc('X2 (arm home) is TRUE after the brush…',[T(12,1),PE(12)],{x:30,y:210,w:580,bg:'#dbeafe',size:24});
+  rc('…and also BEFORE the brush starts',[T(12,2),PE(12)],{x:30,y:310,w:580,bg:'#fee2e2',size:24});rc('End condition already true → step skips in 1 scan',[T(12,3),PE(12)],{x:30,y:430,w:580,h:96,bg:'#fef3c7',size:24});
+  /* ===== P13 fix ===== */
+  erase(PS(13));bg(P(13),'#eef1f5');const LF=e21lad('fixed');
+  lad([PS(13),T(13,3)],{title:'The fix',rungs:LW.map((r,i)=>i===2?{...r,hl:[T(13,1),T(13,3)]}:r),st:{}});
+  lad([T(13,3),PE(13)],{title:'The fix',rungs:LF.map((r,i)=>i===2?{...r,ok:1}:r),st:{}});
+  rc('End brush step on an event inside the step',[T(13,1),T(13,2)],{y:150,bg:'#dbeafe',size:24});rc('T1 DONE (15 s brushed) → then arm home X2',[T(13,2),T(13,3)],{y:150,bg:'#dcfce7',size:24});
+  rc('M2 · T1 · X2 → SET M3, RST M2',[T(13,3),T(13,4)],{y:150,bg:'#dcfce7'});rc('X2 ON alone can’t move the step',[T(13,4),PE(13)],{y:150,bg:'#fef3c7'});
+  /* ===== P14 re-run fixed ===== */
+  erase(PS(14),'#dde4eb');bg([PS(14),HS]);
+  const f14=e21plan('fixed',[[T(14,1)+.2,0],[T(14,3),10],[T(14,7),11],[T(14,9),14],[T(14,10),25],[T(14,12),26.2],[T(14,14),27],[T(14,15),36.2],[HS,40]],{tArr:PS(14)+.2,ad:3.5,leave:36.6,vo:3.5});
+  wash([PS(14),HS],f14,{cam:[c7(0,WIDE),c7(T(14,6),[0,9,6,10,1.6,1.3,0]),c7(T(14,13),WIDE),c7(T(14,16),EXIT)]});
+  bits([PS(14),HS],f14.st,{x:28,y:96,tags:['M1','M2','M3','M4','X2']});
+  lad([PS(14),HS],{x:840,y:14,w:430,rh:58,sc:.5,title:'Fixed brush transition',rungs:[{...LF[2],num:null}],st:f14.st,cv:f14.cv});
+  chip('M2 stays ON ✓',[T(14,6),T(14,8)],GRN,{y:640});chip('Brushing 15 s',[T(14,8),T(14,10)],PUR,{y:640});chip('T1 DONE → arm home → M3',[T(14,10),T(14,14)],GRN,{y:640});chip('Clean car ✓',[T(14,16),HS],GRN,{y:640});
+  /* ===== HOLD full program ===== */
+  erase(HS);bg([HS,HE],'#eef1f5');chip('PAUSE  ·  Full ladder program',[HS+.2,HE+.3],NAV,{x:820,y:20,w:440});
+  lad([HS+.3,HE],{x:10,y:4,w:790,rh:52,sc:.64,title:'Car wash – fixed program',rungs:LF,st:{X1:[[-1e3,1]],X2:[[-1e3,1]]}});
+  [['X0','START button'],['X1','Car position'],['X2','Arm home'],['Y0','Spray'],['Y1','Arm in'],['Y2','Brush motor'],['Y3','Dryer'],['Y4','GO light'],['M1–M3','Spray · Brush · Dryer step'],['M4','Wash done'],['T0 · T1 · T2','10 s · 15 s · 10 s']].forEach(([a,b],i)=>card(820,96+i*55,440,48,a+'  =  '+b,[HS+.8+i*.12,HE],{size:19,bg:i<3?'#dbeafe':i<8?'#dcfce7':'#fef3c7'}));
+  /* ===== P15 summary ===== */
+  erase(PS(15));bg(P(15),'#eef1f5');chip('SUMMARY',[PS(15),PE(15)],NAV);
+  ['One scan reads every rung top → bottom','A bit SET in one rung is used by the next rung at once','End condition already true at step start → step skips','End a step on an event inside it – e.g. timer DONE'].forEach((t,i)=>card(330,120+i*112,900,92,(i+1)+'.  '+t,[T(15,[1,2,3,4][i]),PE(15)],{size:26,bg:'#ffffff'}));
+  presenter([PS(15)+.1,PE(15)-.05],{poses:EP21_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  /* ===== P16–P17 quiz answer ===== */
+  erase(PS(16));bg(P(16,17),'#eef1f5');const LQ=e21lad('wrong',1);
+  const qst={X1:[[-1e3,1]],M1:[[-1e3,1],[T(17,2),0]],T0:[[-1e3,1]],X2:[[-1e3,1]],M2:[[-1e3,0],[T(17,2),1],[T(17,6),0]],M3:[[-1e3,0],[T(17,6),1]],Y1:[[-1e3,0],[T(17,3),1],[T(17,4),0]],Y2:[[-1e3,0],[T(17,3),1],[T(17,4),0]]};
+  const qcur=[[-1e3,-1],[T(17,0),1],[T(17,1),1],[T(17,2),2],[T(17,3),7],[T(17,3)+1.6,8],[T(17,4),0],[T(17,4)+.6,1],[T(17,6)+.8,7],[T(17,8),8],[T(17,8)+1,-1]];
+  lad(P(16,17),{title:'Quiz order: brush transition first',rungs:LQ,st:qst,cur:qcur});
+  chip('QUIZ ANSWER',[PS(16),T(16,2)+.6],ORG,{x:680});
+  OPT.forEach(([l,a,b],i)=>{card(680,110+i*150,80,120,l,[PS(16),PE(17)],{bg:[BLU,GRN,PUR][i],size:44});card(770,110+i*150,410,58,a,[PS(16),PE(17)],{size:19});card(770,172+i*150,410,58,b,[PS(16),PE(17)],{size:21,bg:'#fef3c7'})});
+  card(1190,110,70,58,'✓',[T(16,2)+.4,PE(17)],{bg:GRN,size:34});card(1190,260,70,58,'✗',[T(17,9),PE(17)],{bg:RED,size:34});card(1190,410,70,58,'✗',[T(17,11),PE(17)],{bg:RED,size:34});
+  bits([T(17,0),PE(17)],qst,{x:690,y:560,tags:['M2','M3','Y1','Y2'],title:'Scan n → n+1'});
+  /* ===== P18 comment ===== */
+  erase(PS(18),'#dde4eb');bg(P(18));
+  const c18=e21plan('fixed',[[PS(18)-8,0],[PE(18),24]],{parked:true,leave:1e4});const P18=e21path('out');c18.cars[0].vis=[-1e3,T(18,1)+.5];c18.cars[1].vis=[T(18,1)+.5,1e9];c18.cars[1].keys=[[-1e3,0],[T(18,1)+.5,0],[T(18,1)+2.6,1.6,'o']];c18.cars[1].foam=[[-1e3,.6]];
+  wash(P(18),c18,{cam:[c7(0,WIDE)]});
+  card(60,520,620,80,'Mid-wash the car moves → X1 OFF',[T(18,1),PE(18)],{size:26,bg:'#ffffff'});card(60,610,620,70,'What should the machine do? Which rung?',[T(18,2),PE(18)],{size:24,bg:'#fef3c7'});card(820,610,420,70,'Answer in the comments',[T(18,4),PE(18)],{size:26,bg:'#dbeafe'});
+  /* ===== P19 CTA ===== */
+  erase(PS(19));bg([PS(19),END],'#eef1f5');ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(19),NARR+.3]);
+  card(800,130,420,90,'LIKE',[PS(19),NARR+.3],{bg:BLU,size:40});card(800,240,420,90,'SHARE',[PS(19)+1.2,NARR+.3],{bg:NG.teal,size:40});card(800,350,420,100,'SUBSCRIBE',[PS(19)+2.4,END],{bg:RED,size:44});
+  card(140,280,560,110,'Thanks for watching!',[NARR+.5,END],{size:44,bg:'#ffffff'});
+  presenter([PS(19)+.1,NARR+.3],{poses:EP21_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  e16declutter(s);S.captions=false;S.showHand=true;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+async function buildEp21Short(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('9:16');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}
+  const A=EP21_SA,END=EP21_SNARR+.3;S.g3q=.9;
+  const s=newScene({name:'EP21 Short',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,END),{ng,T,card}=K,RED=NG.red;const c7=(t,v)=>[t,...v.slice(1)];
+  const h=e21plan('wrong',[[T(1,1)+.4,0],[T(2,0),10],[T(2,3),10.3],[T(3,0),20],[END,30]],{tArr:T(1,0)+1.4,ad:3.5,leave:20.4,vo:6});
+  const V=[0,-9,20,22,1.2,.6,1.2],VB=[0,6,4,8,1.4,1.4,0.6];
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#dde4eb',noPop:true},[0,END]);
+  ng('g3',{shot:'wash21',x:0,y:0,w:W,h:H,noPop:true,fov:30,cars:h.cars,y0:h.y0,arm:h.arm,y2:h.y2,y3:h.y3,y4:h.y4,x0:h.x0,cam:[c7(0,V),c7(T(2,1),VB),c7(T(2,3),V),c7(T(3,1),[0,-2,18,24,8,0,6]),c7(T(4,0)+.6,V)]},[0,END]);
+  const top=(t,win,bgc,sz=40)=>card(40,60,640,100,t,[win[0],win[1]-.4],{bg:bgc,size:sz});
+  top('Automatic car wash',[.2,T(1,1)],'#ffffff');top('START',[T(1,1),T(1,2)],'#dcfce7');top('Spray – soap foam',[T(1,2),T(2,1)],'#dbeafe');top('Brush next…',[T(2,1),T(2,2)],'#ede9fe');
+  top("Brush doesn't move!",[T(2,2),T(2,3)],'#fee2e2',36);top('Dryer straight away',[T(2,3),T(3,0)],'#fef3c7',36);top('GO – still soapy!',[T(3,0),T(3,3)],'#fee2e2',36);top('Why was the brush skipped?',[T(3,3),T(4,0)],'#fef3c7',32);
+  card(60,1040,600,120,'Solve it in the PLC ⬇',[T(4,0),END],{bg:RED,size:40});
+  S.captions=false;S.showHand=false;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
 async function buildEp17Short(){
   stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('9:16');S.narrOff=0;S.art='sketch';
   try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.E14_MOTOR_READY}catch(_){}
@@ -8587,8 +8768,8 @@ async function buildEp21Test(){stopAudio();S.playing=false;S.scenes=[];S.sel=nul
   const add=(o,win)=>s.els.push(Object.assign({id:uid++,type:'ngd',kind:'g3',x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win},o));
   const P=e21path('in');const car={kind:'in',type:'sedan',col:'#b91c1c',keys:[[-1e3,P.L-12],[2,P.L]],vis:[-1e3,1e9],foam:[[-1e3,1]]};
   const car2={kind:'in',type:'suv',col:'#1e3a8a',keys:[[-1e3,P.L]],vis:[-1e3,1e9],foam:[[-1e3,0]]};
-  const C=[[0,14,13,20,0,1,0],[0,6,4.5,9,.3,.9,0],[0,-9,9,14,0,1,0]];
-  C.forEach((c,i)=>add({shot:'wash21',cars:[i==2?car2:car],y0:[[-1e3,i==0?1:0]],arm:[[-1e3,i==1?1:0]],y2:[[-1e3,i==1?1:0]],y3:[[-1e3,i==2?1:0]],y4:[[-1e3,0]],cam:[c]},[i*8,i*8+8]));
+  const C=[[0,-10,13,15,.5,.6,0],[0,-4,15,17,.4,.6,0],[0,.4,2.7,-.7,.55,1.15,1.98],[0,2,10,24,8,.5,6]];
+  C.forEach((c,i)=>add({shot:'wash21',cars:[car],y0:[[-1e3,0]],arm:[[-1e3,0]],y2:[[-1e3,0]],y3:[[-1e3,0]],y4:[[-1e3,1]],cam:[c]},[i*8,i*8+8]));
   S.captions=false;S.showHand=false;S.cur=0;S.pin=false;S.t=1;refresh()}
 async function buildEp17Thumb(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect(window.__THUMB_V?'9:16':'16:9');S.narrOff=0;S.art='';try{await window.E14_MOTOR_READY}catch(_){}
   const END=10,s=newScene({name:'EP17 thumb',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
@@ -8610,6 +8791,8 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep19test')return buildEp19Test();
   if(key==='ep20test')return buildEp20Test();
   if(key==='ep21test')return buildEp21Test();
+  if(key==='ep21')return buildEp21();
+  if(key==='ep21s')return buildEp21Short();
   if(key==='ep20')return buildEp20();
   if(key==='ep20s')return buildEp20Short();
   if(key==='ep19')return buildEp19();
