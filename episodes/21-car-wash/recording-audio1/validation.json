@@ -1,0 +1,34 @@
+{
+  "long": {
+    "source_filename": "long 1.wav",
+    "duration_seconds": 351.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sha256": "9e22ddbadea51c6f6e6fe7fb61774cb8292636214521eb893a0cb375d0aa80f4",
+    "scene_count": 20,
+    "checks": {
+      "positive_durations": true,
+      "ordered_nonoverlapping_scenes": true,
+      "within_source_duration": true
+    }
+  },
+  "short": {
+    "source_filename": "short 1.wav",
+    "duration_seconds": 27.99,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sha256": "70244d7392ab99b43958f2f01ad2f1b4905c3d53c52503059a07f6285937349e",
+    "scene_count": 5,
+    "checks": {
+      "positive_durations": true,
+      "ordered_nonoverlapping_scenes": true,
+      "within_source_duration": true
+    }
+  },
+  "event_count": 42,
+  "script_long_blob": "622f2948d2a94fa777d9d73a7e3b6f9ff54583da",
+  "script_short_blob": "d241c22c7e7ea59995099cddb3818d4c68040e92",
+  "method": "ASR-assisted semantic scene/phrase mapping with overlapping 16-second clips at 14-second intervals, measured acoustic pauses and targeted boundary/quiz/CTA checks. Approximate production alignment, not word-by-word forced alignment or full manual listening.",
+  "audio_uploaded": false,
+  "clock": "Original WAV clock, zero-based seconds. No intro, speed change, padding or extra pause."
+}

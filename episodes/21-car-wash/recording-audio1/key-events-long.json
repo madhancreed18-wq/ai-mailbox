@@ -1,0 +1,254 @@
+[
+  {
+    "start": 0,
+    "end": 27.76,
+    "event": "Hook: brush skipped",
+    "note": "Soapy car goes from spray to dryer and exits with soap still visible."
+  },
+  {
+    "start": 28.51,
+    "end": 50.55,
+    "event": "Inputs / outputs",
+    "note": "Car X1; START X0; spray Y0; arm Y1; brush motor Y2; arm-home X2; dryer Y3; GO Y4."
+  },
+  {
+    "start": 51.28,
+    "end": 58.81,
+    "event": "Process durations",
+    "note": "Spray 10 s, brush 15 s, dryer 10 s; process times are not narration timestamps."
+  },
+  {
+    "start": 60.96,
+    "end": 71.35,
+    "event": "Step memory",
+    "note": "M1 spray, M2 brush, M3 dryer, M4 complete; START with car present sets M1."
+  },
+  {
+    "start": 77.88,
+    "end": 80.74,
+    "event": "Spray transition",
+    "note": "SET M2 and RST M1 when T0 DONE."
+  },
+  {
+    "start": 100.0,
+    "end": 104.34,
+    "event": "Wrong brush transition",
+    "note": "M2 AND X2 sets M3 and resets M2, with no T1 DONE condition."
+  },
+  {
+    "start": 105.31,
+    "end": 119.09,
+    "event": "Dryer / complete",
+    "note": "M3 drives Y3/T2; complete M4 drives GO; car leaving resets completion."
+  },
+  {
+    "start": 119.85,
+    "end": 128.44,
+    "event": "Early quiz setup",
+    "note": "Move brush transition ABOVE spray transition without fixing its condition."
+  },
+  {
+    "start": 128.96,
+    "end": 134.32,
+    "event": "Option A",
+    "note": "M2 and outputs last one scan; brush does not perform the wash. Keep neutral."
+  },
+  {
+    "start": 134.4,
+    "end": 138.86,
+    "event": "Option B",
+    "note": "Recorded alternative: M2 one scan but brush runs 15 s. Keep neutral."
+  },
+  {
+    "start": 139.46,
+    "end": 142.51,
+    "event": "Option C",
+    "note": "Recorded alternative: brush now works normally for 15 s. Keep neutral."
+  },
+  {
+    "start": 143.22,
+    "end": 144.89,
+    "event": "Think / answer later",
+    "note": "No inserted thinking silence."
+  },
+  {
+    "start": 145.71,
+    "end": 155.18,
+    "event": "Run wrong program",
+    "note": "Car present / START / spray / T0 DONE."
+  },
+  {
+    "start": 155.87,
+    "end": 158.33,
+    "event": "Watch M1 / M2 / M3",
+    "note": "Show monitor labels before the unexpected transition."
+  },
+  {
+    "start": 158.67,
+    "end": 164.83,
+    "event": "M1 OFF; apparent direct M3 ON",
+    "note": "M2 is not a sustained visible state in the normal monitor view."
+  },
+  {
+    "start": 165.41,
+    "end": 167.1,
+    "event": "Wrong-run brush outputs",
+    "note": "Y1/Y2 remain OFF in the narrated original rung order."
+  },
+  {
+    "start": 167.94,
+    "end": 175.08,
+    "event": "Where did M2 go?",
+    "note": "Preserve the question before the scan explanation."
+  },
+  {
+    "start": 175.56,
+    "end": 179.7,
+    "event": "Slow-motion scan begins",
+    "note": "Explicitly switch to magnified internal scan trace; it is not physical real time."
+  },
+  {
+    "start": 183.38,
+    "end": 186.16,
+    "event": "Same scan: SET M2 / RST M1",
+    "note": "Internal M2 becomes ON briefly."
+  },
+  {
+    "start": 189.74,
+    "end": 196.02,
+    "event": "Home X2 is already ON",
+    "note": "Arm has not left home yet; highlight the pre-existing transition condition."
+  },
+  {
+    "start": 196.54,
+    "end": 198.56,
+    "event": "Same scan: SET M3 / RST M2",
+    "note": "Use RST M2 from the source script; ASR sometimes mislabels the register."
+  },
+  {
+    "start": 200.76,
+    "end": 206.62,
+    "event": "Lower brush output rung",
+    "note": "M2 is already OFF when this rung is reached. No external brush-output pulse in this original ordering."
+  },
+  {
+    "start": 207.34,
+    "end": 218.1,
+    "event": "Monitor refresh explanation",
+    "note": "Separate internal scan timing from monitor refresh; no actual scan measurement was performed."
+  },
+  {
+    "start": 218.7,
+    "end": 231.46,
+    "event": "Cause",
+    "note": "Home can be true before the brush step as well as after it; condition alone does not prove completion."
+  },
+  {
+    "start": 232.24,
+    "end": 239.4,
+    "event": "Fix begins",
+    "note": "Add completion of the brush timer, T1 DONE."
+  },
+  {
+    "start": 241.28,
+    "end": 246.48,
+    "event": "Fixed condition",
+    "note": "M2 AND T1 DONE AND X2 -> SET M3, RST M2."
+  },
+  {
+    "start": 246.48,
+    "end": 250.04,
+    "event": "Home alone no longer advances step",
+    "note": "Keep M2 until the timer completion condition is satisfied."
+  },
+  {
+    "start": 250.67,
+    "end": 255.82,
+    "event": "Run fixed cycle",
+    "note": "START / spray / T0 DONE / M2 ON."
+  },
+  {
+    "start": 255.82,
+    "end": 262.0,
+    "event": "Brush step holds",
+    "note": "T1 not DONE; M2 stays ON; arm moves, X2 OFF."
+  },
+  {
+    "start": 262.0,
+    "end": 267.76,
+    "event": "Brush completes / arm returns",
+    "note": "Brush runs; T1 DONE; arm returns home; X2 ON."
+  },
+  {
+    "start": 267.76,
+    "end": 272.59,
+    "event": "Dryer then GO / clean car",
+    "note": "M3 ON, dryer, completion light and clean exit."
+  },
+  {
+    "start": 273.25,
+    "end": 291.23,
+    "event": "Summary",
+    "note": "No early quiz-answer styling."
+  },
+  {
+    "start": 292.03,
+    "end": 296.8,
+    "event": "Return to quiz",
+    "note": "Repeat the rung-order scenario."
+  },
+  {
+    "start": 297.86,
+    "end": 298.28,
+    "event": "Answer A spoken",
+    "note": "Reveal/highlight A at 298.35 s, after the label is spoken."
+  },
+  {
+    "start": 298.75,
+    "end": 302.88,
+    "event": "One-scan result",
+    "note": "This is the changed rung order, not the no-output-pulse original order."
+  },
+  {
+    "start": 303.51,
+    "end": 313.08,
+    "event": "Quiz scan n",
+    "note": "Upper brush transition sees M2 OFF; lower spray sets M2; lower outputs see ON."
+  },
+  {
+    "start": 313.08,
+    "end": 323.92,
+    "event": "Quiz scan n+1",
+    "note": "Home still ON; brush transition resets M2 before output rungs. Show the narrated one-scan pulse without a full wash."
+  },
+  {
+    "start": 334.95,
+    "end": 343.5,
+    "event": "New comment question",
+    "note": "Car moves and X1 goes OFF during washing. Do not reveal an answer."
+  },
+  {
+    "start": 344.43,
+    "end": 350.78,
+    "event": "Closing CTA",
+    "note": "Retain the tail to 351.00 s."
+  },
+  {
+    "start": 345.44,
+    "end": 346.02,
+    "event": "Like ask",
+    "note": "ASR-assisted phrase boundary."
+  },
+  {
+    "start": 346.08,
+    "end": 346.64,
+    "event": "Share ask",
+    "note": "ASR-assisted phrase boundary."
+  },
+  {
+    "start": 350.28,
+    "end": 350.78,
+    "event": "Subscribe ask",
+    "note": "ASR-assisted phrase boundary."
+  }
+]

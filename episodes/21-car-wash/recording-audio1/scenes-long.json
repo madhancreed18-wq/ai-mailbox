@@ -1,0 +1,182 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 27.76,
+    "heading": "Hook: spray and soap but no brush",
+    "first_words": "Indha automatic car wash-ai konjam kavaninga. Oru car road-la",
+    "last_words": "car wash-ai PLC-la naama build panni, solve panni paarppom.",
+    "reference_text": "Indha automatic car wash-ai konjam kavaninga. Oru car road-la irundhu thirumbi, wash bay-kulla vandhu nikkudhu. Driver START button press pannudhu. Mudhalla water spray. Car muzhukka soap nurai. Paththu second. Ippo brush vandhu car-ai thaeikkanum. Aanaa brush nagaravae illa. Suthavum illa. Neradiyaa dryer kaathu adikkudhu. Green light eriyudhu. Wash mudinjadhu. Car veliya varudhu. Soap nurai apdiye car mela irukku. Brush yen velai seyyave illa? Indha car wash-ai PLC-la naama build panni, solve panni paarppom."
+  },
+  {
+    "paragraph": 1,
+    "start": 28.51,
+    "end": 50.55,
+    "heading": "Car-wash I/O and brush-home sensor",
+    "first_words": "Mudhalla car wash-la enna irukku-nu paarppom. Car correct position-la",
+    "last_words": "dryer blower Y3. Wash mudinjadhu-nu green GO light Y4.",
+    "reference_text": "Mudhalla car wash-la enna irukku-nu paarppom. Car correct position-la vandhaa, car sensor X1. Driver press panra START button X0. Spray pipe Y0. Rendu pakkamum brush arm. Arm-ai car pakkam kondu pora Y1. Brush suththura motor Y2. Arm veliya home-la irundhaa, home sensor X2. Mela dryer blower Y3. Wash mudinjadhu-nu green GO light Y4."
+  },
+  {
+    "paragraph": 2,
+    "start": 51.28,
+    "end": 58.81,
+    "heading": "Three timed steps and one step at a time",
+    "first_words": "Wash-ku moonu step. Spray paththu second. Brush padhinanju second.",
+    "last_words": "paththu second. Ore neram ore step mattum dhaan nadakkanum.",
+    "reference_text": "Wash-ku moonu step. Spray paththu second. Brush padhinanju second. Dryer paththu second. Ore neram ore step mattum dhaan nadakkanum."
+  },
+  {
+    "paragraph": 3,
+    "start": 59.58,
+    "end": 71.35,
+    "heading": "M1/M2/M3/M4 sequence memory",
+    "first_words": "Ovvoru step-kum oru M bit. M1 spray step. M2",
+    "last_words": "Car X1 mela irukkumbodhu START press pannaa, SET M1.",
+    "reference_text": "Ovvoru step-kum oru M bit. M1 spray step. M2 brush step. M3 dryer step. M4 wash mudinjadhu. Car X1 mela irukkumbodhu START press pannaa, SET M1."
+  },
+  {
+    "paragraph": 4,
+    "start": 72.05,
+    "end": 82.79,
+    "heading": "Spray rung and transition",
+    "first_words": "Spray rung. M1 ON-aa irundhaa, Y0 spray ON, timer",
+    "last_words": "SET M2, RST M1. Spray mudinju, brush step start.",
+    "reference_text": "Spray rung. M1 ON-aa irundhaa, Y0 spray ON, timer T0 K100. T0 DONE aanaa, SET M2, RST M1. Spray mudinju, brush step start."
+  },
+  {
+    "paragraph": 5,
+    "start": 83.51,
+    "end": 104.34,
+    "heading": "Wrong brush transition uses M2 and home X2",
+    "first_words": "Brush rung. M2 ON, T1 count pannumbodhu, Y1 arm",
+    "last_words": "Adhanaala, M2-um X2-um ON aanaa, SET M3, RST M2.",
+    "reference_text": "Brush rung. M2 ON, T1 count pannumbodhu, Y1 arm car pakkam pogudhu, Y2 brush suthudhu. T1 K150, padhinanju second. Brush step eppadi mudiyum? Padhinanju second mudinju, arm thirumba veliya home-ku varum. Home sensor X2 ON aagum. Adhanaala, M2-um X2-um ON aanaa, SET M3, RST M2."
+  },
+  {
+    "paragraph": 6,
+    "start": 105.31,
+    "end": 119.09,
+    "heading": "Dryer / wash-complete / GO light",
+    "first_words": "Dryer rung. M3 ON, Y3 dryer ON, timer T2",
+    "last_words": "on pannum. Car veliya pona, X1 OFF, M4 RST.",
+    "reference_text": "Dryer rung. M3 ON, Y3 dryer ON, timer T2 K100. T2 DONE aanaa, RST M3, SET M4. M4 green GO light Y4-ai on pannum. Car veliya pona, X1 OFF, M4 RST."
+  },
+  {
+    "paragraph": 7,
+    "start": 119.85,
+    "end": 144.89,
+    "heading": "Early rung-order A/B/C quiz — answer hidden",
+    "first_words": "Inga oru quiz. Program-ai fix pannaama, brush step-oda transition",
+    "last_words": "padhinanju second velai seyyum. Yosichi vachukkonga. Answer kadaisila paarppom.",
+    "reference_text": "Inga oru quiz. Program-ai fix pannaama, brush step-oda transition rung-ai, spray transition rung-ku mela move pannrom. Rung order mattum maarudhu. Ippo enna aagum? Option A. M2 oru scan mattum ON, brush output-um oru scan mattum ON, brush suthaadhu. Option B. M2 oru scan mattum ON, aanaa brush padhinanju second suthum. Option C. Brush correct-aa padhinanju second velai seyyum. Yosichi vachukkonga. Answer kadaisila paarppom."
+  },
+  {
+    "paragraph": 8,
+    "start": 145.71,
+    "end": 167.1,
+    "heading": "Run wrong program: M1 jumps to M3",
+    "first_words": "Ippo run pannuvom. Car vandhu X1 mela nikkudhu. START.",
+    "last_words": "ON. Dryer ON. Brush Y1, Y2 rendum OFF-laye irukku.",
+    "reference_text": "Ippo run pannuvom. Car vandhu X1 mela nikkudhu. START. M1 ON. Spray ON. T0 count pannudhu. Paththu second. T0 DONE. Ippo M1, M2, M3 moonaiyum kavaninga. M1 OFF. M2 ON aaganum. Aanaa M2 ON aagave illa. Neradiyaa M3 ON. Dryer ON. Brush Y1, Y2 rendum OFF-laye irukku."
+  },
+  {
+    "paragraph": 9,
+    "start": 167.94,
+    "end": 175.08,
+    "heading": "Where did SET M2 go?",
+    "first_words": "T0 DONE aachu. SET M2 rung-um execute aachu. Appuram",
+    "last_words": "M2 enga pochu? Monitor-la oru thadava kooda M2 eriyala.",
+    "reference_text": "T0 DONE aachu. SET M2 rung-um execute aachu. Appuram M2 enga pochu? Monitor-la oru thadava kooda M2 eriyala."
+  },
+  {
+    "paragraph": 10,
+    "start": 175.56,
+    "end": 206.62,
+    "heading": "Slow-motion same-scan SET and RESET",
+    "first_words": "Scan-ai slow motion-la paarppom. PLC mel-la irundhu keezha padikkudhu.",
+    "last_words": "already OFF. Y1, Y2 oru scan kooda ON aagala.",
+    "reference_text": "Scan-ai slow motion-la paarppom. PLC mel-la irundhu keezha padikkudhu. Spray transition rung. M1 ON, T0 DONE. SET M2, RST M1. Ippo M2 ON. Adutha rung, brush transition. M2 ON. X2-ai paarunga. Brush arm ippo enga irukku? Arm innum car pakkam pogave illa. Home-la dhaan irukku. X2 ON. Appo SET M3, RST M2. Idhellaam ore scan-la nadandhudhu. Keezha irukkura brush output rung varumbodhu, M2 already OFF. Y1, Y2 oru scan kooda ON aagala."
+  },
+  {
+    "paragraph": 11,
+    "start": 207.34,
+    "end": 218.1,
+    "heading": "Why the monitor misses M2",
+    "first_words": "Monitor screen, scan-ai vida romba medhuvaa refresh aagum. Oru",
+    "last_words": "monitor-ku theriyave theriyadhu. Program-la error illa. PLC error kaattala.",
+    "reference_text": "Monitor screen, scan-ai vida romba medhuvaa refresh aagum. Oru scan paththu millisecond kooda illa. Adhanaala M2 ON aanadhu monitor-ku theriyave theriyadhu. Program-la error illa. PLC error kaattala."
+  },
+  {
+    "paragraph": 12,
+    "start": 218.7,
+    "end": 231.46,
+    "heading": "Home condition is already true at step entry",
+    "first_words": "Prachanai transition condition-la. Arm home-la irukkradhu, brush mudinja appuram",
+    "last_words": "already true-aa irundhaa, andha step ore scan-la skip aagidum.",
+    "reference_text": "Prachanai transition condition-la. Arm home-la irukkradhu, brush mudinja appuram mattum true illa. Brush start aagura munnaadiyum true. Step start aagum bodhe, adhoda mudiyura condition already true-aa irundhaa, andha step ore scan-la skip aagidum."
+  },
+  {
+    "paragraph": 13,
+    "start": 232.24,
+    "end": 250.04,
+    "heading": "Fix: require M2 AND T1 DONE AND X2",
+    "first_words": "Fix. Brush step mudiyura condition, step-kulla nadakkura oru event-aa",
+    "last_words": "T1 DONE aagura varaikkum, X2 ON-aa irundhaalum step nagaraadhu.",
+    "reference_text": "Fix. Brush step mudiyura condition, step-kulla nadakkura oru event-aa irukkanum. T1 DONE, adhaavadhu padhinanju second brush mudinjadhu, adhukku appuram arm home X2. So M2, T1, X2 moonum ON aanaa dhaan, SET M3, RST M2. T1 DONE aagura varaikkum, X2 ON-aa irundhaalum step nagaraadhu."
+  },
+  {
+    "paragraph": 14,
+    "start": 250.67,
+    "end": 272.59,
+    "heading": "Run fixed complete wash cycle",
+    "first_words": "Thirumba run pannuvom. START. Spray paththu second. T0 DONE.",
+    "last_words": "Dryer paththu second. Green light. Car clean-aa veliya varudhu.",
+    "reference_text": "Thirumba run pannuvom. START. Spray paththu second. T0 DONE. M2 ON. Ippo transition-la T1 innum DONE illa. M2 nikkudhu. Arm car pakkam pogudhu, X2 OFF. Brush suthudhu. Padhinanju second. T1 DONE. Arm thirumba home. X2 ON. M3 ON. Dryer paththu second. Green light. Car clean-aa veliya varudhu."
+  },
+  {
+    "paragraph": 15,
+    "start": 273.25,
+    "end": 291.23,
+    "heading": "Summary",
+    "first_words": "Summary. Onnu, PLC oru scan-la mel-la irundhu keezha ellaa",
+    "last_words": "transition-ku step-kulla nadakkura event use pannunga. Timer DONE maadhiri.",
+    "reference_text": "Summary. Onnu, PLC oru scan-la mel-la irundhu keezha ellaa rung-aiyum padikkum. Oru rung SET panna bit, adutha rung-la udane use aagum. Rendu, step transition condition, step start aagum bodhe true-aa irundhaa, step ore scan-la skip aagum. Moonu, transition-ku step-kulla nadakkura event use pannunga. Timer DONE maadhiri."
+  },
+  {
+    "paragraph": 16,
+    "start": 292.03,
+    "end": 302.88,
+    "heading": "Return to quiz and recorded Answer A",
+    "first_words": "Ippo quiz answer. Brush transition rung-ai spray transition-ku mela",
+    "last_words": "ON, brush output-um oru scan mattum ON, brush suthaadhu.",
+    "reference_text": "Ippo quiz answer. Brush transition rung-ai spray transition-ku mela move pannaa enna aagum? Answer A. M2 oru scan mattum ON, brush output-um oru scan mattum ON, brush suthaadhu."
+  },
+  {
+    "paragraph": 17,
+    "start": 303.51,
+    "end": 334.23,
+    "heading": "Scan n / scan n+1; why B and C are wrong",
+    "first_words": "Scan n-la, brush transition rung mela irukku. M2 OFF,",
+    "last_words": "rung order maathinaa prachanai pogaadhu. Transition condition dhaan prachanai.",
+    "reference_text": "Scan n-la, brush transition rung mela irukku. M2 OFF, adhanaala onnum nadakkala. Keezha spray transition, SET M2. Keezha brush output rung, M2 ON, Y1, Y2 ON. Scan n plus one-la, brush transition rung mudhalla. M2 ON, arm innum home-la, X2 ON. SET M3, RST M2. Brush output paththu millisecond kooda ON-aa illa. Motor nagaraadhu. Option B-la padhinanju second suthum-nu sonnadhu thappu. M2 OFF aana udane Y1, Y2-um OFF. Option C, rung order maathinaa prachanai pogaadhu. Transition condition dhaan prachanai."
+  },
+  {
+    "paragraph": 18,
+    "start": 334.95,
+    "end": 343.5,
+    "heading": "New car-moves / X1-OFF comment question",
+    "first_words": "Ippo unga turn. Wash nadakkumbodhu, driver car-ai munnaadi nagarthitaanga,",
+    "last_words": "enna pannanum? Program-la endha rung add pannuveenga? Comment-la sollunga.",
+    "reference_text": "Ippo unga turn. Wash nadakkumbodhu, driver car-ai munnaadi nagarthitaanga, X1 OFF aagidudhu. Appo machine enna pannanum? Program-la endha rung add pannuveenga? Comment-la sollunga."
+  },
+  {
+    "paragraph": 19,
+    "start": 344.43,
+    "end": 350.78,
+    "heading": "Like/share/subscribe",
+    "first_words": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum",
+    "last_words": "build panni solve panna, Factory Decode Tamil-ai subscribe pannunga.",
+    "reference_text": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum idhu maadhiri PLC program-ai build panni solve panna, Factory Decode Tamil-ai subscribe pannunga."
+  }
+]

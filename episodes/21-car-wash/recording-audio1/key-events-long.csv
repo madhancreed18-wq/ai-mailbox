@@ -1,0 +1,43 @@
+start,end,event,note
+0,27.76,Hook: brush skipped,Soapy car goes from spray to dryer and exits with soap still visible.
+28.51,50.55,Inputs / outputs,Car X1; START X0; spray Y0; arm Y1; brush motor Y2; arm-home X2; dryer Y3; GO Y4.
+51.28,58.81,Process durations,"Spray 10 s, brush 15 s, dryer 10 s; process times are not narration timestamps."
+60.96,71.35,Step memory,"M1 spray, M2 brush, M3 dryer, M4 complete; START with car present sets M1."
+77.88,80.74,Spray transition,SET M2 and RST M1 when T0 DONE.
+100.0,104.34,Wrong brush transition,"M2 AND X2 sets M3 and resets M2, with no T1 DONE condition."
+105.31,119.09,Dryer / complete,M3 drives Y3/T2; complete M4 drives GO; car leaving resets completion.
+119.85,128.44,Early quiz setup,Move brush transition ABOVE spray transition without fixing its condition.
+128.96,134.32,Option A,M2 and outputs last one scan; brush does not perform the wash. Keep neutral.
+134.4,138.86,Option B,Recorded alternative: M2 one scan but brush runs 15 s. Keep neutral.
+139.46,142.51,Option C,Recorded alternative: brush now works normally for 15 s. Keep neutral.
+143.22,144.89,Think / answer later,No inserted thinking silence.
+145.71,155.18,Run wrong program,Car present / START / spray / T0 DONE.
+155.87,158.33,Watch M1 / M2 / M3,Show monitor labels before the unexpected transition.
+158.67,164.83,M1 OFF; apparent direct M3 ON,M2 is not a sustained visible state in the normal monitor view.
+165.41,167.1,Wrong-run brush outputs,Y1/Y2 remain OFF in the narrated original rung order.
+167.94,175.08,Where did M2 go?,Preserve the question before the scan explanation.
+175.56,179.7,Slow-motion scan begins,Explicitly switch to magnified internal scan trace; it is not physical real time.
+183.38,186.16,Same scan: SET M2 / RST M1,Internal M2 becomes ON briefly.
+189.74,196.02,Home X2 is already ON,Arm has not left home yet; highlight the pre-existing transition condition.
+196.54,198.56,Same scan: SET M3 / RST M2,Use RST M2 from the source script; ASR sometimes mislabels the register.
+200.76,206.62,Lower brush output rung,M2 is already OFF when this rung is reached. No external brush-output pulse in this original ordering.
+207.34,218.1,Monitor refresh explanation,Separate internal scan timing from monitor refresh; no actual scan measurement was performed.
+218.7,231.46,Cause,Home can be true before the brush step as well as after it; condition alone does not prove completion.
+232.24,239.4,Fix begins,"Add completion of the brush timer, T1 DONE."
+241.28,246.48,Fixed condition,"M2 AND T1 DONE AND X2 -> SET M3, RST M2."
+246.48,250.04,Home alone no longer advances step,Keep M2 until the timer completion condition is satisfied.
+250.67,255.82,Run fixed cycle,START / spray / T0 DONE / M2 ON.
+255.82,262.0,Brush step holds,"T1 not DONE; M2 stays ON; arm moves, X2 OFF."
+262.0,267.76,Brush completes / arm returns,Brush runs; T1 DONE; arm returns home; X2 ON.
+267.76,272.59,Dryer then GO / clean car,"M3 ON, dryer, completion light and clean exit."
+273.25,291.23,Summary,No early quiz-answer styling.
+292.03,296.8,Return to quiz,Repeat the rung-order scenario.
+297.86,298.28,Answer A spoken,"Reveal/highlight A at 298.35 s, after the label is spoken."
+298.75,302.88,One-scan result,"This is the changed rung order, not the no-output-pulse original order."
+303.51,313.08,Quiz scan n,Upper brush transition sees M2 OFF; lower spray sets M2; lower outputs see ON.
+313.08,323.92,Quiz scan n+1,Home still ON; brush transition resets M2 before output rungs. Show the narrated one-scan pulse without a full wash.
+334.95,343.5,New comment question,Car moves and X1 goes OFF during washing. Do not reveal an answer.
+344.43,350.78,Closing CTA,Retain the tail to 351.00 s.
+345.44,346.02,Like ask,ASR-assisted phrase boundary.
+346.08,346.64,Share ask,ASR-assisted phrase boundary.
+350.28,350.78,Subscribe ask,ASR-assisted phrase boundary.

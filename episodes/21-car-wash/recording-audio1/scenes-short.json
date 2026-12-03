@@ -1,0 +1,47 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 2.7,
+    "heading": "Automatic car-wash hook",
+    "first_words": "Indha automatic car wash-ai konjam kavaninga.",
+    "last_words": "Indha automatic car wash-ai konjam kavaninga.",
+    "reference_text": "Indha automatic car wash-ai konjam kavaninga."
+  },
+  {
+    "paragraph": 1,
+    "start": 3.11,
+    "end": 8.55,
+    "heading": "Car arrives / START / spray and soap",
+    "first_words": "Car wash bay-kulla vandhu nikkudhu. START press. Water spray,",
+    "last_words": "nikkudhu. START press. Water spray, car muzhukka soap nurai.",
+    "reference_text": "Car wash bay-kulla vandhu nikkudhu. START press. Water spray, car muzhukka soap nurai."
+  },
+  {
+    "paragraph": 2,
+    "start": 9.32,
+    "end": 15.65,
+    "heading": "Brush skipped; dryer starts instead",
+    "first_words": "Paththu second. Ippo brush vandhu thaeikkanum. Aanaa brush nagaravae",
+    "last_words": "thaeikkanum. Aanaa brush nagaravae illa. Neradiyaa dryer kaathu adikkudhu.",
+    "reference_text": "Paththu second. Ippo brush vandhu thaeikkanum. Aanaa brush nagaravae illa. Neradiyaa dryer kaathu adikkudhu."
+  },
+  {
+    "paragraph": 3,
+    "start": 16.15,
+    "end": 22.09,
+    "heading": "GO / soapy car leaves / mystery question",
+    "first_words": "Green light. Car veliya varudhu. Soap nurai apdiye irukku.",
+    "last_words": "Soap nurai apdiye irukku. Brush yen velai seyyave illa?",
+    "reference_text": "Green light. Car veliya varudhu. Soap nurai apdiye irukku. Brush yen velai seyyave illa?"
+  },
+  {
+    "paragraph": 4,
+    "start": 22.54,
+    "end": 27.73,
+    "heading": "Full-video invitation",
+    "first_words": "Indha car wash-ai, PLC-la eppadi solve panna porom-nu, keezha",
+    "last_words": "solve panna porom-nu, keezha link-la irukkura full video-la paarunga.",
+    "reference_text": "Indha car wash-ai, PLC-la eppadi solve panna porom-nu, keezha link-la irukkura full video-la paarunga."
+  }
+]
