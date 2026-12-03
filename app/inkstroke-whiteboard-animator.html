@@ -6254,7 +6254,7 @@ function drawWave20(e,c,tl){const{x,y,w,h}=e,p=Math.max(0,Math.min(1,(tl-e.t0)/(
   (e.notes||[]).forEach(n=>{if(tl>=n[0]){c.font='800 20px "IBM Plex Sans",Arial';c.fillStyle=n[3]||'#1d1d1f';c.textAlign='center';c.fillText(n[1],L+(R-L)*n[2],y+h-14)}});c.restore()}
 function drawLad19(e,c,tl){const{x,y,w}=e,RH=e.rh||74,sc=e.sc||.72,F=(s,wt=800)=>`${wt} ${Math.round(s*sc/.72)}px "IBM Plex Sans",Arial`,ON='#22a447',OFF='#9aa5b1',INK='#1d1d1f';
   const val=t=>{const k=e.st&&e.st[t];return k?!!e15step(k,tl,0):false};
-  const rows=e.rungs.map(r=>r.par?RH*1.75:RH),H=rows.reduce((a,b)=>a+b,0)+(e.title?62:28);
+  const rows=e.rungs.map(r=>r.par||r.out2?RH*1.75:RH),H=rows.reduce((a,b)=>a+b,0)+(e.title?62:28);
   c.save();c.fillStyle='#fff';c.strokeStyle=INK;c.lineWidth=4;ngRR(c,x,y,w,H,16);c.fill();c.stroke();
   if(e.title){c.font=F(24,800);c.fillStyle=INK;c.textAlign='left';c.fillText(e.title,x+18,y+36)}
   const L=x+46,R=x+w-34,top=y+(e.title?52:14);
@@ -6284,14 +6284,15 @@ function drawLad19(e,c,tl){const{x,y,w}=e,RH=e.rh||74,sc=e.sc||.72,F=(s,wt=800)=
       if(r.num!=null){c.font=F(16,800);c.fillStyle='#94a3b8';c.textAlign='center';c.fillText(r.num,x+24,cy+6)}
       const n=r.items.length,wts=r.items.map(it=>it.w||(it.t==='TMR'?1.6:it.t==='FN'?1.7:it.t==='CMP'?1.5:1)),tot=wts.reduce((a,b)=>a+b,0)+1,seg=(R-L)/tot;let acc=.5;const X=r.items.map((it,i)=>{acc+=wts[i]/2;const v=L+seg*(acc+.25);acc+=wts[i]/2;return v});
       if(r.coilRight){X[n-1]=R-60*G}
-      let p=true,px=L,pA=null,xA=0;const mk=i=>r.bad===i?'bad':r.ok===i?'ok':null;
+      let p=true,px=L,pA=null,xA=0,pO=false,xO=0,cO=0;const mk=i=>r.bad===i?'bad':r.ok===i?'ok':null;
       r.items.forEach((it,i)=>{const cx=X[i],half=(it.t==='TMR'?64:it.t==='FN'?(it.bw||150)/2:it.t==='CMP'?(it.bw||132)/2:26)*G;if(r.par&&i===r.par.from){pA=p;xA=cx-half-14}
-        const isOut=it.t==='COIL'||it.t==='TMR'||it.t==='FN';const vk=it.sk||it.tag;const closed=isOut?true:(it.t==='NO'||it.t==='CMP'?val(vk):!val(vk));
+        const isOut=it.t==='COIL'||it.t==='TMR'||it.t==='FN';const vk=it.sk||it.tag;if(r.out2&&i===n-1){pO=p;xO=cx-half-14;cO=cx}const closed=isOut?true:(it.t==='NO'||it.t==='CMP'?val(vk):!val(vk));
         wire(px,cy,cx-half,cy,p);const o=glyph(it,cx,cy,p,closed,mk(i));p=isOut?false:o;px=cx+half;
         if(r.par&&i===r.par.to){const xB=cx+half+14,by=cy+RH*.88,pt=r.par.items||[r.par];let bp=pA,bx=xA;const span=(xB-xA)/(pt.length+1);
           wire(xA,cy,xA,by,pA);pt.forEach((q,j)=>{const qx=xA+span*(j+1),cl=q.t==='NO'?val(q.tag):!val(q.tag);wire(bx,by,qx-24*G,by,bp);const qo=glyph(q,qx,by,bp,cl,r.bad==='par'?'bad':r.ok==='par'?'ok':null);bp=qo;bx=qx+24*G});
           wire(bx,by,xB,by,bp);wire(xB,by,xB,cy,bp);wire(px,cy,xB,cy,p);p=p||bp;px=xB}});
-      if(r.items[n-1].t!=='COIL'&&r.items[n-1].t!=='TMR'&&r.items[n-1].t!=='FN')wire(px,cy,R,cy,false);else wire(px,cy,R,cy,false)}
+      if(r.items[n-1].t!=='COIL'&&r.items[n-1].t!=='TMR'&&r.items[n-1].t!=='FN')wire(px,cy,R,cy,false);else wire(px,cy,R,cy,false);
+      if(r.out2){const q=r.out2,by=cy+RH*.88,hq=(q.t==='FN'?(q.bw||150)/2:26)*G;wire(xO,cy,xO,by,pO);wire(xO,by,cO-hq,by,pO);glyph(q,cO,by,pO,true,null);wire(cO+hq,by,R,by,false)}}
     else{c.save();c.setLineDash([8,8]);c.strokeStyle='#e5e7eb';c.lineWidth=2;c.beginPath();c.moveTo(L,cy);c.lineTo(R,cy);c.stroke();c.restore()}
     yy+=rh});
   if(e.note&&tl>=e.note[1]&&tl<(e.note[2]??1e9)){c.font=F(18,700);c.fillStyle='#475569';c.textAlign='left';c.fillText(e.note[0],x+18,y+H-14)}
@@ -8549,9 +8550,9 @@ const EP21_SNARR=27.98;
 const EP21_HOLD=[352.91,12.0];
 function e21lad(mode,quiz){const fx=mode==='fixed',num=(r,i)=>({...r,num:i});
   const tr0={items:[{t:'NO',tag:'X1'},{t:'NO',tag:'X0'},{t:'FN',txt:'SET M1'}]},
-    trS={items:[{t:'NO',tag:'M1'},{t:'NO',tag:'T0'},{t:'FN',txt:'SET M2  RST M1',bw:250,w:2.3}]},
-    trB={items:fx?[{t:'NO',tag:'M2'},{t:'NO',tag:'T1'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3  RST M2',bw:250,w:2.3}]:[{t:'NO',tag:'M2'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3  RST M2',bw:250,w:2.3}]},
-    trD={items:[{t:'NO',tag:'M3'},{t:'NO',tag:'T2'},{t:'FN',txt:'SET M4  RST M3',bw:250,w:2.3}]},trE={items:[{t:'NO',tag:'M4'},{t:'NC',tag:'X1'},{t:'FN',txt:'RST M4'}]};
+    trS={items:[{t:'NO',tag:'M1'},{t:'NO',tag:'T0'},{t:'FN',txt:'SET M2'}],out2:{t:'FN',txt:'RST M1'}},
+    trB={items:fx?[{t:'NO',tag:'M2'},{t:'NO',tag:'T1'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3'}]:[{t:'NO',tag:'M2'},{t:'NO',tag:'X2'},{t:'FN',txt:'SET M3'}],out2:{t:'FN',txt:'RST M2'}},
+    trD={items:[{t:'NO',tag:'M3'},{t:'NO',tag:'T2'},{t:'FN',txt:'SET M4'}],out2:{t:'FN',txt:'RST M3'}},trE={items:[{t:'NO',tag:'M4'},{t:'NC',tag:'X1'},{t:'FN',txt:'RST M4'}]};
   const C=(tag,lab,col)=>({t:'COIL',tag,lab,col,lamp:col});
   const outs=[{items:[{t:'NO',tag:'M1'},C('Y0','Spray','#0ea5e9')]},{items:[{t:'NO',tag:'M1'},{t:'TMR',tag:'T0',k:'K100'}]},
     {items:[{t:'NO',tag:'M2'},{t:'NC',tag:'T1'},C('Y1','Arm in','#7c3aed')]},{items:[{t:'NO',tag:'M2'},{t:'NC',tag:'T1'},C('Y2','Brush','#2563eb')]},{items:[{t:'NO',tag:'M2'},{t:'TMR',tag:'T1',k:'K150'}]},
@@ -8587,7 +8588,7 @@ async function buildEp21(){
   const bg=(win,col='#dde4eb')=>ng('fill',{x:0,y:0,w:W,h:H,col,noPop:true},win);
   const erase=(t,col='#eef1f5')=>ng('erase',{ts:t-1.12,ed:1.0,pop:.01,x:0,y:0,w:W,h:H,col,noPop:true},[t-1.12,t+.08]);
   const wash=(win,pl,o={})=>ng('g3',{shot:'wash21',x:0,y:0,w:W,h:H,noPop:true,cars:pl.cars,y0:pl.y0,arm:pl.arm,carr:pl.carr,clean:pl.clean,y2:pl.y2,y3:pl.y3,y4:pl.y4,x0:pl.x0,...o},win);
-  const lad=(win,o)=>ng('lad19',{x:10,y:4,w:655,rh:52,sc:.64,noPop:true,...o},win);
+  const lad=(win,o)=>ng('lad19',{x:10,y:4,w:655,rh:44,sc:.58,noPop:true,...o},win);
   const bits=(win,st,o={})=>ng('bits21',{x:o.x??28,y:o.y??600,tags:o.tags||['M1','M2','M3','M4'],st,title:o.title||'PLC monitor',gw:o.gw,noPop:true},win);
   const rc=(t,win,o={})=>card(o.x??680,o.y??610,o.w??570,o.h||76,t,win,{size:o.size||25,...o});
   const c7=(t,v)=>[t,...v.slice(1)];
@@ -8674,7 +8675,7 @@ async function buildEp21(){
   chip('M2 stays ON ✓',[T(14,6),T(14,8)],GRN,{y:640});chip('Brushing 15 s',[T(14,8),T(14,10)],PUR,{y:640});chip('T1 DONE → arm home → M3',[T(14,10),T(14,14)],GRN,{y:640});chip('Dryer – air blowing 10 s',[T(14,13),T(14,16)],ORG,{y:640});chip('Clean car ✓',[T(14,16),PE(14)],GRN,{y:640});
   /* ===== HOLD full program ===== */
   erase(HS);bg([HS,HE],'#eef1f5');chip('PAUSE  ·  Full ladder program',[HS+.2,HE+.3],NAV,{x:820,y:20,w:440});
-  lad([HS+.3,HE],{x:10,y:4,w:790,rh:52,sc:.64,title:'Car wash – fixed program',rungs:LF,st:{X1:[[-1e3,1]],X2:[[-1e3,1]]}});
+  lad([HS+.3,HE],{x:10,y:4,w:790,rh:44,sc:.58,title:'Car wash – fixed program',rungs:LF,st:{X1:[[-1e3,1]],X2:[[-1e3,1]]}});
   [['X0','START button'],['X1','Car position'],['X2','Arm home'],['Y0','Spray'],['Y1','Arm in'],['Y2','Brush motor'],['Y3','Dryer'],['Y4','GO light'],['M1–M3','Spray · Brush · Dryer step'],['M4','Wash done'],['T0 · T1 · T2','10 s · 15 s · 10 s']].forEach(([a,b],i)=>card(820,96+i*55,440,48,a+'  =  '+b,[HS+.8+i*.12,HE],{size:19,bg:i<3?'#dbeafe':i<8?'#dcfce7':'#fef3c7'}));
   /* ===== P15 summary ===== */
   erase(PS(15));bg(P(15),'#eef1f5');chip('SUMMARY',[PS(15),PE(15)],NAV);
