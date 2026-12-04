@@ -1,0 +1,278 @@
+[
+  {
+    "start": 0,
+    "end": 4.97,
+    "event": "Factory office / full battery / 100%",
+    "note": "Revised opening, not the older recording."
+  },
+  {
+    "start": 5.53,
+    "end": 12.02,
+    "event": "Power cut / beep / shutdown / dark office",
+    "note": "Follow narration; no audio change performed."
+  },
+  {
+    "start": 12.53,
+    "end": 14.38,
+    "event": "Seller promised three hours",
+    "note": "Keep story promise separate from a measured test."
+  },
+  {
+    "start": 19.85,
+    "end": 32.48,
+    "event": "Setup / 1100 VA / 12 V 150 Ah / 250 W",
+    "note": "Reference script values; ASR number recognition is noisy."
+  },
+  {
+    "start": 37.18,
+    "end": 38.18,
+    "event": "12.8 V / battery check",
+    "note": "Approximate selected number cue; do not call voltage alone a capacity test."
+  },
+  {
+    "start": 43.99,
+    "end": 52.13,
+    "event": "Inverter charging and changeover check",
+    "note": "Recorded story result."
+  },
+  {
+    "start": 56.03,
+    "end": 58.36,
+    "event": "Load meter at inverter output",
+    "note": "Use a true-power-capable instrument if showing watts; no instrument verification performed."
+  },
+  {
+    "start": 59.03,
+    "end": 60.32,
+    "event": "Expected 250 W",
+    "note": "Illustrative load target."
+  },
+  {
+    "start": 60.69,
+    "end": 62.32,
+    "event": "Actual meter shows 800 W",
+    "note": "Main unexpected-load reveal."
+  },
+  {
+    "start": 66.23,
+    "end": 71.93,
+    "event": "MCB isolation / lights and fans",
+    "note": "Follow one-at-a-time sequence."
+  },
+  {
+    "start": 72.59,
+    "end": 75.55,
+    "event": "Canteen MCB / 500 W drop",
+    "note": "Keep the recorded 500 W reduction."
+  },
+  {
+    "start": 76.13,
+    "end": 80.63,
+    "event": "Water cooler revealed",
+    "note": "Incorrect inverter-line connection in the illustrative story."
+  },
+  {
+    "start": 81.38,
+    "end": 90.05,
+    "event": "Tank and tap analogy",
+    "note": "Separate stored energy from rate of use."
+  },
+  {
+    "start": 90.94,
+    "end": 96.4,
+    "event": "12 \u00d7 150 \u00d7 0.8",
+    "note": "Start formula with nominal energy and efficiency."
+  },
+  {
+    "start": 96.96,
+    "end": 100.25,
+    "event": "Half usable / explicit \u00d70.5",
+    "note": "New recorded wording: include the factor in narration-synced formula."
+  },
+  {
+    "start": 100.84,
+    "end": 102.33,
+    "event": "Divide by load watts",
+    "note": "Formula yields hours."
+  },
+  {
+    "start": 103.08,
+    "end": 105.01,
+    "event": "800 W / roughly fifty minutes",
+    "note": "Stated assumptions yield 54 min; recorded approximation unchanged."
+  },
+  {
+    "start": 105.5,
+    "end": 107.71,
+    "event": "250 W / roughly three hours",
+    "note": "Stated assumptions yield 2.88 h; label estimate."
+  },
+  {
+    "start": 108.49,
+    "end": 111.28,
+    "event": "Seller claim tied to 250 W",
+    "note": "New clarified wording."
+  },
+  {
+    "start": 112.06,
+    "end": 127.12,
+    "event": "Early quiz scenario / series vs parallel",
+    "note": "Keep all choices neutral."
+  },
+  {
+    "start": 118.1,
+    "end": 121.22,
+    "event": "Series / 24 V 150 Ah",
+    "note": "Use script reference values, not erroneous ASR numbers."
+  },
+  {
+    "start": 121.68,
+    "end": 124.37,
+    "event": "Parallel / 12 V 300 Ah",
+    "note": "No hardware connection change is being performed."
+  },
+  {
+    "start": 127.12,
+    "end": 130.88,
+    "event": "Option A",
+    "note": "Series / volts double / backup double; no answer highlighting."
+  },
+  {
+    "start": 131.5,
+    "end": 135.57,
+    "event": "Option B",
+    "note": "Parallel / Ah double / backup double; no answer highlighting."
+  },
+  {
+    "start": 136.16,
+    "end": 138.37,
+    "event": "Option C",
+    "note": "Both same backup; keep neutral until later."
+  },
+  {
+    "start": 138.65,
+    "end": 141.57,
+    "event": "Think / answer later",
+    "note": "No extra thinking silence inserted."
+  },
+  {
+    "start": 142.06,
+    "end": 156.37,
+    "event": "Fix / cooler mains-only / labelled sockets",
+    "note": "Recorded illustrative arrangement, not a universal sizing rule."
+  },
+  {
+    "start": 157.33,
+    "end": 160.52,
+    "event": "Repeat test / 250 W",
+    "note": "Retest reading."
+  },
+  {
+    "start": 160.89,
+    "end": 163.1,
+    "event": "Display estimated three-hour backup",
+    "note": "Estimate, not elapsed proof."
+  },
+  {
+    "start": 163.67,
+    "end": 166.47,
+    "event": "Office work continues during outage",
+    "note": "New line replaces the old whole-night claim. Do not reuse the old night scene."
+  },
+  {
+    "start": 167.41,
+    "end": 178.12,
+    "event": "Factory UPS / drill or kettle / overload / PLC off",
+    "note": "Illustrative misuse scenario."
+  },
+  {
+    "start": 178.12,
+    "end": 188.71,
+    "event": "Separate large machine loads from control backup",
+    "note": "Expanded recorded factory explanation; scope the visuals to this setup."
+  },
+  {
+    "start": 189.21,
+    "end": 194.29,
+    "event": "Recorded data/program / controlled stop purpose",
+    "note": "Do not imply a UPS alone guarantees data retention or a safe stop."
+  },
+  {
+    "start": 194.56,
+    "end": 211.92,
+    "event": "Four-point summary",
+    "note": "This version has four summary points, not three."
+  },
+  {
+    "start": 212.9,
+    "end": 215.57,
+    "event": "Return to quiz",
+    "note": "Series or parallel?"
+  },
+  {
+    "start": 216.31,
+    "end": 217.0,
+    "event": "Answer C spoken",
+    "note": "Reveal/highlight C at 217.10 s /03:37.10 after the answer label."
+  },
+  {
+    "start": 217.5,
+    "end": 218.55,
+    "event": "Both same backup",
+    "note": "Equal nominal energy comparison under equivalent system assumptions."
+  },
+  {
+    "start": 218.99,
+    "end": 223.11,
+    "event": "24 \u00d7 150 = 3600 Wh",
+    "note": "Nominal energy of two-battery series arrangement."
+  },
+  {
+    "start": 223.8,
+    "end": 227.23,
+    "event": "12 \u00d7 300 = 3600 Wh",
+    "note": "Same nominal bank energy for parallel arrangement."
+  },
+  {
+    "start": 231.26,
+    "end": 233.05,
+    "event": "A/B incomplete",
+    "note": "Make comparison basis between arrangements clear."
+  },
+  {
+    "start": 233.66,
+    "end": 237.04,
+    "event": "Match inverter DC voltage",
+    "note": "No 24 V bank shown connected to a 12 V input."
+  },
+  {
+    "start": 237.67,
+    "end": 244.03,
+    "event": "Office/factory experience comment question",
+    "note": "No invented answer."
+  },
+  {
+    "start": 244.5,
+    "end": 251.84,
+    "event": "Closing CTA",
+    "note": "Retain source tail through252.13 s."
+  },
+  {
+    "start": 245.7,
+    "end": 246.18,
+    "event": "Like ask",
+    "note": "Approximate phrase cue."
+  },
+  {
+    "start": 246.18,
+    "end": 246.77,
+    "event": "Share ask",
+    "note": "Approximate phrase cue."
+  },
+  {
+    "start": 251.08,
+    "end": 251.84,
+    "event": "Subscribe ask",
+    "note": "Checked in short ending clip."
+  }
+]

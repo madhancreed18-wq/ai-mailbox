@@ -1,0 +1,47 @@
+start,end,event,note
+0,4.97,Factory office / full battery / 100%,"Revised opening, not the older recording."
+5.53,12.02,Power cut / beep / shutdown / dark office,Follow narration; no audio change performed.
+12.53,14.38,Seller promised three hours,Keep story promise separate from a measured test.
+19.85,32.48,Setup / 1100 VA / 12 V 150 Ah / 250 W,Reference script values; ASR number recognition is noisy.
+37.18,38.18,12.8 V / battery check,Approximate selected number cue; do not call voltage alone a capacity test.
+43.99,52.13,Inverter charging and changeover check,Recorded story result.
+56.03,58.36,Load meter at inverter output,Use a true-power-capable instrument if showing watts; no instrument verification performed.
+59.03,60.32,Expected 250 W,Illustrative load target.
+60.69,62.32,Actual meter shows 800 W,Main unexpected-load reveal.
+66.23,71.93,MCB isolation / lights and fans,Follow one-at-a-time sequence.
+72.59,75.55,Canteen MCB / 500 W drop,Keep the recorded 500 W reduction.
+76.13,80.63,Water cooler revealed,Incorrect inverter-line connection in the illustrative story.
+81.38,90.05,Tank and tap analogy,Separate stored energy from rate of use.
+90.94,96.4,12 × 150 × 0.8,Start formula with nominal energy and efficiency.
+96.96,100.25,Half usable / explicit ×0.5,New recorded wording: include the factor in narration-synced formula.
+100.84,102.33,Divide by load watts,Formula yields hours.
+103.08,105.01,800 W / roughly fifty minutes,Stated assumptions yield 54 min; recorded approximation unchanged.
+105.5,107.71,250 W / roughly three hours,Stated assumptions yield 2.88 h; label estimate.
+108.49,111.28,Seller claim tied to 250 W,New clarified wording.
+112.06,127.12,Early quiz scenario / series vs parallel,Keep all choices neutral.
+118.1,121.22,Series / 24 V 150 Ah,"Use script reference values, not erroneous ASR numbers."
+121.68,124.37,Parallel / 12 V 300 Ah,No hardware connection change is being performed.
+127.12,130.88,Option A,Series / volts double / backup double; no answer highlighting.
+131.5,135.57,Option B,Parallel / Ah double / backup double; no answer highlighting.
+136.16,138.37,Option C,Both same backup; keep neutral until later.
+138.65,141.57,Think / answer later,No extra thinking silence inserted.
+142.06,156.37,Fix / cooler mains-only / labelled sockets,"Recorded illustrative arrangement, not a universal sizing rule."
+157.33,160.52,Repeat test / 250 W,Retest reading.
+160.89,163.1,Display estimated three-hour backup,"Estimate, not elapsed proof."
+163.67,166.47,Office work continues during outage,New line replaces the old whole-night claim. Do not reuse the old night scene.
+167.41,178.12,Factory UPS / drill or kettle / overload / PLC off,Illustrative misuse scenario.
+178.12,188.71,Separate large machine loads from control backup,Expanded recorded factory explanation; scope the visuals to this setup.
+189.21,194.29,Recorded data/program / controlled stop purpose,Do not imply a UPS alone guarantees data retention or a safe stop.
+194.56,211.92,Four-point summary,"This version has four summary points, not three."
+212.9,215.57,Return to quiz,Series or parallel?
+216.31,217.0,Answer C spoken,Reveal/highlight C at 217.10 s /03:37.10 after the answer label.
+217.5,218.55,Both same backup,Equal nominal energy comparison under equivalent system assumptions.
+218.99,223.11,24 × 150 = 3600 Wh,Nominal energy of two-battery series arrangement.
+223.8,227.23,12 × 300 = 3600 Wh,Same nominal bank energy for parallel arrangement.
+231.26,233.05,A/B incomplete,Make comparison basis between arrangements clear.
+233.66,237.04,Match inverter DC voltage,No 24 V bank shown connected to a 12 V input.
+237.67,244.03,Office/factory experience comment question,No invented answer.
+244.5,251.84,Closing CTA,Retain source tail through252.13 s.
+245.7,246.18,Like ask,Approximate phrase cue.
+246.18,246.77,Share ask,Approximate phrase cue.
+251.08,251.84,Subscribe ask,Checked in short ending clip.

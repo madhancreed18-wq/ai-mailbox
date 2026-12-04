@@ -1,0 +1,47 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 5.61,
+    "heading": "Factory office / new full battery / 100%",
+    "first_words": "Factory office-la pudhu battery. Full charge. Inverter display-la hundred",
+    "last_words": "office-la pudhu battery. Full charge. Inverter display-la hundred percent.",
+    "reference_text": "Factory office-la pudhu battery. Full charge. Inverter display-la hundred percent."
+  },
+  {
+    "paragraph": 1,
+    "start": 6.35,
+    "end": 13.85,
+    "heading": "Power cut / under one hour / shutdown / dark office",
+    "first_words": "Current cut aagudhu. Oru mani neram kooda aagala. Beep,",
+    "last_words": "aagala. Beep, beep, beep. Inverter off. Office muzhukka iruttu.",
+    "reference_text": "Current cut aagudhu. Oru mani neram kooda aagala. Beep, beep, beep. Inverter off. Office muzhukka iruttu."
+  },
+  {
+    "paragraph": 2,
+    "start": 14.53,
+    "end": 16.88,
+    "heading": "Seller promised three hours",
+    "first_words": "Kadaikaaran sonnadhu, moonu mani neram varum-nu.",
+    "last_words": "Kadaikaaran sonnadhu, moonu mani neram varum-nu.",
+    "reference_text": "Kadaikaaran sonnadhu, moonu mani neram varum-nu."
+  },
+  {
+    "paragraph": 3,
+    "start": 17.43,
+    "end": 20.22,
+    "heading": "Battery or inverter or another cause?",
+    "first_words": "Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?",
+    "last_words": "Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?",
+    "reference_text": "Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?"
+  },
+  {
+    "paragraph": 4,
+    "start": 20.65,
+    "end": 24.5,
+    "heading": "Full-video invitation",
+    "first_words": "Naama test panni kandupidichadhu, keezha link-la irukkura full video-la",
+    "last_words": "test panni kandupidichadhu, keezha link-la irukkura full video-la paarunga.",
+    "reference_text": "Naama test panni kandupidichadhu, keezha link-la irukkura full video-la paarunga."
+  }
+]

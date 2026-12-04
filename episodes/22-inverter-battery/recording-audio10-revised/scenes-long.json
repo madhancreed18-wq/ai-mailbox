@@ -1,0 +1,155 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 19.24,
+    "heading": "Hook: factory office / full battery / shutdown before one hour",
+    "first_words": "Oru factory office-la pudhu battery. Full charge. Inverter display-la",
+    "last_words": "prachanai? Inverter-ah? Illa vera edhavadhu-ah? Naama test panni kandupidippom.",
+    "reference_text": "Oru factory office-la pudhu battery. Full charge. Inverter display-la hundred percent. Current cut aagudhu. Oru mani neram kooda aagala. Beep, beep, beep. Inverter off. Office muzhukka iruttu. Kadaikaaran sonnadhu, moonu mani neram varum-nu. Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah? Naama test panni kandupidippom."
+  },
+  {
+    "paragraph": 1,
+    "start": 19.85,
+    "end": 32.48,
+    "heading": "Office setup / inverter rating / battery / loads",
+    "first_words": "Idhu oru chinna factory office. Inverter aayiram nooru VA.",
+    "last_words": "fan, rendu computer, CCTV. Mothamaa sumaar irunooru fifty watt.",
+    "reference_text": "Idhu oru chinna factory office. Inverter aayiram nooru VA. Battery twelve volt, nooru fifty Ah. Inverter-la aaru tube light, naalu fan, rendu computer, CCTV. Mothamaa sumaar irunooru fifty watt."
+  },
+  {
+    "paragraph": 2,
+    "start": 33.22,
+    "end": 43.25,
+    "heading": "Battery voltage and load check",
+    "first_words": "Mudhal suspect, battery. Full charge-la multimeter vachu paarppom. Twelve",
+    "last_words": "pottu paathaa-um voltage nalla nikkudhu. Battery nalla dhaan irukku.",
+    "reference_text": "Mudhal suspect, battery. Full charge-la multimeter vachu paarppom. Twelve point eight volt. Correct. Load pottu paathaa-um voltage nalla nikkudhu. Battery nalla dhaan irukku."
+  },
+  {
+    "paragraph": 3,
+    "start": 43.99,
+    "end": 52.13,
+    "heading": "Inverter charging and changeover check",
+    "first_words": "Rendaavadhu suspect, inverter. Current irukkumbodhu battery-ai charge pannudhu. Current",
+    "last_words": "pona udane output kudukkudhu. Inverter-um nalla dhaan velai seyyudhu.",
+    "reference_text": "Rendaavadhu suspect, inverter. Current irukkumbodhu battery-ai charge pannudhu. Current pona udane output kudukkudhu. Inverter-um nalla dhaan velai seyyudhu."
+  },
+  {
+    "paragraph": 4,
+    "start": 52.78,
+    "end": 65.42,
+    "heading": "Expected 250 W / measured 800 W",
+    "first_words": "Moonaavadhu suspect, load. Current cut pannittu, inverter output wire-la",
+    "last_words": "nooru watt. Moonu madangu. Edho onnu extra-vaa ulla irukku.",
+    "reference_text": "Moonaavadhu suspect, load. Current cut pannittu, inverter output wire-la clamp meter vachu paarppom. Irunooru fifty watt varanum. Aanaa meter kaattudhu, ettu nooru watt. Moonu madangu. Edho onnu extra-vaa ulla irukku."
+  },
+  {
+    "paragraph": 5,
+    "start": 66.23,
+    "end": 80.63,
+    "heading": "MCB isolation reveals water cooler",
+    "first_words": "Ovvoru MCB-aa off pannittu paarppom. Light off, meter konjam",
+    "last_words": "water cooler. Wiring pannumbodhu, electrician adhaiyum inverter line-la koduthutaaru.",
+    "reference_text": "Ovvoru MCB-aa off pannittu paarppom. Light off, meter konjam kuraiyudhu. Fan off, konjam kuraiyudhu. Canteen line off pannaa, meter ainnooru watt kuraiyudhu. Andha line-la water cooler. Wiring pannumbodhu, electrician adhaiyum inverter line-la koduthutaaru."
+  },
+  {
+    "paragraph": 6,
+    "start": 81.38,
+    "end": 90.05,
+    "heading": "Water tank and tap analogy",
+    "first_words": "Battery-ai oru water tank maadhiri nenachukkonga. Load dhaan tap.",
+    "last_words": "tank sekkiram kaali. Moonu madangu load-na, moonu madangu sekkiram.",
+    "reference_text": "Battery-ai oru water tank maadhiri nenachukkonga. Load dhaan tap. Tap periyadhaa irundhaa, tank sekkiram kaali. Moonu madangu load-na, moonu madangu sekkiram."
+  },
+  {
+    "paragraph": 7,
+    "start": 90.94,
+    "end": 111.28,
+    "heading": "Runtime formula including efficiency and usable fraction",
+    "first_words": "Calculation simple. Twelve volt perukkal nooru fifty Ah perukkal",
+    "last_words": "neram. Irunooru fifty watt load-ku, kadaikaaran sonnadhu correct dhaan.",
+    "reference_text": "Calculation simple. Twelve volt perukkal nooru fifty Ah perukkal point eight efficiency. Battery-ai paadhi varaikkum mattum use pannanum, adhanaala perukkal point five. Adha load watt-aala vagukkanum. Ettu nooru watt-ku, sumaar aimbadhu nimisham. Irunooru fifty watt-ku, kitta thatta moonu mani neram. Irunooru fifty watt load-ku, kadaikaaran sonnadhu correct dhaan."
+  },
+  {
+    "paragraph": 8,
+    "start": 112.06,
+    "end": 141.57,
+    "heading": "Early series/parallel A/B/C quiz — answer hidden",
+    "first_words": "Inga oru quiz. Innoru battery vaangi, rendu twelve volt,",
+    "last_words": "C. Rendum adhe backup. Yosichi vachukkonga. Answer kadaisila paarppom.",
+    "reference_text": "Inga oru quiz. Innoru battery vaangi, rendu twelve volt, nooru fifty Ah battery podrom. Series-la potta twenty four volt, nooru fifty Ah. Parallel-la potta twelve volt, munnooru Ah. Endha connection adhiga backup kudukkum? Option A. Series, volt double, adhanaala backup double. Option B. Parallel, Ah double, adhanaala backup double. Option C. Rendum adhe backup. Yosichi vachukkonga. Answer kadaisila paarppom."
+  },
+  {
+    "paragraph": 9,
+    "start": 142.06,
+    "end": 156.37,
+    "heading": "Fix: mains-only cooler / label inverter sockets",
+    "first_words": "Fix romba simple. Water cooler-ai mains-only line-ku maathurom. Inverter",
+    "last_words": "Heater, iron box, cooler, motor, AC, inverter-la podave koodaadhu.",
+    "reference_text": "Fix romba simple. Water cooler-ai mains-only line-ku maathurom. Inverter socket-ku oru label. Light, fan, computer, CCTV mattum. Heater, iron box, cooler, motor, AC, inverter-la podave koodaadhu."
+  },
+  {
+    "paragraph": 10,
+    "start": 157.33,
+    "end": 166.47,
+    "heading": "Retest: 250 W / backup estimate / office continues",
+    "first_words": "Thirumba current cut. Clamp meter irunooru fifty watt. Display-la",
+    "last_words": "neram kaattudhu. Ippo current pona-lum, office velai nikkaama nadakkudhu.",
+    "reference_text": "Thirumba current cut. Clamp meter irunooru fifty watt. Display-la backup moonu mani neram kaattudhu. Ippo current pona-lum, office velai nikkaama nadakkudhu."
+  },
+  {
+    "paragraph": 11,
+    "start": 167.41,
+    "end": 194.29,
+    "heading": "Expanded factory UPS and control backup explanation",
+    "first_words": "Factory-la idhe thappu innum periya prachanai. Control panel UPS",
+    "last_words": "udane program, data pogaama, machine safe-aa nikkanum. Adhukku dhaan.",
+    "reference_text": "Factory-la idhe thappu innum periya prachanai. Control panel UPS socket-la yaaro drill machine illa kettle plug pannaa, current cut aana udane UPS overload. PLC off. Machine nikkum. Adhanaala factory-la ella machine-um inverter-la oda vendaam. Motor, heater, compressor ellam mains-la dhaan. Inverter illa UPS backup, PLC-kum control circuit-kum mattum dhaan thevai. Current pona udane program, data pogaama, machine safe-aa nikkanum. Adhukku dhaan."
+  },
+  {
+    "paragraph": 12,
+    "start": 194.56,
+    "end": 211.92,
+    "heading": "Four-point summary",
+    "first_words": "Summary. Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la",
+    "last_words": "load podaadheenga. Naalu, factory-la backup PLC, control circuit-ku mattum.",
+    "reference_text": "Summary. Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la paarunga. Rendu, battery water tank, load tap. Load adhigam-na backup kammi. Moonu, inverter line-la periya load podaadheenga. Naalu, factory-la backup PLC, control circuit-ku mattum."
+  },
+  {
+    "paragraph": 13,
+    "start": 212.9,
+    "end": 218.55,
+    "heading": "Quiz answer C",
+    "first_words": "Ippo quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe",
+    "last_words": "quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe backup.",
+    "reference_text": "Ippo quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe backup."
+  },
+  {
+    "paragraph": 14,
+    "start": 218.99,
+    "end": 237.04,
+    "heading": "Equal nominal Wh / match inverter voltage",
+    "first_words": "Series-la twenty four perukkal nooru fifty, moonu aayiram six",
+    "last_words": "endha voltage kekkudho, adhukku match aagura connection dhaan podanum.",
+    "reference_text": "Series-la twenty four perukkal nooru fifty, moonu aayiram six nooru watt hour. Parallel-la twelve perukkal munnooru, adhe moonu aayiram six nooru watt hour. Tank-la irukkura thanni adhe. Pipe-ai maathinaa thanni koodaadhu. A, B rendume paadhi kadhai. Unga inverter endha voltage kekkudho, adhukku match aagura connection dhaan podanum."
+  },
+  {
+    "paragraph": 15,
+    "start": 237.67,
+    "end": 244.03,
+    "heading": "Office/factory experience comment question",
+    "first_words": "Ippo unga turn. Unga office illa factory-la inverter-la enna",
+    "last_words": "enna enna connect pannirukeenga? Backup evlo varudhu? Comment-la sollunga.",
+    "reference_text": "Ippo unga turn. Unga office illa factory-la inverter-la enna enna connect pannirukeenga? Backup evlo varudhu? Comment-la sollunga."
+  },
+  {
+    "paragraph": 16,
+    "start": 244.5,
+    "end": 251.84,
+    "heading": "Like / share / subscribe",
+    "first_words": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum",
+    "last_words": "test panni solve panna, Factory Decode Tamil-ai subscribe pannunga.",
+    "reference_text": "Indha video useful-aa irundhaa like pannunga, share pannunga. Innum idhu maadhiri problem-ai test panni solve panna, Factory Decode Tamil-ai subscribe pannunga."
+  }
+]

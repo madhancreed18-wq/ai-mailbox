@@ -1,0 +1,35 @@
+{
+  "long": {
+    "source_filename": "long10(1).wav",
+    "duration_seconds": 252.13,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sha256": "f27c2c97f3ae3bd28869c967e33b31c08c3a15309e50ce02c55a00ad82b42ef0",
+    "scene_count": 17,
+    "checks": {
+      "positive_durations": true,
+      "ordered_nonoverlapping_scenes": true,
+      "within_source_duration": true
+    }
+  },
+  "short": {
+    "source_filename": "shorts 10(1).wav",
+    "duration_seconds": 24.75,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sha256": "f017b7b9af3189f50af3ecd926e3f27e0f956c7b7f4b603a307aa03500dc7aa5",
+    "scene_count": 5,
+    "checks": {
+      "positive_durations": true,
+      "ordered_nonoverlapping_scenes": true,
+      "within_source_duration": true
+    }
+  },
+  "event_count": 46,
+  "script_long_blob": "b3fd13ea1dd29b0d2a0c10f851c9e9e920b88a92",
+  "script_short_blob": "6f00264f9127d98409c19b6fd97e78e85d9ac156",
+  "supersedes_for_these_wavs": "mailbox/126-from-chatgpt.md and recording-audio10 timing. Keep that package for original WAVs only.",
+  "method": "Fresh ASR-assisted semantic mapping using overlapping 16-second clips at 14-second intervals, measured quiet intervals and targeted formula, quiz-option, summary, answer and CTA passes. Approximate production cues; not sample-accurate forced alignment or full manual listening.",
+  "audio_uploaded": false,
+  "clock": "Original revised WAV zero-based seconds; no speed change, intro offset, added silence or audio edit."
+}
