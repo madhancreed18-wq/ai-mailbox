@@ -1,0 +1,284 @@
+[
+  {
+    "start": 0,
+    "end": 3.47,
+    "event": "New battery / 100% display",
+    "note": "Do not equate full-charge display with a capacity test."
+  },
+  {
+    "start": 3.96,
+    "end": 11.72,
+    "event": "Power cut / beep / inverter off / dark office",
+    "note": "Audio contains spoken beep words; no added sound or audio changes."
+  },
+  {
+    "start": 12.5,
+    "end": 14.61,
+    "event": "Seller promised three hours",
+    "note": "Recorded story promise."
+  },
+  {
+    "start": 15.27,
+    "end": 19.81,
+    "event": "Battery or inverter or another cause?",
+    "note": "Preserve the mystery."
+  },
+  {
+    "start": 22.61,
+    "end": 26.64,
+    "event": "1100 VA / 12 V / 150 Ah",
+    "note": "Script reference values; ASR number tokens are noisy."
+  },
+  {
+    "start": 27.12,
+    "end": 33.07,
+    "event": "Office loads / expected 250 W",
+    "note": "Illustrative setup, not measured equipment inventory."
+  },
+  {
+    "start": 37.75,
+    "end": 39.38,
+    "event": "12.8 V battery reading",
+    "note": "Recorded test result; do not label open-circuit voltage a conclusive capacity test."
+  },
+  {
+    "start": 39.75,
+    "end": 43.83,
+    "event": "Battery under load",
+    "note": "Recorded story check."
+  },
+  {
+    "start": 44.21,
+    "end": 51.69,
+    "event": "Inverter charging and changeover",
+    "note": "Recorded story check."
+  },
+  {
+    "start": 54.62,
+    "end": 58.17,
+    "event": "Output load measurement",
+    "note": "Show a true-power-capable meter when displaying watts; timing is not instrument verification."
+  },
+  {
+    "start": 58.76,
+    "end": 59.85,
+    "event": "Expected 250 W",
+    "note": "Keep intended load distinct from measured load."
+  },
+  {
+    "start": 60.33,
+    "end": 62.47,
+    "event": "Meter shows 800 W",
+    "note": "Main unexpected-load reveal."
+  },
+  {
+    "start": 66.07,
+    "end": 72.5,
+    "event": "Switch individual MCBs / load drops",
+    "note": "Follow isolation sequence; do not animate all loads switching together."
+  },
+  {
+    "start": 73.13,
+    "end": 76.02,
+    "event": "Canteen MCB off / 500 W drop",
+    "note": "Do not silently replace recorded 500 W with 550 W."
+  },
+  {
+    "start": 76.55,
+    "end": 81.24,
+    "event": "Water cooler discovered",
+    "note": "Extra circuit was connected to inverter line in the story."
+  },
+  {
+    "start": 81.77,
+    "end": 90.8,
+    "event": "Battery tank / load tap analogy",
+    "note": "Same stored energy drains faster at higher load."
+  },
+  {
+    "start": 91.62,
+    "end": 97.91,
+    "event": "Runtime formula",
+    "note": "Show hours = 12 \u00d7 150 \u00d7 0.8 \u00d7 0.5 / load W. The 0.5 usable fraction is spoken next."
+  },
+  {
+    "start": 98.59,
+    "end": 100.45,
+    "event": "Half-battery usable assumption",
+    "note": "Illustrative usable-energy assumption, not universal battery advice."
+  },
+  {
+    "start": 101.03,
+    "end": 102.79,
+    "event": "800 W / roughly fifty minutes",
+    "note": "Arithmetic at stated assumptions is 54 min; recorded approximate fifty minutes remains unchanged."
+  },
+  {
+    "start": 103.25,
+    "end": 104.79,
+    "event": "250 W / roughly three hours",
+    "note": "Arithmetic at stated assumptions is 2.88 h; not a measured discharge test."
+  },
+  {
+    "start": 107.42,
+    "end": 121.04,
+    "event": "Early quiz / two batteries / series vs parallel",
+    "note": "Keep all choices visually neutral. Compare the two arrangements, not either versus one battery."
+  },
+  {
+    "start": 113.34,
+    "end": 115.98,
+    "event": "Series 24 V 150 Ah",
+    "note": "Use reference script numbers; no actual rewiring instruction or hardware validation."
+  },
+  {
+    "start": 116.31,
+    "end": 118.87,
+    "event": "Parallel 12 V 300 Ah",
+    "note": "Use reference script numbers."
+  },
+  {
+    "start": 121.41,
+    "end": 125.41,
+    "event": "Option A",
+    "note": "Series / volts double / backup double. No correctness styling."
+  },
+  {
+    "start": 125.63,
+    "end": 129.63,
+    "event": "Option B",
+    "note": "Parallel / Ah double / backup double. No correctness styling."
+  },
+  {
+    "start": 130.26,
+    "end": 132.22,
+    "event": "Option C",
+    "note": "Both have the same backup. Keep neutral until later answer."
+  },
+  {
+    "start": 132.65,
+    "end": 134.61,
+    "event": "Think / answer later",
+    "note": "No extra silence was inserted."
+  },
+  {
+    "start": 135.47,
+    "end": 139.34,
+    "event": "Fix / water cooler mains-only",
+    "note": "Recorded change; no wiring work or sign-off performed."
+  },
+  {
+    "start": 140.01,
+    "end": 144.38,
+    "event": "Label sockets / intended office loads",
+    "note": "Keep allowed-load list in this illustrative setup."
+  },
+  {
+    "start": 145.06,
+    "end": 149.54,
+    "event": "Recorded excluded loads",
+    "note": "Do not generalize the recorded list to every inverter rating."
+  },
+  {
+    "start": 150.68,
+    "end": 153.82,
+    "event": "Retest / 250 W",
+    "note": "Keep the meter reading 250 W."
+  },
+  {
+    "start": 154.26,
+    "end": 156.5,
+    "event": "Display estimated backup three hours",
+    "note": "Show as an estimate, not elapsed proof."
+  },
+  {
+    "start": 157.02,
+    "end": 159.25,
+    "event": "Recorded whole-night line",
+    "note": "Content mismatch with three-hour claim: owner review needed; do not fabricate an overnight discharge test."
+  },
+  {
+    "start": 159.94,
+    "end": 174.43,
+    "event": "Factory UPS / overload / PLC stops",
+    "note": "Illustrative misuse example, no specific UPS overload test performed."
+  },
+  {
+    "start": 175.33,
+    "end": 189.16,
+    "event": "Summary",
+    "note": "No answer highlight yet."
+  },
+  {
+    "start": 190.24,
+    "end": 192.87,
+    "event": "Return to quiz",
+    "note": "Series or parallel?"
+  },
+  {
+    "start": 193.56,
+    "end": 194.11,
+    "event": "Answer C spoken",
+    "note": "Reveal/highlight C at 194.20 s (03:14.20), after the label."
+  },
+  {
+    "start": 194.54,
+    "end": 195.7,
+    "event": "Both same backup",
+    "note": "Nominal equal-energy comparison with compatible system assumptions."
+  },
+  {
+    "start": 196.22,
+    "end": 200.17,
+    "event": "24 \u00d7 150 = 3600 Wh",
+    "note": "Nominal energy of the two-battery series bank."
+  },
+  {
+    "start": 200.9,
+    "end": 204.48,
+    "event": "12 \u00d7 300 = 3600 Wh",
+    "note": "Same nominal energy for parallel bank, not all usable AC energy."
+  },
+  {
+    "start": 208.81,
+    "end": 210.48,
+    "event": "Why A/B are incomplete",
+    "note": "Compare arrangements on total Wh."
+  },
+  {
+    "start": 211.03,
+    "end": 214.57,
+    "event": "Match inverter DC voltage",
+    "note": "Do not depict 24 V connected to a 12 V input."
+  },
+  {
+    "start": 215.71,
+    "end": 222.6,
+    "event": "Comment question",
+    "note": "Ask viewer loads and actual backup; no invented answer."
+  },
+  {
+    "start": 223.28,
+    "end": 230.94,
+    "event": "Closing CTA",
+    "note": "Preserve tail to 231.15 seconds."
+  },
+  {
+    "start": 224.82,
+    "end": 225.24,
+    "event": "Like ask",
+    "note": "ASR-assisted phrase cue."
+  },
+  {
+    "start": 225.24,
+    "end": 225.96,
+    "event": "Share ask",
+    "note": "ASR-assisted phrase cue."
+  },
+  {
+    "start": 230.18,
+    "end": 230.94,
+    "event": "Subscribe ask",
+    "note": "ASR-assisted phrase cue."
+  }
+]
