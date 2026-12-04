@@ -1,0 +1,5 @@
+0|0.00|4.63|Pudhu battery. Full charge. Inverter display-la hundred percent.|Pudhu battery. Full charge. Inverter display-la hundred percent.
+1|5.23|11.28|Current cut aagudhu. Oru mani neram kooda aagala. Beep,|mani neram kooda aagala. Beep, beep, beep. Inverter off.
+2|11.90|14.86|Kadaikaaran sonnadhu, moonu mani neram varum-nu.|Kadaikaaran sonnadhu, moonu mani neram varum-nu.
+3|15.49|18.66|Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?|Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?
+4|18.90|22.70|Naama test panni kandupidichadhu, keezha link-la irukkura full video-la|test panni kandupidichadhu, keezha link-la irukkura full video-la paarunga.

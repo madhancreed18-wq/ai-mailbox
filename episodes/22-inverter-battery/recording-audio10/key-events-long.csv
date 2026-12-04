@@ -1,0 +1,48 @@
+start,end,event,note
+0,3.47,New battery / 100% display,Do not equate full-charge display with a capacity test.
+3.96,11.72,Power cut / beep / inverter off / dark office,Audio contains spoken beep words; no added sound or audio changes.
+12.5,14.61,Seller promised three hours,Recorded story promise.
+15.27,19.81,Battery or inverter or another cause?,Preserve the mystery.
+22.61,26.64,1100 VA / 12 V / 150 Ah,Script reference values; ASR number tokens are noisy.
+27.12,33.07,Office loads / expected 250 W,"Illustrative setup, not measured equipment inventory."
+37.75,39.38,12.8 V battery reading,Recorded test result; do not label open-circuit voltage a conclusive capacity test.
+39.75,43.83,Battery under load,Recorded story check.
+44.21,51.69,Inverter charging and changeover,Recorded story check.
+54.62,58.17,Output load measurement,Show a true-power-capable meter when displaying watts; timing is not instrument verification.
+58.76,59.85,Expected 250 W,Keep intended load distinct from measured load.
+60.33,62.47,Meter shows 800 W,Main unexpected-load reveal.
+66.07,72.5,Switch individual MCBs / load drops,Follow isolation sequence; do not animate all loads switching together.
+73.13,76.02,Canteen MCB off / 500 W drop,Do not silently replace recorded 500 W with 550 W.
+76.55,81.24,Water cooler discovered,Extra circuit was connected to inverter line in the story.
+81.77,90.8,Battery tank / load tap analogy,Same stored energy drains faster at higher load.
+91.62,97.91,Runtime formula,Show hours = 12 × 150 × 0.8 × 0.5 / load W. The 0.5 usable fraction is spoken next.
+98.59,100.45,Half-battery usable assumption,"Illustrative usable-energy assumption, not universal battery advice."
+101.03,102.79,800 W / roughly fifty minutes,Arithmetic at stated assumptions is 54 min; recorded approximate fifty minutes remains unchanged.
+103.25,104.79,250 W / roughly three hours,Arithmetic at stated assumptions is 2.88 h; not a measured discharge test.
+107.42,121.04,Early quiz / two batteries / series vs parallel,"Keep all choices visually neutral. Compare the two arrangements, not either versus one battery."
+113.34,115.98,Series 24 V 150 Ah,Use reference script numbers; no actual rewiring instruction or hardware validation.
+116.31,118.87,Parallel 12 V 300 Ah,Use reference script numbers.
+121.41,125.41,Option A,Series / volts double / backup double. No correctness styling.
+125.63,129.63,Option B,Parallel / Ah double / backup double. No correctness styling.
+130.26,132.22,Option C,Both have the same backup. Keep neutral until later answer.
+132.65,134.61,Think / answer later,No extra silence was inserted.
+135.47,139.34,Fix / water cooler mains-only,Recorded change; no wiring work or sign-off performed.
+140.01,144.38,Label sockets / intended office loads,Keep allowed-load list in this illustrative setup.
+145.06,149.54,Recorded excluded loads,Do not generalize the recorded list to every inverter rating.
+150.68,153.82,Retest / 250 W,Keep the meter reading 250 W.
+154.26,156.5,Display estimated backup three hours,"Show as an estimate, not elapsed proof."
+157.02,159.25,Recorded whole-night line,Content mismatch with three-hour claim: owner review needed; do not fabricate an overnight discharge test.
+159.94,174.43,Factory UPS / overload / PLC stops,"Illustrative misuse example, no specific UPS overload test performed."
+175.33,189.16,Summary,No answer highlight yet.
+190.24,192.87,Return to quiz,Series or parallel?
+193.56,194.11,Answer C spoken,"Reveal/highlight C at 194.20 s (03:14.20), after the label."
+194.54,195.7,Both same backup,Nominal equal-energy comparison with compatible system assumptions.
+196.22,200.17,24 × 150 = 3600 Wh,Nominal energy of the two-battery series bank.
+200.9,204.48,12 × 300 = 3600 Wh,"Same nominal energy for parallel bank, not all usable AC energy."
+208.81,210.48,Why A/B are incomplete,Compare arrangements on total Wh.
+211.03,214.57,Match inverter DC voltage,Do not depict 24 V connected to a 12 V input.
+215.71,222.6,Comment question,Ask viewer loads and actual backup; no invented answer.
+223.28,230.94,Closing CTA,Preserve tail to 231.15 seconds.
+224.82,225.24,Like ask,ASR-assisted phrase cue.
+225.24,225.96,Share ask,ASR-assisted phrase cue.
+230.18,230.94,Subscribe ask,ASR-assisted phrase cue.

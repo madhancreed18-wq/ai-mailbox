@@ -1,0 +1,17 @@
+0|0.00|19.81|Pudhu battery. Full charge. Inverter display-la hundred percent. Current|prachanai? Inverter-ah? Illa vera edhavadhu-ah? Naama test panni kandupidippom.
+1|20.32|33.07|Idhu oru chinna factory office. Inverter aayiram nooru VA.|fan, rendu computer, CCTV. Mothamaa sumaar irunooru fifty watt.
+2|33.57|43.83|Mudhal suspect, battery. Full charge-la multimeter vachu paarppom. Twelve|pottu paathaa-um voltage nalla nikkudhu. Battery nalla dhaan irukku.
+3|44.21|51.69|Rendaavadhu suspect, inverter. Current irukkumbodhu battery-ai charge pannudhu. Current|pona udane output kudukkudhu. Inverter-um nalla dhaan velai seyyudhu.
+4|52.11|65.60|Moonaavadhu suspect, load. Current cut pannittu, inverter output wire-la|nooru watt. Moonu madangu. Edho onnu extra-vaa ulla irukku.
+5|66.07|81.24|Ovvoru MCB-aa off pannittu paarppom. Light off, meter konjam|water cooler. Wiring pannumbodhu, electrician adhaiyum inverter line-la koduthutaaru.
+6|81.77|90.80|Battery-ai oru water tank maadhiri nenachukkonga. Load dhaan tap.|tank sekkiram kaali. Moonu madangu load-na, moonu madangu sekkiram.
+7|91.62|106.54|Calculation simple. Twelve volt perukkal nooru fifty Ah perukkal|fifty watt-ku, moonu mani neram. Kadaikaaran sonnadhu correct dhaan.
+8|107.42|134.61|Inga oru quiz. Innoru battery vaangi, rendu twelve volt,|C. Rendum adhe backup. Yosichi vachukkonga. Answer kadaisila paarppom.
+9|135.47|149.54|Fix romba simple. Water cooler-ai mains-only line-ku maathurom. Inverter|Heater, iron box, cooler, motor, AC, inverter-la podave koodaadhu.
+10|150.68|159.25|Thirumba current cut. Clamp meter irunooru fifty watt. Display-la|moonu mani neram kaattudhu. Office raathiri muzhukka light eriyudhu.
+11|159.94|174.43|Factory-la idhe thappu innum periya prachanai. Control panel UPS|PLC off. Machine nikkum. UPS socket, control circuit-ku mattum.
+12|175.33|189.16|Summary. Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la|adhigam-na backup kammi. Moonu, inverter line-la periya load podaadheenga.
+13|190.24|195.70|Ippo quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe|quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe backup.
+14|196.22|214.57|Series-la twenty four perukkal nooru fifty, moonu aayiram six|endha voltage kekkudho, adhukku match aagura connection dhaan podanum.
+15|215.04|222.60|Ippo unga turn. Unga veetla illa factory-la inverter-la enna|enna enna connect pannirukeenga? Backup evlo varudhu? Comment-la sollunga.
+16|223.28|230.94|Indha video useful-aa irundhaa like pannunga, share pannunga. Innum|test panni solve panna, Factory Decode Tamil-ai subscribe pannunga.
