@@ -8,7 +8,7 @@ Current cut aana udane, inverter mains illa-nu sense pannudhu. Relay switch aagu
 
 Paththu millisecond-ku light off aagi on aanaa, nammaala paakkave mudiyaadhu. Fan suththi kittae irukkum. Adhanaala veetla ellaam smooth-aa theriyudhu.
 
-Aanaa control panel kadhaiye vera. Contactor coil, current pona udane drop aagidum. Motor contactor open, conveyor nikkudhu. PLC-ku power kudukkura twenty four volt SMPS, sila millisecond mattum dhaan output-ai hold pannum. Voltage keezha pona, PLC reset. Non-latched memory ellaam zero. Machine enga nikkudhu-nu PLC-ku theriyaadhu.
+Aanaa control panel kadhaiye vera. Contactor coil, current pona udane drop aagidum. Motor contactor open, conveyor nikkudhu. PLC-ku power kudukkura twenty four volt SMPS, sumaar paththu, irubadhu millisecond mattum dhaan output-ai hold pannum. Changeover adhai vida neram eduththaa, voltage keezha pogudhu, PLC reset. Non-latched memory ellaam zero. Machine enga nikkudhu-nu PLC-ku theriyaadhu.
 
 Inga oru quiz. Rendu twelve volt, nooru fifty Ah battery irukku. Series-la connect pannaa twenty four volt, nooru fifty Ah. Parallel-la connect pannaa twelve volt, munnooru Ah. Adhe load-ku endha connection adhiga backup kudukkum? Option A. Series, voltage double, adhanaala backup double. Option B. Parallel, Ah double, adhanaala backup double. Option C. Rendum adhe backup. Yosichi vachukkonga. Answer kadaisila paarppom.
 
