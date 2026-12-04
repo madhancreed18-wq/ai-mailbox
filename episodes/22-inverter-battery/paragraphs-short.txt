@@ -1,9 +1,9 @@
-Night shift. Factory-la thideernu current cut.
+Pudhu battery. Full charge. Inverter display-la hundred percent.
 
-Office light, fan ellaam apdiye eriyudhu. Inverter irukku.
+Current cut aagudhu. Oru mani neram kooda aagala. Beep, beep, beep. Inverter off.
 
-Aanaa conveyor machine mattum nikkudhu. Control panel-la PLC thirumba boot aagudhu.
+Kadaikaaran sonnadhu, moonu mani neram varum-nu.
 
-Light-ku inverter velai seyyudhu. PLC-ku mattum yen seyyala?
+Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah?
 
-Indha inverter mystery-ai, keezha link-la irukkura full video-la paarunga.
+Naama test panni kandupidichadhu, keezha link-la irukkura full video-la paarunga.

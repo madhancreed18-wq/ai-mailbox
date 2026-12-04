@@ -1,0 +1,39 @@
+Night shift. Factory-la thideernu current cut. Office light, fan ellaam apdiye eriyudhu. Inverter irukku. Aanaa conveyor machine mattum nikkudhu. Control panel-la PLC thirumba boot aagudhu. Machine ulla paadhi velai-la irundha product apdiye nikkudhu. Light-ku inverter velai seyyudhu. PLC-ku mattum yen seyyala? Indha prachanai-ai purinjukka, mudhalla inverter-kulla enna nadakkudhu-nu paarppom.
+
+Inverter-kulla moonu part. Onnu, charger. Mains AC-ai DC-aa maathi battery-ai charge pannudhu. Rendu, battery. Andha DC current-ai store pannudhu. Moonu, inverter section. Battery DC-ai thirumba AC-aa maathudhu. Idhoda oru changeover relay.
+
+Current irukkumbodhu, mains AC relay vazhiyaa neradiyaa load-ku pogudhu. Adhe neram charger battery-ai full charge-la vachirukkum. Inverter section summaa wait pannudhu.
+
+Current cut aana udane, inverter mains illa-nu sense pannudhu. Relay switch aagudhu. Inverter section battery-la irundhu AC create panna aarambikkudhu. Indha maaruradhukku oru chinna neram aagum. Adhu dhaan changeover time. Veetu inverter-la, UPS mode-la sumaar paththu millisecond. Normal mode-la irubadhu millisecond-ku mela.
+
+Paththu millisecond-ku light off aagi on aanaa, nammaala paakkave mudiyaadhu. Fan suththi kittae irukkum. Adhanaala veetla ellaam smooth-aa theriyudhu.
+
+Aanaa control panel kadhaiye vera. Contactor coil, current pona udane drop aagidum. Motor contactor open, conveyor nikkudhu. PLC-ku power kudukkura twenty four volt SMPS, sumaar paththu, irubadhu millisecond mattum dhaan output-ai hold pannum. Changeover adhai vida neram eduththaa, voltage keezha pogudhu, PLC reset. Non-latched memory ellaam zero. Machine enga nikkudhu-nu PLC-ku theriyaadhu.
+
+Inga oru quiz. Rendu twelve volt, nooru fifty Ah battery irukku. Series-la connect pannaa twenty four volt, nooru fifty Ah. Parallel-la connect pannaa twelve volt, munnooru Ah. Adhe load-ku endha connection adhiga backup kudukkum? Option A. Series, voltage double, adhanaala backup double. Option B. Parallel, Ah double, adhanaala backup double. Option C. Rendum adhe backup. Yosichi vachukkonga. Answer kadaisila paarppom.
+
+Innoru vishayam. Cheap inverter, pure sine wave kudukkaadhu. Square wave maadhiri step-step-aa kudukkum. Indha wave-la motor heat aagum, humming sound varum. SMPS-um stress aagum. Control panel-ku pure sine wave inverter dhaan venum.
+
+Solution, online UPS. Idhula changeover-e kidaiyaadhu. Current irundhaalum, illaatti-yum, load eppavume inverter section-la irundhu dhaan power edukkum. Mains irundhaa, adhu battery-ai charge pannum, inverter-ai feed pannum. Current pona, battery udane inverter-ai feed pannum. Load-ku oru millisecond kooda break illa.
+
+Factory-la ellaa load-aiyum UPS-la podave koodaadhu. Motor, heater maadhiri periya load, UPS-ai sekkiram kaali pannidum. Control circuit mattum. PLC, HMI, SMPS, sensor. Idhu mattum online UPS-la. Motor-ku generator illa mains.
+
+Ippo battery backup eppadi calculate pannuvom? Formula simple. Battery voltage, perukkal Ah, perukkal inverter efficiency, vagukkal load watt. Answer hours-la varum.
+
+Example. Control panel load nooru irubadhu watt. Oru twelve volt, nooru Ah battery. Efficiency point eight. Twelve perukkal nooru, aayiram irunooru. Perukkal point eight, tholaayirathu arubadhu. Vagukkal nooru irubadhu. Ettu mani neram.
+
+Aanaa lead acid battery-ai zero varaikkum discharge pannaa, battery life sekkiram mudinjidum. Paadhi varaikkum mattum use pannunga. Appo practical backup naalu mani neram.
+
+Inverter rating VA-la irukkum, watt-la illa. Watt kandupidikka, VA perukkal power factor point eight. Aayiram VA inverter, ettu nooru watt load varaikkum dhaan.
+
+Ippo factory-la thirumba current cut. Control panel online UPS-la irukku. Relay click sound illa. PLC reset aagala. Contactor drop aagala. Conveyor motor mattum nikkudhu, aanaa PLC-ku machine enga irukku-nu theriyum. Current vandha udane, adhe idathula irundhu continue pannudhu.
+
+Summary. Onnu, inverter-la changeover time irukku. Light-ku theriyaadhu, aanaa PLC, contactor-ku theriyum. Rendu, control circuit-ku online UPS, pure sine wave. Moonu, backup equals volt perukkal Ah perukkal efficiency vagukkal watt. Lead acid-ai paadhi varaikkum mattum use pannunga. Naalu, VA-ai watt-aa maatha point eight-aal perukkunga.
+
+Ippo quiz answer. Series-aa, parallel-aa, endha connection adhiga backup? Answer C. Rendum adhe backup.
+
+Series-la twenty four volt perukkal nooru fifty Ah, moonu aayiram six nooru watt hour. Parallel-la twelve volt perukkal munnooru Ah, adhe moonu aayiram six nooru watt hour. Battery-la store aagura energy watt hour-la dhaan. Connection maathinaa energy maaraadhu. Option A, Option B rendume, paadhi kadhai mattum paathu sonnadhu. Inverter-oda input voltage-ku match aagura connection dhaan podanum.
+
+Ippo unga turn. Unga factory-la illa veetla, inverter evlo VA? Endha load connect pannirukeenga? Backup evlo varudhu? Comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. Innum idhu maadhiri factory vishayangalai simple-aa purinjukka, Factory Decode Tamil-ai subscribe pannunga.
