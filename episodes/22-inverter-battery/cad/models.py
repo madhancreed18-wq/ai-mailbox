@@ -191,3 +191,95 @@ def drill():
     return dict(body=(barrel.union(grip).union(base),'drillorange'),trigger=(trig,'black'),chuck=(chuck,'black'),bit=(bit,'steel'))
 
 ASSETS=dict(clamp_meter=clamp_meter,multimeter=multimeter,probe=probe,inverter=inverter,battery=battery,mcb=mcb,db_box=db_box,wall_fan=wall_fan,water_cooler=water_cooler,ups=ups,drill=drill)
+
+def office_chair():
+    # Mid-back office chair: seat 480x470, seat height ~470, 5-star base Ø 640 (source: typical BIFMA task chair spec)
+    base=W("XY")
+    for i in range(5):
+        leg=rbox(300,40,28,0,8,(150,0,90)).rotate((0,0,0),(0,0,1),i*72)
+        base=base.union(leg)
+    hub=cylz(45,70,(0,0,65))
+    casters=W("XY")
+    for i in range(5):
+        a=math.radians(i*72);x,y=290*math.cos(a),290*math.sin(a)
+        casters=casters.union(cylx(28,30,(x,y,30)).rotate((x,y,0),(x,y,1),i*72))
+    lift=cylz(16,260,(0,0,130)).union(cylz(24,120,(0,0,130)))
+    seat=rbox(480,470,70,60,25,(0,0,430))
+    back=rbox(460,60,520,60,25,(0,215,760)).rotate((0,215,500),(1,215,500),-8)
+    spine=rbox(60,30,260,10,5,(0,240,480))
+    arms=W("XY")
+    for s in(-1,1): arms=arms.union(rbox(30,40,200,8,5,(s*255,30,520))).union(rbox(60,260,30,12,8,(s*255,10,630)))
+    return dict(base=(base.union(hub),'chromedark'),casters=(casters,'black'),lift=(lift,'chrome'),seat=(seat,'fabric'),back=(back,'fabric'),frame=(spine.union(arms),'black'))
+
+def monitor():
+    # 22" monitor: 500 x 300 panel, 12 mm bezel (source: typical 21.5" LED monitor)
+    panel=rbox(500,22,300,6,3,(0,0,330))
+    neck=rbox(40,30,170,8,4,(0,25,215))
+    foot=rbox(220,170,14,40,6,(0,20,7))
+    scr=rbox(476,1,276,2,0,(0,-11.6,334))
+    return dict(panel=(panel.union(neck).union(foot),'black'),screen=(scr,'screen'))
+
+def cpu_tower():
+    b=rbox(180,400,400,6,3,(0,0,200))
+    face=rbox(176,4,396,6,0,(0,-200,200))
+    pw=cyly(9,4,(0,-203,350));led=rbox(40,3,4,1,0,(0,-203,330))
+    return dict(case=(b,'black'),face=(face,'upsdark'),power=(pw,'grey'),led=(led,'led'))
+
+def desk():
+    # Office desk 1400 x 700 x 750 with 3-drawer pedestal (source: Godrej/Featherlite office desk)
+    top=rbox(1400,700,25,8,3,(0,0,738))
+    ped=rbox(420,620,700,4,2,(450,0,370))
+    drw=W("XY")
+    for i,h in enumerate([150,150,330]):
+        z=[640,480,250][i];drw=drw.union(rbox(400,6,h-12,4,1,(450,-313,z)))
+    hnd=W("XY")
+    for z in(640,480,330): hnd=hnd.union(rbox(120,14,12,5,2,(450,-322,z+40)))
+    leg=rbox(30,620,700,3,1,(-680,0,370))
+    modesty=rbox(1100,18,380,2,1,(-120,320,520))
+    return dict(top=(top,'woodlight'),pedestal=(ped.union(leg).union(modesty),'deskgrey'),drawers=(drw,'woodlight'),handles=(hnd,'chrome'))
+
+def keyboard():
+    b=rbox(440,140,18,8,3,(0,0,9))
+    keys=W("XY")
+    for r in range(5):
+        for c in range(15): keys=keys.union(rbox(22,20,5,3,0,(-180+c*26,-50+r*25,20)))
+    mouse=W("XY").ellipse(32,55).extrude(25).edges(">Z").fillet(10).translate((290,0,0))
+    return dict(base=(b,'black'),keys=(keys,'grey'),mouse=(mouse,'black'))
+
+def file_cabinet():
+    # 4-drawer steel filing cabinet 470 x 620 x 1330 (source: Godrej 4-drawer)
+    b=rbox(470,620,1330,4,2,(0,0,665))
+    drw=W("XY");hnd=W("XY")
+    for i in range(4):
+        z=160+i*325;drw=drw.union(rbox(440,6,300,4,1,(0,-312,z)));hnd=hnd.union(rbox(140,20,24,6,3,(0,-322,z+60)));hnd=hnd.union(rbox(60,3,30,2,0,(0,-316,z+110)))
+    return dict(body=(b,'cabgrey'),drawers=(drw,'cabgrey2'),handles=(hnd,'chrome'))
+
+def wall_clock():
+    rim=W("XZ").circle(160).circle(145).extrude(25,both=True)
+    face=W("XZ").circle(146).extrude(6,both=True).translate((0,8,0))
+    ticks=W("XY")
+    for i in range(12):
+        ticks=ticks.union(W("XY").box(6,3,22 if i%3==0 else 12).translate((0,-1,125)).rotate((0,0,0),(0,1,0),i*30))
+    h1=W("XY").box(8,3,80).translate((0,-3,36)).rotate((0,0,0),(0,1,0),-60)
+    h2=W("XY").box(5,3,115).translate((0,-5,52)).rotate((0,0,0),(0,1,0),70)
+    return dict(rim=(rim,'black'),face=(face,'white'),marks=(ticks.union(h1).union(h2),'black'))
+
+def door():
+    # Flush door 900 x 2100 with frame and lever handle
+    fr=rbox(1000,120,2160,0,0,(0,0,1080)).cut(rbox(900,200,2100,0,0,(0,0,1050)))
+    leaf=rbox(890,40,2090,0,3,(0,0,1048))
+    pane=rbox(300,8,700,10,0,(0,-22,1450))
+    lever=cyly(22,40,(360,-40,1000)).union(rbox(120,20,18,6,4,(310,-62,1000)))
+    return dict(frame=(fr,'woodlight'),leaf=(leaf,'wooddoor'),pane=(pane,'glass'),lever=(lever,'chrome'))
+
+def plant():
+    pot=W("XY").circle(140).workplane(offset=320).circle(170).loft().translate((0,0,0))
+    soil=cylz(160,10,(0,0,300))
+    leaves=W("XY")
+    for i in range(9):
+        a=i*40;h=500+(i%3)*160
+        lf=W("XY").ellipse(40,14).extrude(h).translate((0,0,300)).rotate((0,0,300),(1,0,300),18+(i%3)*8).rotate((0,0,0),(0,0,1),a)
+        leaves=leaves.union(lf)
+    return dict(pot=(pot,'potwhite'),soil=(soil,'soil'),leaves=(leaves,'leaf'))
+
+ASSETS.update(office_chair=office_chair,monitor=monitor,cpu_tower=cpu_tower,desk=desk,keyboard=keyboard,file_cabinet=file_cabinet,wall_clock=wall_clock,door=door,plant=plant)
