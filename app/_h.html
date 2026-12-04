@@ -2334,6 +2334,8 @@ const TPL={
  ep21test:{name:'EP21 test',desc:'wash test',style:'white',scenes:[]},
  ep21:{name:'EP21 – car wash',desc:'Step skip in one scan',style:'white',scenes:[]},
  ep21s:{name:'EP21 Short',desc:'Brush skipped hook',style:'white',scenes:[]},
+ ep22:{name:'EP22 – inverter backup',desc:'Factory office backup',style:'white',scenes:[]},
+ ep22short:{name:'EP22 Short',desc:'inverter short',style:'white',scenes:[]},
  ep22test:{name:'EP22 test',desc:'office test',style:'white',scenes:[]},
  ep22assets:{name:'EP22 assets',desc:'CAD assets',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
@@ -6159,7 +6161,7 @@ function g3Office(){const B=g3Base('#d9dee4'),{T,S,cam,M,box,cyl,tex,label}=B;ca
   const tileT=rep(tex((c,w,h)=>{c.fillStyle='#cdbfa8';c.fillRect(0,0,w,h);c.strokeStyle='#a8977d';c.lineWidth=3;c.strokeRect(0,0,w,h)},128,128),10,8);
   const wallM=new T.MeshStandardMaterial({color:'#e9dcc2',roughness:.9}),wallM2=new T.MeshStandardMaterial({color:'#b9d3e3',roughness:.9});
   const floor=new T.Mesh(new T.PlaneGeometry(14,9),new T.MeshStandardMaterial({map:tileT,roughness:.55,envMapIntensity:.6}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;S.add(floor);
-  box(14,3.4,.2,wallM,0,1.7,-4.5);box(.2,3.4,9,wallM2,-7,1.7,0);box(14,.12,.24,M('#94a3b8',{r:.6}),0,.06,-4.38);
+  box(14,3.4,.2,wallM,0,1.7,-4.5);const ceil=box(14,.12,9,new T.MeshStandardMaterial({color:'#f1efe9',roughness:.95}),0,3.46,0);ceil.visible=false;box(.2,3.4,9,wallM2,-7,1.7,0);box(14,.12,.24,M('#94a3b8',{r:.6}),0,.06,-4.38);
   /* partition to canteen (right) */
   box(.15,2.4,4.2,M('#cbd5e1',{r:.5}),3.2,1.2,-2.4);box(.12,.08,4.2,M('#64748b',{m:.5}),3.2,2.44,-2.4);
   label('CANTEEN',1.6,.36,5.1,2.9,-4.38,S,{size:110,color:'#475569'});label('OFFICE',1.4,.36,-2,2.9,-4.38,S,{size:110,color:'#475569'});
@@ -6193,7 +6195,7 @@ function g3Office(){const B=g3Base('#d9dee4'),{T,S,cam,M,box,cyl,tex,label}=B;ca
   
   const cable=(pts,col,r=.025)=>{const cu=new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)));const m=new T.Mesh(new T.TubeGeometry(cu,60,r,10),M(col,{r:.5}));m.castShadow=true;S.add(m);return m};
   cable([[-6.7,.72,3.446],[-6.72,.8,3.4],[-6.8,.78,3.0],[-6.84,.6,2.5],[-6.86,.3,2.14]],'#dc2626',.012);cable([[-6.7,.72,2.854],[-6.74,.8,2.8],[-6.83,.55,2.4],[-6.86,.28,2.08]],'#111827',.012);
-  const outC=cable([[-6.75,.25,1.58],[-6.4,.28,1.2],[-5.96,.3,.92],[-6.3,.3,.7],[-6.64,.3,.48],[-6.85,.6,-.3],[-6.85,1.1,-2.0],[-6.85,1.45,-3.0]],'#1d4ed8');
+  const outC=cable([[-6.75,.25,1.58],[-6.74,.3,1.0],[-6.55,.3,.54],[-6.3,.3,.7],[-6.2,.3,.765],[-6.01,.29,.47],[-5.96,.03,.3],[-6.1,.02,-.6],[-6.86,.05,-1.0],[-6.88,1.1,-2.4],[-6.88,1.45,-3.0]],'#1d4ed8',.013);
   /* water cooler (canteen) */
   const WC=new T.Group();WC.position.set(5.6,0,-4.1);S.add(WC);const wcLed=new T.MeshStandardMaterial({color:'#111',emissive:'#38bdf8',emissiveIntensity:0});WC.add(e22asset('water_cooler',1,{lamps:wcLed}));label('WATER COOLER',.42,.07,0,1.12,.277,WC,{size:60,color:'#334155'});
   box(1.6,.06,.7,M('#a8a29e',{r:.5}),4.1,.76,-3.9);[3.4,4.8].forEach(x=>box(.06,.74,.6,M('#78716c'),x,.37,-3.9));
@@ -6220,14 +6222,14 @@ function g3Office(){const B=g3Base('#d9dee4'),{T,S,cam,M,box,cyl,tex,label}=B;ca
     const st=(k,d=0)=>k?e15step(k,tl,d):d,ln=(k,d=0)=>k?e20u(k,tl):d;
     const mains=st(e.mains,1),inv=st(e.inv,1),powered=mains||inv,mcb=[0,1,2,3].map(i=>st(e.mcb&&e.mcb[i],1)),cool=st(e.cooler,1);
     const lightOn=powered&&mcb[0],fanOn=powered&&mcb[1],pcOn=powered&&mcb[2],coolOn=powered&&mcb[3]&&cool;
-    tubes.forEach(t=>t.material.emissiveIntensity=lightOn?1.6:0);lamps.forEach(l=>l.intensity=lightOn?5:0);B.hemi.intensity=lightOn?.55:.06;B.key.intensity=lightOn?1.2:.08;B.rim.intensity=lightOn?.3:.03;S.environmentIntensity=lightOn?.45:.04;S.background&&S.background.set&&S.background.set(lightOn?'#cfd6dd':'#1c2330');
+    tubes.forEach(t=>t.material.emissiveIntensity=lightOn?1.6:0);lamps.forEach(l=>l.intensity=lightOn?5:0);const amb=e.amb||0;B.hemi.intensity=lightOn?.55:Math.max(.06,amb);B.key.intensity=lightOn?1.2:Math.max(.08,amb*1.5);B.rim.intensity=lightOn?.3:.03;S.environmentIntensity=lightOn?.45:.04;S.background&&S.background.set&&S.background.set(lightOn?'#cfd6dd':'#1c2330');
     fans.forEach((f,i)=>f.rotation.z=fanOn?tl*14+i:i);pcs.forEach(m=>m.color.set(pcOn?'#ffffff':'#0b0f14'));ccLed.emissiveIntensity=powered?1.5:0;wcLed.emissiveIntensity=coolOn?2:0;
     mcbs.forEach((o,i)=>{o.k.position.y=mcb[i]?0:-.008;o.m.color.set(mcb[i]?'#2563eb':'#94a3b8')});
     const pct=Math.round(ln(e.pct,100)),bk=e.bk?e.bk.reduce((a,b)=>tl>=b[0]?b[1]:a,''):'';drawIv(inv&&!mains?'batt':mains?'mains':'off',pct,bk);ivLedM.emissive.set(mains?'#f59e0b':'#22c55e');ivLedM.emissiveIntensity=(mains||inv)?2.2:0;
     const cmv=e.cm?Math.round(ln(e.cm)):null;CM.g.visible=cmv!=null&&tl>=(e.cmT||-1e9);if(CM.g.visible)meterTxt(CM,cmv+'W',cmv>400?'#b91c1c':'#0f172a');
     MM.g.visible=tl>=(e.mmT??1e9)&&tl<(e.mmT2??1e9);(MM.ex||[]).forEach(x=>x.visible=MM.g.visible);if(MM.g.visible)meterTxt(MM,(e.mmV||'12.8')+'V');
     drawUps(st(e.ovl,0)?'OVERLOAD':'ONLINE');plcM.emissiveIntensity=st(e.plcOff,0)?0:.25;
-    cam.fov=e.fov||24;g3camKeys(cam,e.cam||[[0,9,7.5,11,-1,1,-1]],tl);cam.near=.1;cam.updateProjectionMatrix()}}}
+    ceil.visible=!!e.ceil;cam.fov=e.fov||24;g3camKeys(cam,e.cam||[[0,9,7.5,11,-1,1,-1]],tl);cam.near=.1;cam.updateProjectionMatrix()}}}
 G3_BUILD.office22=g3Office;
 /* EP22 CAD assets (CadQuery → int16 0.1mm). CAD Z-up, front −Y → three: (X, Z, −Y)/1000 m */
 const E22MAT={};function e22mat(m){if(E22MAT[m])return E22MAT[m];const P=(o)=>new THREE.MeshPhysicalMaterial(o),S=(c,r=.5,mt=0,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,metalness:mt},o));
@@ -8892,6 +8894,159 @@ async function buildEp21Test(){stopAudio();S.playing=false;S.scenes=[];S.sel=nul
   const C=[[0,-10,13,15,.5,.6,0],[0,-4,15,17,.4,.6,0],[0,.4,2.7,-.7,.55,1.15,1.98],[0,2,10,24,8,.5,6]];
   C.forEach((c,i)=>add({shot:'wash21',cars:[car],y0:[[-1e3,0]],arm:[[-1e3,0]],y2:[[-1e3,0]],y3:[[-1e3,0]],y4:[[-1e3,1]],cam:[c]},[i*8,i*8+8]));
   S.captions=false;S.showHand=false;S.cur=0;S.pin=false;S.t=1;refresh()}
+/*EP22C*/const EP22_A=[[0.0, 1.94, 0], [1.94, 2.91, 0], [2.91, 4.85, 0], [4.85, 6.14, 0], [6.14, 7.76, 0], [7.76, 8.93, 0], [8.93, 9.94, 0], [9.94, 11.36, 0], [11.36, 13.78, 0], [13.78, 15.12, 0], [15.12, 16.09, 0], [16.09, 17.5, 0], [17.5, 19.24, 0], [19.85, 22.02, 1], [22.02, 23.94, 1], [23.94, 26.37, 1], [26.37, 30.06, 1], [30.06, 32.48, 1], [33.22, 34.72, 2], [34.72, 36.92, 2], [36.92, 38.42, 2], [38.42, 39.25, 2], [39.25, 41.63, 2], [41.63, 43.25, 2], [43.99, 45.68, 3], [45.68, 48.1, 3], [48.1, 50.07, 3], [50.07, 52.13, 3], [52.78, 54.47, 4], [54.47, 58.25, 4], [58.25, 60.03, 4], [60.03, 62.3, 4], [62.3, 63.46, 4], [63.46, 65.42, 4], [66.23, 68.36, 5], [68.36, 70.45, 5], [70.45, 72.19, 5], [72.19, 75.21, 5], [75.21, 76.94, 5], [76.94, 80.63, 5], [81.38, 83.99, 6], [83.99, 85.14, 6], [85.14, 87.57, 6], [87.57, 90.05, 6], [90.94, 92.36, 7], [92.36, 96.03, 7], [96.03, 100.19, 7], [100.19, 102.16, 7], [102.16, 104.77, 7], [104.77, 107.8, 7], [107.8, 111.28, 7], [112.06, 113.44, 8], [113.44, 117.9, 8], [117.9, 121.14, 8], [121.14, 124.06, 8], [124.06, 126.81, 8], [126.81, 127.93, 8], [127.93, 130.95, 8], [130.95, 132.07, 8], [132.07, 135.09, 8], [135.09, 136.21, 8], [136.21, 137.85, 8], [137.85, 139.55, 8], [139.55, 141.57, 8], [142.06, 143.71, 9], [143.71, 146.96, 9], [146.96, 149.3, 9], [149.3, 151.92, 9], [151.92, 156.37, 9], [157.33, 158.82, 10], [158.82, 160.81, 10], [160.81, 163.39, 10], [163.39, 166.47, 10], [167.41, 170.25, 11], [170.25, 176.17, 11], [176.17, 177.15, 11], [177.15, 178.48, 11], [178.48, 182.05, 11], [182.05, 184.94, 11], [184.94, 189.15, 11], [189.15, 193.02, 11], [193.02, 194.29, 11], [194.56, 195.63, 12], [195.63, 200.2, 12], [200.2, 202.78, 12], [202.78, 204.99, 12], [204.99, 208.27, 12], [208.27, 211.92, 12], [212.9, 214.31, 13], [214.31, 216.02, 13], [216.02, 217.04, 13], [217.04, 218.55, 13], [218.99, 223.03, 14], [223.03, 227.03, 14], [227.03, 228.87, 14], [228.87, 230.98, 14], [230.98, 232.73, 14], [232.73, 237.04, 14], [237.67, 238.65, 15], [238.65, 241.7, 15], [241.7, 242.87, 15], [242.87, 244.03, 15], [244.5, 247.43, 16], [247.43, 251.84, 16]];const EP22_ON={"0": 0.0, "1": 19.85, "2": 33.22, "3": 43.99, "4": 52.78, "5": 66.23, "6": 81.38, "7": 90.94, "8": 112.06, "9": 142.06, "10": 157.33, "11": 167.41, "12": 194.56, "13": 212.9, "14": 218.99, "15": 237.67, "16": 244.5};const EP22_POSE=[[0.0, "talk_a"], [1.94, "explain_a"], [2.91, "talk_b"], [4.85, "point_level"], [6.14, "talk_c"], [7.76, "worry2"], [8.93, "talk_d"], [9.94, "talk_a"], [11.36, "explain_a"], [13.78, "talk_b"], [15.12, "point_level"], [16.09, "talk_c"], [17.5, "worry2"], [19.85, "talk_d"], [22.02, "talk_a"], [23.94, "explain_a"], [26.37, "talk_b"], [30.06, "point_level"], [33.22, "talk_c"], [34.72, "worry2"], [36.92, "talk_d"], [38.42, "talk_a"], [39.25, "explain_a"], [41.63, "talk_b"], [43.99, "point_level"], [45.68, "talk_c"], [48.1, "worry2"], [50.07, "talk_d"], [52.78, "talk_a"], [54.47, "explain_a"], [58.25, "talk_b"], [60.03, "point_level"], [62.3, "talk_c"], [63.46, "worry2"], [66.23, "talk_d"], [68.36, "talk_a"], [70.45, "explain_a"], [72.19, "talk_b"], [75.21, "point_level"], [76.94, "talk_c"], [81.38, "worry2"], [83.99, "talk_d"], [85.14, "talk_a"], [87.57, "explain_a"], [90.94, "talk_b"], [92.36, "point_level"], [96.03, "talk_c"], [100.19, "worry2"], [102.16, "talk_d"], [104.77, "talk_a"], [107.8, "explain_a"], [112.06, "talk_b"], [113.44, "point_level"], [117.9, "talk_c"], [121.14, "worry2"], [124.06, "talk_d"], [126.81, "talk_a"], [127.93, "explain_a"], [130.95, "talk_b"], [132.07, "point_level"], [135.09, "talk_c"], [136.21, "worry2"], [137.85, "talk_d"], [139.55, "talk_a"], [142.06, "explain_a"], [143.71, "talk_b"], [146.96, "point_level"], [149.3, "talk_c"], [151.92, "worry2"], [157.33, "talk_d"], [158.82, "talk_a"], [160.81, "explain_a"], [163.39, "talk_b"], [167.41, "point_level"], [170.25, "talk_c"], [176.17, "worry2"], [177.15, "talk_d"], [178.48, "talk_a"], [182.05, "explain_a"], [184.94, "talk_b"], [189.15, "point_level"], [193.02, "talk_c"], [194.56, "worry2"], [195.63, "talk_d"], [200.2, "talk_a"], [202.78, "explain_a"], [204.99, "talk_b"], [208.27, "point_level"], [212.9, "talk_c"], [214.31, "worry2"], [216.02, "talk_d"], [217.04, "talk_a"], [218.99, "explain_a"], [223.03, "talk_b"], [227.03, "point_level"], [228.87, "talk_c"], [230.98, "worry2"], [232.73, "talk_d"], [237.67, "talk_a"], [238.65, "explain_a"], [241.7, "talk_b"], [242.87, "point_level"], [244.5, "talk_c"], [247.43, "worry2"]];const EP22_NARR=252.13;const EP22_SA=[[0.0, 2.13, 0], [2.13, 3.29, 0], [3.29, 5.61, 0], [6.35, 7.84, 1], [7.84, 9.7, 1], [9.7, 11.05, 1], [11.05, 12.22, 1], [12.22, 13.85, 1], [14.53, 16.88, 2], [17.43, 18.43, 3], [18.43, 19.16, 3], [19.16, 20.22, 3], [20.65, 24.5, 4]];const EP22_SNARR=24.75;/*EP22E*/
+/* ---- EP22 shots: tank analogy + battery bank ---- */
+function g3Tank22(){const B=g3Base('#dfe6ee'),{T,S,cam,M,box,cyl}=B;
+  box(10,.04,6,M('#c9ced5',{r:.9}),0,-.02,0);box(10,4,.08,M('#e8edf2',{r:.95}),0,2,-1.6);const st=M('#8b939c',{m:.7,r:.4});
+  const glass=new T.MeshPhysicalMaterial({color:'#e2e8f0',roughness:.15,transmission:.6,thickness:.03,transparent:true,opacity:.3,side:T.DoubleSide,depthWrite:false});
+  const tanks=[-1.25,1.25].map(x=>{const TB=.95,TR=.55,TH=1.3;[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>box(.06,TB,.06,st,x+a*.42,TB/2,b*.42));box(.95,.05,.95,st,x,TB,0);
+    const g=new T.Mesh(new T.CylinderGeometry(TR,TR,TH,48,1,true),glass);g.position.set(x,TB+.03+TH/2,0);S.add(g);cyl(TR+.01,TR+.01,.04,M('#94a3b8',{m:.5}),x,TB+.04,0);
+    const wm=new T.MeshPhysicalMaterial({color:'#38bdf8',roughness:.1,transmission:.25,transparent:true,opacity:.85});const wg=new T.CylinderGeometry(TR-.02,TR-.02,1,40);wg.translate(0,.5,0);const w=new T.Mesh(wg,wm);w.position.set(x,TB+.06,0);S.add(w);
+    const p=cyl(.04,.04,.4,M('#cbd5e1',{m:.8,r:.25}),x,TB-.12,TR+.05);p.rotation.x=Math.PI/2;const tp=cyl(.06,.05,.12,M('#e5e7eb',{m:.9,r:.2}),x,TB-.12,TR+.28);
+    const sg=new T.CylinderGeometry(.05,.05,1,16);sg.translate(0,-.5,0);const s=new T.Mesh(sg,new T.MeshPhysicalMaterial({color:'#7dd3fc',roughness:.05,transparent:true,opacity:.8}));s.position.set(x,TB-.2,TR+.3);s.scale.y=TB-.25;S.add(s);
+    cyl(.22,.18,.25,M('#64748b',{r:.5}),x,.125,TR+.3);return{w,s}});
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.6;const lv=(k,d)=>k?e20u(k,tl):d;
+    tanks.forEach((t,i)=>{const l=Math.max(.002,lv(i?e.l2:e.l1,1)),f=lv(i?e.f2:e.f1,0);t.w.scale.y=1.26*l;t.s.visible=f>.01&&l>.01;t.s.scale.x=t.s.scale.z=Math.max(.05,f)*(1+.08*Math.sin(tl*30+i))});
+    g3camKeys(cam,e.cam||[[0,0,1.55,5.4,0,1.15,0]],tl)}}}
+G3_BUILD.tank22=g3Tank22;
+function g3Bank22(){const B=g3Base('#e3e8ee'),{T,S,cam,M,box}=B;cam.fov=30;cam.updateProjectionMatrix();
+  const fl=new T.Mesh(new T.PlaneGeometry(8,6),new T.MeshStandardMaterial({color:'#cfd5dc',roughness:.85}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);box(8,3,.06,M('#e9edf2',{r:.95}),0,1.5,-1.2);
+  const b1=e22asset('battery',1),b2=e22asset('battery',1);b1.position.x=-.32;b2.position.x=.32;S.add(b1,b2);
+  const y=.474,P1=[-.5175,y,0],N1=[-.1225,y,0],P2=[.1225,y,0],N2=[.5175,y,0];
+  const tube=(pts,col,r=.011)=>{const cu=new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)));const m=new T.Mesh(new T.TubeGeometry(cu,50,r,10),M(col,{r:.45}));m.castShadow=true;S.add(m);return m};
+  const arc=(a,b,h,col,dz=0)=>tube([a,[a[0],a[1]+h*.6,a[2]+dz],[(a[0]+b[0])/2,a[1]+h,(a[2]+b[2])/2+dz],[b[0],b[1]+h*.6,b[2]+dz],b],col);
+  const lead=(a,col,dx)=>tube([a,[a[0],a[1]+.12,a[2]],[a[0]+dx*.5,a[1]+.32,a[2]-.05],[a[0]+dx,a[1]+.42,a[2]-.1]],col);
+  const G={one:[lead(P1,'#dc2626',-.15),lead(N1,'#111827',.15)],series:[arc(N1,P2,.12,'#111827'),lead(P1,'#dc2626',-.15),lead(N2,'#111827',.15)],
+    parallel:[arc(P1,P2,.26,'#dc2626',.03),arc(N1,N2,.18,'#111827',-.03),lead(P1,'#dc2626',-.15),lead(N2,'#111827',.15)]};
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.7;
+    const md=(e.mode||[]).reduce((a,b)=>tl>=b[0]?b[1]:a,'two');b2.visible=md!=='one';Object.entries(G).forEach(([k,ms])=>ms.forEach(m=>m.visible=false));(G[md]||[]).forEach(m=>m.visible=true);
+    g3camKeys(cam,e.cam||[[0,-.35,1.15,1.95,-.35,.32,0]],tl)}}}
+G3_BUILD.bank22=g3Bank22;
+async function buildEp22(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}
+  const A=EP22_A,NARR=EP22_NARR,END=NARR+.4;S.g3q=.9;
+  const s=newScene({name:'EP22 – inverter backup',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,PS:PS0,card,presenter}=K,RED=NG.red,GRN=NG.grn,BLU=NG.blue,ORG='#f59e0b',NAV=NG.navy,PUR='#7c3aed';
+  const PS=k=>EP22_ON[k]!=null?EP22_ON[k]-.12:PS0(k),PE=k=>k>=16?END:PS(k+1),P=(a,b=a)=>[PS(a),PE(b)];
+  const chip=(t,win,bg=NAV,o={})=>card(o.x??28,o.y??22,o.w||Math.min(820,64+t.length*17),62,t,[win[0],win[1]-.3],{bg,size:28,...o});
+  const rc=(t,win,o={})=>card(o.x??700,o.y??620,o.w??550,o.h||74,t,[win[0],win[1]-.3],{size:o.size||27,...o});
+  const bg=(win,col='#dde4eb')=>ng('fill',{x:0,y:0,w:W,h:H,col,noPop:true},win);
+  const erase=(t,col='#eef1f5')=>ng('erase',{ts:t-1.12,ed:1.0,pop:.01,x:0,y:0,w:W,h:H,col,noPop:true},[t-1.12,t+.08]);
+  const c7=(t,v)=>[t,...v.slice(1)];
+  const off=(win,o)=>ng('g3',{shot:'office22',x:0,y:0,w:W,h:H,noPop:true,...o},win);
+  const WIDE=[0,3.5,4.8,7.5,-1.5,.9,-1.2],IVW=[0,-4.6,1.4,2.6,-6.6,.45,2.5],LCD=[0,-6.0,.45,2.05,-6.64,.33,2.0],BAT=[0,-4.7,1.25,3.0,-6.55,.45,3.1],MMC=[0,-5.75,.45,3.15,-6.25,.2,3.15],
+    CMW=[0,-5.35,.8,1.55,-6.4,.3,1.0],CMC=[0,-5.8,.45,1.02,-6.29,.2,.72],DBW=[0,-5.1,1.7,-3.4,-6.9,1.65,-3.4],DBC=[0,-5.9,1.6,-3.4,-6.9,1.6,-3.4],COOL=[0,4.2,1.4,-1.8,5.6,.8,-4.0],DESK=[0,-1.5,1.8,1.5,-3,1.0,-3],UPSC=[0,2.7,1.5,1.2,5.1,.75,.85],CPC=[0,4.3,1.5,1.4,5.42,1.4,1.4];
+  const ON=[[-1e3,1]],ALL=[ON,ON,ON,ON];
+  /* ===== P0 hook ===== */
+  bg([0,PS(1)]);
+  off([0,PS(1)],{mains:[[-1e3,1],[T(0,3),0]],inv:[[-1e3,1],[T(0,6),0]],mcb:ALL,pct:[[-1e3,100],[T(0,4),100],[T(0,5),4]],bk:[[-1e3,'FULL'],[T(0,3),'3:00 left?'],[T(0,4)+.6,'0:35 left'],[T(0,5)-.3,'LOW']],
+    cam:[c7(0,WIDE),c7(T(0,2),LCD),c7(T(0,3)+.6,WIDE),c7(T(0,5),LCD),c7(T(0,7),WIDE),c7(T(0,9),BAT),c7(T(0,10),IVW),c7(T(0,12),WIDE)]});
+  chip('Factory office · new battery',[.3,T(0,1)]);chip('Full charge – 100%',[T(0,1),T(0,3)],GRN);chip('POWER CUT',[T(0,3),T(0,4)],RED);chip('Not even 1 hour…',[T(0,4),T(0,5)],ORG);
+  chip('BEEP · BEEP · BEEP',[T(0,5),T(0,6)],RED);chip('Inverter OFF – office dark',[T(0,6),T(0,8)],RED);card(330,250,620,110,'Shop said: 3 hours backup',[T(0,8),T(0,9)],{size:40,bg:'#fef3c7'});
+  ['Battery?','Inverter?','Something else?'].forEach((t,i)=>card(90+i*380,560,330,90,t,[T(0,9+i),PS(1)-.3],{size:36,bg:['#dbeafe','#ede9fe','#fee2e2'][i]}));chip("Let's test & find it",[T(0,12),PS(1)],NAV);
+  /* ===== P1 setup ===== */
+  erase(PS(1),'#dde4eb');bg(P(1));
+  off(P(1),{mains:ON,inv:ON,mcb:ALL,cooler:ON,pct:[[-1e3,100]],cam:[c7(0,WIDE),c7(T(1,1),IVW),c7(T(1,2),BAT),c7(T(1,3),DESK),c7(T(1,4)+.4,WIDE)]});
+  chip('Small factory office',[T(1,0),T(1,1)]);chip('Inverter 1100 VA',[T(1,1),T(1,2)],BLU);chip('Battery 12 V · 150 Ah',[T(1,2),T(1,3)],GRN);
+  rc('6 tube lights · 4 fans · 2 PCs · CCTV',[T(1,3),PE(1)],{y:540});rc('Total ≈ 250 W',[T(1,4),PE(1)],{bg:'#dcfce7',size:32});
+  /* ===== P2 battery ===== */
+  erase(PS(2),'#dde4eb');bg(P(2));
+  off(P(2),{mains:ON,inv:ON,mcb:ALL,cooler:ON,pct:[[-1e3,100]],mmT:T(2,1)-.4,mmT2:PE(2)+1,mmV:'12.8',cam:[c7(0,BAT),c7(T(2,2),MMC),c7(T(2,4)+.3,BAT)]});
+  chip('Suspect 1: BATTERY',[PS(2),PE(2)],BLU);rc('Multimeter at full charge',[T(2,1),T(2,2)]);rc('12.8 V ✓',[T(2,2),T(2,4)],{bg:'#dcfce7',size:34});rc('With load – voltage holds ✓',[T(2,4),T(2,5)],{bg:'#dcfce7'});rc('Battery is OK ✓',[T(2,5),PE(2)],{bg:GRN,size:32});
+  /* ===== P3 inverter ===== */
+  erase(PS(3),'#dde4eb');bg(P(3));
+  off(P(3),{mains:[[-1e3,1],[T(3,2),0]],inv:ON,mcb:ALL,cooler:ON,pct:[[-1e3,82],[T(3,2),96]],bk:[[-1e3,'CHARGING'],[T(3,2),'BATTERY']],cam:[c7(0,IVW),c7(T(3,1),LCD),c7(T(3,3)+.3,WIDE)]});
+  chip('Suspect 2: INVERTER',[PS(3),PE(3)],PUR);rc('Mains ON → charges the battery ✓',[T(3,1),T(3,2)],{bg:'#dbeafe'});rc('Mains OFF → output at once ✓',[T(3,2),T(3,3)],{bg:'#dbeafe'});rc('Inverter is OK ✓',[T(3,3),PE(3)],{bg:GRN,size:32});
+  /* ===== P4 load ===== */
+  erase(PS(4),'#dde4eb');bg(P(4));
+  off(P(4),{mains:[[-1e3,1],[T(4,1),0]],inv:ON,mcb:ALL,cooler:ON,pct:[[-1e3,100]],cm:[[-1e3,0],[T(4,1)+.8,0],[T(4,3)-.3,780],[T(4,3),800]],cmT:T(4,1)+.4,cam:[c7(0,WIDE),c7(T(4,1)+.6,CMW),c7(T(4,3),CMC),c7(T(4,5),CMW)]});
+  chip('Suspect 3: LOAD',[PS(4),PE(4)],ORG);rc('Clamp meter on the inverter output',[T(4,1),T(4,2)]);rc('Expected ≈ 250 W',[T(4,2),PE(4)],{y:540,bg:'#dcfce7'});rc('Meter: 800 W !',[T(4,3),PE(4)],{bg:'#fee2e2',size:34});
+  chip('3 × the load!',[T(4,4),T(4,5)],RED,{y:100});chip('Something extra is on this line',[T(4,5),PE(4)],RED,{y:100});
+  /* ===== P5 MCB isolation ===== */
+  erase(PS(5),'#dde4eb');bg(P(5));
+  const cm5=[[-1e3,800],[T(5,1)+.3,800],[T(5,1)+.6,720],[T(5,2)-.4,720],[T(5,2)-.2,800],[T(5,2)+.3,800],[T(5,2)+.6,740],[T(5,3)-.4,740],[T(5,3)-.2,800],[T(5,3)+.3,800],[T(5,3)+.7,250]];
+  off(P(5),{mains:[[-1e3,0]],inv:ON,mcb:[[[-1e3,1],[T(5,1)+.3,0],[T(5,2)-.3,1]],[[-1e3,1],[T(5,2)+.3,0],[T(5,3)-.3,1]],ON,[[-1e3,1],[T(5,3)+.3,0]]],cooler:ON,pct:[[-1e3,90]],cm:cm5,cmT:-1e3,
+    amb:.3,cam:[c7(0,DBW),c7(T(5,1),DBC),c7(T(5,4),DBC),c7(T(5,4)+.02,COOL)]});
+  chip('One MCB at a time',[PS(5),T(5,1)],NAV);rc('LIGHT off → 720 W',[T(5,1),T(5,2)],{bg:'#fef3c7'});rc('FAN off → 740 W',[T(5,2),T(5,3)],{bg:'#fef3c7'});rc('CANTEEN off → 250 W  (≈500 W less!)',[T(5,3),T(5,4)],{bg:'#fee2e2'});
+  rc('Canteen line = WATER COOLER',[T(5,4),PE(5)],{bg:'#fee2e2',size:30});chip('Electrician wired it to the inverter line',[T(5,5),PE(5)],RED);
+  /* ===== P6 tank analogy ===== */
+  erase(PS(6),'#dfe6ee');bg(P(6),'#dfe6ee');
+  ng('g3',{shot:'tank22',x:0,y:0,w:W,h:H,noPop:true,l1:[[-1e3,1],[T(6,2),1],[PE(6),.72]],l2:[[-1e3,1],[T(6,2),1],[PE(6)-.4,.04]],f1:[[-1e3,0],[T(6,1),0],[T(6,1)+.6,.3]],f2:[[-1e3,0],[T(6,1),0],[T(6,1)+.6,.95]]},P(6));
+  chip('Battery = water tank',[T(6,0),PE(6)],BLU);chip('Load = tap',[T(6,1),PE(6)],ORG,{y:96});card(260,600,260,70,'250 W',[T(6,2),PE(6)],{bg:'#dcfce7',size:34});card(760,600,260,70,'800 W',[T(6,2),PE(6)],{bg:'#fee2e2',size:34});
+  chip('3 × load → empty 3 × faster',[T(6,3),PE(6)],RED,{x:640,y:22});
+  /* ===== P7 calculation ===== */
+  erase(PS(7));bg(P(7),'#eef1f5');chip('BACKUP CALCULATION',[PS(7),PE(7)],NAV);
+  card(140,120,480,90,'12 V × 150 Ah',[T(7,1),PE(7)],{size:40,bg:'#ffffff'});card(640,120,240,90,'× 0.8',[T(7,1)+1.2,PE(7)],{size:40,bg:'#dbeafe'});card(900,120,240,90,'× 0.5',[T(7,2)+.5,PE(7)],{size:40,bg:'#fef3c7'});
+  card(640,220,240,46,'efficiency',[T(7,1)+1.2,PE(7)],{size:22});card(900,220,240,46,'use only half',[T(7,2)+.5,PE(7)],{size:22});card(330,300,620,80,'= 720 Wh usable',[T(7,2)+1.6,PE(7)],{size:38,bg:'#dcfce7'});
+  card(330,395,620,70,'÷ load watts = hours',[T(7,3),PE(7)],{size:32});card(120,500,500,100,'800 W → 0.9 h ≈ 54 min',[T(7,4),PE(7)],{size:32,bg:'#fee2e2'});card(660,500,500,100,'250 W → 2.9 h ≈ 3 hours',[T(7,5),PE(7)],{size:32,bg:'#dcfce7'});
+  chip('Shop was right – for 250 W ✓',[T(7,6),PE(7)],GRN,{y:630});
+  /* ===== P8 quiz ===== */
+  erase(PS(8),'#e3e8ee');bg(P(8),'#e3e8ee');
+  ng('g3',{shot:'bank22',x:0,y:0,w:W,h:H,noPop:true,mode:[[-1e3,'one'],[T(8,1),'two'],[T(8,2),'series'],[T(8,3),'parallel'],[T(8,4),'two']],cam:[c7(0,[0,-.6,1.3,3.1,-.6,.3,0])]},P(8));
+  chip('QUIZ',[PS(8),PE(8)],ORG);chip('Add one more 12 V · 150 Ah',[T(8,1),T(8,2)],NAV,{y:96});chip('Series → 24 V · 150 Ah',[T(8,2),T(8,3)],BLU,{y:96});chip('Parallel → 12 V · 300 Ah',[T(8,3),T(8,4)],GRN,{y:96});
+  card(28,96,560,70,'Which gives MORE backup?',[T(8,4),PE(8)],{size:32,bg:'#fef3c7'});
+  const OPT=[['A','Series: volts double → backup double'],['B','Parallel: Ah double → backup double'],['C','Both: same backup']];
+  OPT.forEach(([l,t],i)=>{const tt=T(8,5+i*2);card(28,190+i*120,80,100,l,[tt,PE(8)],{bg:[BLU,GRN,PUR][i],size:44});card(116,190+i*120,480,100,t,[tt+.15,PE(8)],{size:25})});
+  card(28,560,568,70,'Think! Answer at the end',[T(8,11),PE(8)],{size:28,bg:'#fef3c7'});
+  /* ===== P9 fix ===== */
+  erase(PS(9),'#dde4eb');bg(P(9));
+  off(P(9),{mains:ON,inv:ON,mcb:ALL,cooler:ON,pct:[[-1e3,100]],cam:[c7(0,COOL),c7(T(9,2),COOL),c7(T(9,2)+.02,IVW),c7(T(9,4)+.2,WIDE)]});
+  chip('THE FIX',[PS(9),PE(9)],GRN);rc('Water cooler → mains-only line',[T(9,1),T(9,2)],{bg:'#dcfce7'});rc('Label the inverter sockets',[T(9,2),T(9,3)],{bg:'#dbeafe'});
+  rc('Inverter: light · fan · PC · CCTV only',[T(9,3),PE(9)],{y:530,bg:'#dcfce7'});rc('✗ heater · iron box · cooler · motor · AC',[T(9,4),PE(9)],{bg:'#fee2e2'});
+  /* ===== P10 retest ===== */
+  erase(PS(10),'#dde4eb');bg(P(10));
+  off(P(10),{mains:[[-1e3,1],[T(10,0)+.3,0]],inv:ON,mcb:ALL,cooler:[[-1e3,1],[T(10,0)+.3,0]],pct:[[-1e3,100]],bk:[[-1e3,''],[T(10,0)+.3,'3:00 left']],cm:[[-1e3,0],[T(10,1)-.4,0],[T(10,1)+.2,250]],cmT:T(10,1)-.6,
+    cam:[c7(0,WIDE),c7(T(10,1),CMC),c7(T(10,2),LCD),c7(T(10,3)+.3,DESK)]});
+  chip('Power cut again',[PS(10),T(10,1)],RED);rc('Meter: 250 W ✓',[T(10,1),T(10,2)],{bg:'#dcfce7',size:32});rc('Backup ≈ 3 hours',[T(10,2),T(10,3)],{bg:'#dcfce7',size:32});rc('Office keeps working ✓',[T(10,3),PE(10)],{bg:GRN,size:32});
+  /* ===== P11 factory UPS ===== */
+  erase(PS(11),'#dde4eb');bg(P(11));
+  off(P(11),{mains:[[-1e3,1],[T(11,1)+1.2,0]],inv:ON,mcb:ALL,pct:[[-1e3,100]],ovl:[[-1e3,0],[T(11,1)+1.4,1],[T(11,6),0]],plcOff:[[-1e3,0],[T(11,2),1],[T(11,6),0]],
+    cam:[c7(0,UPSC),c7(T(11,2),CPC),c7(T(11,4)+.3,UPSC),c7(T(11,6)+.3,CPC)]});
+  chip('Factory: same mistake, bigger problem',[PS(11),T(11,1)],NAV);rc('Drill / kettle on the control-panel UPS',[T(11,1),T(11,2)],{bg:'#fef3c7'});rc('UPS OVERLOAD → PLC OFF',[T(11,2),T(11,3)],{bg:'#fee2e2',size:30});rc('Machine stops ✗',[T(11,3),T(11,4)],{bg:'#fee2e2',size:32});
+  rc('Not every machine on backup',[T(11,4),T(11,5)],{bg:'#ffffff'});rc('Motor · heater · compressor → mains',[T(11,5),T(11,6)],{bg:'#fef3c7'});
+  rc('UPS / inverter → PLC + control circuit only',[T(11,6),PE(11)],{y:530,bg:'#dcfce7'});rc('Program & data kept · machine stops safely',[T(11,7),PE(11)],{bg:'#dbeafe',size:25});
+  /* ===== P12 summary ===== */
+  erase(PS(12));bg(P(12),'#eef1f5');chip('SUMMARY',[PS(12),PE(12)],NAV);
+  [['Low backup? Check the load first – clamp meter',1],['Battery = tank, load = tap → more load, less backup',2],['No big loads on the inverter line',4],['Factory: backup only for PLC & control circuit',5]].forEach(([t,j],i)=>card(330,120+i*112,900,92,(i+1)+'.  '+t,[T(12,j),PE(12)],{size:26,bg:'#ffffff'}));
+  presenter([PS(12)+.1,PE(12)-.05],{poses:EP22_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  /* ===== P13–P14 quiz answer ===== */
+  erase(PS(13),'#e3e8ee');bg(P(13,14),'#e3e8ee');
+  ng('g3',{shot:'bank22',x:0,y:0,w:W,h:H,noPop:true,mode:[[-1e3,'two'],[T(14,0),'series'],[T(14,1),'parallel']],cam:[c7(0,[0,-.6,1.3,3.1,-.6,.3,0])]},P(13,14));
+  chip('QUIZ ANSWER',[PS(13),T(14,0)],ORG);
+  OPT.forEach(([l,t],i)=>{card(28,190+i*120,80,100,l,[PS(13),T(14,0)],{bg:[BLU,GRN,PUR][i],size:44});card(116,190+i*120,480,100,t,[PS(13),T(14,0)],{size:25})});
+  const tC=T(13,2)+.55;card(520,420,70,100,'✓',[tC,T(14,0)],{bg:GRN,size:40});
+  chip('Answer C – same backup',[tC,T(14,0)],GRN,{y:96});
+  card(28,120,560,80,'Series: 24 V × 150 Ah = 3600 Wh',[T(14,0),PE(14)],{size:27,bg:'#dbeafe'});card(28,215,560,80,'Parallel: 12 V × 300 Ah = 3600 Wh',[T(14,1),PE(14)],{size:27,bg:'#dcfce7'});
+  card(28,310,560,70,'Same water in the tank',[T(14,2),PE(14)],{size:28});card(28,390,560,70,'New pipe ≠ more water',[T(14,3),PE(14)],{size:28,bg:'#fef3c7'});
+  chip('A, B = half the story',[T(14,4),T(14,5)],RED,{y:22});card(28,480,560,120,'Match the inverter: 12 V → parallel · 24 V → series',[T(14,5),PE(14)],{size:26,bg:'#ffffff'});
+  /* ===== P15 comment ===== */
+  erase(PS(15),'#dde4eb');bg(P(15));
+  off(P(15),{mains:ON,inv:ON,mcb:ALL,pct:[[-1e3,100]],cam:[c7(0,WIDE)]});
+  card(60,500,700,80,'What runs on YOUR inverter?',[T(15,1),PE(15)],{size:30,bg:'#ffffff'});card(60,590,700,70,'How much backup do you get?',[T(15,2),PE(15)],{size:28,bg:'#fef3c7'});card(800,590,420,70,'Tell us in the comments',[T(15,3),PE(15)],{size:26,bg:'#dbeafe'});
+  /* ===== P16 CTA ===== */
+  erase(PS(16));bg([PS(16),END],'#eef1f5');ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(16),NARR+.3]);
+  card(800,130,420,90,'LIKE',[PS(16),END],{bg:BLU,size:40});card(800,240,420,90,'SHARE',[PS(16)+.5,END],{bg:NG.teal,size:40});card(800,350,420,100,'SUBSCRIBE',[T(16,1),END],{bg:RED,size:44});
+  presenter([PS(16)+.1,END],{poses:EP22_POSE,size:280,x:40,y:H-286,facing:1,entrance:'draw',draw:.7});
+  e16declutter(s);S.captions=false;S.showHand=true;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+async function buildEp22Short(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('9:16');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}
+  const A=EP22_SA,END=EP22_SNARR+.3;S.g3q=.9;
+  const s=newScene({name:'EP22 Short',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,END),{ng,T,card}=K,RED=NG.red;const c7=(t,v)=>[t,...v.slice(1)];
+  const V=[0,1.0,1.9,5.6,-2.6,1.05,-2.4],LCD=[0,-5.7,.5,2.05,-6.64,.33,2.0],IVW=[0,-4.6,1.5,2.4,-6.6,.5,2.5];
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#dde4eb',noPop:true},[0,END]);
+  ng('g3',{shot:'office22',x:0,y:0,w:W,h:H,noPop:true,fov:44,ceil:1,mains:[[-1e3,1],[T(1,0),0]],inv:[[-1e3,1],[T(1,4),0]],mcb:[[[-1e3,1]],[[-1e3,1]],[[-1e3,1]],[[-1e3,1]]],pct:[[-1e3,100],[T(1,1),100],[T(1,3),4]],
+    bk:[[-1e3,'FULL'],[T(1,0),'3:00 left?'],[T(1,2),'0:35 left'],[T(1,3),'LOW']],cam:[c7(0,V),c7(T(0,2),LCD),c7(T(1,1),V),c7(T(1,3),LCD),c7(T(1,5),V),c7(T(3,1),IVW),c7(T(4,0),V)]},[0,END]);
+  const top=(t,win,bgc,sz=40)=>card(40,60,640,100,t,[win[0],win[1]-.3],{bg:bgc,size:sz});
+  top('Factory office · new battery',[.2,T(0,2)],'#ffffff',34);top('Full charge – 100%',[T(0,2),T(1,0)],'#dcfce7');top('POWER CUT',[T(1,0),T(1,1)],'#fee2e2');top('Not even 1 hour…',[T(1,1),T(1,2)],'#fef3c7');
+  top('BEEP · BEEP · BEEP',[T(1,2),T(1,4)],'#fee2e2');top('Inverter OFF – dark',[T(1,4),T(2,0)],'#fee2e2');top('Shop said: 3 hours!',[T(2,0),T(3,0)],'#fef3c7');
+  ['Battery?','Inverter?','Something else?'].forEach((t,i)=>card(60,820+i*110,600,96,t,[T(3,i),T(4,0)],{size:40,bg:['#dbeafe','#ede9fe','#fee2e2'][i]}));
+  card(60,1040,600,120,'Full video ⬇',[T(4,0),END],{bg:RED,size:44});
+  S.captions=false;S.showHand=false;S.penSprite=true;S.cardsDraw=true;S.cur=0;S.pin=false;S.t=1;refresh();
+}
 async function buildEp22Assets(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
   const L=['clamp_meter','multimeter','probe','inverter','battery','mcb','db_box','wall_fan','water_cooler','ups','drill'],END=L.length*4,s=newScene({name:'EP22 assets',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
   L.forEach((a,i)=>s.els.push({id:uid++,type:'ngd',kind:'g3',shot:'assets22',a,x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win:[i*4,i*4+4]}));
@@ -8923,6 +9078,8 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep19test')return buildEp19Test();
   if(key==='ep20test')return buildEp20Test();
   if(key==='ep21test')return buildEp21Test();
+  if(key==='ep22')return buildEp22();
+  if(key==='ep22short')return buildEp22Short();
   if(key==='ep22test')return buildEp22Test();
   if(key==='ep22assets')return buildEp22Assets();
   if(key==='ep21')return buildEp21();

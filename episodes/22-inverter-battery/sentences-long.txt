@@ -1,0 +1,104 @@
+0|0|0.00|1.94|Oru factory office-la pudhu battery.
+1|0|1.94|2.91|Full charge.
+2|0|2.91|4.85|Inverter display-la hundred percent.
+3|0|4.85|6.14|Current cut aagudhu.
+4|0|6.14|7.76|Oru mani neram kooda aagala.
+5|0|7.76|8.93|Beep, beep, beep.
+6|0|8.93|9.94|Inverter off.
+7|0|9.94|11.36|Office muzhukka iruttu.
+8|0|11.36|13.78|Kadaikaaran sonnadhu, moonu mani neram varum-nu.
+9|0|13.78|15.12|Battery-ah prachanai?
+10|0|15.12|16.09|Inverter-ah?
+11|0|16.09|17.50|Illa vera edhavadhu-ah?
+12|0|17.50|19.24|Naama test panni kandupidippom.
+13|1|19.85|22.02|Idhu oru chinna factory office.
+14|1|22.02|23.94|Inverter aayiram nooru VA.
+15|1|23.94|26.37|Battery twelve volt, nooru fifty Ah.
+16|1|26.37|30.06|Inverter-la aaru tube light, naalu fan, rendu computer, CCTV.
+17|1|30.06|32.48|Mothamaa sumaar irunooru fifty watt.
+18|2|33.22|34.72|Mudhal suspect, battery.
+19|2|34.72|36.92|Full charge-la multimeter vachu paarppom.
+20|2|36.92|38.42|Twelve point eight volt.
+21|2|38.42|39.25|Correct.
+22|2|39.25|41.63|Load pottu paathaa-um voltage nalla nikkudhu.
+23|2|41.63|43.25|Battery nalla dhaan irukku.
+24|3|43.99|45.68|Rendaavadhu suspect, inverter.
+25|3|45.68|48.10|Current irukkumbodhu battery-ai charge pannudhu.
+26|3|48.10|50.07|Current pona udane output kudukkudhu.
+27|3|50.07|52.13|Inverter-um nalla dhaan velai seyyudhu.
+28|4|52.78|54.47|Moonaavadhu suspect, load.
+29|4|54.47|58.25|Current cut pannittu, inverter output wire-la clamp meter vachu paarppom.
+30|4|58.25|60.03|Irunooru fifty watt varanum.
+31|4|60.03|62.30|Aanaa meter kaattudhu, ettu nooru watt.
+32|4|62.30|63.46|Moonu madangu.
+33|4|63.46|65.42|Edho onnu extra-vaa ulla irukku.
+34|5|66.23|68.36|Ovvoru MCB-aa off pannittu paarppom.
+35|5|68.36|70.45|Light off, meter konjam kuraiyudhu.
+36|5|70.45|72.19|Fan off, konjam kuraiyudhu.
+37|5|72.19|75.21|Canteen line off pannaa, meter ainnooru watt kuraiyudhu.
+38|5|75.21|76.94|Andha line-la water cooler.
+39|5|76.94|80.63|Wiring pannumbodhu, electrician adhaiyum inverter line-la koduthutaaru.
+40|6|81.38|83.99|Battery-ai oru water tank maadhiri nenachukkonga.
+41|6|83.99|85.14|Load dhaan tap.
+42|6|85.14|87.57|Tap periyadhaa irundhaa, tank sekkiram kaali.
+43|6|87.57|90.05|Moonu madangu load-na, moonu madangu sekkiram.
+44|7|90.94|92.36|Calculation simple.
+45|7|92.36|96.03|Twelve volt perukkal nooru fifty Ah perukkal point eight efficiency.
+46|7|96.03|100.19|Battery-ai paadhi varaikkum mattum use pannanum, adhanaala perukkal point five.
+47|7|100.19|102.16|Adha load watt-aala vagukkanum.
+48|7|102.16|104.77|Ettu nooru watt-ku, sumaar aimbadhu nimisham.
+49|7|104.77|107.80|Irunooru fifty watt-ku, kitta thatta moonu mani neram.
+50|7|107.80|111.28|Irunooru fifty watt load-ku, kadaikaaran sonnadhu correct dhaan.
+51|8|112.06|113.44|Inga oru quiz.
+52|8|113.44|117.90|Innoru battery vaangi, rendu twelve volt, nooru fifty Ah battery podrom.
+53|8|117.90|121.14|Series-la potta twenty four volt, nooru fifty Ah.
+54|8|121.14|124.06|Parallel-la potta twelve volt, munnooru Ah.
+55|8|124.06|126.81|Endha connection adhiga backup kudukkum?
+56|8|126.81|127.93|Option A.
+57|8|127.93|130.95|Series, volt double, adhanaala backup double.
+58|8|130.95|132.07|Option B.
+59|8|132.07|135.09|Parallel, Ah double, adhanaala backup double.
+60|8|135.09|136.21|Option C.
+61|8|136.21|137.85|Rendum adhe backup.
+62|8|137.85|139.55|Yosichi vachukkonga.
+63|8|139.55|141.57|Answer kadaisila paarppom.
+64|9|142.06|143.71|Fix romba simple.
+65|9|143.71|146.96|Water cooler-ai mains-only line-ku maathurom.
+66|9|146.96|149.30|Inverter socket-ku oru label.
+67|9|149.30|151.92|Light, fan, computer, CCTV mattum.
+68|9|151.92|156.37|Heater, iron box, cooler, motor, AC, inverter-la podave koodaadhu.
+69|10|157.33|158.82|Thirumba current cut.
+70|10|158.82|160.81|Clamp meter irunooru fifty watt.
+71|10|160.81|163.39|Display-la backup moonu mani neram kaattudhu.
+72|10|163.39|166.47|Ippo current pona-lum, office velai nikkaama nadakkudhu.
+73|11|167.41|170.25|Factory-la idhe thappu innum periya prachanai.
+74|11|170.25|176.17|Control panel UPS socket-la yaaro drill machine illa kettle plug pannaa, current cut aana udane UPS overload.
+75|11|176.17|177.15|PLC off.
+76|11|177.15|178.48|Machine nikkum.
+77|11|178.48|182.05|Adhanaala factory-la ella machine-um inverter-la oda vendaam.
+78|11|182.05|184.94|Motor, heater, compressor ellam mains-la dhaan.
+79|11|184.94|189.15|Inverter illa UPS backup, PLC-kum control circuit-kum mattum dhaan thevai.
+80|11|189.15|193.02|Current pona udane program, data pogaama, machine safe-aa nikkanum.
+81|11|193.02|194.29|Adhukku dhaan.
+82|12|194.56|195.63|Summary.
+83|12|195.63|200.20|Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la paarunga.
+84|12|200.20|202.78|Rendu, battery water tank, load tap.
+85|12|202.78|204.99|Load adhigam-na backup kammi.
+86|12|204.99|208.27|Moonu, inverter line-la periya load podaadheenga.
+87|12|208.27|211.92|Naalu, factory-la backup PLC, control circuit-ku mattum.
+88|13|212.90|214.31|Ippo quiz answer.
+89|13|214.31|216.02|Series-aa, parallel-aa?
+90|13|216.02|217.04|Answer C.
+91|13|217.04|218.55|Rendum adhe backup.
+92|14|218.99|223.03|Series-la twenty four perukkal nooru fifty, moonu aayiram six nooru watt hour.
+93|14|223.03|227.03|Parallel-la twelve perukkal munnooru, adhe moonu aayiram six nooru watt hour.
+94|14|227.03|228.87|Tank-la irukkura thanni adhe.
+95|14|228.87|230.98|Pipe-ai maathinaa thanni koodaadhu.
+96|14|230.98|232.73|A, B rendume paadhi kadhai.
+97|14|232.73|237.04|Unga inverter endha voltage kekkudho, adhukku match aagura connection dhaan podanum.
+98|15|237.67|238.65|Ippo unga turn.
+99|15|238.65|241.70|Unga office illa factory-la inverter-la enna enna connect pannirukeenga?
+100|15|241.70|242.87|Backup evlo varudhu?
+101|15|242.87|244.03|Comment-la sollunga.
+102|16|244.50|247.43|Indha video useful-aa irundhaa like pannunga, share pannunga.
+103|16|247.43|251.84|Innum idhu maadhiri problem-ai test panni solve panna, Factory Decode Tamil-ai subscribe pannunga.
