@@ -1,4 +1,4 @@
-Pudhu battery. Full charge. Inverter display-la hundred percent. Current cut aagudhu. Oru mani neram kooda aagala. Beep, beep, beep. Inverter off. Office muzhukka iruttu. Kadaikaaran sonnadhu, moonu mani neram varum-nu. Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah? Naama test panni kandupidippom.
+Engal factory office-la pudhu battery. Full charge. Inverter display-la hundred percent. Current cut aagudhu. Oru mani neram kooda aagala. Beep, beep, beep. Inverter off. Office muzhukka iruttu. Kadaikaaran sonnadhu, moonu mani neram varum-nu. Battery-ah prachanai? Inverter-ah? Illa vera edhavadhu-ah? Naama test panni kandupidippom.
 
 Idhu oru chinna factory office. Inverter aayiram nooru VA. Battery twelve volt, nooru fifty Ah. Inverter-la aaru tube light, naalu fan, rendu computer, CCTV. Mothamaa sumaar irunooru fifty watt.
 
@@ -20,15 +20,13 @@ Fix romba simple. Water cooler-ai mains-only line-ku maathurom. Inverter socket-
 
 Thirumba current cut. Clamp meter irunooru fifty watt. Display-la backup moonu mani neram kaattudhu. Ippo current pona-lum, office velai nikkaama nadakkudhu.
 
-Factory-la idhe thappu innum periya prachanai. Control panel UPS socket-la yaaro drill machine illa kettle plug pannaa, current cut aana udane UPS overload. PLC off. Machine nikkum. UPS socket, control circuit-ku mattum.
+Factory-la idhe thappu innum periya prachanai. Control panel UPS socket-la yaaro drill machine illa kettle plug pannaa, current cut aana udane UPS overload. PLC off. Machine nikkum. Adhanaala factory-la ella machine-um inverter-la oda vendaam. Motor, heater, compressor ellam mains-la dhaan. Inverter illa UPS backup, PLC-kum control circuit-kum mattum dhaan thevai. Current pona udane program, data pogaama, machine safe-aa nikkanum. Adhukku dhaan.
 
-Summary. Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la paarunga. Rendu, battery water tank, load tap. Load adhigam-na backup kammi. Moonu, inverter line-la periya load podaadheenga.
+Summary. Onnu, backup kammi-aa irundhaa, mudhalla load-ai clamp meter-la paarunga. Rendu, battery water tank, load tap. Load adhigam-na backup kammi. Moonu, inverter line-la periya load podaadheenga. Naalu, factory-la backup PLC, control circuit-ku mattum.
 
 Ippo quiz answer. Series-aa, parallel-aa? Answer C. Rendum adhe backup.
 
 Series-la twenty four perukkal nooru fifty, moonu aayiram six nooru watt hour. Parallel-la twelve perukkal munnooru, adhe moonu aayiram six nooru watt hour. Tank-la irukkura thanni adhe. Pipe-ai maathinaa thanni koodaadhu. A, B rendume paadhi kadhai. Unga inverter endha voltage kekkudho, adhukku match aagura connection dhaan podanum.
-
-Last-aa oru mukkiyamaana point. Factory-la ella machine-um inverter-la oda vendaam. Motor, heater, compressor ellam mains-la dhaan. Factory-la inverter illa UPS backup, PLC-kum control circuit-kum mattum dhaan thevai. Current pona udane program, data pogaama, machine safe-aa nikkanum. Adhukku dhaan.
 
 Ippo unga turn. Unga office illa factory-la inverter-la enna enna connect pannirukeenga? Backup evlo varudhu? Comment-la sollunga.
 
