@@ -167,6 +167,7 @@ textarea{resize:vertical;min-height:64px}
 <script src="ep13assets.js"></script>
 <script src="vendor/gltfloader.iife.js"></script>
 <script src="ep14assets.js"></script>
+<script src="ep22assets.js"></script>
 <script src="ep14motor.js"></script>
 <script src="ep15vfd.js"></script>
 <script>
@@ -2334,6 +2335,7 @@ const TPL={
  ep21:{name:'EP21 – car wash',desc:'Step skip in one scan',style:'white',scenes:[]},
  ep21s:{name:'EP21 Short',desc:'Brush skipped hook',style:'white',scenes:[]},
  ep22test:{name:'EP22 test',desc:'office test',style:'white',scenes:[]},
+ ep22assets:{name:'EP22 assets',desc:'CAD assets',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
  ep16s:{name:'EP16 Short',desc:'Motor not running hook',style:'white',scenes:[]},
  ep15:{name:'EP15 – VFD wiring (4:46)',desc:'3D VFD terminals, wiring mistakes',style:'white',scenes:[]},
@@ -6232,6 +6234,28 @@ function g3Office(){const B=g3Base('#d9dee4'),{T,S,cam,M,box,cyl,tex,label}=B;ca
     drawUps(st(e.ovl,0)?'OVERLOAD':'ONLINE');plcM.emissiveIntensity=st(e.plcOff,0)?0:.25;
     cam.fov=e.fov||24;g3camKeys(cam,e.cam||[[0,9,7.5,11,-1,1,-1]],tl);cam.near=.1;cam.updateProjectionMatrix()}}}
 G3_BUILD.office22=g3Office;
+/* EP22 CAD assets (CadQuery → int16 0.1mm). CAD Z-up, front −Y → three: (X, Z, −Y)/1000 m */
+const E22MAT={};function e22mat(m){if(E22MAT[m])return E22MAT[m];const P=(o)=>new THREE.MeshPhysicalMaterial(o),S=(c,r=.5,mt=0,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,metalness:mt},o));
+  const d={yellow:P({color:'#f2c21b',roughness:.42,clearcoat:.4,clearcoatRoughness:.5}),darkgrey:S('#2b2f36',.55),lcd:S('#9fae8c',.25,0,{emissive:'#1a2210',emissiveIntensity:.3}),black:S('#16181c',.5),grey:S('#5b6270',.45),red:S('#c81e1e',.4),
+   probe:S('#1b1b1f',.55),steel:S('#c9ced6',.28,.9),white:P({color:'#f3f5f7',roughness:.32,clearcoat:.6,clearcoatRoughness:.25}),gloss:P({color:'#0f1a2b',roughness:.15,clearcoat:1,clearcoatRoughness:.08,metalness:.2}),
+   orange:S('#f97316',.4),led:S('#111',.3,0,{emissive:'#22c55e',emissiveIntensity:1}),battblack:S('#202327',.62),battgreen:S('#1b7f3a',.45),floatgreen:P({color:'#3cdc6a',roughness:.1,transmission:.3,thickness:.01}),
+   brass:S('#c9a24a',.3,.9),rope:S('#26292e',.7),label:S('#f4f4f1',.6),mcbwhite:S('#f1f2f0',.5),blue:S('#1d4ed8',.4),dbwhite:S('#e7e9ec',.45,.15),fanwhite:P({color:'#eef1f4',roughness:.35,clearcoat:.4}),
+   blade:P({color:'#7cb5e8',roughness:.2,transmission:.35,thickness:.004,transparent:true,opacity:.92}),chrome:S('#d7dce2',.18,1),steeldark:S('#9aa1aa',.35,.85),upsblack:S('#17191d',.5),upsdark:P({color:'#24282f',roughness:.25,clearcoat:.8}),
+   drillorange:P({color:'#0f6fb7',roughness:.45,clearcoat:.3})};return E22MAT[m]=d[m]||S('#888')}
+const E22GEO={};function e22geo(a,i){const k=a+'/'+i;if(E22GEO[k])return E22GEO[k];const q=window.EP22A[a][i],dec=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+  const v=new Int16Array(dec(q.v).buffer),n=new Int8Array(dec(q.n).buffer),pos=new Float32Array(v.length),nr=new Float32Array(n.length);
+  for(let j=0;j<v.length;j+=3){pos[j]=v[j]/1e4;pos[j+1]=v[j+2]/1e4;pos[j+2]=-v[j+1]/1e4;nr[j]=n[j]/127;nr[j+1]=n[j+2]/127;nr[j+2]=-n[j+1]/127}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('normal',new THREE.BufferAttribute(nr,3));return E22GEO[k]=g}
+function e22asset(a,sc=1,over={}){const g=new THREE.Group();g.parts={};(window.EP22A&&window.EP22A[a]||[]).forEach((q,i)=>{const m=new THREE.Mesh(e22geo(a,i),over[q.p]||over[q.m]||e22mat(q.m));m.castShadow=m.receiveShadow=true;g.add(m);g.parts[q.p]=m});g.scale.setScalar(sc);return g}
+function g3Assets22(){const B=g3Base('#e6e9ee'),{T,S,cam}=B;cam.fov=26;cam.updateProjectionMatrix();
+  const fl=new T.Mesh(new T.CircleGeometry(4,64),new T.MeshStandardMaterial({color:'#d5d9df',roughness:.8}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
+  const cache={};let cur=null;
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.8;
+    if(cur!==e.a){if(cur&&cache[cur])cache[cur].visible=false;cur=e.a;if(!cache[cur]){const g=e22asset(cur);const bb=new T.Box3().setFromObject(g),sz=bb.getSize(new T.Vector3()),s=1.25/Math.max(sz.x,sz.y,sz.z);const w=new T.Group();g.scale.setScalar(s);g.position.y=-bb.min.y*s;w.add(g);S.add(w);cache[cur]=w}cache[cur].visible=true}
+    const w=cache[cur];w.rotation.y=-.5+Math.sin(tl*.8)*.55+(e.ry||0);
+    cam.position.set(0,1.5,3.6);cam.lookAt(0,.75,0)}}}
+G3_BUILD.assets22=g3Assets22;
+
 /* ---------- motor nameplate close-up (EP14 CAD motor + riveted plate) ---------- */
 function g3Plate(){const B=g3Base('#dfe5ec'),{T,S,cam,M,box}=B;box(6,.04,4,M('#c3cad3',{r:.9}),0,-.02,0);
   const MR=e14MotorClone();let mSpin=[],hm=[];if(MR){MR.g.position.set(0,0,0);S.add(MR.g);MR.g.updateMatrixWorld(true);MR.g.position.y-=new T.Box3().setFromObject(MR.g).min.y;MR.g.updateMatrixWorld(true);mSpin=E14_SPIN.map(n=>MR.parts[n]).filter(Boolean);MR.g.traverse(o=>{if(o.isMesh&&o.material.color){o.material.userData.c0=o.material.color.clone();hm.push(o.material)}})}
@@ -8873,6 +8897,10 @@ async function buildEp21Test(){stopAudio();S.playing=false;S.scenes=[];S.sel=nul
   const C=[[0,-10,13,15,.5,.6,0],[0,-4,15,17,.4,.6,0],[0,.4,2.7,-.7,.55,1.15,1.98],[0,2,10,24,8,.5,6]];
   C.forEach((c,i)=>add({shot:'wash21',cars:[car],y0:[[-1e3,0]],arm:[[-1e3,0]],y2:[[-1e3,0]],y3:[[-1e3,0]],y4:[[-1e3,1]],cam:[c]},[i*8,i*8+8]));
   S.captions=false;S.showHand=false;S.cur=0;S.pin=false;S.t=1;refresh()}
+async function buildEp22Assets(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
+  const L=['clamp_meter','multimeter','probe','inverter','battery','mcb','db_box','wall_fan','water_cooler','ups','drill'],END=L.length*4,s=newScene({name:'EP22 assets',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  L.forEach((a,i)=>s.els.push({id:uid++,type:'ngd',kind:'g3',shot:'assets22',a,x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win:[i*4,i*4+4]}));
+  S.captions=false;S.showHand=false;S.cur=0;S.pin=false;S.t=1;refresh()}
 async function buildEp22Test(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
   const END=48,s=newScene({name:'EP22 test',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
   const add=(o,win)=>s.els.push(Object.assign({id:uid++,type:'ngd',kind:'g3',x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win},o));
@@ -8901,6 +8929,7 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep20test')return buildEp20Test();
   if(key==='ep21test')return buildEp21Test();
   if(key==='ep22test')return buildEp22Test();
+  if(key==='ep22assets')return buildEp22Assets();
   if(key==='ep21')return buildEp21();
   if(key==='ep21s')return buildEp21Short();
   if(key==='ep20')return buildEp20();

@@ -1,0 +1,174 @@
+0|0|0.00|1.33|Indha 4-way junction-ai konjam kavaninga.
+1|0|1.86|2.78|North signal green.
+2|0|3.08|4.33|Matha moonu signal-um red.
+3|0|4.78|6.42|North pakkam vandigal ozhunga pogudhu.
+4|0|6.63|8.16|Mudhal paththu second, ellaame correct.
+5|0|8.71|9.80|Thideernu, sequence thappudhu.
+6|0|10.41|12.47|North signal-la green-um yellow-um serndhu eriyudhu.
+7|0|13.03|14.19|Konja nerathula red-um serndhudhu.
+8|0|14.77|16.75|East signal-la red-um green-um ore nerathula.
+9|0|17.29|19.01|Naalu pakkamum vandigal junction-kulla varudhu.
+10|0|19.72|22.44|Ellaam correct-aa odina signal, yen thideernu kozhambichu?
+11|0|23.07|25.50|Indha junction-ai PLC-la naama build panni, solve panni paarppom.
+12|1|26.26|28.93|Mudhalla junction eppadi velai seyyanum-nu paarppom.
+13|1|29.29|30.68|Naalu road.
+14|1|30.91|32.11|North, East, South, West.
+15|1|32.48|33.09|Ovvoru road-kum oru signal, moonu lamp.
+16|1|33.51|34.51|Red, yellow, green.
+17|1|34.98|37.18|Mothamaa panniranda lamp, panniranda PLC output.
+18|2|37.90|40.19|X0 START button, X1 STOP button.
+19|2|40.66|44.31|START press pannaa M0 run memory ON aagi, holding-la nikkum.
+20|2|44.66|47.36|STOP press pannaa M0 OFF, ellaa lamp-um OFF.
+21|3|48.00|49.59|Ovvoru road-um oru oru turn-aa pogum.
+22|3|50.33|51.36|North green paththu second, North yellow moonu second.
+23|3|51.54|52.65|Appuram East green, East yellow.
+24|3|53.05|54.27|Appuram South.
+25|3|54.47|55.50|Appuram West.
+26|3|55.77|56.25|Thirumba North.
+27|4|56.87|57.37|Rendu rule.
+28|4|57.83|60.80|Ovvoru signal-layum, ore nerathula oru colour mattum dhaan eriyanum.
+29|4|61.24|64.69|Oru road green-o yellow-o-la irundhaa, matha moonu road-um kandippaa red-la irukkanum.
+30|5|65.45|66.23|Ippo program.
+31|5|66.76|67.87|Ovvoru road-kum rendu timer.
+32|5|68.15|71.41|Green-ku paththu second, yellow-ku moonu second.
+33|5|71.74|72.87|North-ku T0, T1.
+34|5|73.25|74.46|East-ku T2, T3.
+35|5|74.79|76.01|South-ku T4, T5.
+36|5|76.43|76.57|West-ku T6, T7.
+37|5|76.57|78.72|Mothamaa ettu non-retentive ON-delay timer.
+38|6|79.62|82.03|Mudhal rung-la START, STOP, M0 holding.
+39|6|82.52|85.38|Adutha rung-la M0, adhukku pinnaadi T7 NC, kadaisila T0 timer.
+40|6|85.68|88.74|Appuram T0 DONE vechu T1.
+41|6|89.11|90.21|T1 DONE vechu T2.
+42|6|90.50|92.15|Ippadiye T6 DONE vechu T7.
+43|6|92.91|95.10|Relay race maadhiri, onnu mudinjaa adutha timer.
+44|7|95.56|99.67|Kadaisi timer T7 DONE aanaa, T0 rung-la irukkura T7 NC open aagum.
+45|7|100.16|103.00|Timer chain reset aagi, cycle thirumba North-la irundhu aarambikkum.
+46|8|103.56|104.65|Inga ungalukku oru quiz.
+47|8|105.03|108.41|Indha timer chain-la, T7 DONE aanadhukku appuram, PLC scan-la enna nadakkum?
+48|8|109.15|111.29|A, adutha scan-la ettu timer-um reset aagum.
+49|8|111.84|114.47|Adhukku adutha scan-la dhaan T0 thirumba count aaga aarambikkum.
+50|8|115.46|117.41|B, adutha scan-la ettu timer-um reset aagum.
+51|8|117.41|119.97|Adhe scan-laye T0 thirumba count aaga aarambikkum.
+52|8|120.56|123.07|C, ovvoru scan-kkum oru timer-aa reset aagum.
+53|8|123.31|124.02|Ettu scan aagum.
+54|8|124.78|125.43|Yosichu vechukonga.
+55|8|125.90|126.87|Answer video kadaisila.
+56|9|127.48|128.30|Ippo lamp rungs.
+57|9|128.92|130.51|Neraya peru mudhalla ippadi dhaan ezhudhuvaanga.
+58|9|131.12|132.53|North green-ku M0 mattum.
+59|9|133.19|134.51|North yellow-ku T0 DONE.
+60|9|135.07|136.28|North red-ku T1 DONE.
+61|9|136.93|138.33|East red-ku M0 mattum.
+62|9|138.81|140.04|East green-ku T1 DONE.
+63|9|140.51|141.61|East yellow-ku T2 DONE.
+64|9|142.20|144.44|South, West-um adhe pattern, adutha timers-oda.
+65|9|145.09|145.73|Idea simple.
+66|9|146.15|147.98|Mundhina timer mudinjaa, adutha lamp ON.
+67|10|148.74|149.36|Ippo run pannuvom.
+68|10|149.93|150.54|START press.
+69|10|151.00|151.65|M0 ON.
+70|10|152.15|152.63|North green.
+71|10|152.99|153.75|Matha moonu-um red.
+72|10|154.37|155.31|North vandigal pogudhu.
+73|10|155.80|156.36|Idhu varaikkum sari.
+74|11|157.15|158.10|Paththu second mudinjiduchu.
+75|11|158.68|159.57|T0 DONE ON.
+76|11|160.23|161.03|North yellow eriyudhu.
+77|11|161.57|163.19|Aanaa North green-um innum eriyudhu.
+78|11|163.72|165.36|Green-um yellow-um serndhu eriyudhu.
+79|11|166.01|167.66|North green rung-ai trace pannunga.
+80|11|168.21|171.09|T0 mudinjadhum, indha rung-la endha contact open aagudhu?
+81|12|171.91|172.92|Endha contact-um illa.
+82|12|173.44|175.70|North green rung-la M0 mattum dhaan irukku.
+83|12|176.29|177.52|M0 innum ON.
+84|12|177.98|178.97|Adhanaala green-um ON.
+85|13|179.70|180.46|Innum moonu second.
+86|13|180.88|181.84|T1 DONE ON.
+87|13|182.33|183.49|North red-um eriyudhu.
+88|13|183.75|184.73|East green-um eriyudhu.
+89|13|185.28|186.79|North signal-la moonu colour-um.
+90|13|187.02|188.54|East signal-la red-um green-um.
+91|13|189.11|191.50|Cycle poga poga, naalu signal-um kozhappam.
+92|14|191.50|194.26|T1 mudinjadhum T0 DONE OFF aagidumaa?
+93|14|195.06|195.41|Aagaadhu.
+94|14|196.06|198.49|ON-delay timer preset-ai reach panninaa DONE aagum.
+95|14|199.12|201.77|Timer enable ON-la irukkura varaikkum, DONE-um ON-la dhaan irukkum.
+96|14|202.36|205.74|Adutha timer start aanadhunaala, mundhina timer thaanaa reset aagaadhu.
+97|15|206.38|209.05|Inga ovvoru lamp-kum ON aagura condition irukku.
+98|15|209.49|211.57|Aanaa eppo OFF aaganum-ngra condition illa.
+99|15|212.05|212.61|Idhu dhaan thappu.
+100|15|213.27|216.18|Syntax error illa, adhanaala PLC error kaattaadhu.
+101|16|216.62|217.38|Ippo solve pannuvom.
+102|16|218.18|218.85|Rule simple.
+103|16|219.25|224.10|Ovvoru lamp-um, adhoda timer count pannumbodhu mattum ON.
+104|16|224.31|226.73|North green rung-la, M0-kku pinnaadi T0 DONE NC.
+105|16|227.20|228.95|T0 count pannumbodhu green ON.
+106|16|229.38|230.90|T0 mudinjadhum green OFF.
+107|16|231.58|234.42|North yellow rung-la, T0 DONE NO-kku pinnaadi T1 DONE NC.
+108|16|234.62|239.06|T0 mudinjirukkanum, T1 innum mudinjirukkakoodaadhu.
+109|16|239.57|240.80|Appo mattum yellow ON.
+110|16|241.40|241.96|North red, T1 DONE NO.
+111|16|242.37|246.81|North turn mudinjadhula irundhu, cycle reset aagura varaikkum red.
+112|17|247.60|249.27|East-um adhe maadhiri.
+113|17|249.50|251.34|East green, T1 DONE NO, T2 DONE NC.
+114|17|251.60|254.40|East yellow, T2 DONE NO, T3 DONE NC.
+115|17|254.59|255.76|East red-ku rendu vazhi.
+116|17|256.06|256.58|Onnu, T1 DONE NC.
+117|17|256.58|260.05|East turn varradhukku munnaadi red.
+118|17|260.24|261.12|Rendu, T3 DONE NO.
+119|17|261.32|262.37|East turn mudinjadhukku appuram red.
+120|17|262.37|263.67|Rendum parallel.
+121|18|264.68|267.27|South-um West-um, adhe pattern, adhoda timers-oda.
+122|18|267.46|269.82|South red, T3 NC parallel T5 DONE.
+123|18|270.12|272.76|West red, T5 NC parallel T7 DONE.
+124|19|273.60|274.67|Ippo thirumba run pannuvom.
+125|19|274.88|276.80|START press.
+126|19|277.06|278.02|North green mattum.
+127|19|278.52|279.35|Matha moonu-um red.
+128|19|279.76|280.59|Paththu second.
+129|19|280.78|283.36|North green OFF, North yellow mattum ON.
+130|19|283.62|283.62|Moonu second.
+131|19|284.15|285.87|North yellow OFF, North red ON.
+132|19|286.28|288.42|East red OFF, East green mattum ON.
+133|20|289.38|292.63|East yellow, appuram South green, South yellow, appuram West.
+134|20|292.90|295.98|Ovvoru nimishamum, oru road mattum odudhu.
+135|20|296.21|296.96|Matha moonu-um red.
+136|21|297.93|298.63|T7 DONE.
+137|21|298.83|299.88|West yellow OFF.
+138|21|300.23|302.44|West red, T7 DONE vazhiyaa udane ON.
+139|21|302.76|303.80|Timer chain reset.
+140|21|304.03|305.85|North red OFF, North green ON.
+141|21|306.18|306.63|Pudhu cycle.
+142|21|307.11|308.00|Junction solved.
+143|22|309.00|309.63|Summary.
+144|22|309.91|312.46|Timer DONE-na, oru nodi vandhuttu pogura pulse illa.
+145|22|312.74|315.41|Enable OFF aagura varaikkum DONE ON-la irukkum.
+146|22|315.80|317.53|Adutha step start aaguradhu mattum podhaadhu.
+147|22|317.53|319.87|Mundhina output OFF aagura condition-um venum.
+148|22|320.14|325.33|Repeat aagura sequence-na, kadaisi step-la irundhu mudhal step-ku eppadi thirumba varudhu-ngradha check pannunga.
+149|23|326.81|328.28|Ippo andha timer chain quiz.
+150|23|328.56|329.70|Answer A.
+151|23|330.15|332.99|PLC mela irundhu keezha, ovvoru rung-aa scan pannudhu.
+152|23|333.26|336.56|T7 DONE aana scan-la, T0 rung already scan aagiduchu.
+153|23|336.84|340.75|Adhanaala adutha scan-la dhaan T0 rung T7 NC open-ai paakkudhu.
+154|23|341.10|342.15|T0 reset.
+155|23|342.42|346.93|Adhe scan-la keezha pogumbodhu, T1 rung T0 DONE OFF-ai paakkudhu, T1 reset.
+156|23|347.25|350.33|Ippadiye T7 varaikkum, ettu timer-um ore scan-la reset.
+157|24|351.20|352.09|B yen thappu?
+158|24|352.52|355.28|T0 rung-ai PLC andha scan-la already thaandiduchu.
+159|24|355.56|358.10|T7 reset aanadhu, andha rung-ku keezha.
+160|24|358.34|362.48|Adhanaala T7 NC close aanadhai, T0 rung adutha scan-la dhaan paakkum.
+161|24|362.70|362.94|C yen thappu?
+162|24|362.94|366.19|Rungs mela irundhu keezha order-la irukku.
+163|24|366.46|369.89|Mela irukkura timer reset aanadhai, keezha irukkura rung adhe scan-la paathudum.
+164|24|370.16|371.47|Oru scan-ku oru timer illa.
+165|25|372.36|373.05|Ungalukku oru kelvi.
+166|25|373.33|374.63|Namma solve panna program dhaan.
+167|25|374.82|378.16|East green eriyumbodhu STOP press panni, appuram START press panrom.
+168|25|378.52|379.68|Cycle East-la irundhu continue aagumaa?
+169|25|379.68|381.57|Illa North-la irundhu pudhusaa start aagumaa?
+170|25|382.07|382.25|Yen?
+171|25|382.70|383.55|Comment-la explain pannunga.
+172|25|383.84|385.26|Answer pinned comment-la irukkum.
+173|26|385.56|389.02|Video useful-aa irundhaa like pannunga, share pannunga, Factory Decode Tamil channel-ai subscribe pannunga.
