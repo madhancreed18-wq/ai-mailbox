@@ -16,15 +16,9 @@ Simple-aa sonna. Chinna machine, DVP. Analog venum-na EX2 illa SX2. Idam kammi-n
 
 Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program pannalaam. Pazhaya DVP-ku WPLSoft-um use pannuvaanga. Touch screen design panna DOPSoft. Pudhusaa Delta DIADesigner nu oru software kudukkuraanga. Adhula PLC, H M I, drive, servo ellam ore idathula setting pannalaam.
 
-Inga oru quiz. Delta AS series PLC-ai program panna endha software? Option A. WPLSoft. Option B. ISPSoft. Option C. DOPSoft. Yosichi vachukkonga. Answer kadaisila.
-
 Delta-voda periya plus, ellam ore brand. PLC, touch screen, drive, servo, ellam RS four eighty five, Modbus, Ethernet vachu easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam.
 
 Summary. Onnu, Delta, PLC mattum illa. Drive, servo, H M I, temperature controller ellam pannuraanga. Rendu, chinna machine-ku DVP, nadutharam AS, periya plant AH. Moonu, DVP-la E box type, S slim type. Naalu, PLC-ku ISPSoft, touch screen-ku DOPSoft, pudhusaa DIADesigner.
-
-Ippo quiz answer. AS series-ku endha software? Answer B. ISPSoft.
-
-WPLSoft, pazhaya DVP-ku mattum. DOPSoft, touch screen-ku. PLC illa. ISPSoft, DVP, AS, AH moonukkum. Pudhu DIADesigner-layum AS program pannalaam.
 
 Ippo unga turn. Unga factory-la endha Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga. Adutha video-la DVP ES2-ai detail-aa paarppom.
 
