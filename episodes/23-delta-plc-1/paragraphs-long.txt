@@ -18,8 +18,8 @@ Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program pannalaam. Pazhaya DVP-
 
 Delta-voda periya plus, ellam ore brand. PLC, touch screen, drive, servo, ellam RS four eighty five, Modbus, Ethernet vachu easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam.
 
-Summary. Onnu, Delta, PLC mattum illa. Drive, servo, H M I, temperature controller ellam pannuraanga. Rendu, chinna machine-ku DVP, nadutharam AS, periya plant AH. Moonu, DVP-la E box type, S slim type. Naalu, PLC-ku ISPSoft, touch screen-ku DOPSoft, pudhusaa DIADesigner.
-
-Ippo unga turn. Unga factory-la endha Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga. Adutha video-la DVP ES2-ai detail-aa paarppom.
+Ippo unga turn. Unga factory-la endha Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga.
 
 Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+
+Adutha episode-la, Delta DVP ES2. Body, terminal, wiring, mudhal program, ellam detail-aa paarppom.
