@@ -1,41 +1,31 @@
-Neraya machine panel-ai open pannaa, oru chinna Delta PLC irukkum. Adhu mela oru code. DVP fourteen SS two eleven R. Paakkumbodhu verum number maadhiri theriyum. Aanaa indha oru peyar-la dhaan PLC-oda muzhu jathagam irukku. Adha padikka therinjaa, Delta PLC-la paadhi purinjidum.
+Factory-la oru machine panel open pannunga. PLC-la Delta logo. Touch screen-la Delta. Motor drive-la Delta. Temperature controller-la kooda Delta. Ore company, ivlo device. Indha brand-ai purinjukitta, neraya machine panel ungalukku easy-aa aagidum.
 
-Delta, oru Taiwan company. PLC, VFD, servo, HMI ellam pannuvaanga. Delta PLC-la romba common family, DVP. Vilai kammi, kidaikkradhu easy. Adhanaala chinna machine, packing, conveyor, pump panel-la neraya paarkalaam.
+Delta, oru Taiwan company. Power supply-la aarambichu, ippo full automation pannuraanga. PLC, H M I touch screen, AC drive, servo motor, temperature controller, pressure sensor, power supply, machine vision camera, robot kooda.
 
-DVP family-la rendu vagai body irukku. Onnu, E series. Agalamaana box, power supply ulleye irukkum. Rendu, S series. Slim-aa, olliyaa irukkum. Pakkathula module-ai serthukkitte pogalaam.
+Ippo PLC. Delta PLC-la moonu level irukku. Chinna machine-ku DVP. Nadutharam machine-ku AS series. Periya plant-ku AH series. Indha series-la naama ovvonnaa paarppom.
 
-E series-la ES2, standard PLC. Padhinaaru muthal ennbadhu I O varaikkum kidaikkum. EX2, adhe maadhiri, aanaa analog input, output ulleye irukkum. EH3, periya, vegamaana model.
+DVP-la mudhal group, box type, E series. ES2, standard PLC. Padhinaaru muthal ennbadhu I O varaikkum kidaikkum. Conveyor, packing machine, pump panel maadhiri sequence velaikku. EX2-la analog input, output ulleye irukkum. Temperature, pressure, level maadhiri signal-ku. EH3, adhe body-la periya, vegamaana model. Innum basic-aa, vilai kammiyaa venum-na EC3.
 
-S series-la SS2, basic slim PLC. SA2, SX2, konjam advanced. SX2-la analog irukkum. SE-la Ethernet port. SV2, slim-la high end. Innum periya machine-ku, AS series, modular PLC.
+DVP-la rendaavadhu group, slim type, S series. Olliyaa irukkum, panel-la idam kammi. SS2, basic slim. SA2, SX2, konjam advanced. SX2-la analog irukkum. SE-la Ethernet. SV2, slim-la vegamaana model, servo, stepper-ku pulse kudukka.
 
-Ippo andha code-ai padippom. DVP, family. Fourteen, mothamaa I O count. SS2, series. Kadaisi letter R-na relay output. T-na transistor output. Fourteen SS2-la ettu input, aaru output.
+AS series, modular PLC. CPU, input card, output card, analog card, ellam thani thani module. Venum-ngra module mattum serthukkalaam. Neraya axis irukkura machine, network irukkura line-ku idhu.
 
-Relay-aa, transistor-aa? Relay output, AC-um DC-um switch pannum. Contactor, solenoid coil-ku nalladhu. Aanaa mella dhaan on, off aagum. Transistor output, DC mattum. Romba vegam. Servo, stepper-ku pulse anuppa transistor dhaan venum.
+AH series, Delta-voda high end PLC. Periya production line, process plant, neraya I O, redundancy venum-ngra idathula.
 
-Power. E series-la AC supply model irukku. Aanaa SS2 maadhiri slim PLC, twenty four volt DC-la mattum dhaan odum. Two thirty volt kudutha, PLC poyidum.
+Simple-aa sonna. Chinna machine, DVP. Analog venum-na EX2 illa SX2. Idam kammi-na slim S series. Neraya module, network-na AS. Periya plant-na AH.
 
-Inputs, X. Ellaa input-kum oru common terminal, S S. N P N sensor-na S S-ai plus twenty four volt-ku. P N P sensor-na S S-ai zero volt-ku. Idhu dhaan sink, source.
+Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program pannalaam. Pazhaya DVP-ku WPLSoft-um use pannuvaanga. Touch screen design panna DOPSoft. Pudhusaa Delta DIADesigner nu oru software kudukkuraanga. Adhula PLC, H M I, drive, servo ellam ore idathula setting pannalaam.
 
-Outputs, Y. Output-kum common terminal irukku. Relay output-la current kammi. Adhanaala PLC contactor coil-ai on pannum. Contactor dhaan motor-ai odavaikkum.
+Inga oru quiz. Delta AS series PLC-ai program panna endha software? Option A. WPLSoft. Option B. ISPSoft. Option C. DOPSoft. Yosichi vachukkonga. Answer kadaisila.
 
-Ippo Delta-voda mukkiyamaana special. X, Y number octal-la varum. X zero muthal X seven. Apram X eight illa, X nine illa. Nera X ten. Program-la X8 type pannaa error varum.
+Delta-voda periya plus, ellam ore brand. PLC, touch screen, drive, servo, ellam RS four eighty five, Modbus, Ethernet vachu easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam.
 
-Inga oru quiz. Thirty two point ES2 PLC-la input X zero muthal X seventeen varaikkum. Mothamaa evlo input? Option A. Padhinettu. Option B. Padhinezhu. Option C. Padhinaaru. Yosichi vachukkonga. Answer kadaisila.
+Summary. Onnu, Delta, PLC mattum illa. Drive, servo, H M I, temperature controller ellam pannuraanga. Rendu, chinna machine-ku DVP, nadutharam AS, periya plant AH. Moonu, DVP-la E box type, S slim type. Naalu, PLC-ku ISPSoft, touch screen-ku DOPSoft, pudhusaa DIADesigner.
 
-Matha device ellam decimal. M, auxiliary relay. T, timer. C, counter. D, data register. M ten-ku apram M eleven. Octal X, Y-ku mattum dhaan.
+Ippo quiz answer. AS series-ku endha software? Answer B. ISPSoft.
 
-Software. Pudhu PLC-ku ISPSoft. Pazhaya DVP-ku WPLSoft-um use pannuvaanga. Rendume Delta-voda free software. PLC-la RS two thirty two port, RS four eighty five port irukkum. Laptop-la irundhu USB cable vachu connect pannuvom.
+WPLSoft, pazhaya DVP-ku mattum. DOPSoft, touch screen-ku. PLC illa. ISPSoft, DVP, AS, AH moonukkum. Pudhu DIADesigner-layum AS program pannalaam.
 
-Mudhal chinna program. X zero start, X one stop, Y zero contactor. Start push pannaa Y zero on aagi, adhuve hold pannikkum. Stop button N C-aa wire pannuvom. Wire cut aanaa-lum machine nikkanum. Adhanaala program-la X one-ku N O contact.
-
-Summary. Onnu, DVP code-la I O count, series, output type irukku. Rendu, E series agalam, S series slim. Moonu, relay AC, DC rendukkum, transistor vegam. Naalu, S S wiring-la sink, source. Anju, X, Y octal, matha ellam decimal.
-
-Ippo quiz answer. X zero muthal X seventeen varaikkum evlo input? Answer C. Padhinaaru.
-
-X zero muthal X seven, ettu. X ten muthal X seventeen, innum ettu. Mothamaa padhinaaru. Padhinettu-nu decimal-la ennuna thappu. Octal-la ettu, ombadhu kidaiyaadhu.
-
-Full ladder program inga paarunga.
-
-Ippo unga turn. Unga factory-la endha Delta PLC model irukku? Comment-la sollunga. Indha series-la ovvoru brand-aa paarppom.
+Ippo unga turn. Unga factory-la endha Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga. Adutha video-la DVP ES2-ai detail-aa paarppom.
 
 Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
