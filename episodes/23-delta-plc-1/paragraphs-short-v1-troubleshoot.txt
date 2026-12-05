@@ -1,0 +1,9 @@
+Pudhu machine. Panel-la Delta PLC.
+
+Sensor connect pannom. Sensor LED eriyudhu. PLC input LED eriyala.
+
+Program-la X8 nu type pannom. Error.
+
+PLC pudhusu, sensor pudhusu. Appo thappu enga?
+
+Rendu kaaranamum, keezha link-la irukkura full video-la paarunga.

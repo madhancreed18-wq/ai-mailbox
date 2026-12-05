@@ -1,9 +1,9 @@
-Pudhu machine. Panel-la Delta PLC.
+Delta PLC mela indha code paathirukeengala? DVP fourteen SS two eleven R.
 
-Sensor connect pannom. Sensor LED eriyudhu. PLC input LED eriyala.
+Verum number illa. Indha peyar-la dhaan PLC-oda muzhu jathagam irukku.
 
-Program-la X8 nu type pannom. Error.
+Evlo input, evlo output, endha series, relay-aa transistor-aa. Ellam indha code-la irukku.
 
-PLC pudhusu, sensor pudhusu. Appo thappu enga?
+Innoru twist. Delta-la X8 input-e kidaiyaadhu.
 
-Rendu kaaranamum, keezha link-la irukkura full video-la paarunga.
+Yen? Full video keezha link-la.
