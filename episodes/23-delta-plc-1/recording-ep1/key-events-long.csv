@@ -1,0 +1,34 @@
+start,end,event,note
+0,7.7,Delta across the panel,PLC / HMI / drive / temperature controller. Match each spoken device.
+10.19,15.79,Brand-series title / Part 1 Delta,Series opening; do not label this EP01 of the whole channel. Repo episode is23.
+16.58,29.45,Company and automation range,Source-script claims; no independent product audit performed in this timing task.
+29.7,39.46,DVP / AS / AH overview,Keep series names distinct and readable.
+40.28,43.0,DVP box type / E series,"Recorded grouping, not independently validated taxonomy."
+43.47,50.68,ES2 and example sequence applications,Use script reference text for model names and16–80 I/O; ASR number tokens are unreliable.
+51.19,55.86,EX2 and built-in analog,Recorded model explanation.
+56.5,59.27,EH3,Recorded model explanation.
+59.79,62.37,EC3,Recorded basic/cost comparison.
+62.81,67.47,Slim S series / panel space,Show physical form factor separately from application claim.
+68.01,69.19,SS2,Basic slim model.
+69.69,71.75,SA2 / SX2,Recorded comparison.
+72.1,73.17,SX2 analog,Reference script model spelling.
+73.58,74.49,SE Ethernet,Do not silently replace SE with another series.
+74.87,78.77,SV2 pulse / servo / stepper,Keep command pulses distinct from motor power wiring.
+79.26,89.9,AS modular CPU and I/O cards,Build separate CPU / DI / DO / analog modules as narrated.
+90.78,97.68,AH / production and process applications,Recorded high-end/redundancy overview.
+98.22,109.37,Quick selection recap,DVP / EX2-SX2 / slim S / AS / AH.
+109.91,114.68,ISPSoft,Recorded DVP/AS/AH programming claim; compatibility not independently verified here.
+114.88,117.23,WPLSoft,Older-DVP software mention.
+117.71,119.3,DOPSoft,Touch-screen design software; boundary approximate.
+119.3,122.46,DIADesigner introduced,Reference wording controls software spelling; name-change cue approximate.
+122.71,127.52,DIADesigner integrated setting description,Do not infer universal device support from this timing handoff.
+128.72,134.03,One-brand device range,PLC / touch screen / drive / servo.
+134.4,137.93,RS-485 / Modbus / Ethernet,"Show interface/protocol names as spoken, not invented connections."
+138.56,140.74,One-machine / one-company takeaway,End device explanation before comment prompt.
+141.71,147.99,Viewer comment question,Which Delta device is in your factory? No answer supplied.
+148.76,154.99,Closing CTA,End the subscribe overlay before the following teaser.
+149.8,150.52,Like ask,Approximate phrase cue from targeted ending pass.
+150.54,151.07,Share ask,Approximate phrase cue.
+154.22,154.99,Subscribe ask,Keep channel branding Factory Decode Tamil.
+155.81,162.91,Mitsubishi next-part teaser,Separate scene after CTA; preserve this recorded ending.
+157.45,158.42,Mitsubishi PLC name,"Next brand, not another Delta model."

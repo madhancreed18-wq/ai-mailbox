@@ -1,0 +1,23 @@
+{
+  "long": {
+    "source_filename": "ep1.wav",
+    "duration_seconds": 163.2,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sha256": "729a797199dd823576e071612583babc6ae77fec4fd22e3476461bb18d55947b",
+    "scene_count": 13,
+    "checks": {
+      "positive_durations": true,
+      "ordered_nonoverlapping_scenes": true,
+      "within_source_duration": true
+    }
+  },
+  "event_count": 33,
+  "script_path": "episodes/23-delta-plc-1/paragraphs-long.txt",
+  "script_blob": "f0abfc57ee366319c2dcd0e02cba99e16427a409",
+  "method": "ASR-assisted semantic scene/phrase mapping with overlapping16-second clips every14seconds, acoustic quiet intervals and targeted failed-DVP-clip/ending checks. Approximate production cues, not sample-accurate forced alignment or full manual listening.",
+  "clock": "Original WAV zero-based seconds. No offset, speed change, added pause or audio edit.",
+  "audio_uploaded": false,
+  "short_delivered": false,
+  "quiz_present": false
+}

@@ -1,0 +1,13 @@
+0|0.00|15.79|Factory-la oru machine panel open pannunga. PLC-la Delta logo.|ungalukku easy-aa aagidum. PLC brand series, part one. Delta.
+1|16.58|29.45|Delta, oru Taiwan company. Power supply-la aarambichu, ippo full|pressure sensor, power supply, machine vision camera, robot kooda.
+2|29.70|39.46|Ippo PLC. Delta PLC-la moonu level irukku. Chinna machine-ku|AS series. Periya plant-ku AH series. Ovvonnaiyum simple-aa paarppom.
+3|40.28|62.37|DVP-la mudhal group, box type, E series. ES2, standard|periya, vegamaana model. Innum basic-aa, vilai kammiyaa venum-na EC3.
+4|62.81|78.77|DVP-la rendaavadhu group, slim type, S series. Olliyaa irukkum,|Ethernet. SV2, slim-la vegamaana model, servo, stepper-ku pulse kudukka.
+5|79.26|89.90|AS series, modular PLC. CPU, input card, output card,|serthukkalaam. Neraya axis irukkura machine, network irukkura line-ku idhu.
+6|90.78|97.68|AH series, Delta-voda high end PLC. Periya production line,|line, process plant, neraya I O, redundancy venum-ngra idathula.
+7|98.22|109.37|Simple-aa sonna. Chinna machine, DVP. Analog venum-na EX2 illa|S series. Neraya module, network-na AS. Periya plant-na AH.
+8|109.91|127.52|Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program|M I, drive, servo ellam ore idathula setting pannalaam.
+9|128.72|140.74|Delta-voda periya plus, ellam ore brand. PLC, touch screen,|easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam.
+10|141.71|147.99|Ippo unga turn. Unga factory-la endha Delta device irukku?|Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga.
+11|148.76|154.99|Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+12|155.81|162.91|Adutha part-la, innoru periya brand. Mitsubishi PLC. Avanga enna|enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom.

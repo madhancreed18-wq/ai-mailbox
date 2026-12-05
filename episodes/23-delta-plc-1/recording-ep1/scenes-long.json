@@ -1,0 +1,119 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 15.79,
+    "heading": "Delta across a machine panel / brand-series opening",
+    "first_words": "Factory-la oru machine panel open pannunga. PLC-la Delta logo.",
+    "last_words": "ungalukku easy-aa aagidum. PLC brand series, part one. Delta.",
+    "reference_text": "Factory-la oru machine panel open pannunga. PLC-la Delta logo. Touch screen-la Delta. Motor drive-la Delta. Temperature controller-la kooda Delta. Ore company, ivlo device. Indha brand-ai purinjukitta, neraya machine panel ungalukku easy-aa aagidum. PLC brand series, part one. Delta."
+  },
+  {
+    "paragraph": 1,
+    "start": 16.58,
+    "end": 29.45,
+    "heading": "Delta company and automation device range",
+    "first_words": "Delta, oru Taiwan company. Power supply-la aarambichu, ippo full",
+    "last_words": "pressure sensor, power supply, machine vision camera, robot kooda.",
+    "reference_text": "Delta, oru Taiwan company. Power supply-la aarambichu, ippo full automation pannuraanga. PLC, H M I touch screen, AC drive, servo motor, temperature controller, pressure sensor, power supply, machine vision camera, robot kooda."
+  },
+  {
+    "paragraph": 2,
+    "start": 29.7,
+    "end": 39.46,
+    "heading": "DVP / AS / AH overview",
+    "first_words": "Ippo PLC. Delta PLC-la moonu level irukku. Chinna machine-ku",
+    "last_words": "AS series. Periya plant-ku AH series. Ovvonnaiyum simple-aa paarppom.",
+    "reference_text": "Ippo PLC. Delta PLC-la moonu level irukku. Chinna machine-ku DVP. Nadutharam machine-ku AS series. Periya plant-ku AH series. Ovvonnaiyum simple-aa paarppom."
+  },
+  {
+    "paragraph": 3,
+    "start": 40.28,
+    "end": 62.37,
+    "heading": "DVP box type: ES2 / EX2 / EH3 / EC3",
+    "first_words": "DVP-la mudhal group, box type, E series. ES2, standard",
+    "last_words": "periya, vegamaana model. Innum basic-aa, vilai kammiyaa venum-na EC3.",
+    "reference_text": "DVP-la mudhal group, box type, E series. ES2, standard PLC. Padhinaaru muthal ennbadhu I O varaikkum kidaikkum. Conveyor, packing machine, pump panel maadhiri sequence velaikku. EX2-la analog input, output ulleye irukkum. Temperature, pressure, level maadhiri signal-ku. EH3, adhe body-la periya, vegamaana model. Innum basic-aa, vilai kammiyaa venum-na EC3."
+  },
+  {
+    "paragraph": 4,
+    "start": 62.81,
+    "end": 78.77,
+    "heading": "DVP slim type: SS2 / SA2 / SX2 / SE / SV2",
+    "first_words": "DVP-la rendaavadhu group, slim type, S series. Olliyaa irukkum,",
+    "last_words": "Ethernet. SV2, slim-la vegamaana model, servo, stepper-ku pulse kudukka.",
+    "reference_text": "DVP-la rendaavadhu group, slim type, S series. Olliyaa irukkum, panel-la idam kammi. SS2, basic slim. SA2, SX2, konjam advanced. SX2-la analog irukkum. SE-la Ethernet. SV2, slim-la vegamaana model, servo, stepper-ku pulse kudukka."
+  },
+  {
+    "paragraph": 5,
+    "start": 79.26,
+    "end": 89.9,
+    "heading": "AS modular PLC",
+    "first_words": "AS series, modular PLC. CPU, input card, output card,",
+    "last_words": "serthukkalaam. Neraya axis irukkura machine, network irukkura line-ku idhu.",
+    "reference_text": "AS series, modular PLC. CPU, input card, output card, analog card, ellam thani thani module. Venum-ngra module mattum serthukkalaam. Neraya axis irukkura machine, network irukkura line-ku idhu."
+  },
+  {
+    "paragraph": 6,
+    "start": 90.78,
+    "end": 97.68,
+    "heading": "AH high-end PLC",
+    "first_words": "AH series, Delta-voda high end PLC. Periya production line,",
+    "last_words": "line, process plant, neraya I O, redundancy venum-ngra idathula.",
+    "reference_text": "AH series, Delta-voda high end PLC. Periya production line, process plant, neraya I O, redundancy venum-ngra idathula."
+  },
+  {
+    "paragraph": 7,
+    "start": 98.22,
+    "end": 109.37,
+    "heading": "Selection recap",
+    "first_words": "Simple-aa sonna. Chinna machine, DVP. Analog venum-na EX2 illa",
+    "last_words": "S series. Neraya module, network-na AS. Periya plant-na AH.",
+    "reference_text": "Simple-aa sonna. Chinna machine, DVP. Analog venum-na EX2 illa SX2. Idam kammi-na slim S series. Neraya module, network-na AS. Periya plant-na AH."
+  },
+  {
+    "paragraph": 8,
+    "start": 109.91,
+    "end": 127.52,
+    "heading": "Software: ISPSoft / WPLSoft / DOPSoft / DIADesigner",
+    "first_words": "Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program",
+    "last_words": "M I, drive, servo ellam ore idathula setting pannalaam.",
+    "reference_text": "Ippo software. DVP, AS, AH PLC ellaam ISPSoft-la program pannalaam. Pazhaya DVP-ku WPLSoft-um use pannuvaanga. Touch screen design panna DOPSoft. Pudhusaa Delta DIADesigner nu oru software kudukkuraanga. Adhula PLC, H M I, drive, servo ellam ore idathula setting pannalaam."
+  },
+  {
+    "paragraph": 9,
+    "start": 128.72,
+    "end": 140.74,
+    "heading": "One-brand devices and communications",
+    "first_words": "Delta-voda periya plus, ellam ore brand. PLC, touch screen,",
+    "last_words": "easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam.",
+    "reference_text": "Delta-voda periya plus, ellam ore brand. PLC, touch screen, drive, servo, ellam RS four eighty five, Modbus, Ethernet vachu easy-aa pesikkum. Oru machine-ku ore company-la irundhu ellam vaangalaam."
+  },
+  {
+    "paragraph": 10,
+    "start": 141.71,
+    "end": 147.99,
+    "heading": "Viewer Delta-device comment question",
+    "first_words": "Ippo unga turn. Unga factory-la endha Delta device irukku?",
+    "last_words": "Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga.",
+    "reference_text": "Ippo unga turn. Unga factory-la endha Delta device irukku? PLC-aa, drive-aa, touch screen-aa? Comment-la sollunga."
+  },
+  {
+    "paragraph": 11,
+    "start": 148.76,
+    "end": 154.99,
+    "heading": "Like / share / subscribe",
+    "first_words": "Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai",
+    "last_words": "PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.",
+    "reference_text": "Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga."
+  },
+  {
+    "paragraph": 12,
+    "start": 155.81,
+    "end": 162.91,
+    "heading": "Next-part Mitsubishi teaser",
+    "first_words": "Adutha part-la, innoru periya brand. Mitsubishi PLC. Avanga enna",
+    "last_words": "enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom.",
+    "reference_text": "Adutha part-la, innoru periya brand. Mitsubishi PLC. Avanga enna enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom."
+  }
+]

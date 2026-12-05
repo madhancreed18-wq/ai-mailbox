@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0,
+    "end": 7.7,
+    "event": "Delta across the panel",
+    "note": "PLC / HMI / drive / temperature controller. Match each spoken device."
+  },
+  {
+    "start": 10.19,
+    "end": 15.79,
+    "event": "Brand-series title / Part 1 Delta",
+    "note": "Series opening; do not label this EP01 of the whole channel. Repo episode is23."
+  },
+  {
+    "start": 16.58,
+    "end": 29.45,
+    "event": "Company and automation range",
+    "note": "Source-script claims; no independent product audit performed in this timing task."
+  },
+  {
+    "start": 29.7,
+    "end": 39.46,
+    "event": "DVP / AS / AH overview",
+    "note": "Keep series names distinct and readable."
+  },
+  {
+    "start": 40.28,
+    "end": 43.0,
+    "event": "DVP box type / E series",
+    "note": "Recorded grouping, not independently validated taxonomy."
+  },
+  {
+    "start": 43.47,
+    "end": 50.68,
+    "event": "ES2 and example sequence applications",
+    "note": "Use script reference text for model names and16\u201380 I/O; ASR number tokens are unreliable."
+  },
+  {
+    "start": 51.19,
+    "end": 55.86,
+    "event": "EX2 and built-in analog",
+    "note": "Recorded model explanation."
+  },
+  {
+    "start": 56.5,
+    "end": 59.27,
+    "event": "EH3",
+    "note": "Recorded model explanation."
+  },
+  {
+    "start": 59.79,
+    "end": 62.37,
+    "event": "EC3",
+    "note": "Recorded basic/cost comparison."
+  },
+  {
+    "start": 62.81,
+    "end": 67.47,
+    "event": "Slim S series / panel space",
+    "note": "Show physical form factor separately from application claim."
+  },
+  {
+    "start": 68.01,
+    "end": 69.19,
+    "event": "SS2",
+    "note": "Basic slim model."
+  },
+  {
+    "start": 69.69,
+    "end": 71.75,
+    "event": "SA2 / SX2",
+    "note": "Recorded comparison."
+  },
+  {
+    "start": 72.1,
+    "end": 73.17,
+    "event": "SX2 analog",
+    "note": "Reference script model spelling."
+  },
+  {
+    "start": 73.58,
+    "end": 74.49,
+    "event": "SE Ethernet",
+    "note": "Do not silently replace SE with another series."
+  },
+  {
+    "start": 74.87,
+    "end": 78.77,
+    "event": "SV2 pulse / servo / stepper",
+    "note": "Keep command pulses distinct from motor power wiring."
+  },
+  {
+    "start": 79.26,
+    "end": 89.9,
+    "event": "AS modular CPU and I/O cards",
+    "note": "Build separate CPU / DI / DO / analog modules as narrated."
+  },
+  {
+    "start": 90.78,
+    "end": 97.68,
+    "event": "AH / production and process applications",
+    "note": "Recorded high-end/redundancy overview."
+  },
+  {
+    "start": 98.22,
+    "end": 109.37,
+    "event": "Quick selection recap",
+    "note": "DVP / EX2-SX2 / slim S / AS / AH."
+  },
+  {
+    "start": 109.91,
+    "end": 114.68,
+    "event": "ISPSoft",
+    "note": "Recorded DVP/AS/AH programming claim; compatibility not independently verified here."
+  },
+  {
+    "start": 114.88,
+    "end": 117.23,
+    "event": "WPLSoft",
+    "note": "Older-DVP software mention."
+  },
+  {
+    "start": 117.71,
+    "end": 119.3,
+    "event": "DOPSoft",
+    "note": "Touch-screen design software; boundary approximate."
+  },
+  {
+    "start": 119.3,
+    "end": 122.46,
+    "event": "DIADesigner introduced",
+    "note": "Reference wording controls software spelling; name-change cue approximate."
+  },
+  {
+    "start": 122.71,
+    "end": 127.52,
+    "event": "DIADesigner integrated setting description",
+    "note": "Do not infer universal device support from this timing handoff."
+  },
+  {
+    "start": 128.72,
+    "end": 134.03,
+    "event": "One-brand device range",
+    "note": "PLC / touch screen / drive / servo."
+  },
+  {
+    "start": 134.4,
+    "end": 137.93,
+    "event": "RS-485 / Modbus / Ethernet",
+    "note": "Show interface/protocol names as spoken, not invented connections."
+  },
+  {
+    "start": 138.56,
+    "end": 140.74,
+    "event": "One-machine / one-company takeaway",
+    "note": "End device explanation before comment prompt."
+  },
+  {
+    "start": 141.71,
+    "end": 147.99,
+    "event": "Viewer comment question",
+    "note": "Which Delta device is in your factory? No answer supplied."
+  },
+  {
+    "start": 148.76,
+    "end": 154.99,
+    "event": "Closing CTA",
+    "note": "End the subscribe overlay before the following teaser."
+  },
+  {
+    "start": 149.8,
+    "end": 150.52,
+    "event": "Like ask",
+    "note": "Approximate phrase cue from targeted ending pass."
+  },
+  {
+    "start": 150.54,
+    "end": 151.07,
+    "event": "Share ask",
+    "note": "Approximate phrase cue."
+  },
+  {
+    "start": 154.22,
+    "end": 154.99,
+    "event": "Subscribe ask",
+    "note": "Keep channel branding Factory Decode Tamil."
+  },
+  {
+    "start": 155.81,
+    "end": 162.91,
+    "event": "Mitsubishi next-part teaser",
+    "note": "Separate scene after CTA; preserve this recorded ending."
+  },
+  {
+    "start": 157.45,
+    "end": 158.42,
+    "event": "Mitsubishi PLC name",
+    "note": "Next brand, not another Delta model."
+  }
+]
