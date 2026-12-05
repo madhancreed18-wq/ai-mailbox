@@ -1,0 +1,734 @@
+{
+  "status": "REFERENCE_PACK_ONLY; FINAL_TEXTURE_REQUEST_130_UNFULFILLED",
+  "devices": [
+    {
+      "folder": "dvp-32es2",
+      "model": "DVP32ES200R",
+      "body_mm": [
+        145,
+        90,
+        78
+      ],
+      "outer_mm": [
+        145,
+        108,
+        78
+      ],
+      "note": "108 mm includes mounting projections; enclosure height 90 mm. X/Y addressing is octal.",
+      "pdf_page": 1,
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP32ES200R-DVP-ES2-Series-PLC-Dimensions.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-20ex2",
+      "model": "DVP20EX200R",
+      "body_mm": [
+        145,
+        90,
+        78
+      ],
+      "outer_mm": null,
+      "note": "Do not assign enclosure height to mounting envelope. Consult drawing for projections.",
+      "pdf_page": 1,
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP20EX200R-DVP-EX2-Series-PLC-Dimensions.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-eh3",
+      "model": "DVP48EH00R3",
+      "body_mm": [
+        174,
+        90,
+        82
+      ],
+      "outer_mm": null,
+      "note": "Catalog table lists enclosure W/H/depth. No exact-model photograph verified. Do not substitute the catalog DVP32EH photograph.",
+      "pdf_page": 30,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-ec3",
+      "model": "DVP16EC00R3",
+      "body_mm": [
+        95,
+        90,
+        78
+      ],
+      "outer_mm": [
+        95,
+        108,
+        78
+      ],
+      "note": "Mounting projections increase height to 108 mm.",
+      "pdf_page": 1,
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP16EC00R3-DVP-EC3-Series-Basic-PLC-Dimensions.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-14ss2",
+      "model": "DVP14SS211R",
+      "body_mm": [
+        25.2,
+        90,
+        60
+      ],
+      "outer_mm": [
+        25.2,
+        96,
+        60
+      ],
+      "note": "90 mm enclosure / 96 mm mounting height. Generic asm-14ss CAD has an inconsistent mesh envelope; do not use it to override the drawing.",
+      "pdf_page": 31,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-sa2",
+      "model": "DVP12SA211R",
+      "body_mm": [
+        37.4,
+        90,
+        60
+      ],
+      "outer_mm": [
+        37.4,
+        96,
+        60
+      ],
+      "note": "90 mm enclosure / 96 mm mounting height.",
+      "pdf_page": 31,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-sx2",
+      "model": "DVP20SX211R",
+      "body_mm": [
+        70,
+        90,
+        60
+      ],
+      "outer_mm": null,
+      "note": "Catalog dimension symbols H=60 (depth), H1=90 (enclosure height); drawing also shows projecting clips.",
+      "pdf_page": 30,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-se",
+      "model": "DVP12SE11R",
+      "body_mm": [
+        37.4,
+        90,
+        60
+      ],
+      "outer_mm": [
+        37.4,
+        96,
+        60
+      ],
+      "note": "90 mm enclosure / 96 mm mounting height.",
+      "pdf_page": 31,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dvp-sv2",
+      "model": "DVP28SV11R2",
+      "body_mm": [
+        70,
+        90,
+        60
+      ],
+      "outer_mm": null,
+      "note": "Corrected requested DVP28SV11R to R2. Catalog drawing includes projections beyond the enclosure.",
+      "pdf_page": 30,
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "as300-cpu",
+      "model": "AS332T-A",
+      "body_mm": [
+        80,
+        88,
+        92
+      ],
+      "outer_mm": [
+        80,
+        98.3,
+        92
+      ],
+      "note": "Manual section 2.2.3 confirms shared profile with AS324MT-A. Distributor CAD is AS324MT-A, NOT a verified AS332T-A printed face.",
+      "pdf_page": 52,
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "as-modules/di",
+      "model": "AS16AM10N-A",
+      "body_mm": [
+        35,
+        88,
+        95
+      ],
+      "outer_mm": [
+        38.2,
+        98.3,
+        95
+      ],
+      "note": "Width 38.2 includes side connector; enclosure width 35.",
+      "pdf_page": 68,
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "as-modules/do",
+      "model": "AS16AN01T-A",
+      "body_mm": [
+        35,
+        88,
+        95
+      ],
+      "outer_mm": [
+        38.2,
+        98.3,
+        95
+      ],
+      "note": "Width 38.2 includes side connector; enclosure width 35.",
+      "pdf_page": 68,
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "as-modules/ai",
+      "model": "AS04AD-A",
+      "body_mm": [
+        35,
+        88,
+        95
+      ],
+      "outer_mm": [
+        38.2,
+        98.3,
+        95
+      ],
+      "note": "Width 38.2 includes side connector; enclosure width 35.",
+      "pdf_page": 91,
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "as-modules/ao",
+      "model": "AS06XA-A",
+      "body_mm": [
+        35,
+        88,
+        95
+      ],
+      "outer_mm": [
+        38.2,
+        98.3,
+        95
+      ],
+      "note": "4AI + 2AO COMBINED module, not a dedicated 2AO. Do not label it AS02DA-A.",
+      "pdf_page": 91,
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "ah500",
+      "model": "AH500 family; assembly BOM unresolved",
+      "body_mm": null,
+      "outer_mm": null,
+      "note": "No exact assembled rack qualified. Backplane AHBP04M1-5A alone is 298 x 110 x 37.7 mm; this is NOT the assembled rack depth. Pick CPU, PSU and every I/O module before deriving the assembly envelope.",
+      "pdf_page": 59,
+      "source_url": "https://www.rts.ua/catalog/delta/pdf4/ah500_902.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "hmi-dop107",
+      "model": "DOP-107BV",
+      "body_mm": [
+        215,
+        161,
+        35.5
+      ],
+      "outer_mm": [
+        215,
+        161,
+        35.5
+      ],
+      "note": "HMI must receive an ORIGINAL machine UI. No production front/UI created in this reference pack. CAD available; mesh envelope differs slightly due to export tolerances.",
+      "pdf_page": 46,
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DOP-100-Series-Catalog.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "vfd-ms300",
+      "model": "VFD2A7MS43ANSAA",
+      "body_mm": [
+        68,
+        128,
+        143
+      ],
+      "outer_mm": [
+        68,
+        128,
+        143
+      ],
+      "note": "0.75 kW, 400 V 3-phase, frame A5. Do not relabel as 230 V.",
+      "pdf_page": 1,
+      "source_url": "https://files.deltaacdrives.com/Delta-VFD2A7MS43ANSAA-Dimensions.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "asda-b3",
+      "model": "ASD-B3-0421-L",
+      "body_mm": [
+        60,
+        162,
+        155.85
+      ],
+      "outer_mm": null,
+      "note": "400 W / 220 V. These are dimension-sheet principal dimensions; projections and cable clearance must be checked in the drawing.",
+      "pdf_page": 954,
+      "source_url": "https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "asda-b3/motor",
+      "model": "ECM-B3M-C20604SS1",
+      "body_mm": null,
+      "outer_mm": null,
+      "note": "400 W WITH BRAKE: flange LC 60 x 60; LL=127.9 housing length, LR=30 shaft extension, shaft diameter 14. Cable/connector and radial features mean this is not a verified full W/H/D envelope. Non-brake LL is 91; do not substitute that for this motor.",
+      "pdf_page": 988,
+      "source_url": "https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "dtk4848",
+      "model": "DTK4848R01",
+      "body_mm": [
+        48,
+        48,
+        66.7
+      ],
+      "outer_mm": [
+        48,
+        48,
+        66.7
+      ],
+      "note": "Depth is 60 mm rear body + 6.7 mm front projection. Catalog illustration is a family face, not a powered measured process. PV/SV ON artwork not created.",
+      "pdf_page": 26,
+      "source_url": "https://dimotor.com/wp-content/uploads/2024/06/DELTA_IA-SSM_DT_C_EN_20240108.pdf",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    },
+    {
+      "folder": "psu-24v",
+      "model": "DRL-24V120W1AS",
+      "body_mm": [
+        40,
+        123.6,
+        117.6
+      ],
+      "outer_mm": [
+        40,
+        123.6,
+        117.6
+      ],
+      "note": "24 V / 5 A / 120 W, six output terminals including DC OK. AA variant differs. CAD import yielded an inconsistent union bbox; assembly/import is not qualified. Use this measured drawing.",
+      "pdf_page": 8,
+      "source_url": "https://psu.deltaww.com/en/products/download/Datasheet/DRL-24V120W1AS",
+      "status": "REFERENCE_ONLY_NOT_FINAL_TEXTURE",
+      "final_textures_delivered": []
+    }
+  ],
+  "files": [
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-32es2/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP32ES200R-DVP-ES2-Series-PLC-Dimensions.pdf#page=1",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 86000,
+      "sha256": "7cb98fd06bbd18cb3a8c7c8907555b2981d5e81365d7bbe32fc4f87279d2829f"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-32es2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP32ES200R-DVP-ES-Series-PLC-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 52641,
+      "sha256": "ee21c059cd355d9715e1db74b516af46170adf97c1eb582c1e9dc2f24cbcdcaf"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-32es2/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP32ES200R-DVP-ES-Series-PLC-Delta-AC-Drive-Side.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 46160,
+      "sha256": "7b877517b78733be72227c9a8578e1142537e2eb9cba21489823893af72df97e"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-32es2/reference-photo-3.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP32ES200R-DVP-ES-Series-PLC-Delta-AC-Drive-Bottom.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 47531,
+      "sha256": "0c6863440ed3e244de6dd628e881f024cf36615390491dd41916a2ff21879d6e"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-20ex2/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP20EX200R-DVP-EX2-Series-PLC-Dimensions.pdf#page=1",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 84649,
+      "sha256": "062f772bb19e561c57d78f9339a3b98f701fcac0fffb4ea05b07f97078a56d41"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-20ex2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP20EX200R-DVP-ES-Series-PLC-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 51342,
+      "sha256": "183011ce974a369d467c99028524b8e69c5ce53e2c479fa773cc920cb851522a"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-eh3/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=30",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 184027,
+      "sha256": "9b692b5c675f715385c604d7880319ad6fce7b9e74dbe67d29cf08e1e31b80f2"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-ec3/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DVP16EC00R3-DVP-EC3-Series-Basic-PLC-Dimensions.pdf#page=1",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 70085,
+      "sha256": "cab4067c65279e5cef844452449cc09da8770e177c62316933f44c81c420be31"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-14ss2/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=31",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 135430,
+      "sha256": "2c41ecc56ce4ef0752be934f0eb3ef71a4752a3a79a3dff7a60db9a2f3a273ba"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-14ss2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP14SS211R-DVP-SA-Series-PLC-Delta-AC-Drives-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 35107,
+      "sha256": "ce3a023da317775d5537b363b7b04762f719e85bf95b35ff020b7c7cc29f6dbc"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-14ss2/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP14SS211R-DVP-SA-Series-PLC-Delta-AC-Drives-Top.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 44541,
+      "sha256": "555cbdf9c6c2bafc89482408b51bb19a3719f69c154daf866e3438d7f221a88b"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sa2/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=31",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 135430,
+      "sha256": "2c41ecc56ce4ef0752be934f0eb3ef71a4752a3a79a3dff7a60db9a2f3a273ba"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sa2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP12SA211R-DVP-SA-Series-PLC-Delta-AC-Drives-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 39603,
+      "sha256": "093bbe5ce225c97edd8e44c6cbf2ceda3f5427873108f088fb5bff1da0cb630a"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sa2/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP12SA211R-DVP-SA-Series-PLC-Delta-AC-Drives-Back.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 41082,
+      "sha256": "14ab80eaa6fe615852fdeaa670cc399ce010acb27a2a0d62ca5481df806cdaad"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sx2/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=30",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 184027,
+      "sha256": "9b692b5c675f715385c604d7880319ad6fce7b9e74dbe67d29cf08e1e31b80f2"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sx2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP20SX211R-DVP-ES-Series-PLC-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 49390,
+      "sha256": "40bfc36808dfcbc9198d2a2e7d60e04aaf1ef00244f4d1cb6c22a55b2a6b1296"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-se/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=31",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 135430,
+      "sha256": "2c41ecc56ce4ef0752be934f0eb3ef71a4752a3a79a3dff7a60db9a2f3a273ba"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sv2/reference-dimensions.png",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf#page=30",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 184027,
+      "sha256": "9b692b5c675f715385c604d7880319ad6fce7b9e74dbe67d29cf08e1e31b80f2"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sv2/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP28SV11R2-DVP-ES-Series-PLC-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 42973,
+      "sha256": "3afb92510a26635c07ae4236f78034a738b96dead32ced7a5754c2bd0aef9d91"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sv2/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP28SV11R2-DVP-ES-Series-PLC-Delta-AC-Drive-Side.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 49926,
+      "sha256": "8e09c6f2931cc122790f547b4fa15ecce802102b3fb36ff41f6d9b6272ea81ca"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dvp-sv2/reference-photo-3.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/DVP28SV11R2-DVP-ES-Series-PLC-Delta-AC-Drive-Top.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 46664,
+      "sha256": "70fe9748a2b1c5992ba613a8094c51e112064cebe55298a51785e4987537346e"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as300-cpu/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf#page=52",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 198484,
+      "sha256": "6cabf3497ceac4258e088d24f76536a241fb6c769d4c36eeb093a66108e2d4ee"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as300-cpu/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/AS332T-A-AS-Series-PLC-Delta-AC-Drives-front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 40381,
+      "sha256": "b3c8f110f3f22d5231e885bbe3d95cf2b5848f5d2ac5c806782efd4593191286"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as300-cpu/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/AS332T-A-AS-Series-PLC-Delta-AC-Drives-bottom.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 39802,
+      "sha256": "6c6807dd6e3f7560058b1bf6edaf9ada22ed1255887fcce9f550fb5bd528b59e"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/di/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf#page=68",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 200785,
+      "sha256": "a81c5433b5d6e9b97d642a42cfc0498c77dedf34131f61f473d9af118be6d7b0"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/di/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/AS16AM10N-A-AS-Series-PLC-Accessories-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 32171,
+      "sha256": "9b7141dd9fc890c80eb1afa77735b48e2c034ccf7c93b206f1b30218e23846d4"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/do/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf#page=68",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 200785,
+      "sha256": "a81c5433b5d6e9b97d642a42cfc0498c77dedf34131f61f473d9af118be6d7b0"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/do/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/AS16AN01T-A-AS-Series-PLC-Accessories-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 31735,
+      "sha256": "9770689cabb74ec6db60b89139300b49c373dd030f6e8e14561c5484481960df"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/ai/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf#page=91",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 167162,
+      "sha256": "13c3ccddd9673a003e9213e71b8859b4eb695eb34b936e2bc43d88439704ce19"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/ai/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-AS-Series-AS04AD-A-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 29489,
+      "sha256": "b895995764e6f0ab7791f64f4e261c926d0033458e96dab839feed4c2716bd1d"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/ao/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf#page=91",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 167162,
+      "sha256": "13c3ccddd9673a003e9213e71b8859b4eb695eb34b936e2bc43d88439704ce19"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/as-modules/ao/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-AS-Series-AS06XA-A-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 28641,
+      "sha256": "c722d3bb179da7061880e47a9d4d537390edf3583cfd2c51d2274ebffdd96b50"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/ah500/reference-dimensions.png",
+      "source_url": "https://www.rts.ua/catalog/delta/pdf4/ah500_902.pdf#page=59",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 91182,
+      "sha256": "e2b8a9847d58cfc1cb8cc770164044d52566c8d128d80d37591034148d2cfe23"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/hmi-dop107/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Accessories/Delta-DOP-100-Series-Catalog.pdf#page=46",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 84874,
+      "sha256": "a6703c26cc387643bb67f41321b88b9213b23541fe7b5e7db46cc2e5f688be66"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/hmi-dop107/reference-photo-1.jpg",
+      "source_url": "https://www.deltathailand.com/imgadmins/products/model_photo/20190606151028.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 20544,
+      "sha256": "457185c0949a27f553057922760581ff44d4525cc1ec0f9eb7fd9139cdd0fc3e"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/vfd-ms300/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-VFD2A7MS43ANSAA-Dimensions.pdf#page=1",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 148249,
+      "sha256": "df4540452a44074e0ee2a3342ef18cffdfe954e8bbe3bb7740133251167adf08"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/vfd-ms300/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/vfd2a7ms43ansaa-VFD-MS-300-Delta-AC-Drive-Front.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 44422,
+      "sha256": "f939dcd05ab343f994fbe6863affaa3b0d275300aa3a06677461ff3f517d05fe"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/vfd-ms300/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/vfd2a7ms43ansaa-VFD-MS-300-Delta-AC-Drive-Left.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 49266,
+      "sha256": "27d8dd44f452f50fc30b7a561a7b44fdfe18a17db4b8a2c7b654b36e81e489b3"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/vfd-ms300/reference-photo-3.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/vfd2a7ms43ansaa-VFD-MS-300-Delta-AC-Drive-Right.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 48774,
+      "sha256": "76b4bc701ac915cc86ea290336b2625a8678dbc2e1834c94d26ef68759a3ef7b"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf#page=954",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 114469,
+      "sha256": "ca84a993ec19ab409ebb8590b8250c7ec86f6d39a76006403dd5fadda24a747c"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ASD-B3-0421-L.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 79155,
+      "sha256": "1a696c0d30d396f0d03ff1fc15a49f04d9fdec04631d4723acdb477ddac84ea5"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ASD-B3-0421-L-2.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 82735,
+      "sha256": "2c27d9b0055b7a5119dad3ff906e5f85cabf5d5965c769d5bad91691efb0845f"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/reference-photo-3.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ASD-B3-0421-L-3.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 79413,
+      "sha256": "befff834faafd0e54e7f52a638ddadc0151ecf4559b8df1733fda4fce48fc806"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/reference-photo-4.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ASD-B3-0421-L-4.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 72881,
+      "sha256": "b3dc0c8d4a7770a46e3aab01fb9aea4cbe0e6e0260bd3eb9b9fd8ac50a1a1e60"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/motor/reference-dimensions.png",
+      "source_url": "https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf#page=988",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 159948,
+      "sha256": "cdf9010a3d089e2d935ebea8b7b9a858d3e65205a4f9504c2756240a3fe46866"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/motor/reference-photo-1.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ECM-B3M-C20604SS1.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 130141,
+      "sha256": "2d35aa0e88dba15883325fade899d7a6414c1dc60311df23d1cd860f272bd4a1"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/motor/reference-photo-2.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ECM-B3M-C20604SS1-2.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 122627,
+      "sha256": "06ea2431f3d1550600450f1e5fc91286fd1f45b90d3bf02c78dfe1481f562de2"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/asda-b3/motor/reference-photo-3.jpg",
+      "source_url": "https://deltaacdrives.com/wp-content/uploads/Delta-ECM-B3M-C20604SS1-3.jpg",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 120915,
+      "sha256": "ca87eece484af30157515c9c03314ecad0c8645556c12112302e0154fb1ff803"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dtk4848/reference-dimensions.png",
+      "source_url": "https://dimotor.com/wp-content/uploads/2024/06/DELTA_IA-SSM_DT_C_EN_20240108.pdf#page=26",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 428426,
+      "sha256": "29a0488177fa07aec6a315607a95f2565323f33b1f18972a07cb09b37d3702a9"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/dtk4848/reference-photo-1.jpeg",
+      "source_url": "https://dimotor.com/wp-content/uploads/2024/06/DELTA_IA-SSM_DT_C_EN_20240108.pdf#page=26",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 74389,
+      "sha256": "5270bb7c7c1a27cb6ae2f175abdeaf00591e6226eba0b5ec1f2ae0c5e130dbb8"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/psu-24v/reference-dimensions.png",
+      "source_url": "https://psu.deltaww.com/en/products/download/Datasheet/DRL-24V120W1AS#page=8",
+      "kind": "manufacturer drawing, full page, not a texture",
+      "bytes": 100500,
+      "sha256": "7a906ebf95cc80d4c6c85a90ae3bc725ddd92b4c6638aeab593c1e8f5b1114d3"
+    },
+    {
+      "path": "episodes/23-delta-plc-1/devices-chatgpt/psu-24v/reference-photo-1.jpeg",
+      "source_url": "https://psu.deltaww.com/en/products/download/Datasheet/DRL-24V120W1AS#page=1",
+      "kind": "unchanged native source photo; may have perspective, white background, watermark, unreadable labels",
+      "bytes": 50408,
+      "sha256": "f352d40d5918f31deda870a96c5aa15cddf0349fffc311d7991a5518951a58fd"
+    }
+  ]
+}
