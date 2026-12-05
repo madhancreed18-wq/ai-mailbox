@@ -45,7 +45,8 @@ Comment-la sollunga: unga factory-la endha Delta device irukku?
 • Power supply DRL-24V120W1AS: https://psu.deltaww.com/en/products/download/Datasheet/DRL-24V120W1AS
 
 Software:
-• ISPSoft / WPLSoft / DOPSoft / DIADesigner – Delta download center: https://downloadcenter.deltaww.com
+• ISPSoft: https://www.deltaww.com/en-US/products/PLC-Programmable-Logic-Controllers/3598
+• DIADesigner: https://www.deltaww.com/en-US/news/13231
 
 **Chapters** (with the 6 s intro after the hook)
 0:00 One brand, many devices
