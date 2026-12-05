@@ -20,6 +20,33 @@ Next part: Mitsubishi PLC.
 
 Comment-la sollunga: unga factory-la endha Delta device irukku?
 
+
+**Models shown in this video (datasheet / reference links)** – paste into the description:
+• DVP-ES2 (DVP32ES200R): https://files.deltaacdrives.com/Accessories/Delta-DVP32ES200R-DVP-ES2-Series-PLC-Dimensions.pdf
+• DVP-EX2 (DVP20EX200R): https://files.deltaacdrives.com/Accessories/Delta-DVP20EX200R-DVP-EX2-Series-PLC-Dimensions.pdf
+• DVP-EH3 (DVP48EH00R3): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• DVP-EC3 (DVP16EC00R3): https://files.deltaacdrives.com/Accessories/Delta-DVP16EC00R3-DVP-EC3-Series-Basic-PLC-Dimensions.pdf
+• DVP-SS2 (DVP14SS211R): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• DVP-SA2 (DVP12SA211R): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• DVP-SX2 (DVP20SX211R): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• DVP-SE (DVP12SE11R): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• DVP-SV2 (DVP28SV11R2): https://www.deltathailand.com/imgadmins/products/model_pdf_en/20211001112609.pdf
+• AS300 CPU (AS332T-A): https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf
+• AS 16DI (AS16AM10N-A): https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf
+• AS 16DO (AS16AN01T-A): https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf
+• AS 4AI (AS04AD-A): https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf
+• AS 4AI+2AO (AS06XA-A): https://files.deltaacdrives.com/Delta-AS-Series-Users-Manual.pdf
+• AH500 series: https://www.rts.ua/catalog/delta/pdf4/ah500_902.pdf
+• HMI DOP-107: https://files.deltaacdrives.com/Accessories/Delta-DOP-100-Series-Catalog.pdf
+• AC drive MS300 (VFD2A7MS43ANSAA): https://files.deltaacdrives.com/Delta-VFD2A7MS43ANSAA-Dimensions.pdf
+• Servo drive ASDA-B3 (ASD-B3-0421-L): https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf
+• Servo motor ECM-B3M (ECM-B3M-C20604SS1): https://files.deltaacdrives.com/Delta-ASDA-B3-Servo-Drive-User-Manual.pdf
+• Temperature controller DTK4848: https://dimotor.com/wp-content/uploads/2024/06/DELTA_IA-SSM_DT_C_EN_20240108.pdf
+• Power supply DRL-24V120W1AS: https://psu.deltaww.com/en/products/download/Datasheet/DRL-24V120W1AS
+
+Software:
+• ISPSoft / WPLSoft / DOPSoft / DIADesigner – Delta download center: https://downloadcenter.deltaww.com
+
 **Chapters** (with the 6 s intro after the hook)
 0:00 One brand, many devices
 0:22 Delta company & products

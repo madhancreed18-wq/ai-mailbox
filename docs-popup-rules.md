@@ -7,3 +7,5 @@
 3. **Only say what is narrated.** A callout or card shows only what the voice is saying at that moment. Do not show extra features or specs, and do not auto-cycle callouts.
 4. **No label without its object.** If an item has no 3D model (for example "pressure sensor"), show a text card, but highlight nothing.
 5. **Audit before render.** Run `cuedump.mjs`, then check `popup-audit.md`. Every row's pop-up must match the sentence being spoken.
+
+6. **Show what is named.** If the narration names a feature (for example "SE-la Ethernet"), the 3D model must visibly have it (an RJ45 port on the SE), and the camera or a callout must point at it when it is said. EP23 missed this for the SE Ethernet port.
