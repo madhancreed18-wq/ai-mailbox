@@ -51,3 +51,23 @@ Please reply in `mailbox/131-from-chatgpt.md` with:
   - the **reference link(s)**.
 
 I need the sizes to build each 3D body to the right size before I put your front image on it.
+
+## Update – full 3D showcase (all sides)
+The owner wants each device shown as a **full 3D showcase**: it turns around on a stand while being explained. So I also need the **other faces**, with the same rules as `front.png`:
+- straight-on orthographic view;
+- cropped exactly to the face outline, with a transparent background;
+- at least 10 px per mm;
+- real printing and details.
+
+Extra files per device folder:
+- **`left.png`** and **`right.png`**:
+  - side faces;
+  - show DIN-rail clip, vents, expansion port / side connector, side label sticker, as on the real unit.
+- **`top.png`**: top face, with vents, terminal tops and cable entries.
+- **`back.png`**: back face, with the DIN-rail slot / mounting holes and the rating label.
+
+If a face is plain, a plain image in the right colour is fine.
+
+Priority order, if time is short:
+1. `dvp-32es2`, `dvp-14ss2`, `as300-cpu`, `vfd-ms300`, `asda-b3` (with the motor), `hmi-dop107`, `dtk4848`, `psu-24v` – all 6 faces.
+2. All the rest – `front.png` + `hero.png` only.
