@@ -1,4 +1,4 @@
-Factory-la oru machine panel open pannunga. PLC mela MELSEC nu ezhudhirukkum. Touch screen-la GOT. Motor speed control-ku FR inverter. Servo drive-la MELSERVO. Ellaame ore company, Mitsubishi Electric. PLC brand series, part two. Mitsubishi.
+Mitsubishi-nu sonnaa, neraya perukku veetu AC dhaan nyabagam varum. Aanaa factory-la machine-ai control pannura PLC-layum adhe Mitsubishi Electric dhaan. MELSEC PLC, GOT touch screen, FR inverter, MELSERVO servo. PLC brand series, part two. Mitsubishi.
 
 Mitsubishi Electric, oru Japan company. Factory automation-la PLC, H M I touch screen, inverter, servo, motion controller, robot, CNC, circuit breaker, contactor, power meter, ellam pannuraanga. Ovvonnukkum oru family peyar irukku. PLC-na MELSEC. Touch screen-na GOT. Inverter-na FREQROL. Servo-na MELSERVO. Robot-na MELFA.
 
