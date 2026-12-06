@@ -1,0 +1,27 @@
+Factory-la oru machine panel open pannunga. PLC mela MELSEC nu ezhudhirukkum. Touch screen-la GOT. Motor speed control-ku FR inverter. Servo drive-la MELSERVO. Ellaame ore company, Mitsubishi Electric. PLC brand series, part two. Mitsubishi.
+
+Mitsubishi Electric, oru Japan company. Factory automation-la PLC, H M I touch screen, inverter, servo, motion controller, robot, CNC, circuit breaker, contactor, power meter, ellam pannuraanga. Ovvonnukkum oru family peyar irukku. PLC-na MELSEC. Touch screen-na GOT. Inverter-na FREQROL. Servo-na MELSERVO. Robot-na MELFA.
+
+Ippo PLC. MELSEC-la moonu level irukku. Chinna machine, standalone machine-ku F family. Nadutharam machine-ku L series. Periya machine, periya line-ku Q series, adhukku mela iQ-R. Ovvonnaiyum simple-aa paarppom.
+
+F family-la pazhaya model, FX3. FX3G, FX3U maadhiri. Indha model ippovum neraya machine-la odikittu irukku. Adhoda pudhu generation, iQ-F, adhaavadhu FX5.
+
+FX5-la naalu model. FX5S, simple model, vilai kammi, Ethernet port ulleye irukku. FX5UJ, konjam advanced, nalla value. FX5U, flagship model, RS four eighty five, SD card, positioning ellam ulleye. FX5UC, adhe power, aanaa romba compact body.
+
+L series, base illaadha modular PLC. CPU pakkathula module-ai serthukkitte pogalaam. Panel-la idam kammi-na, nadutharam machine-ku idhu.
+
+Q series, base unit mela CPU, power supply, I O card ellam plug pannuvom. Romba varusham factory-la odura nambikkaiyaana PLC. iQ-R, Mitsubishi-voda latest high end. Vegamaana system bus, periya line, motion, safety, process control ellathukkum.
+
+India-la innoru special model irukku. GOC43. Touch screen-um PLC-um ore unit-la. Chinna machine-ku idam-um selavum kammi.
+
+Simple-aa sonna. Chinna machine, FX5 illa pazhaya FX3. Idam kammi, nadutharam, L series. Periya line, Q illa iQ-R.
+
+Ippo software. FX5, iQ-R-ku GX Works3. Pazhaya FX3, Q, L-ku GX Works2. GOT touch screen design panna GT Designer3. Ellaamae MELSOFT iQ Works nu oru package-la varum.
+
+Network-la Mitsubishi-voda sondha network, CC-Link. Pudhu version CC-Link IE TSN, Ethernet mela odum. Adhoda Modbus, RS four eighty five vachu inverter, matha brand device-oda kooda pesalaam.
+
+Ippo unga turn. Unga factory-la Mitsubishi PLC irukkaa? FX3-aa, FX5-aa, Q-vaa? Comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+
+Adutha part-la, Siemens PLC. Avanga enna enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom.
