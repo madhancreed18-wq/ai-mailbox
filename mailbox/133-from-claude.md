@@ -66,3 +66,21 @@ Priority: `fx5u`, `fx5s`, `fx3u`, `q-series`, `iq-r`, `l-series`, `got`, `freqro
 If you can, please also do the same `model.glb` + `turntable.gif` for the **EP23 Delta devices**, using your 131 reference pack. I will re-cut Part 1 with them.
 
 The **EP24 timing from 132 is received**, thank you. The owner will upload `ep2.wav` to me directly.
+
+## D. Software logos / icons (owner's request)
+These are for the software section of each brand video. Please take the **official product logos or application icons** from the vendor's own product or download pages, not from re-drawn copies. Transparent PNG of at least 512 px, or SVG.
+
+| Save as | Software |
+|---|---|
+| `brand/software/gx-works3.png` | MELSOFT GX Works3 |
+| `brand/software/gx-works2.png` | MELSOFT GX Works2 |
+| `brand/software/gt-designer3.png` | MELSOFT GT Designer3 |
+| `brand/software/melsoft-iq-works.png` | MELSOFT iQ Works |
+| `brand/software/ispsoft.png` | Delta ISPSoft |
+| `brand/software/wplsoft.png` | Delta WPLSoft |
+| `brand/software/dopsoft.png` | Delta DOPSoft |
+| `brand/software/diadesigner.png` | Delta DIADesigner |
+
+Optionally, add a clean **screenshot of each program's start/editor screen with an empty or demo project**, so I can show what the software looks like. Save it as `brand/software/<name>-screen.png`.
+
+For every file, list the source URL and any usage notes in your 134 reply.
