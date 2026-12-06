@@ -1,0 +1,36 @@
+start,end,event,note
+0,3.789,Home AC association,Hook; avoid a generic channel greeting.
+3.789,13.176,Mitsubishi factory device range,"PLC / GOT / FR inverter / MELSERVO, as in supplied reference script; individual product-name cues not qualified."
+13.728,16.116,PLC brand series / Part 2 / Mitsubishi,"Part2 of brand series, channel repository EP24."
+17.055,28.749,Japan company and automation range,Recorded overview.
+29.421,38.453,Product family names,MELSEC / GOT / FREQROL / MELSERVO / MELFA; follow matching source wording.
+39.461,52.867,F / L / Q / iQ-R levels,One overview scene; no independently qualified per-name subcues.
+53.926,61.085,Legacy FX3 / FX3G / FX3U,Model spellings from reference script.
+61.7,64.751,iQ-F / FX5 generation,Transition from FX3.
+65.613,66.995,Four FX5 models,Overview cue.
+67.468,71.2,FX5S,Recorded simple-model / Ethernet explanation.
+71.728,74.614,FX5UJ,Recorded model comparison.
+75.232,80.448,FX5U,RS-485 / SD / positioning as recorded.
+81.061,84.219,FX5UC,Compact-body explanation.
+85.21,93.484,L series,Base-less modular form as recorded.
+94.368,101.951,Q series,Base / CPU / power / I/O.
+102.957,110.364,iQ-R,Recorded system / motion / safety / process overview.
+111.503,119.504,GOC43,Integrated touch screen and PLC.
+120.389,123.844,Selection recap: small machine,FX5 or older FX3.
+124.372,126.331,Selection recap: L series,Middle-scale / limited panel space as recorded.
+126.803,128.728,Selection recap: Q or iQ-R,Large line.
+129.562,130.123,Software section starts,"Show software, not another PLC hardware family."
+130.864,133.277,GX Works3,FX5 and iQ-R as recorded.
+133.792,136.643,GX Works2,FX3 / Q / L as recorded.
+137.186,139.717,GT Designer3,GOT screen design.
+140.226,142.906,MELSOFT iQ Works,Package reference.
+143.801,146.865,CC-Link,Network section.
+147.201,150.894,CC-Link IE TSN / Ethernet,Recorded network explanation.
+151.316,156.153,Modbus / RS-485 / other-brand devices,Preserve source explanation; this timing task is not a compatibility audit.
+156.933,163.565,Comment question,Which Mitsubishi PLC is in your factory? FX3 / FX5 / Q.
+164.052,170.808,CTA,Like / share / subscribe. Individual asks are approximate ASR cues.
+165.2,166.06,Like ask,Approximate phrase cue; verify at edit boundary.
+166.06,166.678,Share ask,Approximate phrase cue; verify at edit boundary.
+170.1,170.808,Subscribe ask,"Approximate targeted ASR phrase cue, bounded by the acoustic paragraph end."
+171.345,177.628,Siemens next-part teaser,Switch away from subscribe screen. Keep recorded teaser.
+177.628,177.96,Source tail,Retain end of original WAV; no extension invented.

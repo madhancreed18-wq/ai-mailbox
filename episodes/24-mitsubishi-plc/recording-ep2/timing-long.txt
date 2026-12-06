@@ -1,0 +1,14 @@
+0|0.000|16.116|Mitsubishi-nu sonnaa, neraya perukku veetu AC dhaan nyabagam varum.|inverter, MELSERVO servo. PLC brand series, part two. Mitsubishi.
+1|17.055|38.453|Mitsubishi Electric, oru Japan company. Factory automation-la PLC, H|Touch screen-na GOT. Inverter-na FREQROL. Servo-na MELSERVO. Robot-na MELFA.
+2|39.461|52.867|Ippo PLC. MELSEC-la moonu level irukku. Chinna machine, standalone|line-ku Q series, adhukku mela iQ-R. Ovvonnaiyum simple-aa paarppom.
+3|53.926|64.751|F family-la pazhaya model, FX3. FX3G, FX3U maadhiri. Indha|machine-la odikittu irukku. Adhoda pudhu generation, iQ-F, adhaavadhu FX5.
+4|65.613|84.219|FX5-la naalu model. FX5S, simple model, vilai kammi, Ethernet|ellam ulleye. FX5UC, adhe power, aanaa romba compact body.
+5|85.210|93.484|L series, base illaadha modular PLC. CPU pakkathula module-ai|module-ai serthukkitte pogalaam. Panel-la idam kammi-na, nadutharam machine-ku idhu.
+6|94.368|110.364|Q series, base unit mela CPU, power supply, I|system bus, periya line, motion, safety, process control ellathukkum.
+7|111.503|119.504|India-la innoru special model irukku. GOC43. Touch screen-um PLC-um|screen-um PLC-um ore unit-la. Chinna machine-ku idam-um selavum kammi.
+8|120.389|128.728|Simple-aa sonna. Chinna machine, FX5 illa pazhaya FX3. Idam|kammi, nadutharam, L series. Periya line, Q illa iQ-R.
+9|129.562|142.906|Ippo software. FX5, iQ-R-ku GX Works3. Pazhaya FX3, Q,|Designer3. Ellaamae MELSOFT iQ Works nu oru package-la varum.
+10|143.801|156.153|Network-la Mitsubishi-voda sondha network, CC-Link. Pudhu version CC-Link IE|eighty five vachu inverter, matha brand device-oda kooda pesalaam.
+11|156.933|163.565|Ippo unga turn. Unga factory-la Mitsubishi PLC irukkaa? FX3-aa,|factory-la Mitsubishi PLC irukkaa? FX3-aa, FX5-aa, Q-vaa? Comment-la sollunga.
+12|164.052|170.808|Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+13|171.345|177.628|Adutha part-la, Siemens PLC. Avanga enna enna pannuraanga, endha|enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom.

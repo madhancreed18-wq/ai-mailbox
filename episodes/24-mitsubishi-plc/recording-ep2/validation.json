@@ -1,0 +1,34 @@
+{
+  "source": {
+    "filename": "ep2.wav",
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "frames": 4271040,
+    "duration_seconds": 177.96,
+    "sha256": "df21b4eecdd6a57dc345004630f79849631be7f4475c984e626c06c4323caf4c"
+  },
+  "episode": "24-mitsubishi-plc",
+  "brand_series_part": 2,
+  "script_path": "episodes/24-mitsubishi-plc/paragraphs-long.txt",
+  "script_sha256": "4c564524093dec04e3357b1316e382d3aa952df64b1310e099f0782d9518ad40",
+  "scene_count": 14,
+  "key_event_count": 35,
+  "clock": "Zero-based source ep2.wav seconds; no intro offset, speed changes, trimming, inserted pause or audio edits.",
+  "method": "Fresh faster-whisper large-v3-turbo Tamil word timestamps on overlapping16-second clips every14seconds, measured acoustic quiet intervals, shorter no-VAD recovery clips, an English pass for the opening product names, and beam5/temperature fallback on the Siemens ending; original script used for model-name spelling and reference wording. Production scene/phrase cues, NOT certified verbatim transcript or sample-accurate word alignment.",
+  "checks": {
+    "measured_source_duration": true,
+    "positive_scene_durations": true,
+    "ordered_nonoverlapping_scenes": true,
+    "all_ranges_inside_source": true,
+    "scene_count_matches_reference_paragraphs": true
+  },
+  "audio_uploaded": false,
+  "short_supplied": false,
+  "quiz_present": false,
+  "limitations": [
+    "Some ASR chunks hallucinated repetition or corrupted technical names. Those outputs were not used as a verbatim transcript.",
+    "No full manual listening or rendered-video review is claimed.",
+    "Product specifications/software support were preserved as recorded, not independently audited."
+  ]
+}

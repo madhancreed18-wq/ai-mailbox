@@ -1,0 +1,212 @@
+[
+  {
+    "start": 0,
+    "end": 3.789,
+    "event": "Home AC association",
+    "note": "Hook; avoid a generic channel greeting."
+  },
+  {
+    "start": 3.789,
+    "end": 13.176,
+    "event": "Mitsubishi factory device range",
+    "note": "PLC / GOT / FR inverter / MELSERVO, as in supplied reference script; individual product-name cues not qualified."
+  },
+  {
+    "start": 13.728,
+    "end": 16.116,
+    "event": "PLC brand series / Part 2 / Mitsubishi",
+    "note": "Part2 of brand series, channel repository EP24."
+  },
+  {
+    "start": 17.055,
+    "end": 28.749,
+    "event": "Japan company and automation range",
+    "note": "Recorded overview."
+  },
+  {
+    "start": 29.421,
+    "end": 38.453,
+    "event": "Product family names",
+    "note": "MELSEC / GOT / FREQROL / MELSERVO / MELFA; follow matching source wording."
+  },
+  {
+    "start": 39.461,
+    "end": 52.867,
+    "event": "F / L / Q / iQ-R levels",
+    "note": "One overview scene; no independently qualified per-name subcues."
+  },
+  {
+    "start": 53.926,
+    "end": 61.085,
+    "event": "Legacy FX3 / FX3G / FX3U",
+    "note": "Model spellings from reference script."
+  },
+  {
+    "start": 61.7,
+    "end": 64.751,
+    "event": "iQ-F / FX5 generation",
+    "note": "Transition from FX3."
+  },
+  {
+    "start": 65.613,
+    "end": 66.995,
+    "event": "Four FX5 models",
+    "note": "Overview cue."
+  },
+  {
+    "start": 67.468,
+    "end": 71.2,
+    "event": "FX5S",
+    "note": "Recorded simple-model / Ethernet explanation."
+  },
+  {
+    "start": 71.728,
+    "end": 74.614,
+    "event": "FX5UJ",
+    "note": "Recorded model comparison."
+  },
+  {
+    "start": 75.232,
+    "end": 80.448,
+    "event": "FX5U",
+    "note": "RS-485 / SD / positioning as recorded."
+  },
+  {
+    "start": 81.061,
+    "end": 84.219,
+    "event": "FX5UC",
+    "note": "Compact-body explanation."
+  },
+  {
+    "start": 85.21,
+    "end": 93.484,
+    "event": "L series",
+    "note": "Base-less modular form as recorded."
+  },
+  {
+    "start": 94.368,
+    "end": 101.951,
+    "event": "Q series",
+    "note": "Base / CPU / power / I/O."
+  },
+  {
+    "start": 102.957,
+    "end": 110.364,
+    "event": "iQ-R",
+    "note": "Recorded system / motion / safety / process overview."
+  },
+  {
+    "start": 111.503,
+    "end": 119.504,
+    "event": "GOC43",
+    "note": "Integrated touch screen and PLC."
+  },
+  {
+    "start": 120.389,
+    "end": 123.844,
+    "event": "Selection recap: small machine",
+    "note": "FX5 or older FX3."
+  },
+  {
+    "start": 124.372,
+    "end": 126.331,
+    "event": "Selection recap: L series",
+    "note": "Middle-scale / limited panel space as recorded."
+  },
+  {
+    "start": 126.803,
+    "end": 128.728,
+    "event": "Selection recap: Q or iQ-R",
+    "note": "Large line."
+  },
+  {
+    "start": 129.562,
+    "end": 130.123,
+    "event": "Software section starts",
+    "note": "Show software, not another PLC hardware family."
+  },
+  {
+    "start": 130.864,
+    "end": 133.277,
+    "event": "GX Works3",
+    "note": "FX5 and iQ-R as recorded."
+  },
+  {
+    "start": 133.792,
+    "end": 136.643,
+    "event": "GX Works2",
+    "note": "FX3 / Q / L as recorded."
+  },
+  {
+    "start": 137.186,
+    "end": 139.717,
+    "event": "GT Designer3",
+    "note": "GOT screen design."
+  },
+  {
+    "start": 140.226,
+    "end": 142.906,
+    "event": "MELSOFT iQ Works",
+    "note": "Package reference."
+  },
+  {
+    "start": 143.801,
+    "end": 146.865,
+    "event": "CC-Link",
+    "note": "Network section."
+  },
+  {
+    "start": 147.201,
+    "end": 150.894,
+    "event": "CC-Link IE TSN / Ethernet",
+    "note": "Recorded network explanation."
+  },
+  {
+    "start": 151.316,
+    "end": 156.153,
+    "event": "Modbus / RS-485 / other-brand devices",
+    "note": "Preserve source explanation; this timing task is not a compatibility audit."
+  },
+  {
+    "start": 156.933,
+    "end": 163.565,
+    "event": "Comment question",
+    "note": "Which Mitsubishi PLC is in your factory? FX3 / FX5 / Q."
+  },
+  {
+    "start": 164.052,
+    "end": 170.808,
+    "event": "CTA",
+    "note": "Like / share / subscribe. Individual asks are approximate ASR cues."
+  },
+  {
+    "start": 165.2,
+    "end": 166.06,
+    "event": "Like ask",
+    "note": "Approximate phrase cue; verify at edit boundary."
+  },
+  {
+    "start": 166.06,
+    "end": 166.678,
+    "event": "Share ask",
+    "note": "Approximate phrase cue; verify at edit boundary."
+  },
+  {
+    "start": 170.1,
+    "end": 170.808,
+    "event": "Subscribe ask",
+    "note": "Approximate targeted ASR phrase cue, bounded by the acoustic paragraph end."
+  },
+  {
+    "start": 171.345,
+    "end": 177.628,
+    "event": "Siemens next-part teaser",
+    "note": "Switch away from subscribe screen. Keep recorded teaser."
+  },
+  {
+    "start": 177.628,
+    "end": 177.96,
+    "event": "Source tail",
+    "note": "Retain end of original WAV; no extension invented."
+  }
+]

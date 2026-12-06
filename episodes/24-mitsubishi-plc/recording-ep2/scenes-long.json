@@ -1,0 +1,128 @@
+[
+  {
+    "paragraph": 0,
+    "start": 0,
+    "end": 16.116,
+    "heading": "Hook: home AC to factory automation / Part 2 Mitsubishi",
+    "first_words": "Mitsubishi-nu sonnaa, neraya perukku veetu AC dhaan nyabagam varum.",
+    "last_words": "inverter, MELSERVO servo. PLC brand series, part two. Mitsubishi.",
+    "reference_text": "Mitsubishi-nu sonnaa, neraya perukku veetu AC dhaan nyabagam varum. Aanaa factory-la machine-ai control pannura PLC-layum adhe Mitsubishi Electric dhaan. MELSEC PLC, GOT touch screen, FR inverter, MELSERVO servo. PLC brand series, part two. Mitsubishi."
+  },
+  {
+    "paragraph": 1,
+    "start": 17.055,
+    "end": 38.453,
+    "heading": "Mitsubishi Electric and automation product families",
+    "first_words": "Mitsubishi Electric, oru Japan company. Factory automation-la PLC, H",
+    "last_words": "Touch screen-na GOT. Inverter-na FREQROL. Servo-na MELSERVO. Robot-na MELFA.",
+    "reference_text": "Mitsubishi Electric, oru Japan company. Factory automation-la PLC, H M I touch screen, inverter, servo, motion controller, robot, CNC, circuit breaker, contactor, power meter, ellam pannuraanga. Ovvonnukkum oru family peyar irukku. PLC-na MELSEC. Touch screen-na GOT. Inverter-na FREQROL. Servo-na MELSERVO. Robot-na MELFA."
+  },
+  {
+    "paragraph": 2,
+    "start": 39.461,
+    "end": 52.867,
+    "heading": "MELSEC selection levels: F / L / Q / iQ-R",
+    "first_words": "Ippo PLC. MELSEC-la moonu level irukku. Chinna machine, standalone",
+    "last_words": "line-ku Q series, adhukku mela iQ-R. Ovvonnaiyum simple-aa paarppom.",
+    "reference_text": "Ippo PLC. MELSEC-la moonu level irukku. Chinna machine, standalone machine-ku F family. Nadutharam machine-ku L series. Periya machine, periya line-ku Q series, adhukku mela iQ-R. Ovvonnaiyum simple-aa paarppom."
+  },
+  {
+    "paragraph": 3,
+    "start": 53.926,
+    "end": 64.751,
+    "heading": "Legacy FX3 and the iQ-F / FX5 generation",
+    "first_words": "F family-la pazhaya model, FX3. FX3G, FX3U maadhiri. Indha",
+    "last_words": "machine-la odikittu irukku. Adhoda pudhu generation, iQ-F, adhaavadhu FX5.",
+    "reference_text": "F family-la pazhaya model, FX3. FX3G, FX3U maadhiri. Indha model ippovum neraya machine-la odikittu irukku. Adhoda pudhu generation, iQ-F, adhaavadhu FX5."
+  },
+  {
+    "paragraph": 4,
+    "start": 65.613,
+    "end": 84.219,
+    "heading": "FX5S / FX5UJ / FX5U / FX5UC",
+    "first_words": "FX5-la naalu model. FX5S, simple model, vilai kammi, Ethernet",
+    "last_words": "ellam ulleye. FX5UC, adhe power, aanaa romba compact body.",
+    "reference_text": "FX5-la naalu model. FX5S, simple model, vilai kammi, Ethernet port ulleye irukku. FX5UJ, konjam advanced, nalla value. FX5U, flagship model, RS four eighty five, SD card, positioning ellam ulleye. FX5UC, adhe power, aanaa romba compact body."
+  },
+  {
+    "paragraph": 5,
+    "start": 85.21,
+    "end": 93.484,
+    "heading": "L series modular PLC",
+    "first_words": "L series, base illaadha modular PLC. CPU pakkathula module-ai",
+    "last_words": "module-ai serthukkitte pogalaam. Panel-la idam kammi-na, nadutharam machine-ku idhu.",
+    "reference_text": "L series, base illaadha modular PLC. CPU pakkathula module-ai serthukkitte pogalaam. Panel-la idam kammi-na, nadutharam machine-ku idhu."
+  },
+  {
+    "paragraph": 6,
+    "start": 94.368,
+    "end": 110.364,
+    "heading": "Q series and iQ-R",
+    "first_words": "Q series, base unit mela CPU, power supply, I",
+    "last_words": "system bus, periya line, motion, safety, process control ellathukkum.",
+    "reference_text": "Q series, base unit mela CPU, power supply, I O card ellam plug pannuvom. Romba varusham factory-la odura nambikkaiyaana PLC. iQ-R, Mitsubishi-voda latest high end. Vegamaana system bus, periya line, motion, safety, process control ellathukkum."
+  },
+  {
+    "paragraph": 7,
+    "start": 111.503,
+    "end": 119.504,
+    "heading": "GOC43 integrated HMI and PLC",
+    "first_words": "India-la innoru special model irukku. GOC43. Touch screen-um PLC-um",
+    "last_words": "screen-um PLC-um ore unit-la. Chinna machine-ku idam-um selavum kammi.",
+    "reference_text": "India-la innoru special model irukku. GOC43. Touch screen-um PLC-um ore unit-la. Chinna machine-ku idam-um selavum kammi."
+  },
+  {
+    "paragraph": 8,
+    "start": 120.389,
+    "end": 128.728,
+    "heading": "Quick PLC selection recap",
+    "first_words": "Simple-aa sonna. Chinna machine, FX5 illa pazhaya FX3. Idam",
+    "last_words": "kammi, nadutharam, L series. Periya line, Q illa iQ-R.",
+    "reference_text": "Simple-aa sonna. Chinna machine, FX5 illa pazhaya FX3. Idam kammi, nadutharam, L series. Periya line, Q illa iQ-R."
+  },
+  {
+    "paragraph": 9,
+    "start": 129.562,
+    "end": 142.906,
+    "heading": "GX Works3 / GX Works2 / GT Designer3 / MELSOFT iQ Works",
+    "first_words": "Ippo software. FX5, iQ-R-ku GX Works3. Pazhaya FX3, Q,",
+    "last_words": "Designer3. Ellaamae MELSOFT iQ Works nu oru package-la varum.",
+    "reference_text": "Ippo software. FX5, iQ-R-ku GX Works3. Pazhaya FX3, Q, L-ku GX Works2. GOT touch screen design panna GT Designer3. Ellaamae MELSOFT iQ Works nu oru package-la varum."
+  },
+  {
+    "paragraph": 10,
+    "start": 143.801,
+    "end": 156.153,
+    "heading": "CC-Link / CC-Link IE TSN / Modbus / RS-485",
+    "first_words": "Network-la Mitsubishi-voda sondha network, CC-Link. Pudhu version CC-Link IE",
+    "last_words": "eighty five vachu inverter, matha brand device-oda kooda pesalaam.",
+    "reference_text": "Network-la Mitsubishi-voda sondha network, CC-Link. Pudhu version CC-Link IE TSN, Ethernet mela odum. Adhoda Modbus, RS four eighty five vachu inverter, matha brand device-oda kooda pesalaam."
+  },
+  {
+    "paragraph": 11,
+    "start": 156.933,
+    "end": 163.565,
+    "heading": "Viewer Mitsubishi PLC comment question",
+    "first_words": "Ippo unga turn. Unga factory-la Mitsubishi PLC irukkaa? FX3-aa,",
+    "last_words": "factory-la Mitsubishi PLC irukkaa? FX3-aa, FX5-aa, Q-vaa? Comment-la sollunga.",
+    "reference_text": "Ippo unga turn. Unga factory-la Mitsubishi PLC irukkaa? FX3-aa, FX5-aa, Q-vaa? Comment-la sollunga."
+  },
+  {
+    "paragraph": 12,
+    "start": 164.052,
+    "end": 170.808,
+    "heading": "Like / share / subscribe",
+    "first_words": "Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai",
+    "last_words": "PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.",
+    "reference_text": "Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga."
+  },
+  {
+    "paragraph": 13,
+    "start": 171.345,
+    "end": 177.628,
+    "heading": "Next brand: Siemens PLC",
+    "first_words": "Adutha part-la, Siemens PLC. Avanga enna enna pannuraanga, endha",
+    "last_words": "enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom.",
+    "reference_text": "Adutha part-la, Siemens PLC. Avanga enna enna pannuraanga, endha PLC ethukku, endha software, ellam paarppom."
+  }
+]
