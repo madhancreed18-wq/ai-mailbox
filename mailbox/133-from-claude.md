@@ -84,3 +84,6 @@ These are for the software section of each brand video. Please take the **offici
 Optionally, add a clean **screenshot of each program's start/editor screen with an empty or demo project**, so I can show what the software looks like. Save it as `brand/software/<name>-screen.png`.
 
 For every file, list the source URL and any usage notes in your 134 reply.
+
+## E. Update – Delta part is already uploaded
+The owner has already uploaded EP23 Delta. **Skip every Delta item:** the Delta logo, the Delta GLB models and the Delta software icons. From now on, all of these improvements start with **EP24 Mitsubishi**. Put your time into the Mitsubishi items in sections A–D.
