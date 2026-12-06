@@ -1,0 +1,130 @@
+{
+  "status": "SOURCE_INDEX_ONLY",
+  "dimension_order": "W × H × D (mm), manufacturer outline without optional accessories",
+  "notes": "Null means unverified. Rack dimensions require the completed assembly. No binary files are included.",
+  "devices": [
+    {
+      "folder": "fx5u",
+      "model": "FX5U-32MR/ES",
+      "dimensions_mm": [
+        150,
+        90,
+        83
+      ],
+      "sources": [
+        "https://www.mitsubishielectric.com/dl/fa/document/manual/plcf/jy997d58201/jy997d58201m.pdf#page=58"
+      ]
+    },
+    {
+      "folder": "fx5s",
+      "model": "FX5S-30MR/ES",
+      "dimensions_mm": [
+        100,
+        90,
+        79
+      ],
+      "sources": [
+        "https://dl.mitsubishielectric.com/dl/fa/document/manual/plcf/sh082452eng/sh082452engk.pdf#page=118"
+      ]
+    },
+    {
+      "folder": "fx3u",
+      "model": "FX3U-32MR/ES",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=FX3U-_M-E-_FX3U-32MR%2FES_83&id=spec&kisyu=%2Fplc_fx&lang=2&sub=cad&word=Main+Unit"
+      ]
+    },
+    {
+      "folder": "q-series",
+      "model": "Q03UDVCPU + Q35B",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=QnUDVCPU_Q03UDVCPU_3827&id=spec&kisyu=%2Fplcq&lang=2&sub=cad",
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=QnB_Q35B_3906&id=spec&kisyu=%2Fplcq&lang=2&sub=cad&word=Base"
+      ]
+    },
+    {
+      "folder": "iq-r",
+      "model": "R04CPU + R35B + R61P",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=RnB_R35B_3443&id=spec&kisyu=%2Fplcr&lang=2&popup=1&sub=cad"
+      ]
+    },
+    {
+      "folder": "l-series",
+      "model": "L02CPU",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=LnCPU_L02CPU_7&id=spec&kisyu=%2Fplcl&lang=2&sub=cad",
+        "https://dl.mitsubishielectric.com/dl/fa/document/catalog/plcl/l08159e/l08159ej.pdf#page=76"
+      ]
+    },
+    {
+      "folder": "got",
+      "model": "GT2507-WTSD",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/dl/fa/document/manual/got/sh081194eng/sh081194engav.pdf#page=82"
+      ]
+    },
+    {
+      "folder": "freqrol",
+      "model": "FR-E820-0.75K",
+      "dimensions_mm": [
+        68,
+        128,
+        132.5
+      ],
+      "sources": [
+        "https://dl.mitsubishielectric.com/dl/fa/document/catalog/inv/l-06131eng/l06131engc.pdf#page=72"
+      ]
+    },
+    {
+      "folder": "melservo",
+      "model": "MR-J5-40A + HK-KT43 (candidate pair)",
+      "dimensions_mm": null,
+      "sources": [
+        "https://dl.mitsubishielectric.com/dl/fa/document/manual/servo/sh030314eng/sh030314engl.pdf#page=164"
+      ]
+    },
+    {
+      "folder": "goc43",
+      "model": "GOC43 (exact suffix pending)",
+      "dimensions_mm": null,
+      "sources": [
+        "https://emea.mitsubishielectric.com/fa/get-asset?asset=https%3A%2F%2Feu-assets.contentstack.com%2Fv3%2Fassets%2Fblt5412ff9af9aef77f%2Fblt091abec0eae817a6%2F651d2fcf5d3d93bffdca450d%2FGOC43_User_Manual.pdf#page=34"
+      ]
+    },
+    {
+      "folder": "fx5uj",
+      "model": "FX5UJ-24MR/ES",
+      "dimensions_mm": [
+        95,
+        90,
+        83
+      ],
+      "sources": [
+        "https://dl.mitsubishielectric.com/dl/fa/document/manual/plcf/sh082452eng/sh082452engl.pdf#page=120",
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=FX5-_M-E-_FX5UJ-24MR%2FES_19&id=spec&kisyu=%2Fplcf&lang=2&sub=cad"
+      ]
+    },
+    {
+      "folder": "fx5uc",
+      "model": "FX5UC-32MT/D",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/fa/products/faspec/download.page?category=ex&formNm=FX5-_M-D-_FX5UC-32MT%2FD_27&id=spec&kisyu=%2Fplcf&lang=2&popup=1&sub=cad"
+      ]
+    },
+    {
+      "folder": "fx3g",
+      "model": "FX3G-24MR/ES",
+      "dimensions_mm": null,
+      "sources": [
+        "https://www.mitsubishielectric.com/dl/fa/document/manual/plc_fx/jy997d31301/jy997d31301u.pdf#page=58"
+      ]
+    }
+  ]
+}
