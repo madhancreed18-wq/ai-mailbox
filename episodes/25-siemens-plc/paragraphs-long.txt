@@ -1,0 +1,27 @@
+Oru factory-la pazhaya machine-la oru Siemens PLC irukku. Pakkathula pudhu machine-la innoru Siemens PLC. Rendum Siemens dhaan. Aanaa pazhaya PLC-ai pudhu software-la open pannavae mudiyala. Yen? Siemens-la PLC family-ae rendu generation irukku. PLC Brand Series, Part 3. Siemens.
+
+Siemens oru Germany company. Factory-ku PLC, HMI touch screen, drive, motor, contactor, MCB, ellam pannuraanga. Ovvonnukkum oru family peyar irukku. PLC-um HMI-um SIMATIC. Drive SINAMICS. Motor SIMOTICS. Contactor, overload relay ellam SIRIUS.
+
+Ippo PLC-ku varuvom. Siemens SIMATIC PLC-ai moonu level-aa paakalaam. Chinna velaiku LOGO. Machine level-ku S7-1200. Periya line-ku S7-1500.
+
+LOGO, oru smart relay maadhiri. Timer, relay, contactor logic-ai ore chinna box-la panna mudiyum. Light control, pump, gate, chinna panel-ku idhu podhum.
+
+S7-1200, compact PLC. Ethernet port ulleye irukku. Pakkathula signal module, communication module serthukkalaam. Neraya machine-la idhu dhaan. Ippo S7-1200 G2 nu pudhu generation-um vandhuduchu. Motion, safety innum better.
+
+S7-1500, high end PLC. Periya process line, vegamaana processing, neraya I/O. Munnaadi display irukku, error-ai anga-ye paakalaam. Safety, motion-ku thani CPU-um irukku.
+
+Panel-ku dhooram irukkura I/O-ku ET 200SP. Idhu distributed I/O. Field-la oru chinna station, oru network cable vachu PLC kooda pesum. Wiring romba kammi.
+
+Ippo pazhaya generation. S7-200, S7-300, S7-400. Ippavum neraya factory-la odikittu irukku. Aanaa S7-300 production stop aagiduchu, spare part mattum dhaan kidaikkum. So pudhu project-na S7-1200, S7-1500 dhaan choice. India-la S7-200 SMART nu oru budget model-um irukku.
+
+Simple-aa sollanum na. Chinna logic-na LOGO. Oru machine-na S7-1200. Periya line-na S7-1500. Pazhaya S7-300 paatha, migration plan pannunga.
+
+Software. Pudhu PLC ellaathukkum TIA Portal. Adhula STEP 7 vachu PLC program, WinCC vachu HMI screen, rendum ore project-la. Pazhaya S7-300, S7-400-ku STEP 7 classic, SIMATIC Manager. LOGO-ku LOGO Soft Comfort. S7-200 SMART-ku Micro WIN SMART. Idhu dhaan aarambathula sonna problem. Pazhaya project-ai TIA Portal-ku migrate pannanum.
+
+Network-la Siemens-oda main PROFINET. Ethernet cable mela odum. Pazhaya machine-la PROFIBUS, purple cable paathirupeenga. Matha brand device-oda pesa Modbus-um support pannum.
+
+Unga factory-la Siemens PLC irukkaa? LOGO-vaa, 1200-aa, 300-aa? Comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+
+Adutha part-la Allen-Bradley PLC. Products, PLC series, software ellam paappom.
