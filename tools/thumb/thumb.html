@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#fff}canvas{display:block}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script>window.G3_BUILD={};</script>
+<script src="../../episodes/24-mitsubishi-plc/src/faces.js"></script>
+<script src="../../episodes/24-mitsubishi-plc/src/stage.js"></script>
+<script>
+/* Factory Decode Tamil – house thumbnail format.
+   Layout: channel name top-left · yellow headline band · course chip · stickman · outlined devices. */
+const C=document.getElementById('c'),X=C.getContext('2d'),FONT='"DejaVu Sans",Arial';
+const img=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+function header(){X.font=`bold 30px ${FONT}`;X.textBaseline='middle';X.fillStyle='#111';X.fillText('FACTORY DECODE ',22,34);const w=X.measureText('FACTORY DECODE ').width;X.fillStyle='#1d4ed8';X.fillText('TAMIL',22+w,34)}
+function band(parts,size=64){X.fillStyle='#fde047';X.fillRect(0,64,1280,92);X.font=`bold ${size}px ${FONT}`;X.textBaseline='middle';const tw=parts.reduce((a,[t])=>a+X.measureText(t).width,0);let x=(1280-tw)/2;parts.forEach(([t,col])=>{X.fillStyle=col||'#111';X.fillText(t,x,112);x+=X.measureText(t).width})}
+function chip(t,x,y){X.font=`bold 20px ${FONT}`;const w=X.measureText(t).width+44;X.beginPath();X.roundRect(x,y,w,40,20);X.fillStyle='#e0f2fe';X.fill();X.lineWidth=2.5;X.strokeStyle='#3b82f6';X.stroke();X.fillStyle='#1e40af';X.textAlign='center';X.fillText(t,x+w/2,y+21);X.textAlign='left'}
+function tag(t,cx,y,bg='#111',col='#fff',size=30){X.font=`bold ${size}px ${FONT}`;const w=X.measureText(t).width+34;X.beginPath();X.roundRect(cx-w/2,y,w,size+18,12);X.fillStyle=bg;X.fill();X.lineWidth=4;X.strokeStyle='#111';X.stroke();X.fillStyle=col;X.textAlign='center';X.textBaseline='middle';X.fillText(t,cx,y+(size+18)/2+1);X.textAlign='left'}
+/* device front canvas (mm → 12 px/mm) */
+function front(id){const sp=DV24SPEC[id],K=12,c=document.createElement('canvas');c.width=sp.w*K;c.height=sp.h*K;const g=c.getContext('2d');
+  sp.faces.forEach(f=>{if(f.fn==='fx5uIn')return;const fw=f.fw||sp.w,t=document.createElement('canvas');t.width=fw*K;t.height=f.fh*K;DV24[f.fn](t.getContext('2d'),t.width,t.height,f.v||{});g.drawImage(t,(f.x0||0)*K,f.y0*K)});return{c,w:sp.w,h:sp.h,d:sp.d,col:sp.col}}
+function rackFront(fam){const F=MOD24[fam],K=12,tot=F.list.reduce((a,b)=>a+b[1],0),bw=F.base?F.base[0]:tot,c=document.createElement('canvas');c.width=bw*K;c.height=(F.h+(F.base?10:0))*K;const g=c.getContext('2d');
+  if(F.base){g.fillStyle='#4b5058';g.fillRect(0,0,c.width,c.height);g.fillStyle='#6b7280';for(let i=0;i<4;i++)g.fillRect(K*4+i*(c.width-K*12)/3,K*2,K*4,K*4)}
+  let x=(bw-tot)/2;F.list.forEach(([n,w,v])=>{const t=document.createElement('canvas');t.width=(w-.6)*K;t.height=F.h*K;DV24.mod(t.getContext('2d'),t.width,t.height,{...v,name:n,col:F.col,strip:F.strip,stripTxt:F.stripTxt});g.drawImage(t,x*K,(F.base?5:0)*K);g.fillStyle='rgba(0,0,0,.35)';g.fillRect((x+w-.6)*K,(F.base?5:0)*K,.6*K,F.h*K);x+=w});
+  return{c,w:bw,h:F.h+(F.base?10:0),d:F.d,col:F.col}}
+/* draw outlined pseudo-3D device: front + top + right side, bottom-centre at (cx,by), s px/mm */
+function dev(D,cx,by,s,o={}){const w=D.w*s,h=D.h*s,dx=D.d*s*.32,dy=D.d*s*.2,x=cx-w/2,y=by-h;
+  X.save();X.lineJoin='round';X.lineWidth=o.lw||5;X.strokeStyle='#111';
+  X.beginPath();X.moveTo(x,y);X.lineTo(x+dx,y-dy);X.lineTo(x+w+dx,y-dy);X.lineTo(x+w,y);X.closePath();X.fillStyle=shade(D.col,1.08);X.fill();X.stroke();
+  X.beginPath();X.moveTo(x+w,y);X.lineTo(x+w+dx,y-dy);X.lineTo(x+w+dx,y+h-dy);X.lineTo(x+w,y+h);X.closePath();X.fillStyle=shade(D.col,.72);X.fill();X.stroke();
+  X.drawImage(D.c,x,y,w,h);X.beginPath();X.roundRect(x,y,w,h,3);X.stroke();
+  if(o.glow){X.shadowColor=o.glow;X.shadowBlur=30;X.lineWidth=6;X.strokeStyle=o.glow;X.beginPath();X.roundRect(x-10,y-dy-10,w+dx+20,h+dy+20,14);X.stroke()}
+  X.restore();return{x,y,w,h,dx,dy}}
+function shade(hex,k){const n=parseInt(hex.slice(1),16),f=v=>Math.max(0,Math.min(255,Math.round(v*k)));return`rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`}
+function step(x,y,w,h){X.save();X.lineWidth=4;X.strokeStyle='#111';X.lineJoin='round';const dx=26,dy=16;X.beginPath();X.moveTo(x,y);X.lineTo(x+dx,y-dy);X.lineTo(x+w+dx,y-dy);X.lineTo(x+w,y);X.closePath();X.fillStyle='#e5e7eb';X.fill();X.stroke();X.beginPath();X.rect(x,y,w,h);X.fillStyle='#cbd5e1';X.fill();X.stroke();X.beginPath();X.moveTo(x+w,y);X.lineTo(x+w+dx,y-dy);X.lineTo(x+w+dx,y+h-dy);X.lineTo(x+w,y+h);X.closePath();X.fillStyle='#94a3b8';X.fill();X.stroke();X.restore();return y-dy/2}
+function q(t,x,y,size=70,col='#dc2626'){X.save();X.font=`900 ${size}px "Archivo Black",${FONT}`;X.lineWidth=8;X.strokeStyle='#111';X.strokeText(t,x,y);X.fillStyle=col;X.fillText(t,x,y);X.restore()}
+function ac(x,y,w,h){X.save();X.lineWidth=5;X.strokeStyle='#111';X.beginPath();X.roundRect(x,y,w,h,18);X.fillStyle='#fafafa';X.fill();X.stroke();X.lineWidth=3;for(let i=0;i<3;i++){X.beginPath();X.moveTo(x+18,y+h*.66+i*12);X.lineTo(x+w-18,y+h*.66+i*12);X.stroke()}X.fillStyle='#38bdf8';X.beginPath();X.arc(x+w-40,y+h*.35,8,0,7);X.fill();
+  X.strokeStyle='#7dd3fc';X.lineWidth=5;X.lineCap='round';for(let i=0;i<3;i++){X.beginPath();X.moveTo(x+60+i*90,y+h+18);X.quadraticCurveTo(x+40+i*90,y+h+48,x+70+i*90,y+h+74);X.stroke()}X.restore()}
+async function render(v){X.fillStyle='#fff';X.fillRect(0,0,1280,720);header();
+  const T=await img('../../assets/brand/thumb/stick-teacher.png'),Q=await img('../../assets/brand/thumb/stick-confused.png');
+  if(v==='A'){band([['MITSUBISHI ','#dc2626'],['PLC OVERVIEW']]);chip('PLC BRAND SERIES · PART 2',40,172);
+    X.drawImage(T,6,330,T.width*1.48,T.height*1.48);
+    const y1=step(372,560,250,150),y2=step(648,480,285,230),y3=step(958,400,270,310);
+    dev(front('fx5u'),490,y1+4,1.42);dev(rackFront('q'),783,y2+4,.98);dev(rackFront('r'),1085,y3+4,.92);
+    tag('FX5',497,600,'#2563eb');tag('Q',790,560,'#dc2626');tag('iQ-R',1093,500,'#111')}
+  if(v==='B'){band([['FX3? FX5? Q? '],['iQ-R?','#dc2626']],66);chip('MITSUBISHI PLC · PART 2',40,172);
+    X.drawImage(Q,0,330,Q.width*1.38,Q.height*1.38);
+    const row=[['fx3u',0,400,1.2,'FX3U','#475569'],['fx5u',0,615,1.2,'FX5U','#2563eb'],['q',1,860,1.0,'Q','#dc2626'],['r',1,1120,.98,'iQ-R','#111']];
+    row.forEach(([id,rk,cx,s,t,c])=>{const r=dev(rk?rackFront(id):front(id),cx,560,s);tag(t,cx,580,c);q('?',cx-22,r.y-r.dy-22,72)})}
+  if(v==='C'){band([['AC MATTUM '],['ILLA!','#dc2626']],70);chip('PLC BRAND SERIES · PART 2',40,172);
+    ac(360,250,330,120);q('?',505,242,70,'#0ea5e9');
+    X.save();X.lineWidth=14;X.strokeStyle='#111';X.lineCap='round';X.beginPath();X.moveTo(600,520);X.lineTo(720,520);X.stroke();X.fillStyle='#111';X.beginPath();X.moveTo(748,520);X.lineTo(712,494);X.lineTo(712,546);X.fill();X.restore();
+    dev(front('fx5u'),990,610,2.3,{glow:'#22c55e',lw:6});X.drawImage(T,40,330,T.width*1.48,T.height*1.48);tag('FACTORY PLC',990,628,'#16a34a',undefined,30)}
+}
+render(location.hash.slice(1)||'A').then(()=>{document.title='done'});
+</script></body></html>
