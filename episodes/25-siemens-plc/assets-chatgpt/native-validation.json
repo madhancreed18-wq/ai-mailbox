@@ -1,0 +1,9 @@
+{
+  "native_reopen": "PASS",
+  "packed_texture_images": "PASS",
+  "moving_parts": [
+    "flap",
+    "cover"
+  ],
+  "target_runtime": "NOT_CHECKED"
+}

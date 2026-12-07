@@ -1,0 +1,62 @@
+{
+  "thumb-et200sp.png": {
+    "size": [
+      2000,
+      2000
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "size_check": "PASS"
+  },
+  "thumb-logo8.png": {
+    "size": [
+      2000,
+      2000
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "size_check": "PASS"
+  },
+  "thumb-s7-300.png": {
+    "size": [
+      2000,
+      2000
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "size_check": "PASS"
+  },
+  "thumb-s7-1200.png": {
+    "size": [
+      2000,
+      2000
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "size_check": "PASS"
+  },
+  "thumb-s7-1500.png": {
+    "size": [
+      2000,
+      2000
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "size_check": "PASS"
+  }
+}

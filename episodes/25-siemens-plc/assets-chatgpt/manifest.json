@@ -1,0 +1,307 @@
+{
+  "brief": "mailbox/138-from-claude.md",
+  "status": "EDUCATIONAL_APPROXIMATION",
+  "units": "metres",
+  "gltf_axes": "Y-up, front +Z",
+  "origin": "bottom centre of back face reference plane; assembly rail and connector details can extend beyond body",
+  "source_units": "millimetres with 0.001 native asset root scale; glTF contains corresponding scale transform",
+  "no_logos": true,
+  "assets": [
+    {
+      "file": "logo8.glb",
+      "model": "LOGO! 8 12/24RCE",
+      "order_number": "6ED1052-1MD08-0BA2",
+      "body_WHD_mm": [
+        71.5,
+        90,
+        60
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ED1052-1MD08-0BA2",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "s7-1200.glb",
+      "model": "S7-1200 CPU1214C DC/DC/DC",
+      "order_number": "6ES7214-1AG40-0XB0",
+      "body_WHD_mm": [
+        110,
+        100,
+        75
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7214-1AG40-0XB0",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "s7-1200g2.glb",
+      "model": "S7-1200 G2 CPU1214C DC/DC/DC",
+      "order_number": "6ES7214-1AH50-0XB0",
+      "body_WHD_mm": [
+        80,
+        125,
+        100
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7214-1AH50-0XB0",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "s7-200smart.glb",
+      "model": "S7-200 SMART CPU SR40",
+      "order_number": "6ES7288-1SR40-0AA0",
+      "body_WHD_mm": [
+        125,
+        100,
+        81
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7288-1SR40-0AA0",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "hmi-ktp700.glb",
+      "model": "KTP700 Basic PN",
+      "order_number": "6AV2123-2GB03-0AX0",
+      "body_WHD_mm": [
+        214,
+        158,
+        39
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6AV2123-2GB03-0AX0",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "g120.glb",
+      "model": "SINAMICS V20 0.75kW FSA (allowed alternative)",
+      "order_number": "6SL3210-5BE17-5UV0",
+      "body_WHD_mm": [
+        90,
+        150,
+        145.5
+      ],
+      "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6SL3210-5BE17-5UV0",
+      "uncertainty": "Original illustrative housing; envelope based on manufacturer data; small port, screw, vent and label locations are simplified. Not manufacturer CAD."
+    },
+    {
+      "file": "s7-1200-sm.glb",
+      "model": "s7-1200-sm",
+      "components": [
+        {
+          "model": "SM1223 DI16/DQ16 relay",
+          "order_number": "6ES7223-1PL32-0XB0",
+          "body_WHD_mm": [
+            70,
+            100,
+            75
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7223-1PL32-0XB0"
+        },
+        {
+          "model": "CM1241 RS422/485",
+          "order_number": "6ES7241-1CH32-0XB0",
+          "body_WHD_mm": [
+            30,
+            100,
+            75
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7241-1CH32-0XB0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "s7-1500.glb",
+      "model": "s7-1500",
+      "components": [
+        {
+          "model": "PM190W",
+          "order_number": "6EP1333-4BA00",
+          "body_WHD_mm": [
+            75,
+            147,
+            129
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6EP1333-4BA00"
+        },
+        {
+          "model": "CPU1515-2 PN",
+          "order_number": "6ES7515-2AM02-0AB0",
+          "body_WHD_mm": [
+            70,
+            147,
+            129
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7515-2AM02-0AB0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "s7-1500-io.glb",
+      "model": "s7-1500-io",
+      "components": [
+        {
+          "model": "DI32",
+          "order_number": "6ES7521-1BL00-0AB0",
+          "body_WHD_mm": [
+            35,
+            147,
+            129
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7521-1BL00-0AB0"
+        },
+        {
+          "model": "DQ32",
+          "order_number": "6ES7522-1BL01-0AB0",
+          "body_WHD_mm": [
+            35,
+            147,
+            129
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7522-1BL01-0AB0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "et200sp.glb",
+      "model": "et200sp",
+      "components": [
+        {
+          "model": "IM155-6 PN ST",
+          "order_number": "6ES7155-6AU01-0BN0",
+          "body_WHD_mm": [
+            50,
+            117,
+            74
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7155-6AU01-0BN0"
+        },
+        {
+          "model": "DI8 x2",
+          "order_number": "6ES7131-6BF01-0BA0",
+          "body_WHD_mm": [
+            15,
+            73,
+            58
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7131-6BF01-0BA0"
+        },
+        {
+          "model": "DQ8 x2",
+          "order_number": "6ES7132-6BF01-0BA0",
+          "body_WHD_mm": [
+            15,
+            73,
+            58
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7132-6BF01-0BA0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "s7-300.glb",
+      "model": "s7-300",
+      "components": [
+        {
+          "model": "PS307 5A",
+          "order_number": "6ES7307-1EA01-0AA0",
+          "body_WHD_mm": [
+            60,
+            125,
+            120
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7307-1EA01-0AA0"
+        },
+        {
+          "model": "CPU315-2 PN/DP",
+          "order_number": "6ES7315-2EH14-0AB0",
+          "body_WHD_mm": [
+            40,
+            125,
+            130
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7315-2EH14-0AB0"
+        },
+        {
+          "model": "SM321",
+          "order_number": "6ES7321-1BL00-0AA0",
+          "body_WHD_mm": [
+            40,
+            125,
+            120
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7321-1BL00-0AA0"
+        },
+        {
+          "model": "SM322",
+          "order_number": "6ES7322-1BL00-0AA0",
+          "body_WHD_mm": [
+            40,
+            125,
+            120
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=6ES7322-1BL00-0AA0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "sirius-3rt2.glb",
+      "model": "sirius-3rt2",
+      "components": [
+        {
+          "model": "3RT2016 contactor",
+          "order_number": "3RT2016-1AB02",
+          "body_WHD_mm": [
+            45,
+            58,
+            73
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=3RT2016-1AB02"
+        },
+        {
+          "model": "3RU2116 relay",
+          "order_number": "3RU2116-1JB0",
+          "body_WHD_mm": [
+            45,
+            76,
+            70
+          ],
+          "datasheet_url": "https://apim.industry.siemens.cloud/ted/datasheet?caller=SiePortal&format=PDF&language=en&mlfbs=3RU2116-1JB0"
+        }
+      ],
+      "uncertainty": "Assembly rail length/gaps are illustrative; individual body envelopes shown separately. Small construction details, mounting interfaces and hidden internals are not exact CAD."
+    },
+    {
+      "file": "cable-profinet.glb",
+      "model": "Generic illustrative cable-profinet",
+      "order_number": null,
+      "body_WHD_mm": null,
+      "datasheet_url": "https://www.siemens.com/global/en/products/automation/industrial-communication.html",
+      "uncertainty": "Generic cable route, connectors and strain relief, not a specific orderable Siemens cable; drawn at millimetre scale."
+    },
+    {
+      "file": "cable-profibus.glb",
+      "model": "Generic illustrative cable-profibus",
+      "order_number": null,
+      "body_WHD_mm": null,
+      "datasheet_url": "https://www.siemens.com/global/en/products/automation/industrial-communication.html",
+      "uncertainty": "Generic cable route, connectors and strain relief, not a specific orderable Siemens cable; drawn at millimetre scale."
+    }
+  ],
+  "thumbnail_renders": [
+    "thumb-logo8.png",
+    "thumb-s7-1200.png",
+    "thumb-s7-1500.png",
+    "thumb-et200sp.png",
+    "thumb-s7-300.png"
+  ],
+  "limitations": [
+    "No manufacturer CAD imported. Primary silhouette and visible key details rebuilt in Blender.",
+    "Not a wiring, mounting or procurement drawing.",
+    "ET200SP BaseUnit/server details simplified; slice body 73mm plus illustrative lower terminal BaseUnit to 117mm station height.",
+    "Contactor and overload connection overlap simplified; each component published dimension is not the assembled stack dimension.",
+    "Filename g120.glb deliberately contains the V20 alternative explicitly allowed in request138.",
+    "CPU1515-2 PN has two PROFINET interfaces with three physical RJ45 sockets (two-port X1 plus one-port X2), not two sockets total.",
+    "Target Claude three.js scene not yet tested."
+  ]
+}

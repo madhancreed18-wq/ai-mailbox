@@ -1,0 +1,618 @@
+{
+  "cable-profibus.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 123660,
+    "mesh_count": 41,
+    "triangles": 3328,
+    "rendered_bbox_WHD_m": [
+      0.1600000113248825,
+      0.030669590923935175,
+      0.03554554469883442
+    ],
+    "body_mesh_WHD_m": [],
+    "material_names": [
+      "copper",
+      "silver",
+      "black",
+      "purple"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "cable-profinet.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 48680,
+    "mesh_count": 7,
+    "triangles": 1608,
+    "rendered_bbox_WHD_m": [
+      0.14300000667572021,
+      0.02866959059610963,
+      0.043799919076263905
+    ],
+    "body_mesh_WHD_m": [],
+    "material_names": [
+      "green",
+      "light_grey",
+      "silver"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "et200sp.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 627088,
+    "mesh_count": 184,
+    "triangles": 19236,
+    "rendered_bbox_WHD_m": [
+      0.13600000739097595,
+      0.11715000867843628,
+      0.0788000077009201
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.05,
+        0.117,
+        0.074
+      ],
+      [
+        0.0147,
+        0.117,
+        0.058
+      ],
+      [
+        0.0147,
+        0.117,
+        0.058
+      ],
+      [
+        0.0147,
+        0.117,
+        0.058
+      ],
+      [
+        0.0147,
+        0.117,
+        0.058
+      ],
+      [
+        0.007,
+        0.117,
+        0.058
+      ]
+    ],
+    "material_names": [
+      "light_grey",
+      "petrol_grey",
+      "teal",
+      "red",
+      "anthracite",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_DI 8",
+      "label_DQ 8",
+      "label_ET 200SP",
+      "label_IM 155-6 PN",
+      "silver",
+      "copper",
+      "black",
+      "terminal"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "g120.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 191800,
+    "mesh_count": 56,
+    "triangles": 5452,
+    "rendered_bbox_WHD_m": [
+      0.09000000357627869,
+      0.15015001595020294,
+      0.1525000035762787
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.09,
+        0.15,
+        0.1455
+      ]
+    ],
+    "material_names": [
+      "light_grey",
+      "petrol_grey",
+      "anthracite",
+      "black",
+      "screen",
+      "green",
+      "red",
+      "label_50.00 Hz",
+      "label_SINAMICS V20",
+      "terminal",
+      "silver"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "hmi-ktp700.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 233808,
+    "mesh_count": 69,
+    "triangles": 6074,
+    "rendered_bbox_WHD_m": [
+      0.21400001645088196,
+      0.15814998745918274,
+      0.0430000014603138
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.214,
+        0.158,
+        0.039
+      ]
+    ],
+    "material_names": [
+      "petrol_grey",
+      "anthracite",
+      "terminal",
+      "black",
+      "label_F1",
+      "label_F2",
+      "label_F3",
+      "label_F4",
+      "label_F5",
+      "label_F6",
+      "label_F7",
+      "label_F8",
+      "label_KTP700 BASIC",
+      "label_MACHINE STATUS",
+      "label_RUNNING",
+      "label_START",
+      "label_STOP",
+      "screen",
+      "green",
+      "red"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "logo8.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS",
+      "separate_cover": "PASS"
+    },
+    "bytes": 270932,
+    "mesh_count": 84,
+    "triangles": 7708,
+    "rendered_bbox_WHD_m": [
+      0.07150000333786011,
+      0.09015000611543655,
+      0.06250000931322575
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.0715,
+        0.09,
+        0.048
+      ],
+      [
+        0.0715,
+        0.054,
+        0.012
+      ]
+    ],
+    "material_names": [
+      "light_grey",
+      "black",
+      "petrol_grey",
+      "screen",
+      "label_12/24RCE",
+      "label_LOGO! 8",
+      "terminal",
+      "silver"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-1200-sm.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 606828,
+    "mesh_count": 186,
+    "triangles": 16804,
+    "rendered_bbox_WHD_m": [
+      0.20999999344348907,
+      0.10015000775456429,
+      0.07737500220537186
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.03,
+        0.1,
+        0.075
+      ],
+      [
+        0.07,
+        0.1,
+        0.075
+      ]
+    ],
+    "material_names": [
+      "anthracite",
+      "petrol_grey",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_CM 1241",
+      "label_SM 1223",
+      "black",
+      "terminal",
+      "silver"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-1200.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 513136,
+    "mesh_count": 158,
+    "triangles": 14676,
+    "rendered_bbox_WHD_m": [
+      0.11000000685453415,
+      0.10015000775456429,
+      0.0788000077009201
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.11,
+        0.1,
+        0.075
+      ]
+    ],
+    "material_names": [
+      "anthracite",
+      "petrol_grey",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_CPU 1214C",
+      "label_S7-1200",
+      "copper",
+      "black",
+      "silver",
+      "terminal"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-1200g2.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 438680,
+    "mesh_count": 135,
+    "triangles": 12960,
+    "rendered_bbox_WHD_m": [
+      0.08000000566244125,
+      0.1257999986410141,
+      0.1015000082552433
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.08,
+        0.125,
+        0.1
+      ]
+    ],
+    "material_names": [
+      "anthracite",
+      "terminal",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "petrol_grey",
+      "label_CPU 1214C",
+      "label_S7-1200 G2",
+      "copper",
+      "black",
+      "silver"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-1500-io.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 206044,
+    "mesh_count": 59,
+    "triangles": 6160,
+    "rendered_bbox_WHD_m": [
+      0.09000000357627869,
+      0.14715001732110977,
+      0.13250000774860382
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.035,
+        0.147,
+        0.129
+      ],
+      [
+        0.035,
+        0.147,
+        0.129
+      ]
+    ],
+    "material_names": [
+      "petrol_grey",
+      "light_grey",
+      "anthracite",
+      "led_run",
+      "label_DI 32",
+      "label_DQ 32",
+      "silver",
+      "black"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-1500.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS",
+      "separate_flap": "PASS"
+    },
+    "bytes": 371140,
+    "mesh_count": 100,
+    "triangles": 9738,
+    "rendered_bbox_WHD_m": [
+      0.16500000655651093,
+      0.14715001732110977,
+      0.13300000503659248
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.075,
+        0.147,
+        0.129
+      ],
+      [
+        0.07,
+        0.147,
+        0.104
+      ],
+      [
+        0.07,
+        0.124,
+        0.025
+      ]
+    ],
+    "material_names": [
+      "petrol_grey",
+      "light_grey",
+      "screen",
+      "black",
+      "label_CPU 1515-2 PN",
+      "label_ESC",
+      "label_OK",
+      "label_RUNNING",
+      "label_S7-1500",
+      "anthracite",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_24 V DC",
+      "label_PM 190W",
+      "silver",
+      "copper",
+      "terminal"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-200smart.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 525900,
+    "mesh_count": 161,
+    "triangles": 15000,
+    "rendered_bbox_WHD_m": [
+      0.125,
+      0.10015000775456429,
+      0.08480000123381615
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.125,
+        0.1,
+        0.081
+      ]
+    ],
+    "material_names": [
+      "anthracite",
+      "petrol_grey",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_CPU SR40",
+      "label_S7-200 SMART",
+      "copper",
+      "black",
+      "silver",
+      "terminal"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "s7-300.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 401784,
+    "mesh_count": 114,
+    "triangles": 10860,
+    "rendered_bbox_WHD_m": [
+      0.20500001311302185,
+      0.12515000998973846,
+      0.15876434743404388
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.06,
+        0.125,
+        0.12
+      ],
+      [
+        0.04,
+        0.125,
+        0.13
+      ],
+      [
+        0.04,
+        0.125,
+        0.12
+      ],
+      [
+        0.04,
+        0.125,
+        0.12
+      ]
+    ],
+    "material_names": [
+      "light_grey",
+      "petrol_grey",
+      "copper",
+      "silver",
+      "black",
+      "led_run",
+      "led_error",
+      "led_maint",
+      "label_CPU 315-2 PN/DP",
+      "label_PS 307",
+      "label_S7-300",
+      "label_SM 321",
+      "label_SM 322",
+      "purple"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  },
+  "sirius-3rt2.glb": {
+    "checks": {
+      "glb_v2": "PASS",
+      "under_8_MB": "PASS",
+      "embedded_resources": "PASS",
+      "clean_blender_reimport": "PASS",
+      "nonzero_geometry": "PASS",
+      "origin_zero": "PASS"
+    },
+    "bytes": 159672,
+    "mesh_count": 49,
+    "triangles": 4440,
+    "rendered_bbox_WHD_m": [
+      0.04500000178813934,
+      0.10465000662952662,
+      0.08049999922513962
+    ],
+    "body_mesh_WHD_m": [
+      [
+        0.045,
+        0.058,
+        0.073
+      ]
+    ],
+    "material_names": [
+      "black",
+      "anthracite",
+      "light_grey",
+      "blue",
+      "petrol_grey",
+      "label_3RT2016.001",
+      "label_3RU2116.001",
+      "terminal",
+      "silver",
+      "red"
+    ],
+    "target_threejs_runtime": "NOT_CHECKED",
+    "exact_manufacturer_CAD_fidelity": "NOT_CHECKED"
+  }
+}
