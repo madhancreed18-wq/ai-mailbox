@@ -1,0 +1,5 @@
+{"headline":"SIEMENS PLC… WHICH ONE?","chip":"PLC BRANDS • PART 3","board_title":"WHICH SERIES?","board_lines":["LOGO?","S7-1200?","S7-1500?"],
+ "devices":[
+  {"png":"../assets-chatgpt/thumb-s7-1200.png","box":[545,310,895,590],"label":"S7-1200","label_xy":[720,285]},
+  {"png":"../assets-chatgpt/thumb-s7-1500.png","box":[905,225,1265,425],"label":"S7-1500","label_xy":[1085,205]},
+  {"png":"../assets-chatgpt/thumb-logo8.png","box":[930,505,1200,700],"label":"LOGO!","label_xy":[1065,478]}]}
