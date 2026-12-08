@@ -1,0 +1,14 @@
+0|0.00|17.82|Oru factory-la pazhaya machine-la oru Siemens PLC irukku.|Siemens.
+1|17.82|35.64|Siemens oru Germany company.|Contactor, overload relay ellam SIRIUS.
+2|35.64|47.46|Ippo PLC-ku varuvom.|Periya line-ku S7-1500.
+3|47.46|57.00|LOGO, oru smart relay maadhiri.|Light control, pump, gate, chinna panel-ku idhu podhum.
+4|57.94|73.55|S7-1200, compact PLC.|Motion, safety innum better.
+5|73.90|85.30|S7-1500, high end PLC.|Safety, motion-ku thani CPU-um irukku.
+6|85.82|95.14|Panel-ku dhooram irukkura I/O-ku ET 200SP.|Wiring romba kammi.
+7|95.84|114.90|Ippo pazhaya generation.|India-la S7-200 SMART nu oru budget model-um irukku.
+8|114.90|125.04|Simple-aa sollanum na.|Pazhaya S7-300 paatha, migration plan pannunga.
+9|125.86|149.66|Software.|Pazhaya project-ai TIA Portal-ku migrate pannanum.
+10|149.66|160.33|Network-la Siemens-oda main PROFINET.|Matha brand device-oda pesa Modbus-um support pannum.
+11|161.02|167.38|Unga factory-la Siemens PLC irukkaa?|Comment-la sollunga.
+12|167.38|175.28|Indha video useful-aa irundhaa like pannunga, share pannunga.|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+13|175.44|181.07|Adutha part-la Allen-Bradley PLC.|Products, PLC series, software ellam paappom.
