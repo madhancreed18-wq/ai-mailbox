@@ -1,67 +1,67 @@
-0|0|0.00|2.69|Oru factory-la pazhaya machine-la oru Siemens PLC irukku.
-1|0|3.14|5.29|Pakkathula pudhu machine-la innoru Siemens PLC.
-2|0|5.90|6.80|Rendum Siemens dhaan.
-3|0|7.18|10.29|Aanaa pazhaya PLC-ai pudhu software-la open pannavae mudiyala.
-4|0|10.82|11.07|Yen?
-5|0|11.87|14.47|Siemens-la PLC family-ae rendu generation irukku.
-6|0|15.15|16.14|PLC Brand Series, Part 3.
-7|0|16.23|16.64|Siemens.
-8|1|17.26|17.76|Siemens oru Germany company.
-9|1|18.30|19.67|Factory-ku PLC, HMI touch screen, drive, motor, contactor, MCB, ellam pannuraanga.
-10|1|20.14|22.47|Ovvonnukkum oru family peyar irukku.
-11|1|22.61|23.91|PLC-um HMI-um SIMATIC.
-12|1|24.03|25.44|Drive SINAMICS.
-13|1|26.16|27.70|Motor SIMOTICS.
-14|1|28.20|29.75|Contactor, overload relay ellam SIRIUS.
-15|2|30.31|31.34|Ippo PLC-ku varuvom.
-16|2|31.86|32.93|Siemens SIMATIC PLC-ai moonu level-aa paakalaam.
-17|2|33.54|35.65|Chinna velaiku LOGO.
-18|2|36.48|37.39|Machine level-ku S7-1200.
-19|2|38.16|40.54|Periya line-ku S7-1500.
+0|0|0.0|3.56|Oru factory-la pazhaya machine-la oru Siemens PLC irukku.
+1|0|3.63|6.8|Pakkathula pudhu machine-la innoru Siemens PLC.
+2|0|7.18|7.55|Rendum Siemens dhaan.
+3|0|7.65|11.07|Aanaa pazhaya PLC-ai pudhu software-la open pannavae mudiyala.
+4|0|11.87|12.52|Yen?
+5|0|12.59|14.47|Siemens-la PLC family-ae rendu generation irukku.
+6|0|15.15|16.64|PLC Brand Series, Part 3.
+7|0|17.26|17.76|Siemens.
+8|1|19.05|20.77|Siemens oru Germany company.
+9|1|20.84|23.52|Factory-ku PLC, HMI touch screen, drive, motor, contactor, MCB, ellam pannuraanga.
+10|1|23.6|25.27|Ovvonnukkum oru family peyar irukku.
+11|1|25.27|26.64|PLC-um HMI-um SIMATIC.
+12|1|26.64|27.51|Drive SINAMICS.
+13|1|27.58|27.7|Motor SIMOTICS.
+14|1|28.2|29.65|Contactor, overload relay ellam SIRIUS.
+15|2|30.31|31.1|Ippo PLC-ku varuvom.
+16|2|31.19|34.15|Siemens SIMATIC PLC-ai moonu level-aa paakalaam.
+17|2|34.21|35.1|Chinna velaiku LOGO.
+18|2|35.1|38.66|Machine level-ku S7-1200.
+19|2|38.66|40.54|Periya line-ku S7-1500.
 20|3|41.15|42.34|LOGO, oru smart relay maadhiri.
-21|3|42.78|47.15|Timer, relay, contactor logic-ai ore chinna box-la panna mudiyum.
-22|3|47.72|49.79|Light control, pump, gate, chinna panel-ku idhu podhum.
-23|4|50.35|53.38|S7-1200, compact PLC.
-24|4|53.99|54.65|Ethernet port ulleye irukku.
-25|4|54.74|57.23|Pakkathula signal module, communication module serthukkalaam.
-26|4|57.87|60.00|Neraya machine-la idhu dhaan.
-27|4|60.60|64.88|Ippo S7-1200 G2 nu pudhu generation-um vandhuduchu.
-28|4|65.43|66.33|Motion, safety innum better.
-29|5|66.99|70.33|S7-1500, high end PLC.
-30|5|70.88|72.35|Periya process line, vegamaana processing, neraya I/O.
-31|5|73.53|75.73|Munnaadi display irukku, error-ai anga-ye paakalaam.
-32|5|76.35|79.61|Safety, motion-ku thani CPU-um irukku.
-33|6|80.13|82.30|Panel-ku dhooram irukkura I/O-ku ET 200SP.
-34|6|82.84|84.88|Idhu distributed I/O.
-35|6|85.39|88.63|Field-la oru chinna station, oru network cable vachu PLC kooda pesum.
+21|3|42.78|46.5|Timer, relay, contactor logic-ai ore chinna box-la panna mudiyum.
+22|3|46.5|49.79|Light control, pump, gate, chinna panel-ku idhu podhum.
+23|4|50.35|52.26|S7-1200, compact PLC.
+24|4|52.32|53.38|Ethernet port ulleye irukku.
+25|4|53.99|58.37|Pakkathula signal module, communication module serthukkalaam.
+26|4|58.37|59.64|Neraya machine-la idhu dhaan.
+27|4|59.7|64.6|Ippo S7-1200 G2 nu pudhu generation-um vandhuduchu.
+28|4|64.6|66.33|Motion, safety innum better.
+29|5|66.99|69.26|S7-1500, high end PLC.
+30|5|69.32|72.35|Periya process line, vegamaana processing, neraya I/O.
+31|5|73.53|77.34|Munnaadi display irukku, error-ai anga-ye paakalaam.
+32|5|77.48|79.61|Safety, motion-ku thani CPU-um irukku.
+33|6|80.13|83.88|Panel-ku dhooram irukkura I/O-ku ET 200SP.
+34|6|83.96|84.57|Idhu distributed I/O.
+35|6|84.57|88.63|Field-la oru chinna station, oru network cable vachu PLC kooda pesum.
 36|6|89.14|90.07|Wiring romba kammi.
 37|7|90.57|91.76|Ippo pazhaya generation.
-38|7|92.12|95.04|S7-200, S7-300, S7-400.
-39|7|96.14|100.51|Ippavum neraya factory-la odikittu irukku.
-40|7|100.98|102.65|Aanaa S7-300 production stop aagiduchu, spare part mattum dhaan kidaikkum.
-41|7|103.09|110.76|So pudhu project-na S7-1200, S7-1500 dhaan choice.
-42|7|111.46|114.32|India-la S7-200 SMART nu oru budget model-um irukku.
-43|8|115.05|115.90|Simple-aa sollanum na.
-44|8|116.18|117.47|Chinna logic-na LOGO.
-45|8|117.89|119.71|Oru machine-na S7-1200.
+38|7|92.12|96.98|S7-200, S7-300, S7-400.
+39|7|96.98|99.94|Ippavum neraya factory-la odikittu irukku.
+40|7|99.94|104.87|Aanaa S7-300 production stop aagiduchu, spare part mattum dhaan kidaikkum.
+41|7|104.87|110.23|So pudhu project-na S7-1200, S7-1500 dhaan choice.
+42|7|110.23|114.32|India-la S7-200 SMART nu oru budget model-um irukku.
+43|8|115.05|115.9|Simple-aa sollanum na.
+44|8|116.18|117.4|Chinna logic-na LOGO.
+45|8|117.47|119.71|Oru machine-na S7-1200.
 46|8|120.15|121.86|Periya line-na S7-1500.
 47|8|122.53|126.08|Pazhaya S7-300 paatha, migration plan pannunga.
-48|9|126.70|128.42|Software.
-49|9|128.91|130.72|Pudhu PLC ellaathukkum TIA Portal.
-50|9|131.03|133.88|Adhula STEP 7 vachu PLC program, WinCC vachu HMI screen, rendum ore project-la.
-51|9|134.65|138.76|Pazhaya S7-300, S7-400-ku STEP 7 classic, SIMATIC Manager.
-52|9|139.24|140.70|LOGO-ku LOGO Soft Comfort.
-53|9|141.09|143.83|S7-200 SMART-ku Micro WIN SMART.
-54|9|144.39|146.06|Idhu dhaan aarambathula sonna problem.
-55|9|146.50|149.04|Pazhaya project-ai TIA Portal-ku migrate pannanum.
-56|10|149.51|152.37|Network-la Siemens-oda main PROFINET.
-57|10|152.79|153.90|Ethernet cable mela odum.
-58|10|154.33|157.20|Pazhaya machine-la PROFIBUS, purple cable paathirupeenga.
-59|10|157.65|160.51|Matha brand device-oda pesa Modbus-um support pannum.
-60|11|161.07|162.91|Unga factory-la Siemens PLC irukkaa?
-61|11|163.33|165.39|LOGO-vaa, 1200-aa, 300-aa?
+48|9|126.7|127.15|Software.
+49|9|127.15|128.42|Pudhu PLC ellaathukkum TIA Portal.
+50|9|128.91|132.59|Adhula STEP 7 vachu PLC program, WinCC vachu HMI screen, rendum ore project-la.
+51|9|132.96|138.76|Pazhaya S7-300, S7-400-ku STEP 7 classic, SIMATIC Manager.
+52|9|139.24|140.61|LOGO-ku LOGO Soft Comfort.
+53|9|140.69|143.31|S7-200 SMART-ku Micro WIN SMART.
+54|9|143.31|145.68|Idhu dhaan aarambathula sonna problem.
+55|9|145.74|149.04|Pazhaya project-ai TIA Portal-ku migrate pannanum.
+56|10|149.6|151.6|Network-la Siemens-oda main PROFINET.
+57|10|151.86|153.61|Ethernet cable mela odum.
+58|10|153.61|157.06|Pazhaya machine-la PROFIBUS, purple cable paathirupeenga.
+59|10|157.06|160.51|Matha brand device-oda pesa Modbus-um support pannum.
+60|11|161.07|162.25|Unga factory-la Siemens PLC irukkaa?
+61|11|162.31|165.39|LOGO-vaa, 1200-aa, 300-aa?
 62|11|165.74|166.42|Comment-la sollunga.
-63|12|167.60|170.64|Indha video useful-aa irundhaa like pannunga, share pannunga.
-64|12|171.15|175.25|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+63|12|167.6|171.64|Indha video useful-aa irundhaa like pannunga, share pannunga.
+64|12|171.64|175.25|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
 65|13|175.91|177.88|Adutha part-la Allen-Bradley PLC.
 66|13|178.35|180.96|Products, PLC series, software ellam paappom.

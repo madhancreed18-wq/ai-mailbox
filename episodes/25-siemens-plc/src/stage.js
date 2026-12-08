@@ -1,6 +1,6 @@
 /*EP25STAGE*/
 function ep25dev(T,key,SC){const src=window.EP25G&&window.EP25G[key];const w=new T.Group();if(!src)return w;const g=src.clone(true);
-  g.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.castShadow=o.receiveShadow=true;if(/^led_/.test(o.material.name||''))o.material.emissiveIntensity=2.2}});
+  const dark=/^s7-(300|1500)/.test(key);g.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.castShadow=o.receiveShadow=true;const m=o.material;if(/^led_/.test(m.name||''))m.emissiveIntensity=2.2;else if(dark&&m.color&&!m.map&&!/purple|profibus|screen|display|lcd|copper|silver|rail|key/i.test(m.name||'')){const c=m.color,l=(c.r+c.g+c.b)/3,sat=Math.max(c.r,c.g,c.b)-Math.min(c.r,c.g,c.b);if(l>.18&&sat<.12)c.setRGB(.035,.042,.05)}}});
   w.add(g);g.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(g),c=bb.getCenter(new T.Vector3());g.position.set(-c.x,-bb.min.y,-c.z);w.scale.setScalar(SC);w.dev=g;w.size=bb.getSize(new T.Vector3());
   w.node=n=>{let r=null;g.traverse(o=>{if(!r&&o.name===n)r=o});return r};return w}
 function motor25(T,SC){const g=new T.Group(),B=new T.MeshStandardMaterial({color:'#3f6f8f',roughness:.45,metalness:.3}),S=new T.MeshStandardMaterial({color:'#c7ccd2',metalness:.8,roughness:.3});

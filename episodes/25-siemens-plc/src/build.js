@@ -38,7 +38,7 @@ async function buildEp25(){
   ['Timer','Relay','Contactor logic'].forEach((t,i)=>info(t,[k(['Timer','relay','contactor'][i],T(3,1)+i*.8)-.05,T(3,2)],{x:28+i*220,y:96,w:200}));
   ['Light control','Pump','Gate'].forEach((t,i)=>info(t,[k(['Light control','pump','gate'][i],T(3,2)+i*.7)-.05,PE(3)],{x:28+i*220,y:96,w:200}));
   /* P4 S7-1200 */
-  hero([PS(4),T(4,2)],[[PS(4),'s7-1200']],{coT:{'s7-1200':[[k('Ethernet port',T(4,1))-.05,0],[T(4,0)+1.2,1],[T(4,0)+1.8,2]]}});chip('S7-1200 · compact PLC',[PS(4),T(4,2)],PUR);
+  hero([PS(4),T(4,2)],[[PS(4),'s7-1200']],{coT:{'s7-1200':[[k('Ethernet',T(4,1))-.05,0],[T(4,0)+1.2,1],[T(4,0)+1.8,2]]}});chip('S7-1200 · compact PLC',[PS(4),T(4,2)],PUR);
   st([T(4,2)-.05,T(4,4)],{smJoin:[[0,0],[k('signal module',T(4,2))-.1,0],[k('communication module',T(4,2)+1.2)+.5,1,'e']],cam:[c7(T(4,2)-.05,ASM)]});chip('Add modules beside the CPU',[T(4,2)-.05,T(4,4)],PUR);
   info('Signal module (SM)',[k('signal module',T(4,2))-.05,T(4,4)],{x:860,y:560,w:340});info('Communication module (CM)',[k('communication module',T(4,2)+1.2)-.05,T(4,4)],{x:40,y:560,w:420});info('Most machines use this',[T(4,3)-.05,T(4,4)]);
   hero([T(4,4)-.05,PE(4)],[[T(4,4)-.05,'s7-1200g2']],{coT:{'s7-1200g2':[[k('G2',T(4,4)+1),0],[k('G2',T(4,4)+1)+.4,1]]}});chip('S7-1200 G2 · new generation',[T(4,4)-.05,PE(4)],PUR);
