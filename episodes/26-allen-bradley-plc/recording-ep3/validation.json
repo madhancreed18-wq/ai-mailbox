@@ -1,0 +1,12 @@
+{
+  "audio": "ep3.wav",
+  "sha256": "f8b8aba1944527a658de97017c1f99523713efc659e82a4b87b9fbc934ebb67b",
+  "duration_seconds": 140.05,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "size_bytes": 6722444,
+  "paragraphs": 14,
+  "sentences": 57,
+  "key_events": 45,
+  "timing_method": "Approximate chunked Tamil ASR, English recovery pass, and WAV quiet intervals. Some sentence boundaries editorial. Subscribe onset estimated."
+}

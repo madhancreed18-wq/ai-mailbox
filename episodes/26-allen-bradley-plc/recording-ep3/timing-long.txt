@@ -1,0 +1,14 @@
+0|0.00|14.00|Oru periya plant-la PLC program open pannaa, X0-um illa, I0.0-um illa.|Allen-Bradley.
+1|14.96|27.14|Allen-Bradley, America-voda Rockwell Automation company-oda brand.|Drive PowerFlex.
+2|27.62|36.96|Ippo PLC-ku varuvom.|Periya plant-ku ControlLogix.
+3|37.37|45.79|Micro800, chinna, vilai kammi PLC.|Ethernet port ulleye irukku.
+4|46.46|53.41|CompactLogix, machine level PLC.|Neraya machine builder idha dhaan use pannuraanga.
+5|54.13|65.03|ControlLogix, periya plant-ku.|Pudhu ControlLogix 5590-um vandhuduchu.
+6|65.44|72.36|CompactLogix-um ControlLogix-um ore software, ore programming.|Address illa, peyar vachu dhaan ellaam.
+7|73.02|86.97|Ippo pazhaya generation.|Adhukku replacement Micro800.
+8|87.37|97.31|Simple-aa sollanum na.|Pazhaya SLC, MicroLogix paatha, migration plan pannunga.
+9|97.88|111.64|Software.|PanelView screen-ku FactoryTalk View.
+10|112.28|121.49|Network-la Allen-Bradley-oda main EtherNet IP.|Matha brand device-oda pesa Modbus-um support pannum.
+11|121.98|128.12|Unga factory-la Allen-Bradley PLC irukkaa?|Comment-la sollunga.
+12|128.77|134.70|Indha video useful-aa irundhaa like pannunga, share pannunga.|PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+13|135.19|139.70|Adutha part-la Schneider Electric PLC.|Products, PLC series, software ellam paappom.

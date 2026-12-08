@@ -1,0 +1,46 @@
+start,end,event,note
+5.27,5.92,Start button,Approximate audio cue from ASR and WAV pauses
+5.92,6.82,Conveyor motor,Approximate audio cue from ASR and WAV pauses
+10.08,11.20,Allen-Bradley hook,Approximate audio cue from ASR and WAV pauses
+13.45,14.00,Allen-Bradley title,Approximate audio cue from ASR and WAV pauses
+16.32,17.16,Rockwell Automation,Approximate audio cue from ASR and WAV pauses
+24.00,24.80,Logix,Approximate audio cue from ASR and WAV pauses
+25.32,25.92,PanelView,Approximate audio cue from ASR and WAV pauses
+26.54,27.14,PowerFlex,Approximate audio cue from ASR and WAV pauses
+31.94,32.88,Micro800,Approximate audio cue from ASR and WAV pauses
+34.04,34.94,CompactLogix,Approximate audio cue from ASR and WAV pauses
+36.18,36.96,ControlLogix,Approximate audio cue from ASR and WAV pauses
+40.20,40.92,Micro820,Approximate audio cue from ASR and WAV pauses
+41.22,41.84,Micro850,Approximate audio cue from ASR and WAV pauses
+43.38,44.02,Plug-in module,Approximate audio cue from ASR and WAV pauses
+44.54,45.16,Built-in Ethernet port,Approximate audio cue from ASR and WAV pauses
+49.04,49.56,Rail CPU,Approximate audio cue from ASR and WAV pauses
+50.10,50.66,CompactLogix I/O,Approximate audio cue from ASR and WAV pauses
+56.22,56.64,ControlLogix chassis,Approximate audio cue from ASR and WAV pauses
+56.64,57.24,ControlLogix CPU,Approximate audio cue from ASR and WAV pauses
+57.68,58.48,Communication card,Approximate audio cue from ASR and WAV pauses
+60.00,60.54,Redundancy,Approximate audio cue from ASR and WAV pauses
+60.66,60.82,Safety,Approximate audio cue from ASR and WAV pauses
+61.10,61.70,Process control,Approximate audio cue from ASR and WAV pauses
+63.00,64.34,ControlLogix 5590,Approximate audio cue from ASR and WAV pauses
+69.36,69.64,Tag-based programming,Approximate audio cue from ASR and WAV pauses
+74.27,75.04,MicroLogix,Approximate audio cue from ASR and WAV pauses
+75.04,76.02,SLC 500,Approximate audio cue from ASR and WAV pauses
+76.02,76.84,PLC-5,Approximate audio cue from ASR and WAV pauses
+82.60,83.84,MicroLogix 1100,Approximate audio cue from ASR and WAV pauses
+85.86,86.78,Micro800 replacement,Approximate audio cue from ASR and WAV pauses
+100.20,101.98,Studio 5000 Logix Designer,Approximate audio cue from ASR and WAV pauses
+103.04,104.64,Connected Components Workbench,Approximate audio cue from ASR and WAV pauses
+105.18,105.84,CCW,Approximate audio cue from ASR and WAV pauses
+108.44,109.60,RSLogix 500,Approximate audio cue from ASR and WAV pauses
+110.92,111.60,FactoryTalk View,Approximate audio cue from ASR and WAV pauses
+114.12,114.68,EtherNet/IP,Approximate audio cue from ASR and WAV pauses
+117.20,117.78,DeviceNet,Approximate audio cue from ASR and WAV pauses
+117.78,118.34,ControlNet,Approximate audio cue from ASR and WAV pauses
+120.40,120.94,Modbus,Approximate audio cue from ASR and WAV pauses
+121.98,123.94,Viewer question,Approximate audio cue from ASR and WAV pauses
+127.51,128.12,Comment,Approximate audio cue from ASR and WAV pauses
+129.96,130.20,Like,Approximate audio cue from ASR and WAV pauses
+130.50,130.76,Share,Approximate audio cue from ASR and WAV pauses
+134.20,134.70,Subscribe,Estimated from CTA phrase and WAV pause; spot-check onset
+136.10,136.58,Schneider Electric teaser,Approximate audio cue from ASR and WAV pauses
