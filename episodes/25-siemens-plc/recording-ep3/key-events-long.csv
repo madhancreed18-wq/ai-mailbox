@@ -1,51 +1,59 @@
 start,end,event,note
-26.31,,SIMATIC,p1 Claude estimate (pause+syllable)
-26.85,,SINAMICS,p1 Claude estimate (pause+syllable)
-27.4,,SIMOTICS,p1 Claude estimate (pause+syllable)
-29.37,,SIRIUS,p1 Claude estimate (pause+syllable)
-34.86,,LOGO,p2 Claude estimate (pause+syllable)
-36.65,,S7-1200,p2 Claude estimate (pause+syllable)
-39.35,,S7-1500,p2 Claude estimate (pause+syllable)
-42.78,,Timer,p3 Claude estimate (pause+syllable)
-43.33,,relay,p3 Claude estimate (pause+syllable)
-43.63,,contactor,p3 Claude estimate (pause+syllable)
-46.5,,Light control,p3 Claude estimate (pause+syllable)
-46.93,,pump,p3 Claude estimate (pause+syllable)
-47.08,,gate,p3 Claude estimate (pause+syllable)
-52.32,,Ethernet,p4 Claude estimate (pause+syllable)
-54.56,,signal module,p4 Claude estimate (pause+syllable)
-55.5,,communication module,p4 Claude estimate (pause+syllable)
-62.69,,G2,p4 Claude estimate (pause+syllable)
-64.6,,Motion,p4 Claude estimate (pause+syllable)
-64.86,,safety,p4 Claude estimate (pause+syllable)
-74.02,,display,p5 Claude estimate (pause+syllable)
-74.92,,error,p5 Claude estimate (pause+syllable)
-77.48,,Safety,p5 Claude estimate (pause+syllable)
-82.05,,ET 200SP,p6 Claude estimate (pause+syllable)
-87.03,,network cable,p6 Claude estimate (pause+syllable)
-89.14,,Wiring,p6 Claude estimate (pause+syllable)
-92.12,,S7-200,p7 Claude estimate (pause+syllable)
-93.14,,S7-300,p7 Claude estimate (pause+syllable)
-94.25,,S7-400,p7 Claude estimate (pause+syllable)
-101.94,,production stop,p7 Claude estimate (pause+syllable)
-103.8,,spare part,p7 Claude estimate (pause+syllable)
-110.64,,S7-200 SMART,p7 Claude estimate (pause+syllable)
-128.19,,TIA Portal,p9 Claude estimate (pause+syllable)
-129.56,,STEP 7,p9 Claude estimate (pause+syllable)
-131.03,,WinCC,p9 Claude estimate (pause+syllable)
-137.44,,STEP 7 classic,p9 Claude estimate (pause+syllable)
-140.12,,LOGO Soft Comfort,p9 Claude estimate (pause+syllable)
-142.6,,Micro WIN SMART,p9 Claude estimate (pause+syllable)
-148.04,,migrate,p9 Claude estimate (pause+syllable)
-151.04,,PROFINET,p10 Claude estimate (pause+syllable)
-151.86,,Ethernet,p10 Claude estimate (pause+syllable)
-154.94,,PROFIBUS,p10 Claude estimate (pause+syllable)
-155.23,,purple,p10 Claude estimate (pause+syllable)
-159.21,,Modbus,p10 Claude estimate (pause+syllable)
-162.31,,LOGO-vaa,p11 Claude estimate (pause+syllable)
-163.33,,1200-aa,p11 Claude estimate (pause+syllable)
-164.94,,300-aa,p11 Claude estimate (pause+syllable)
-169.3,,like,p12 Claude estimate (pause+syllable)
-170.31,,share,p12 Claude estimate (pause+syllable)
-174.28,,subscribe,p12 Claude estimate (pause+syllable)
-176.97,,Allen-Bradley,p13 Claude estimate (pause+syllable)
+29.20,29.78,SIMATIC,Audio ASR cue; approximate
+30.58,31.28,SINAMICS,Audio ASR cue; approximate
+32.16,32.76,SIMOTICS,Audio ASR cue; approximate
+35.14,35.64,SIRIUS,Audio ASR cue; approximate
+41.96,42.34,LOGO,Audio ASR cue; approximate
+43.58,44.75,S7-1200,p2 estimate; word onset unverified
+45.70,46.80,S7-1500,p2 estimate; word onset unverified
+50.00,50.74,Timer,clip boundary; onset may be earlier
+50.74,51.00,relay,Audio ASR cue; approximate
+51.00,51.60,contactor,Audio ASR cue; approximate
+53.96,54.68,Light control,Audio ASR cue; approximate
+54.68,55.12,pump,Audio ASR cue; approximate
+55.12,55.64,gate,Audio ASR cue; approximate
+60.06,60.98,Ethernet port,p4 estimate; word onset unverified
+62.50,63.20,signal module,p4 estimate; word onset unverified
+63.28,64.12,communication module,p4 estimate; word onset unverified
+68.60,69.60,G2,p4 estimate; word onset unverified
+72.10,72.50,Motion,p4 estimate; word onset unverified
+72.50,73.00,safety,p4 estimate; word onset unverified
+80.42,81.16,display,low confidence; approximate phrase onset
+81.30,81.64,error,Audio ASR cue; approximate
+82.80,83.28,Safety,Audio ASR cue; approximate
+83.38,83.94,motion,Audio ASR cue; approximate
+87.52,88.58,ET 200SP,Audio ASR cue; approximate
+92.26,92.82,network cable,Audio ASR cue; approximate
+94.18,95.14,Wiring,Audio ASR cue; approximate
+97.64,98.24,S7-200,Audio ASR cue; approximate
+98.72,99.26,S7-300,Audio ASR cue; approximate
+99.70,100.30,S7-400,Audio ASR cue; approximate
+104.18,105.30,production stop,low confidence; phonetic match
+105.36,106.22,spare part,low confidence; phonetic match
+108.46,109.32,S7-1200,Audio ASR cue; approximate
+109.32,110.46,S7-1500,Audio ASR cue; approximate
+111.90,113.52,S7-200 SMART,low confidence; phonetic match
+116.85,117.34,LOGO,p8 estimate; word onset unverified
+118.55,119.55,S7-1200,p8 estimate; word onset unverified
+120.65,121.72,S7-1500,p8 estimate; word onset unverified
+123.90,124.54,migration,Audio ASR cue; approximate
+127.76,128.88,TIA Portal,Audio ASR cue; approximate
+129.18,129.70,STEP 7,Audio ASR cue; approximate
+130.94,131.38,WinCC,Audio ASR cue; approximate
+136.84,137.62,STEP 7 classic,Audio ASR cue; approximate
+137.98,138.70,SIMATIC Manager,Audio ASR cue; approximate
+139.78,140.56,LOGO Soft Comfort,Audio ASR cue; approximate
+142.72,144.04,Micro WIN SMART,Audio ASR cue; approximate
+148.40,148.78,migrate,Audio ASR cue; approximate
+151.70,152.72,PROFINET,Audio ASR cue; approximate
+152.78,153.12,Ethernet,Audio ASR cue; approximate
+154.96,155.50,PROFIBUS,Audio ASR cue; approximate
+155.50,156.44,purple cable,Audio ASR cue; approximate
+159.32,159.90,Modbus,Audio ASR cue; approximate
+163.26,163.90,LOGO-vaa,Audio ASR cue; approximate
+164.04,164.80,1200-aa,Audio ASR cue; approximate
+164.86,165.38,300-aa,Audio ASR cue; approximate
+169.16,169.48,like,Audio ASR cue; approximate
+169.78,170.24,share,Audio ASR cue; approximate
+174.44,175.28,subscribe,Audio ASR cue; approximate
+176.70,177.46,Allen-Bradley,Audio ASR cue; approximate
