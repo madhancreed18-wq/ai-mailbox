@@ -1,0 +1,27 @@
+Oru periya plant-la PLC program open pannaa, X0-um illa, I0.0-um illa. Start button, conveyor motor nu peyar dhaan irukku. Address illaama peyar vachu program. Adhu dhaan Allen-Bradley. PLC Brand Series, Part 4. Allen-Bradley.
+
+Allen-Bradley, America-voda Rockwell Automation company-oda brand. Factory-ku PLC, HMI touch screen, drive, motor starter, safety, ellam pannuraanga. PLC-ku Logix family. HMI PanelView. Drive PowerFlex.
+
+Ippo PLC-ku varuvom. Allen-Bradley PLC-ai moonu level-aa paakalaam. Chinna machine-ku Micro800. Medium machine-ku CompactLogix. Periya plant-ku ControlLogix.
+
+Micro800, chinna, vilai kammi PLC. Micro820, Micro850 maadhiri model irukku. Pakkathula plug-in module podalaam. Ethernet port ulleye irukku.
+
+CompactLogix, machine level PLC. Rail mela CPU, pakkathula I/O module serthukkalaam. Neraya machine builder idha dhaan use pannuraanga.
+
+ControlLogix, periya plant-ku. Oru chassis-la CPU, I/O, communication card ellam slot-la podalaam. Redundancy, safety, process control ellaam pannalaam. Pudhu ControlLogix 5590-um vandhuduchu.
+
+CompactLogix-um ControlLogix-um ore software, ore programming. Adhu dhaan aarambathula sonna tag. Address illa, peyar vachu dhaan ellaam.
+
+Ippo pazhaya generation. MicroLogix, SLC 500, PLC-5. Idhula address I colon zero slash zero maadhiri irukkum. Ippavum neraya plant-la odikittu irukku. Aanaa MicroLogix 1100 production stop aagiduchu. Adhukku replacement Micro800.
+
+Simple-aa sollanum na. Chinna machine-na Micro800. Machine level-na CompactLogix. Periya plant-na ControlLogix. Pazhaya SLC, MicroLogix paatha, migration plan pannunga.
+
+Software. CompactLogix, ControlLogix-ku Studio 5000 Logix Designer. Micro800-ku Connected Components Workbench, short-aa CCW. Pazhaya MicroLogix, SLC 500-ku RSLogix 500. PanelView screen-ku FactoryTalk View.
+
+Network-la Allen-Bradley-oda main EtherNet IP. Ethernet cable mela odum. Pazhaya plant-la DeviceNet, ControlNet paathirupeenga. Matha brand device-oda pesa Modbus-um support pannum.
+
+Unga factory-la Allen-Bradley PLC irukkaa? Micro800-aa, CompactLogix-aa, SLC 500-aa? Comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+
+Adutha part-la Schneider Electric PLC. Products, PLC series, software ellam paappom.
