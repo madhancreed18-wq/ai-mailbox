@@ -1,0 +1,10 @@
+{
+  "audio": "ep3.wav",
+  "verified_library_filename": "ep6.wav",
+  "sha256": "0bdc59a938f3bb09a42d1eabaa97d5e69737cb4825a12420d250835f27bd4da8",
+  "git_blob_sha": "978a5eb048b6a7538ff5d858700578e4ee7c1cfb",
+  "duration_seconds": 181.27,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "size_bytes": 8701004
+}
