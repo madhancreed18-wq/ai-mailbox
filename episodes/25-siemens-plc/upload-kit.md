@@ -31,17 +31,17 @@ Comment-la sollunga: unga factory-la LOGO-vaa, 1200-aa, 300-aa?
 
 **Chapters** (with the 6 s intro after the hook)
 0:00 Old Siemens PLC vs new Siemens PLC
-0:25 Siemens product families
-0:36 SIMATIC PLC – 3 levels
-0:47 LOGO!
-0:56 S7-1200 & S7-1200 G2
-1:13 S7-1500
-1:26 ET 200SP distributed I/O
-1:37 Old generation – S7-200 / 300 / 400, S7-200 SMART
+0:24 Siemens product families
+0:41 SIMATIC PLC – 3 levels
+0:53 LOGO!
+1:04 S7-1200 & S7-1200 G2
+1:20 S7-1500
+1:32 ET 200SP distributed I/O
+1:42 Old generation – S7-200 / 300 / 400, S7-200 SMART
 2:01 Which PLC for which machine
-2:13 Software – TIA Portal, STEP 7, WinCC, LOGO! Soft Comfort, Micro/WIN SMART
+2:12 Software – TIA Portal, STEP 7, WinCC, LOGO! Soft Comfort, Micro/WIN SMART
 2:36 Network – PROFINET, PROFIBUS, Modbus
-3:02 Next: Allen-Bradley
+3:01 Next: Allen-Bradley
 
 **Tags**
 siemens plc tamil, siemens plc overview, simatic tamil, s7-1200 tamil, s7-1500 tamil, s7-300 tamil, logo plc tamil, s7-1200 g2, et 200sp, s7-200 smart, tia portal tamil, step 7 tamil, wincc, profinet tamil, profibus, plc brands tamil, plc tamil, factory automation tamil, factory decode tamil

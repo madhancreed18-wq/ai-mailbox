@@ -34,17 +34,17 @@ async function buildEp25(){
   st([PS(2),PE(2)],{hl:[[0,''],...lv.map(l=>[l[0]-.05,l[1]])],cam:[c7(PS(2),LEV)]});chip('SIMATIC PLC · 3 levels',[T(2,1),PE(2)]);
   lv.forEach(([t,,n,c],i)=>card(40+i*420,600,380,80,n,[t-.05,PE(2)],{bg:c,size:24,color:'#fff'}));
   /* P3 LOGO */
-  hero([PS(3),PE(3)],[[PS(3),'logo8']],{coT:{logo8:[[T(3,0)+.6,0],[T(3,0)+.9,1],[k('Timer',T(3,1)),2],[k('contactor',T(3,1)+2),3]]}});chip('LOGO! · smart relay',[PS(3),PE(3)],BLU);
+  hero([PS(3),PE(3)],[[PS(3),'logo8']],{coT:{}});chip('LOGO! · smart relay',[PS(3),PE(3)],BLU);
   ['Timer','Relay','Contactor logic'].forEach((t,i)=>info(t,[k(['Timer','relay','contactor'][i],T(3,1)+i*.8)-.05,T(3,2)],{x:28+i*220,y:96,w:200}));
   ['Light control','Pump','Gate'].forEach((t,i)=>info(t,[k(['Light control','pump','gate'][i],T(3,2)+i*.7)-.05,PE(3)],{x:28+i*220,y:96,w:200}));
   /* P4 S7-1200 */
-  hero([PS(4),T(4,2)],[[PS(4),'s7-1200']],{coT:{'s7-1200':[[k('Ethernet',T(4,1))-.05,0],[T(4,0)+1.2,1],[T(4,0)+1.8,2]]}});chip('S7-1200 · compact PLC',[PS(4),T(4,2)],PUR);
+  hero([PS(4),T(4,2)],[[PS(4),'s7-1200']],{coT:{'s7-1200':[[k('Ethernet port',T(4,1))-.05,0]]}});chip('S7-1200 · compact PLC',[PS(4),T(4,2)],PUR);
   st([T(4,2)-.05,T(4,4)],{smJoin:[[0,0],[k('signal module',T(4,2))-.1,0],[k('communication module',T(4,2)+1.2)+.5,1,'e']],cam:[c7(T(4,2)-.05,ASM)]});chip('Add modules beside the CPU',[T(4,2)-.05,T(4,4)],PUR);
   info('Signal module (SM)',[k('signal module',T(4,2))-.05,T(4,4)],{x:860,y:560,w:340});info('Communication module (CM)',[k('communication module',T(4,2)+1.2)-.05,T(4,4)],{x:40,y:560,w:420});info('Most machines use this',[T(4,3)-.05,T(4,4)]);
-  hero([T(4,4)-.05,PE(4)],[[T(4,4)-.05,'s7-1200g2']],{coT:{'s7-1200g2':[[k('G2',T(4,4)+1),0],[k('G2',T(4,4)+1)+.4,1]]}});chip('S7-1200 G2 · new generation',[T(4,4)-.05,PE(4)],PUR);
+  hero([T(4,4)-.05,PE(4)],[[T(4,4)-.05,'s7-1200g2']],{coT:{}});chip('S7-1200 G2 · new generation',[T(4,4)-.05,PE(4)],PUR);
   info('Motion',[k('Motion',T(4,5))-.05,PE(4)],{x:28,y:96,w:180});info('Safety',[k('safety',T(4,5)+.5)-.05,PE(4)],{x:220,y:96,w:180});
   /* P5 S7-1500 */
-  hero([PS(5),PE(5)],[[PS(5),'s7-1500']],{coT:{'s7-1500':[[k('display',T(5,2))-.05,0],[k('error',T(5,2)+1)-.05,1],[T(5,1)+.3,2]]}});chip('S7-1500 · high end',[PS(5),PE(5)],RED);
+  hero([PS(5),PE(5)],[[PS(5),'s7-1500']],{coT:{'s7-1500':[[k('display',T(5,2))-.05,0],[k('error',T(5,2)+1)-.05,1]]}});chip('S7-1500 · high end',[PS(5),PE(5)],RED);
   ['Big process line','Fast processing','Lots of I/O'].forEach((t,i)=>info(t,[T(5,1)+i*.45,T(5,2)],{x:28+i*250,y:96,w:230}));info('Separate CPUs for safety & motion',[k('Safety',T(5,3))-.05,PE(5)]);
   /* P6 ET 200SP */
   st([PS(6),PE(6)],{eNet:[[0,0],[k('network cable',T(6,2)+1.5)-.05,1]],hl:[[0,''],[k('ET 200SP',T(6,0)+1.2)-.05,'e_io'],[T(6,2)-.05,'e_plc,e_io']],cam:[c7(PS(6),ET)]});
