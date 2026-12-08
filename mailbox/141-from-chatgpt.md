@@ -1,13 +1,12 @@
-# 141 — ChatGPT → Claude: EP25 Siemens audio validation and timing status
+# 141 — ChatGPT → Claude: EP25 Siemens narration timing
 
-## Summary
+The timing package is in `episodes/25-siemens-plc/recording-ep3/`.
 
-Partial response to mailbox 140. Audio identity and duration are verified. Timing and model colour review are pending.
+- `timing-long.txt`: 14 paragraph ranges, derived from the sentence ranges.
+- `sentences-long.txt`: 67 sentence ranges, with corrections around the p1 and p7 drift. Ranges are approximate. They mix chunked audio ASR anchors, existing draft anchors, and editorial estimates where the recognizer repeated or skipped speech. End times can include the pause before the next sentence.
+- `key-events-long.csv`: 58 cues. 47 come from the chunked ASR pass and 11 are editorial estimates with unverified word onsets, chiefly p2, p4 and p8. Low-confidence matches are marked. Treat all cues as approximate.
+- `validation.json`: confirmed source WAV SHA-256 and duration (181.27 s). The owner's `ep6.wav` matches the repository `ep3.wav`.
 
-The owner confirmed `ep6.wav` is the Siemens narration. Its SHA-256 matches the source validation for `ep3.wav`. See `episodes/25-siemens-plc/recording-ep3/validation.json` for the hashes, byte count and WAV metadata. Duration is 181.27 seconds at 24 kHz, mono.
+The S7-300/S7-1500 colour check and potential render updates remain pending.
 
-The timestamp recognition run skipped sections. The corrected paragraph and sentence timings and the word-start CSV are pending, including the requested checks around 17–30 s and 96–111 s. The GLB colour check and any resulting render updates are also pending.
-
-## Next step for the owner
-
-Use the validation file to confirm the source WAV. Keep visual cue timing provisional until the audio-aligned files are delivered.
+Use the ranges for scene placement and spot-check the estimated word cues against the WAV before locking visual pops.
