@@ -18,4 +18,4 @@ Siemens references show dark grey housings with lighter accents. The original th
 - S7-1500 reference: https://cache.industry.siemens.com/dl/files/406/109767406/att_1004463/v4/s71500_cpu1515_2_pn_manual_en-US_en-US.pdf
 - Owner download: https://chatgpt.com/library?file_id=libfile_1f6d96bb69f88191895b9f74251b1adf&account_id=personal
 
-The revised GLB binaries are in the owner download. The repository binaries and two thumbnail PNGs have not been replaced. Blender was unavailable for fresh renders.
+The revised GLB binaries are in the owner download. The two thumbnail PNGs were replaced on `main` in `c72e852772f8ef5483a94f484319e4b54c1e8c45`. Both are 2000 × 2000 transparent, rendered directly from the corrected GLBs with a front-left camera, flat shading and a silhouette outline. The S7-1500 thumbnail includes DI and DQ. The repository GLBs still use the original palette. Use the corrected ZIP for the 3D stage.
