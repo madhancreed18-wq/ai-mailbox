@@ -1,0 +1,5 @@
+{"headline":"ALLEN-BRADLEY PLC… WHICH ONE?","chip":"PLC BRANDS • PART 4","board_title":"WHICH SERIES?","board_lines":["MICRO800?","COMPACT?","CONTROL?"],
+ "devices":[
+  {"png":"../assets-chatgpt/thumb-compactlogix5380.png","box":[530,335,860,600],"label":"COMPACTLOGIX","label_xy":[695,310],"label_size":38},
+  {"png":"../assets-chatgpt/thumb-controllogix.png","box":[890,235,1272,445],"label":"CONTROLLOGIX","label_xy":[1075,205],"label_size":38},
+  {"png":"../assets-chatgpt/thumb-micro850.png","box":[920,505,1220,700],"label":"MICRO800","label_xy":[1070,478],"label_size":38}]}

@@ -171,6 +171,7 @@ textarea{resize:vertical;min-height:64px}
 <script src="ep23assets.js"></script>
 <script src="ep23bodies.js"></script>
 <script src="ep25assets.js"></script>
+<script src="ep26assets.js"></script>
 <script src="ep14motor.js"></script>
 <script src="ep15vfd.js"></script>
 <script>
@@ -2343,6 +2344,7 @@ const TPL={
  ep23:{name:'EP23 – Delta overview',desc:'PLC brand series part 1',style:'white',scenes:[]},
  ep24:{name:'EP24 – Mitsubishi overview',desc:'PLC brand series part 2',style:'white',scenes:[]},
  ep25:{name:'EP25 – Siemens overview',desc:'PLC brand series part 3',style:'white',scenes:[]},
+ ep26:{name:'EP26 – Allen-Bradley overview',desc:'PLC brand series part 4',style:'white',scenes:[]},
  ep23assets:{name:'EP23 assets',desc:'Delta devices',style:'white',scenes:[]},
  ep22assets:{name:'EP22 assets',desc:'CAD assets',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
@@ -9845,6 +9847,141 @@ async function buildEp25(){
   s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
 }
 /*EP25BUILDE*/
+/*EP26C*/const EP26_A=[[0.0, 5.27, 0], [5.27, 8.15, 0], [8.15, 10.07, 0], [10.07, 11.82, 0], [11.82, 13.45, 0], [13.45, 14.0, 0], [14.96, 18.1, 1], [18.1, 23.54, 1], [23.54, 24.94, 1], [24.94, 26.14, 1], [26.14, 27.14, 1], [27.62, 28.6, 2], [28.6, 31.18, 2], [31.18, 33.18, 2], [33.18, 35.3, 2], [35.3, 36.96, 2], [37.37, 40.27, 3], [40.27, 42.96, 3], [42.96, 44.54, 3], [44.54, 45.79, 3], [46.46, 48.48, 4], [48.48, 51.36, 4], [51.36, 53.41, 4], [54.13, 56.04, 5], [56.04, 59.94, 5], [59.94, 62.89, 5], [62.89, 65.03, 5], [65.44, 69.08, 6], [69.08, 70.66, 6], [70.66, 72.36, 6], [73.02, 74.27, 7], [74.27, 77.3, 7], [77.3, 80.68, 7], [80.68, 82.4, 7], [82.4, 85.28, 7], [85.28, 86.97, 7], [87.37, 88.24, 8], [88.24, 90.58, 8], [90.58, 92.34, 8], [92.34, 94.42, 8], [94.42, 97.31, 8], [97.88, 98.86, 9], [98.86, 102.45, 9], [102.45, 106.36, 9], [106.36, 110.08, 9], [110.08, 111.64, 9], [112.28, 115.09, 10], [115.09, 116.45, 10], [116.45, 119.26, 10], [119.26, 121.49, 10], [121.98, 124.22, 11], [124.22, 127.51, 11], [127.51, 128.12, 11], [128.77, 131.46, 12], [131.46, 134.7, 12], [135.19, 137.6, 13], [137.6, 139.7, 13]];const EP26_ON={"0": 0.0, "1": 14.96, "2": 27.62, "3": 37.37, "4": 46.46, "5": 54.13, "6": 65.44, "7": 73.02, "8": 87.37, "9": 97.88, "10": 112.28, "11": 121.98, "12": 128.77, "13": 135.19};const EP26_NARR=140.05;const EP26_K={"Start button": 5.27, "Conveyor motor": 5.92, "Allen-Bradley hook": 10.08, "Allen-Bradley title": 13.45, "Rockwell Automation": 16.32, "Logix": 24.0, "PanelView": 25.32, "PowerFlex": 26.54, "Micro800": 31.94, "CompactLogix": 34.04, "ControlLogix": 36.18, "Micro820": 40.2, "Micro850": 41.22, "Plug-in module": 43.38, "Built-in Ethernet port": 44.54, "Rail CPU": 49.04, "CompactLogix I/O": 50.1, "ControlLogix chassis": 56.22, "ControlLogix CPU": 56.64, "Communication card": 57.68, "Redundancy": 60.0, "Safety": 60.66, "Process control": 61.1, "ControlLogix 5590": 63.0, "Tag-based programming": 69.36, "MicroLogix": 74.27, "SLC 500": 75.04, "PLC-5": 76.02, "MicroLogix 1100": 82.6, "Micro800 replacement": 85.86, "Studio 5000 Logix Designer": 100.2, "Connected Components Workbench": 103.04, "CCW": 105.18, "RSLogix 500": 108.44, "FactoryTalk View": 110.92, "EtherNet/IP": 114.12, "DeviceNet": 117.2, "ControlNet": 117.78, "Modbus": 120.4, "Viewer question": 121.98, "Comment": 127.51, "Like": 129.96, "Share": 130.5, "Subscribe": 134.2, "Schneider Electric teaser": 136.1};/*EP26E*/
+/*EP26STAGE*/
+/* ChatGPT GLBs are used as delivered: bottom-centre origin, front +Z, metres. Only uniform scale + placement here. */
+function ep26dev(T,key,SC){const src=window.EP26G&&window.EP26G[key];const w=new T.Group();if(!src)return w;const g=src.clone(true);g.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true}});w.add(g);w.scale.setScalar(SC);w.dev=g;
+  w.node=n=>{let r=null;g.traverse(o=>{if(!r&&o.name===n)r=o});return r};g.updateMatrixWorld(true);w.size=new T.Box3().setFromObject(g).getSize(new T.Vector3());
+  w.mods=[];g.traverse(o=>{const m=/^module_(\d+)$/.exec(o.name);if(m){o.userData.p0=o.position.clone();w.mods[+m[1]-1]=o}});return w}
+function ep26size(key){const T=window.THREE,g=window.EP26G&&window.EP26G[key];if(!g||!T)return[.15,.1];const s=new T.Box3().setFromObject(g).getSize(new T.Vector3());return[s.x,s.y]}
+const ABIO={logix:r=>[['Start_PB','Box_Sensor','Auto_Mode','Reset_PB'][r],['Stop_PB','Motor_Run','Count_Done','Fault'][r],['Conveyor_Motor','Run_Lamp','Count_Lamp','Alarm_Horn'][r]],
+  ccw:r=>['_IO_EM_DI_0'+r,'Run_'+r,'_IO_EM_DO_0'+r],rsl:r=>['I:0/'+r,'B3:0/'+r,'O:0/'+r]};
+const SW26=[['Studio 5000 Logix Designer','#7f1d1d',['Controller: CompactLogix','Tasks · MainProgram','Controller Tags','I/O Configuration'],'logix'],['Connected Components Workbench','#1e3a8a',['Project','Micro850','Programs · Prog1','Global Variables'],'ccw'],['RSLogix 500','#334155',['Project','SLC 5/05','LAD 2','Data Files · I, O, B3'],'rsl'],['FactoryTalk View','#14532d',['Application','Displays','PanelView Plus 7','Tags'],'hmi']];
+function g3Stage26(){const B=g3Base('#0b1220'),{T,S,cam,M,box,cyl,label}=B;cam.fov=30;cam.updateProjectionMatrix();B.hemi.intensity=.4;B.key.intensity=1.1;
+  S.fog=new T.Fog('#0b1220',8,22);const fl=new T.Mesh(new T.PlaneGeometry(160,40),new T.MeshStandardMaterial({color:'#111827',roughness:.35,metalness:.3}));fl.rotation.x=-Math.PI/2;fl.position.x=20;fl.receiveShadow=true;S.add(fl);
+  const spot=new T.SpotLight('#ffffff',14,12,.5,.6,1.2);S.add(spot,spot.target);const red=new T.PointLight('#ef4444',5,6);S.add(red);
+  const ped=(x,z,r=.42,h=.42)=>{cyl(r,r+.03,h,M('#1f2937',{r:.3,m:.4}),x,h/2,z);const ring=new T.Mesh(new T.TorusGeometry(r+.005,.006,8,64),new T.MeshBasicMaterial({color:'#f87171'}));ring.rotation.x=Math.PI/2;ring.position.set(x,h,z);S.add(ring);return h};
+  const txt=(t,w,h,x,y,z,col='#cbd5e1',size=60)=>{const L=label(t,w,h,x,y,z,S,{size,color:col});L.rotation.x=-Math.PI/2;return L};
+  const SC=3,I={};const halo=g=>{const bb=new T.Box3().setFromObject(g),sz=bb.getSize(new T.Vector3()),ct=bb.getCenter(new T.Vector3());const r=new T.Mesh(new T.RingGeometry(Math.max(sz.x,sz.z)*.62,Math.max(sz.x,sz.z)*.62+.025,64),new T.MeshBasicMaterial({color:'#f87171',transparent:true,opacity:0}));r.rotation.x=-Math.PI/2;r.position.set(ct.x,bb.min.y+.003,ct.z);S.add(r);return r};
+  const reg=(id,g,tag)=>{S.add(g);g.updateMatrixWorld(true);I[id]={g,r:halo(g),y0:g.position.y};if(tag){const bb=new T.Box3().setFromObject(g);txt(tag,.75,.08,(bb.min.x+bb.max.x)/2,.01,bb.max.z+.16)}return g};
+  const dev=(id,key,x,y,z,o={})=>{const g=ep26dev(T,key,(o.s||1)*SC);g.position.set(x,y,z);return reg(id,g,o.tag)};
+  const lapScreens=SW26.map(([t,b,tr,io])=>cv24(T,'laptop',300,190,{title:t,bar:b,tree:tr,mode:io==='hmi'?'hmi':undefined,net:io==='logix',io:ABIO[io]}));
+  const mkLap=(x,y,z,s=1)=>{const g=new T.Group();g.position.set(x,y,z);g.scale.setScalar(s);S.add(g);const b=new T.Mesh(new T.BoxGeometry(.9,.03,.6),M('#2a2c30',{r:.4,m:.3}));b.position.y=.015;g.add(b);const kb=new T.Mesh(new T.PlaneGeometry(.78,.3),M('#18191c',{r:.7}));kb.rotation.x=-Math.PI/2;kb.position.set(0,.031,.05);g.add(kb);
+    const lid=new T.Group();lid.position.set(0,.03,-.29);lid.rotation.x=-.18;g.add(lid);const lb=new T.Mesh(new T.BoxGeometry(.9,.58,.02),M('#2a2c30',{r:.4,m:.3}));lb.position.y=.29;lid.add(lb);const scr=new T.Mesh(new T.PlaneGeometry(.86,.545),new T.MeshBasicMaterial({map:lapScreens[0]}));scr.position.set(0,.29,.011);lid.add(scr);return scr};
+  /* HOOK x=-14: Studio 5000 ladder with tag names */
+  const HX=-14;ped(HX,0,.6,.35);const scrH=mkLap(HX,.35,0);dev('h_cl','compactlogix5380',HX+.95,ped(HX+.95,0,.4,.35),0,{});
+  /* LINEUP x=0 */
+  const LX=0;[['l_plc','compactlogix5380',-1.7,'LOGIX PLC'],['l_hmi','panelview',-.6,'PANELVIEW'],['l_drv','powerflex525',.45,'POWERFLEX'],['l_ms','motorstarter',1.4,'MOTOR STARTER']].forEach(([id,k,x,t])=>dev(id,k,LX+x,ped(LX+x,0,.4,.32),0,{tag:t}));
+  /* LEVELS x=8 */
+  const VX=8;dev('v_m8','micro850',VX-1.5,ped(VX-1.5,0,.38,.3),0,{tag:'MICRO800'});dev('v_cl','compactlogix5380',VX-.3,ped(VX-.3,0,.45,.45),0,{tag:'COMPACTLOGIX'});dev('v_cx','controllogix',VX+1.15,ped(VX+1.15,0,.7,.6),0,{tag:'CONTROLLOGIX'});
+  /* HERO x=16 */
+  const HX2=16,PH=ped(HX2,0,.6);const heroes={};
+  const CO={micro850:[['anchor_plugin','Plug-in module',-1],['anchor_ethernet','Built-in Ethernet port',-1]],micro820:[['anchor_ethernet','Ethernet port',-1]],
+    compactlogix5380:[['anchor_cpu','CPU on DIN rail',-1],['anchor_io','I/O modules beside CPU',1]],controllogix:[['anchor_chassis','Chassis (slots)',1],['anchor_cpu','CPU',-1],['anchor_comm','Communication card',1]],
+    controllogix5590:[['anchor_cpu','ControlLogix 5590',1]]};
+  const mkHero=key=>{const w=new T.Group();const g=ep26dev(T,key,SC);g.position.y=PH;w.add(g);w.position.x=HX2;w.visible=false;S.add(w);w.g=g;const sz=g.size.clone().multiplyScalar(SC);w.hw=sz.x/2;w.hh=sz.y;
+    const L=CO[key]||[],cnt={'-1':0,'1':0},tot={'-1':0,'1':0};L.forEach(c=>tot[c[2]]++);w.updateMatrixWorld(true);const inv=new T.Matrix4().copy(w.matrixWorld).invert();
+    w.co=L.map(([node,t,side])=>{const n=g.node(node),p=new T.Vector3();if(n){n.updateMatrixWorld(true);n.getWorldPosition(p);p.applyMatrix4(inv)}const k=cnt[side]++,nn=tot[side];
+      const ex=side*(w.hw+.04),ey=PH+w.hh*(nn<2?.6:(.88-.76*(k+.5)/nn)),ez=p.z+.06;
+      const dot=new T.Mesh(new T.SphereGeometry(.009,12,8),new T.MeshBasicMaterial({color:'#facc15'}));dot.position.copy(p);const ln=new T.Line(new T.BufferGeometry().setFromPoints([p.clone(),new T.Vector3(ex,ey,ez)]),new T.LineBasicMaterial({color:'#facc15'}));
+      const LS=Math.max(1,w.hw/.28),LW=.32*LS,cx=ex+side*(LW/2+.01);const lb=label(t,LW,.0675*LS,cx,ey,ez,S,{size:Math.min(44,Math.floor(1050/t.length)),color:'#fde68a'});S.remove(lb);const bg=new T.Mesh(new T.PlaneGeometry(LW+.015*LS,.045*LS),new T.MeshBasicMaterial({color:'#0f172a',transparent:true,opacity:.9}));bg.position.set(cx,ey,ez-.001);
+      const grp=new T.Group();grp.add(dot,ln,bg,lb);grp.visible=false;w.add(grp);grp.bills=[bg,lb];return grp});heroes[key]=w;return w};
+  ['micro850','micro820','compactlogix5380','controllogix','controllogix5590','micrologix1100','slc500','plc5'].forEach(mkHero);
+  /* OLD x=24 */
+  const OX=24;dev('o_ml','micrologix1100',OX-1.2,ped(OX-1.2,0,.36,.35),0,{tag:'MICROLOGIX'});dev('o_slc','slc500',OX-.1,ped(OX-.1,0,.5,.35),0,{tag:'SLC 500'});dev('o_plc5','plc5',OX+1.15,ped(OX+1.15,0,.55,.35),0,{tag:'PLC-5'});dev('o_m8','micro850',OX+2.3,ped(OX+2.3,0,.36,.35),0,{tag:'MICRO800'});
+  /* SOFTWARE x=32 */
+  const SX=32;ped(SX,0,.6,.35);const scr=mkLap(SX,.35,0);
+  /* NETWORK x=40 */
+  const NX=40,nd={};nd.n_hmi=dev('n_hmi','panelview',NX-1.8,ped(NX-1.8,0,.4,.32),0);nd.n_cx=dev('n_cx','controllogix',NX-.55,ped(NX-.55,0,.55,.32),0);nd.n_cl=dev('n_cl','compactlogix5380',NX+.75,ped(NX+.75,0,.45,.32),0);nd.n_pf=dev('n_pf','powerflex525',NX+1.7,ped(NX+1.7,0,.3,.32),0);nd.n_slc=dev('n_slc','slc500',NX+2.75,ped(NX+2.75,0,.5,.32),0);
+  const ob=new T.Group();{const k=new T.Mesh(new T.BoxGeometry(.21,.27,.2),M('#64748b',{r:.5}));k.position.y=.135;k.castShadow=true;ob.add(k);label('OTHER BRAND',.2,.05,0,.2,.101,ob,{size:44,color:'#f8fafc'});label('Modbus device',.2,.04,0,.13,.101,ob,{size:36,color:'#e2e8f0'})}ob.position.set(NX+3.75,ped(NX+3.75,0,.3,.32),0);nd.n_ob=reg('n_ob',ob);
+  const anc=id=>{const bb=new T.Box3().setFromObject(nd[id]);return new T.Vector3((bb.min.x+bb.max.x)/2,.33,bb.max.z+.04)};
+  const LK={e1:['n_cx','n_hmi','#22c55e'],e2:['n_cx','n_cl','#22c55e'],e3:['n_cl','n_pf','#22c55e'],dn:['n_cx','n_slc','#eab308'],mb:['n_slc','n_ob','#f59e0b']},links={};
+  Object.entries(LK).forEach(([k,[a,b,col]])=>{const A=anc(a),Bv=anc(b);const cu=new T.CatmullRomCurve3([A,new T.Vector3(A.x,.33,A.z+.25),new T.Vector3(Bv.x,.33,Bv.z+.25),Bv]);const mt=new T.MeshStandardMaterial({color:col,emissive:col,emissiveIntensity:.2});S.add(new T.Mesh(new T.TubeGeometry(cu,50,.011,8),mt));const ps=[];for(let i=0;i<3;i++){const p=new T.Mesh(new T.SphereGeometry(.02,12,8),new T.MeshBasicMaterial({color:'#f8fafc'}));p.visible=false;S.add(p);ps.push(p)}links[k]={cu,mt,ps}});
+  const step=(k,tl,d)=>k?k.reduce((a,b)=>tl>=b[0]?b[1]:a,d):d;let heroT=0,heroCur='';
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.25;
+    const hid=step(e.hero,tl,'');if(hid!==heroCur){heroCur=hid;heroT=(e.hero||[]).reduce((a,b)=>tl>=b[0]?b[0]:a,0)}
+    Object.entries(heroes).forEach(([id,w])=>{const on=id===hid;w.visible=on;if(!on)return;const k=Math.min(1,(tl-heroT)/.7),ez=1-Math.pow(1-k,3);w.position.y=(1-ez)*-.25;w.rotation.y=(1-ez)*-.9+.1*Math.sin((tl-heroT)*.35);
+      const mj=e.modJoin&&e.modJoin[id]?e20u(e.modJoin[id],tl):1;w.g.mods.forEach((m,i)=>{if(m&&id==='compactlogix5380')m.position.x=m.userData.p0.x+(1-mj)*.06*(i+1)});
+      const cq=(e.coT&&e.coT[id])||[];w.co.forEach((g,i)=>{g.visible=cq.some(([t,j])=>j===i&&tl>=t);g.bills.forEach(b=>b.quaternion.copy(cam.quaternion).premultiply(w.quaternion.clone().invert()))})});
+    const hl=step(e.hl,tl,'');Object.entries(I).forEach(([k,o])=>{const on=hl.split(',').includes(k);o.r.material.opacity=on?.9:0;o.g.position.y=o.y0+(on?.02+.008*Math.sin(tl*5):0)});
+    const nl=step(e.net,tl,'');Object.entries(links).forEach(([k,o])=>{const on=nl.split(',').includes(k);o.mt.emissiveIntensity=on?1.2:.15;o.ps.forEach((p,i)=>{p.visible=on;if(on)p.position.copy(o.cu.getPoint((tl*.5+i/3)%1))})});
+    scr.material.map=lapScreens[step(e.sw,tl,0)];scrH.material.map=lapScreens[0];
+    g3camKeys(cam,e.cam||[[0,0,1.2,2.6,0,.75,0]],tl);spot.position.set(cam.position.x+.5,3.2,1.6);spot.target.position.set(cam.position.x,.6,0);red.position.set(cam.position.x-1.2,1.2,-1)}}}
+G3_BUILD.stage26=g3Stage26;
+/*EP26STAGEE*/
+/*EP26BUILD*/
+async function buildEp26(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.EP26G_READY}catch(_){}
+  const A=EP26_A,NARR=EP26_NARR,END=NARR+.4,KE=EP26_K;S.g3q=.9;
+  const s=newScene({name:'EP26 – Allen-Bradley overview',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,card}=K,RED=NG.red,BLU=NG.blue,ABR='#b91c1c',PUR='#7c3aed',GRN='#059669',DK='#1e293b';
+  const PS=k=>EP26_ON[k]!=null?Math.max(0,EP26_ON[k]-.12):0,PE=k=>k>=13?END:PS(k+1);
+  const k=(n,d)=>KE[n]!=null?KE[n]:d;
+  const chip=(t,win,bg=ABR,o={})=>card(o.x??28,o.y??22,o.w||Math.min(900,70+t.length*17),62,t,[win[0],win[1]-.05],{bg,size:28,color:'#fff',...o});
+  const info=(t,win,o={})=>card(o.x??28,o.y??96,o.w||Math.min(640,60+t.length*14),60,t,[win[0],win[1]-.05],{size:22,bg:o.bg||DK,color:'#fff'});
+  const c7=(t,v)=>[t,...v.slice(1)],V=(x,y,z,lx,ly,lz)=>[0,x,y,z,lx,ly,lz];
+  const hold=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){r.push([ks[i][0]-.03,...ks[i-1].slice(1)]);r.push(ks[i])}return r};const cutK=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){const p=r[r.length-1],q=ks[i];if(Math.abs(q[1]-p[1])>2.5&&q[0]-p[0]>.05)r.push([q[0]-.03,...p.slice(1)]);r.push(q)}return r};
+  const st=(win,o)=>ng('g3',{shot:'stage26',share:'s26',x:0,y:0,w:W,h:H,noPop:true,hero:[[-1e3,'']],net:[[-1e3,'']],hl:[[-1e3,'']],...o,cam:o.cam&&cutK(o.cam)},win);
+  const heroCam=id=>{const[w,h]=ep26size(id),hw=w*3/2,hy=.42+h*3/2,LS=Math.max(1,hw/.28),d=Math.max(.95,(hw+.08+.34*LS)/.39,h*3*2.6);return V(16,hy+.08,d,16,hy,0)};
+  const hero=(win,list,o={})=>st(win,{hero:list,cam:list.map(([t,id],i)=>c7(t+(i?.02:0),heroCam(id))),coT:o.coT,modJoin:o.modJoin});
+  const HOOK=V(-14.05,.95,1.45,-14.05,.62,0),HOOKW=V(-13.6,1.2,2.6,-13.6,.55,0),LINE=V(-.1,1.25,4.4,-.1,.5,0),LEV=V(8,1.4,4.2,8.1,.7,0),OLD=V(24.55,1.2,4.6,24.55,.55,0),SWC=V(31.55,1.05,1.95,31.55,.62,0),NET=V(41.0,1.5,6.0,41.0,.4,.2);
+  const devCam=x=>V(x,.9,1.8,x,.48,0);
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[0,END]);
+  /* P0 hook */
+  st([0,PS(1)],{hl:[[0,''],[k('Allen-Bradley hook',T(0,3))-.05,'h_cl']],cam:[c7(0,HOOK),c7(T(0,3)-.05,HOOKW)]});
+  card(60,560,200,70,'X0 ✕',[T(0,0)+2.6,T(0,1)],{bg:'#475569',size:32,color:'#fff'});card(280,560,220,70,'I0.0 ✕',[T(0,0)+3.9,T(0,1)],{bg:'#475569',size:32,color:'#fff'});
+  info('Tag: Start_PB',[k('Start button',T(0,1))-.05,T(0,3)],{x:40,y:560,w:300});info('Tag: Conveyor_Motor',[k('Conveyor motor',T(0,1)+.6)-.05,T(0,3)],{x:360,y:560,w:380});info('Names, not addresses',[T(0,2)-.05,T(0,3)]);
+  card(300,230,680,110,'PLC BRAND SERIES · PART 4',[T(0,4)-.05,PE(0)],{bg:'#f8fafc',size:44});card(340,360,600,110,'ALLEN-BRADLEY',[k('Allen-Bradley title',T(0,5))-.05,PE(0)],{bg:ABR,size:52,color:'#fff'});
+  /* P1 families */
+  const fam=[[k('Logix',T(1,2)),'l_plc','Logix','PLC',-1.7],[k('PanelView',T(1,3)),'l_hmi','PanelView','HMI touch screen',-.6],[k('PowerFlex',T(1,4)),'l_drv','PowerFlex','Drive',.45]];
+  st([PS(1),PE(1)],{hl:[[0,''],[T(1,1)-.05,'l_plc,l_hmi,l_drv,l_ms'],...fam.map(f=>[f[0]-.05,f[1]])],cam:[c7(PS(1),V(-.1,1.6,5.2,-.1,.5,0)),...hold([c7(T(1,1)-.1,LINE),...fam.map(f=>c7(f[0]-.05,devCam(f[4])))])]});
+  chip('Rockwell Automation · USA',[k('Rockwell Automation',T(1,0)+1.4)-.05,T(1,1)]);['PLC','HMI','Drive','Motor starter','Safety'].forEach((t,i)=>card(40+i*244,600,230,60,t,[T(1,1)+i*.6,T(1,2)],{size:22,bg:DK,color:'#e2e8f0'}));
+  fam.forEach(([t,,n,d],i)=>{const t1=i<2?fam[i+1][0]-.05:PE(1);card(380,560,520,90,n,[t-.05,t1],{bg:ABR,size:46,color:'#fff'});card(440,660,400,48,d,[t-.05,t1],{size:22,bg:DK,color:'#e2e8f0'})});
+  /* P2 levels */
+  const lv=[[k('Micro800',T(2,2)),'v_m8','Micro800 · small machine',BLU],[k('CompactLogix',T(2,3)),'v_cl','CompactLogix · medium',PUR],[k('ControlLogix',T(2,4)),'v_cx','ControlLogix · big plant',ABR]];
+  st([PS(2),PE(2)],{hl:[[0,''],...lv.map(l=>[l[0]-.05,l[1]])],cam:[c7(PS(2),LEV)]});chip('Allen-Bradley PLC · 3 levels',[T(2,1),PE(2)]);
+  lv.forEach(([t,,n,c],i)=>card(40+i*420,600,380,80,n,[t-.05,PE(2)],{bg:c,size:23,color:'#fff'}));
+  /* P3 Micro800 */
+  const m820=k('Micro820',T(3,1)),m850=k('Micro850',T(3,1)+1);
+  hero([PS(3),PE(3)],[[PS(3),'micro850'],[m820-.05,'micro820'],[m850-.05,'micro850']],{coT:{micro850:[[k('Plug-in module',T(3,2))-.05,0],[k('Built-in Ethernet port',T(3,3))-.05,1]]}});
+  chip('Micro800',[PS(3),m820-.05],BLU);info('Small · low cost',[T(3,0)+1,m820-.05]);chip('Micro820',[m820-.05,m850-.05],BLU);chip('Micro850',[m850-.05,PE(3)],BLU);
+  /* P4 CompactLogix */
+  hero([PS(4),PE(4)],[[PS(4),'compactlogix5380']],{coT:{compactlogix5380:[[k('Rail CPU',T(4,1))-.05,0],[k('CompactLogix I/O',T(4,1)+1)-.05,1]]},modJoin:{compactlogix5380:[[0,0],[k('CompactLogix I/O',T(4,1)+1)-.2,0],[k('CompactLogix I/O',T(4,1)+1)+.6,1,'e']]}});
+  chip('CompactLogix · machine level',[PS(4),PE(4)],PUR);info('Used by many machine builders',[T(4,2)-.05,PE(4)]);
+  /* P5 ControlLogix */
+  const c59=k('ControlLogix 5590',T(5,3));
+  hero([PS(5),PE(5)],[[PS(5),'controllogix'],[c59-.05,'controllogix5590']],{coT:{controllogix:[[k('ControlLogix chassis',T(5,1))-.05,0],[k('ControlLogix CPU',T(5,1)+.4)-.05,1],[k('Communication card',T(5,1)+1.4)-.05,2]],controllogix5590:[[c59+.3,0]]}});
+  chip('ControlLogix · big plant',[PS(5),c59-.05]);['Redundancy','Safety','Process control'].forEach((t,i)=>info(t,[k(t,T(5,2)+i*.5)-.05,c59-.05],{x:28+i*230,y:96,w:210}));chip('New · ControlLogix 5590',[c59-.05,PE(5)]);
+  /* P6 tags */
+  st([PS(6),PE(6)],{cam:[c7(PS(6),HOOK)]});chip('Same software · same programming',[PS(6),T(6,1)],PUR);info('Tag-based: names, not addresses',[k('Tag-based programming',T(6,1))-.05,PE(6)]);
+  ['Start_PB','Conveyor_Motor'].forEach((t,i)=>card(40+i*340,560,320,64,t,[T(6,2)-.05,PE(6)],{size:26,bg:'#7f1d1d',color:'#fff'}));
+  /* P7 old generation */
+  st([PS(7),PE(7)],{hl:[[0,''],[k('MicroLogix',T(7,1))-.05,'o_ml'],[k('SLC 500',T(7,1)+.8)-.05,'o_slc'],[k('PLC-5',T(7,1)+1.6)-.05,'o_plc5'],[T(7,2)-.05,'o_ml,o_slc,o_plc5'],[k('MicroLogix 1100',T(7,4))-.05,'o_ml'],[k('Micro800 replacement',T(7,5))-.05,'o_m8']],cam:[c7(PS(7),OLD),c7(k('MicroLogix 1100',T(7,4))-.05,V(22.8,.9,1.7,22.8,.5,0)),c7(k('Micro800 replacement',T(7,5))-.05,V(26.3,.9,1.7,26.3,.5,0))]});
+  chip('Old generation',[PS(7),T(7,4)],'#475569');['MicroLogix','SLC 500','PLC-5'].forEach((t,i)=>card(40+i*260,560,240,70,t,[k(t,T(7,1)+i*.8)-.05,T(7,2)],{size:28,bg:'#475569',color:'#fff'}));
+  ['I:0/0','O:0/0','B3:0/0'].forEach((t,i)=>card(40+i*240,560,220,70,t,[T(7,2)+i*.5,T(7,3)],{size:32,bg:'#334155',color:'#fde68a'}));info('Still running in many plants',[T(7,3)-.05,T(7,4)]);
+  info('MicroLogix 1100: production stopped',[k('MicroLogix 1100',T(7,4))-.05,PE(7)],{bg:RED});chip('Replacement → Micro800',[k('Micro800 replacement',T(7,5))-.05,PE(7)],GRN);
+  /* P8 recap */
+  st([PS(8),PE(8)],{hl:[[0,''],[T(8,1)-.05,'v_m8'],[T(8,2)-.05,'v_cl'],[T(8,3)-.05,'v_cx'],[T(8,4)-.05,'']],cam:[c7(PS(8),LEV),c7(T(8,4)-.05,V(23.45,1.0,2.4,23.45,.55,0))]});chip('Simple summary',[PS(8),T(8,4)]);
+  [['Small machine → Micro800',1,BLU],['Machine level → CompactLogix',2,PUR],['Big plant → ControlLogix',3,ABR]].forEach(([t,j,c],i)=>card(28,100+i*76,520,64,t,[T(8,j)-.05,T(8,4)],{size:23,bg:c,color:'#fff'}));chip('Old SLC / MicroLogix → plan migration',[T(8,4)-.05,PE(8)],'#b45309');
+  /* P9 software */
+  const sw=[[k('Studio 5000 Logix Designer',T(9,1)),0,'Studio 5000 Logix Designer','CompactLogix · ControlLogix'],[k('Connected Components Workbench',T(9,2)),1,'Connected Components Workbench (CCW)','Micro800'],[k('RSLogix 500',T(9,3)),2,'RSLogix 500','MicroLogix · SLC 500'],[k('FactoryTalk View',T(9,4)),3,'FactoryTalk View','PanelView screens']];
+  st([PS(9),PE(9)],{sw:[[0,0],...sw.map(x=>[x[0]-.05,x[1]])],cam:[c7(PS(9),SWC)]});chip('Software',[PS(9),PE(9)]);
+  sw.forEach(([t,,n,d],i)=>{card(28,96+i*76,330,66,n,[t-.05,PE(9)],{bg:ABR,size:n.length>20?17:23,color:'#fff'});card(368,96+i*76,250,66,d,[t+.15,PE(9)],{size:18,bg:DK,color:'#e2e8f0'})});
+  /* P10 network */
+  st([PS(10),PE(10)],{net:[[0,''],[k('EtherNet/IP',T(10,0)+1.5)-.05,'e1,e2,e3'],[k('DeviceNet',T(10,2)+.5)-.05,'e1,e2,e3,dn'],[k('Modbus',T(10,3)+1)-.05,'e1,e2,e3,dn,mb']],hl:[[0,''],[k('DeviceNet',T(10,2)+.5)-.05,'n_slc'],[k('Modbus',T(10,3)+1)-.05,'n_ob']],cam:[c7(PS(10),NET)]});
+  chip('Network',[PS(10),PE(10)],GRN);card(28,96,420,60,'EtherNet/IP · on Ethernet',[k('EtherNet/IP',T(10,0)+1.5)-.05,PE(10)],{size:22,bg:'#166534',color:'#fff'});card(28,164,440,60,'Old plants: DeviceNet · ControlNet',[k('DeviceNet',T(10,2)+.5)-.05,PE(10)],{size:21,bg:'#a16207',color:'#fff'});card(28,232,420,60,'Modbus · other brands',[k('Modbus',T(10,3)+1)-.05,PE(10)],{size:22,bg:'#b45309',color:'#fff'});
+  /* P11 comment */
+  st([PS(11),PE(11)],{hl:[[0,''],[T(11,1)-.05,'v_m8'],[T(11,1)+.9,'v_cl']],cam:[c7(PS(11),LEV)]});
+  card(240,560,800,80,'Allen-Bradley PLC in your factory?',[T(11,0)-.05,PE(11)],{size:28,bg:'#f8fafc'});card(440,650,400,56,'Comment below',[k('Comment',T(11,2))-.05,PE(11)],{size:24,bg:BLU,color:'#fff'});
+  /* P12 CTA */
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[PS(12),PE(12)]);ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(12),PE(12)]);
+  card(800,130,420,90,'LIKE',[k('Like',T(12,0)+1.2),PE(12)],{bg:BLU,size:40,color:'#fff'});card(800,240,420,90,'SHARE',[k('Share',T(12,0)+1.8),PE(12)],{bg:NG.teal,size:40,color:'#fff'});card(800,350,420,100,'SUBSCRIBE',[k('Subscribe',T(12,1)+2.7),PE(12)],{bg:RED,size:44,color:'#fff'});
+  /* P13 next */
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[PS(13),END]);card(340,190,600,90,'NEXT · PART 5',[PS(13),END],{bg:'#f8fafc',size:38});card(300,310,680,130,'SCHNEIDER ELECTRIC PLC',[k('Schneider Electric teaser',T(13,0)+.9)-.05,END],{bg:'#15803d',size:40,color:'#fff'});card(290,480,700,76,'Products · PLC series · software',[T(13,1)-.05,END],{size:26,bg:DK,color:'#e2e8f0'});
+  s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+/*EP26BUILDE*/
 async function buildEp23Assets(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
   const L=['dvp_es2','dvp_ss2','as_cpu','as_io','ah_rack','hmi','vfd','servo_drive','servo_motor','temp_ctrl','psu'],END=L.length*4,s=newScene({name:'EP22 assets',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
   L.forEach((a,i)=>s.els.push({id:uid++,type:'ngd',kind:'g3',shot:'assets22',a,x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win:[i*4,i*4+4]}));
@@ -9884,6 +10021,7 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep23')return buildEp23();
   if(key==='ep24')return buildEp24();
   if(key==='ep25')return buildEp25();
+  if(key==='ep26')return buildEp26();
   if(key==='ep21')return buildEp21();
   if(key==='ep21s')return buildEp21Short();
   if(key==='ep20')return buildEp20();
