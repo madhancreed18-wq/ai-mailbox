@@ -32,7 +32,7 @@
         "anchor_ethernet",
         "anchor_plugin"
       ],
-      "notes": "OEM-linked STEP names LC50. Tessellated reference exists. Drawing groups both families for mounting. Check visual feature parity and fitted module before export.",
+      "notes": "Verified nominal controller housing envelope. GLB contains a visible plug-in face in the leftmost bay. Exact rear connector engagement and screw mounting geometry are unverified.",
       "product_photo_url": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
       "front_check": {
         "rockwell_photo": "Light-gray housing and three blank plug-in covers. Top and bottom green I/O terminal blocks. Left exposed stack: RJ45 Ethernet above round serial connector above USB Type B; mode switch below.",
@@ -65,16 +65,30 @@
           "Front layout reconstructed from exact-SKU photo. Rear/mounting details and fitted module depth are simplified.",
           "Nominal housing envelope excludes mounting projections. No branding embedded."
         ],
-        "bytes": 460840
+        "bytes": 460840,
+        "mesh_WHD_mm": [
+          158,
+          96.9,
+          80.64
+        ],
+        "plug_in_check": {
+          "catalogue_reference": "2080-IQ4",
+          "slot": "leftmost",
+          "documentation": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/2080-um004_-en-e.pdf#page=10",
+          "glb_node": "module_1",
+          "visual_fit": "Plug-in face centered on anchor_plugin; terminal and fastener geometry present. Face body is 33 × 62 mm and projects from the surrounding front by up to 1.64 mm in the authored mesh.",
+          "mechanical_fit": "unverified; available LC50 housing STEP does not include the exact L50E and IQ4 assembly"
+        }
       },
       "photo_reference": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
-      "render": "thumb-micro850.png"
+      "render": "thumb-micro850.png",
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "micro820.glb",
       "catalogue": "2080-LC20-20QBB",
       "product_url": "https://www.rockwellautomation.com/en-us/products/details.2080-LC20-20QBB.html",
-      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/2080-in013_-en-p.pdf#page=4",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/2080-in009_-en-p.pdf#page=15",
       "nominal_WHD_mm": [
         104,
         90,
@@ -103,7 +117,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "compactlogix5380.glb",
@@ -137,7 +152,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": "thumb-compactlogix5380.png"
+      "render": "thumb-compactlogix5380.png",
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "controllogix.glb",
@@ -172,7 +188,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": "thumb-controllogix.png"
+      "render": "thumb-controllogix.png",
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "controllogix5590.glb",
@@ -203,14 +220,19 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "micrologix1100.glb",
       "catalogue": "1763-L16BWA",
       "product_url": "https://www.rockwellautomation.com/en-us/products/details.1763-L16BWA.html",
-      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1763-um001_-en-p.pdf",
-      "nominal_WHD_mm": null,
+      "dimension_source": "https://elit.ee/docs/Automation/Rockwell%20AC%20Drives/ALBR1763L16AWA_Spec.pdf#page=159",
+      "nominal_WHD_mm": [
+        110,
+        90,
+        87
+      ],
       "anchors": [
         "anchor_lcd",
         "anchor_ethernet"
@@ -236,7 +258,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "slc500.glb",
@@ -267,7 +290,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": "thumb-slc500.png"
+      "render": "thumb-slc500.png",
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "plc5.glb",
@@ -298,14 +322,19 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "panelview.glb",
       "catalogue": "2711P-T7C21D8S",
       "product_url": "https://www.rockwellautomation.com/en-us/products/details.2711P-T7C21D8S.html",
-      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2711p-td008_-en-p.pdf",
-      "nominal_WHD_mm": null,
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2711p-td008_-en-p.pdf#page=7",
+      "nominal_WHD_mm": [
+        212,
+        170,
+        56.5
+      ],
       "anchors": [
         "anchor_screen"
       ],
@@ -329,14 +358,19 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": "thumb-panelview.png"
+      "render": "thumb-panelview.png",
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "powerflex525.glb",
       "catalogue": "25B-D6P0N104",
       "product_url": "https://www.rockwellautomation.com/en-us/products/details.25B-D6P0N104.html",
-      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/520-um001_-en-e.pdf#page=176",
-      "nominal_WHD_mm": null,
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/ap/pflex-ap011_-en-p.pdf#page=28",
+      "nominal_WHD_mm": [
+        72,
+        152,
+        172
+      ],
       "anchors": [
         "anchor_keypad"
       ],
@@ -360,7 +394,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "motorstarter.glb",
@@ -387,7 +422,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     },
     {
       "file": "cables.glb",
@@ -414,7 +450,8 @@
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
-      "render": null
+      "render": null,
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
     }
   ],
   "limitations": [
@@ -422,5 +459,5 @@
     "The authored envelope is a modelling dimension. Values without a verified catalogue envelope are estimates. Secondary parts can project beyond the nominal body.",
     "Model resemblance, assembled fit, module clearances, anchor coordinates in the downstream scene and all other exact photo matches require review."
   ],
-  "verification_status": "Measured export bounds describe authored geometry. Manufacturer exact dimensions and variant fidelity remain open where identified in the model notes."
+  "verification_status": "Published nominal dimensions checked for five catalogues. Authored GLB bounds are recorded independently. Exact catalogue assembly dimensions for the other seven models and Micro850 plug-in mechanical fit remain unverified."
 }
