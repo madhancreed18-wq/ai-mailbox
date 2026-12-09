@@ -1,6 +1,6 @@
 {
   "episode": 26,
-  "delivery": "educational visual reconstructions for review",
+  "delivery": "Request 144 revised visual reconstructions for review",
   "frame": {
     "units": "metres",
     "up": "+Y",
@@ -64,7 +64,8 @@
         "limitations": [
           "Front layout reconstructed from exact-SKU photo. Rear/mounting details and fitted module depth are simplified.",
           "Nominal housing envelope excludes mounting projections. No branding embedded."
-        ]
+        ],
+        "bytes": 460840
       },
       "photo_reference": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
       "render": "thumb-micro850.png"
@@ -128,9 +129,10 @@
         ],
         "anchors": [
           "anchor_cpu",
+          "anchor_sd_slot",
           "anchor_io"
         ],
-        "bytes": 132196,
+        "bytes": 487600,
         "thumb": true
       },
       "exact_photo_match": "unverified",
@@ -165,7 +167,7 @@
           "anchor_comm",
           "anchor_chassis"
         ],
-        "bytes": 129176,
+        "bytes": 191624,
         "thumb": true
       },
       "exact_photo_match": "unverified",
@@ -255,12 +257,12 @@
         "mesh_WHD_mm": [
           225,
           171,
-          146.35
+          146.625
         ],
         "anchors": [
           "anchor_cpu"
         ],
-        "bytes": 101836,
+        "bytes": 120124,
         "thumb": true
       },
       "exact_photo_match": "unverified",
@@ -291,7 +293,7 @@
         "anchors": [
           "anchor_cpu"
         ],
-        "bytes": 112212,
+        "bytes": 113940,
         "thumb": false
       },
       "exact_photo_match": "unverified",
@@ -419,5 +421,6 @@
     "Micro850 front was compared with the exact Rockwell photo. The other models use simplified visible geometry and approximate materials.",
     "The authored envelope is a modelling dimension. Values without a verified catalogue envelope are estimates. Secondary parts can project beyond the nominal body.",
     "Model resemblance, assembled fit, module clearances, anchor coordinates in the downstream scene and all other exact photo matches require review."
-  ]
+  ],
+  "verification_status": "Measured export bounds describe authored geometry. Manufacturer exact dimensions and variant fidelity remain open where identified in the model notes."
 }
