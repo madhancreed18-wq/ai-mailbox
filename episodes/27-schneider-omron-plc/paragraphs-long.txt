@@ -1,4 +1,4 @@
-Ellaa brand video-laiyum oru vaarthai thirumba thirumba vandhuchu. Modbus. Matha brand device-oda pesa Modbus. Andha Modbus-ai 1979-la kondu vandhadhu Modicon. Ippo adhu Schneider Electric. PLC Brand Series, Part 5. Schneider Electric and Omron. Indha part-oda series mudiyudhu.
+Ellaa brand video-laiyum oru vaarthai thirumba thirumba vandhuchu. Modbus. Matha brand device-oda pesa Modbus. Andha Modbus-ai 1979-la kondu vandhadhu Modicon. Ippo adhu Schneider Electric. PLC Brand Series, Part 5. Schneider Electric.
 
 Schneider Electric, France company. PLC-ku Modicon. HMI Harmony. Drive Altivar. Chinna logic-ku Zelio smart relay.
 
@@ -10,7 +10,9 @@ M580, Schneider-oda high end. Backplane-laye Ethernet odum. Pazhaya Quantum, Pre
 
 Software. M221-ku EcoStruxure Machine Expert Basic, free-aa download pannalaam. M241, M251, M262-ku Machine Expert. M340, M580-ku Control Expert, pazhaya peyar Unity Pro. Zelio-ku Zelio Soft.
 
-Ippo Omron. Japan company. Relay, timer, temperature controller, sensor, ellaam Omron romba famous. PLC-um pannuraanga.
+Network-la Schneider-oda main Modbus TCP. Ethernet cable mela odum. Pazhaya machine-la Modbus serial, CANopen paathirupeenga.
+
+Schneider mudinjudhu. Ippo Omron. Japan company. Relay, timer, temperature controller, sensor, ellaam Omron romba famous. PLC-um pannuraanga.
 
 Omron PLC-um moonu level. Chinna machine-ku CP series, CP1E, CP2E. Modular-aa CJ series. Pudhu generation Sysmac, NX1P2, NX102, NJ.
 
@@ -18,10 +20,10 @@ CP1E-la address channel point bit. Input zero point zero zero, output nooru poin
 
 Software. CP, CJ-ku CX-Programmer, CX-One package-la varum. Sysmac-ku Sysmac Studio, logic, motion, safety, HMI ellaam ore software-la.
 
-Network. Sysmac-la main EtherCAT, servo, I/O ellaam vegamaa pesum. Kooda EtherNet IP-um irukku. Schneider-la main Modbus TCP.
+Network-la Sysmac-oda main EtherCAT, servo, I/O ellaam vegamaa pesum. Kooda EtherNet IP-um irukku.
 
-Ippo series full-aa mudinjudhu. Delta, Mitsubishi, Siemens, Allen-Bradley, Schneider, Omron. Unga factory-la endha brand adhigam? Comment-la sollunga.
+Unga factory-la Schneider PLC-aa, Omron PLC-aa? Comment-la sollunga.
 
 Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
 
-Adutha series-la real software-la practical. Program ezhudhi, simulator-la run panni paappom.
+Adutha video-la real software-la practical. Program ezhudhi, simulator-la run panni paappom.
