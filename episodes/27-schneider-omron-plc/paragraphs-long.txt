@@ -24,6 +24,6 @@ Network-la Sysmac-oda main, EtherCAT. Servo, I/O ellaam idhula vegamaa pesum. Ko
 
 Unga factory-la Schneider PLC-aa, illa Omron PLC-aa? Comment-la sollunga.
 
-Indha video useful-aa irundhaa, like pannunga, share pannunga. PLC-ai brand brand-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+Indha video useful-aa irundhaa, like pannunga, share pannunga. PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
 
 Adutha video-la, real software-la practical. Program ezhudhi, simulator-la run panni paappom.
