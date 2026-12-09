@@ -1,0 +1,423 @@
+{
+  "episode": 26,
+  "delivery": "educational visual reconstructions for review",
+  "frame": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom-centre of authored geometry"
+  },
+  "validation": {
+    "glb_version": 2,
+    "maximum_asset_bytes": 8000000,
+    "thumbnail_size": [
+      2000,
+      2000
+    ],
+    "thumbnail_alpha": "verified",
+    "threejs_runtime": "unverified"
+  },
+  "models": [
+    {
+      "file": "micro850.glb",
+      "catalogue": "2080-L50E-24QBB",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2080-L50E-24QBB.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2080-td001_-en-p.pdf#page=13",
+      "nominal_WHD_mm": [
+        158,
+        90,
+        80
+      ],
+      "anchors": [
+        "anchor_ethernet",
+        "anchor_plugin"
+      ],
+      "notes": "OEM-linked STEP names LC50. Tessellated reference exists. Drawing groups both families for mounting. Check visual feature parity and fitted module before export.",
+      "product_photo_url": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
+      "front_check": {
+        "rockwell_photo": "Light-gray housing and three blank plug-in covers. Top and bottom green I/O terminal blocks. Left exposed stack: RJ45 Ethernet above round serial connector above USB Type B; mode switch below.",
+        "supplied_step": "2012 LC50 24-point reference: tessellated and rendered. The three center covers and terminal areas are visible. The side port bays are covered and the supplied geometry contains no separately fitted plug-in module.",
+        "export_gate": "Use the LC50 geometry as a housing reference. Reconstruct the exposed left port stack against the exact L50E photo and verify the selected plug-in module before production export."
+      },
+      "export": {
+        "catalogue": "2080-L50E-24QBB",
+        "asset_status": "review-ready visual reconstruction",
+        "body_WHD_mm": [
+          158,
+          90,
+          80
+        ],
+        "dimensions": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2080-td001_-en-p.pdf#page=13",
+        "front_photo": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
+        "module_reference": "https://www.rockwellautomation.com/en-us/products/details.2080-iq4.html",
+        "anchors": [
+          "anchor_ethernet",
+          "anchor_plugin"
+        ],
+        "render": {
+          "size": [
+            2000,
+            2000
+          ],
+          "alpha": "verified"
+        },
+        "limitations": [
+          "Front layout reconstructed from exact-SKU photo. Rear/mounting details and fitted module depth are simplified.",
+          "Nominal housing envelope excludes mounting projections. No branding embedded."
+        ]
+      },
+      "photo_reference": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
+      "render": "thumb-micro850.png"
+    },
+    {
+      "file": "micro820.glb",
+      "catalogue": "2080-LC20-20QBB",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2080-LC20-20QBB.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/2080-in013_-en-p.pdf#page=4",
+      "nominal_WHD_mm": [
+        104,
+        90,
+        75
+      ],
+      "anchors": [
+        "anchor_ethernet"
+      ],
+      "notes": "Family envelope excludes mounting feet and latches. Confirm legacy variant from the exact product reference.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          104,
+          90,
+          75
+        ],
+        "mesh_WHD_mm": [
+          104,
+          90.1,
+          76.1
+        ],
+        "anchors": [
+          "anchor_ethernet"
+        ],
+        "bytes": 217024,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "compactlogix5380.glb",
+      "catalogue": "5069-L320ER",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.5069-L320ER.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/5069-td001_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu",
+        "anchor_io"
+      ],
+      "notes": "CPU page lists 123 mm height and 136.81 mm depth. Complete assembly width requires selected power and I/O components.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          167,
+          123,
+          136.81
+        ],
+        "mesh_WHD_mm": [
+          167.5,
+          123.1,
+          138.16
+        ],
+        "anchors": [
+          "anchor_cpu",
+          "anchor_io"
+        ],
+        "bytes": 132196,
+        "thumb": true
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": "thumb-compactlogix5380.png"
+    },
+    {
+      "file": "controllogix.glb",
+      "catalogue": "1756-A7 / 1756-PA75 / 1756-L81E / 1756-IB16 / 1756-OB16E / 1756-EN2T",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1756-A7.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/1756-in621_-en-p.pdf#page=9",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_chassis",
+        "anchor_cpu",
+        "anchor_comm"
+      ],
+      "notes": "Use the standard power supply drawing and check series compatibility separately.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          367.6,
+          169,
+          145.5
+        ],
+        "mesh_WHD_mm": [
+          367.6,
+          169,
+          146.85
+        ],
+        "anchors": [
+          "anchor_cpu",
+          "anchor_comm",
+          "anchor_chassis"
+        ],
+        "bytes": 129176,
+        "thumb": true
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": "thumb-controllogix.png"
+    },
+    {
+      "file": "controllogix5590.glb",
+      "catalogue": "1756-L902TS",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1756-L902TS.html",
+      "dimension_source": "https://www.rockwellautomation.com/en-il/docs/technical/logix5000/_online/control-logix-5590-specs-ditamap/clx5590-tech-specs.html",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "Candidate catalog number from the 5590 specifications.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          36,
+          145,
+          145
+        ],
+        "mesh_WHD_mm": [
+          36,
+          145.1,
+          146.35
+        ],
+        "anchors": [
+          "anchor_cpu"
+        ],
+        "bytes": 45936,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "micrologix1100.glb",
+      "catalogue": "1763-L16BWA",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1763-L16BWA.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1763-um001_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_lcd",
+        "anchor_ethernet"
+      ],
+      "notes": "Verify port orientation and covers against exact variant.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          110,
+          90,
+          87
+        ],
+        "mesh_WHD_mm": [
+          110,
+          90,
+          88.1
+        ],
+        "anchors": [
+          "anchor_lcd",
+          "anchor_ethernet"
+        ],
+        "bytes": 197104,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "slc500.glb",
+      "catalogue": "1746-A4 / SLC 5/05",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1746-A4.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1747-um003_-en-p.pdf#page=114",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "Verify selected CPU, power supply and two I/O variants before sizing the assembly.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          225,
+          171,
+          145
+        ],
+        "mesh_WHD_mm": [
+          225,
+          171,
+          146.35
+        ],
+        "anchors": [
+          "anchor_cpu"
+        ],
+        "bytes": 101836,
+        "thumb": true
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": "thumb-slc500.png"
+    },
+    {
+      "file": "plc5.glb",
+      "catalogue": "1785-L40E",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1785-L40E.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/1785-in063_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "CPU candidate. Confirm chassis and assembled dimensions separately.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          305,
+          178,
+          178
+        ],
+        "mesh_WHD_mm": [
+          305,
+          178,
+          179.35
+        ],
+        "anchors": [
+          "anchor_cpu"
+        ],
+        "bytes": 112212,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "panelview.glb",
+      "catalogue": "2711P-T7C21D8S",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2711P-T7C21D8S.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2711p-td008_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_screen"
+      ],
+      "notes": "Use 7-inch standard terminal dimensions and distinguish panel cutout from external bezel.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          212,
+          170,
+          56.5
+        ],
+        "mesh_WHD_mm": [
+          212,
+          170,
+          57.3
+        ],
+        "anchors": [
+          "anchor_screen"
+        ],
+        "bytes": 15028,
+        "thumb": true
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": "thumb-panelview.png"
+    },
+    {
+      "file": "powerflex525.glb",
+      "catalogue": "25B-D6P0N104",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.25B-D6P0N104.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/520-um001_-en-e.pdf#page=176",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_keypad"
+      ],
+      "notes": "Official rating table identifies frame A. Check enclosure drawing before setting width and depth.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          72,
+          152,
+          172
+        ],
+        "mesh_WHD_mm": [
+          72,
+          152.1,
+          173.25
+        ],
+        "anchors": [
+          "anchor_keypad"
+        ],
+        "bytes": 66532,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "motorstarter.glb",
+      "catalogue": "100-C09 / 193 overload",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.100-C09.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/100-td013_-en-p.pdf#page=56",
+      "nominal_WHD_mm": null,
+      "anchors": [],
+      "notes": "Match exact overload relay to contactor before sizing the stack.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          45,
+          146.6,
+          85.2
+        ],
+        "mesh_WHD_mm": [
+          45,
+          146.6,
+          86.5
+        ],
+        "anchors": [],
+        "bytes": 64372,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    },
+    {
+      "file": "cables.glb",
+      "catalogue": "EtherNet/IP / DeviceNet / ControlNet",
+      "product_url": null,
+      "dimension_source": null,
+      "nominal_WHD_mm": null,
+      "anchors": [],
+      "notes": "Select actual connector and tap catalogue numbers before locking geometry.",
+      "export": {
+        "authored_nominal_WHD_mm": [
+          300,
+          20,
+          153
+        ],
+        "mesh_WHD_mm": [
+          297.5,
+          13,
+          153
+        ],
+        "anchors": [],
+        "bytes": 212992,
+        "thumb": false
+      },
+      "exact_photo_match": "unverified",
+      "photo_reference": null,
+      "render": null
+    }
+  ],
+  "limitations": [
+    "Micro850 front was compared with the exact Rockwell photo. The other models use simplified visible geometry and approximate materials.",
+    "The authored envelope is a modelling dimension. Values without a verified catalogue envelope are estimates. Secondary parts can project beyond the nominal body.",
+    "Model resemblance, assembled fit, module clearances, anchor coordinates in the downstream scene and all other exact photo matches require review."
+  ]
+}
