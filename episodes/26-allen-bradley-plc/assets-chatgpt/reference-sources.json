@@ -1,0 +1,147 @@
+{
+  "status": "reference_index",
+  "units": "mm",
+  "models": [
+    {
+      "file": "micro850.glb",
+      "catalogue": "2080-L50E-24QBB",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2080-L50E-24QBB.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2080-td001_-en-p.pdf#page=13",
+      "nominal_WHD_mm": [
+        158,
+        90,
+        80
+      ],
+      "anchors": [
+        "anchor_ethernet",
+        "anchor_plugin"
+      ],
+      "notes": "OEM-linked STEP names LC50. Tessellated reference exists. Drawing groups both families for mounting. Check visual feature parity and fitted module before export."
+    },
+    {
+      "file": "micro820.glb",
+      "catalogue": "2080-LC20-20QBB",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2080-LC20-20QBB.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/2080-in013_-en-p.pdf#page=4",
+      "nominal_WHD_mm": [
+        104,
+        90,
+        75
+      ],
+      "anchors": [
+        "anchor_ethernet"
+      ],
+      "notes": "Family envelope excludes mounting feet and latches. Confirm legacy variant from the exact product reference."
+    },
+    {
+      "file": "compactlogix5380.glb",
+      "catalogue": "5069-L320ER",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.5069-L320ER.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/5069-td001_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu",
+        "anchor_io"
+      ],
+      "notes": "CPU page lists 123 mm height and 136.81 mm depth. Complete assembly width requires selected power and I/O components."
+    },
+    {
+      "file": "controllogix.glb",
+      "catalogue": "1756-A7 / 1756-PA75 / 1756-L81E / 1756-IB16 / 1756-OB16E / 1756-EN2T",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1756-A7.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/1756-in621_-en-p.pdf#page=9",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_chassis",
+        "anchor_cpu",
+        "anchor_comm"
+      ],
+      "notes": "Use the standard power supply drawing and check series compatibility separately."
+    },
+    {
+      "file": "controllogix5590.glb",
+      "catalogue": "1756-L902TS",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1756-L902TS.html",
+      "dimension_source": "https://www.rockwellautomation.com/en-il/docs/technical/logix5000/_online/control-logix-5590-specs-ditamap/clx5590-tech-specs.html",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "Candidate catalog number from the 5590 specifications."
+    },
+    {
+      "file": "micrologix1100.glb",
+      "catalogue": "1763-L16BWA",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1763-L16BWA.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1763-um001_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_lcd",
+        "anchor_ethernet"
+      ],
+      "notes": "Verify port orientation and covers against exact variant."
+    },
+    {
+      "file": "slc500.glb",
+      "catalogue": "1746-A4 / SLC 5/05",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1746-A4.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/1747-um003_-en-p.pdf#page=114",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "Verify selected CPU, power supply and two I/O variants before sizing the assembly."
+    },
+    {
+      "file": "plc5.glb",
+      "catalogue": "1785-L40E",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.1785-L40E.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/in/1785-in063_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "notes": "CPU candidate. Confirm chassis and assembled dimensions separately."
+    },
+    {
+      "file": "panelview.glb",
+      "catalogue": "2711P-T7C21D8S",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.2711P-T7C21D8S.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2711p-td008_-en-p.pdf",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_screen"
+      ],
+      "notes": "Use 7-inch standard terminal dimensions and distinguish panel cutout from external bezel."
+    },
+    {
+      "file": "powerflex525.glb",
+      "catalogue": "25B-D6P0N104",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.25B-D6P0N104.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/520-um001_-en-e.pdf#page=176",
+      "nominal_WHD_mm": null,
+      "anchors": [
+        "anchor_keypad"
+      ],
+      "notes": "Official rating table identifies frame A. Check enclosure drawing before setting width and depth."
+    },
+    {
+      "file": "motorstarter.glb",
+      "catalogue": "100-C09 / 193 overload",
+      "product_url": "https://www.rockwellautomation.com/en-us/products/details.100-C09.html",
+      "dimension_source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/100-td013_-en-p.pdf#page=56",
+      "nominal_WHD_mm": null,
+      "anchors": [],
+      "notes": "Match exact overload relay to contactor before sizing the stack."
+    },
+    {
+      "file": "cables.glb",
+      "catalogue": "EtherNet/IP / DeviceNet / ControlNet",
+      "product_url": null,
+      "dimension_source": null,
+      "nominal_WHD_mm": null,
+      "anchors": [],
+      "notes": "Select actual connector and tap catalogue numbers before locking geometry."
+    }
+  ]
+}
