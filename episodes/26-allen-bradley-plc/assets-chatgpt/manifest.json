@@ -153,7 +153,11 @@
       "exact_photo_match": "unverified",
       "photo_reference": null,
       "render": "thumb-compactlogix5380.png",
-      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified",
+      "dimension_reference_check": {
+        "source": "https://www.rockwellautomation.com/en-us/products/details.5069-L320ER.html",
+        "notes": "CPU height 123 mm and depth 136.81 mm. Full assembly width depends on the fitted I/O."
+      }
     },
     {
       "file": "controllogix.glb",
@@ -189,39 +193,47 @@
       "exact_photo_match": "unverified",
       "photo_reference": null,
       "render": "thumb-controllogix.png",
-      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified",
+      "dimension_reference_check": {
+        "source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/1756-td006_-en-e.pdf#page=12",
+        "notes": "Series C seven-slot chassis drawing gives a standard-power-supply span of 367.6 mm. Full depth of the installed module combination remains unverified."
+      }
     },
     {
       "file": "controllogix5590.glb",
       "catalogue": "1756-L902TS",
       "product_url": "https://www.rockwellautomation.com/en-us/products/details.1756-L902TS.html",
-      "dimension_source": "https://www.rockwellautomation.com/en-il/docs/technical/logix5000/_online/control-logix-5590-specs-ditamap/clx5590-tech-specs.html",
-      "nominal_WHD_mm": null,
+      "dimension_source": "https://www.rockwellautomation.com/en-us/products/details.1756-L902TS.html",
+      "nominal_WHD_mm": [
+        34.55,
+        145.2,
+        139.6
+      ],
       "anchors": [
         "anchor_cpu"
       ],
-      "notes": "Candidate catalog number from the 5590 specifications.",
+      "notes": "Rockwell lists front-to-back dimension as length. Model envelope resized to match; visual geometry remains a reconstruction.",
       "export": {
         "authored_nominal_WHD_mm": [
-          36,
-          145,
-          145
+          34.55,
+          145.2,
+          139.6
         ],
         "mesh_WHD_mm": [
-          36,
-          145.1,
-          146.35
+          34.55,
+          145.2,
+          139.6
         ],
         "anchors": [
           "anchor_cpu"
         ],
-        "bytes": 45936,
+        "bytes": 46000,
         "thumb": false
       },
       "exact_photo_match": "unverified",
       "photo_reference": null,
       "render": null,
-      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
+      "manufacturer_dimension_status": "published nominal envelope verified"
     },
     {
       "file": "micrologix1100.glb",
@@ -291,7 +303,11 @@
       "exact_photo_match": "unverified",
       "photo_reference": null,
       "render": "thumb-slc500.png",
-      "manufacturer_dimension_status": "exact assembly or component envelope unverified"
+      "manufacturer_dimension_status": "exact assembly or component envelope unverified",
+      "dimension_reference_check": {
+        "source": "https://literature.rockwellautomation.com/idc/groups/literature/documents/rm/8520-rm900_-en-p.pdf#page=79",
+        "notes": "1746-A4 drawing shows 171 mm height and 145 mm depth. Assembly width depends on supply."
+      }
     },
     {
       "file": "plc5.glb",
@@ -459,5 +475,5 @@
     "The authored envelope is a modelling dimension. Values without a verified catalogue envelope are estimates. Secondary parts can project beyond the nominal body.",
     "Model resemblance, assembled fit, module clearances, anchor coordinates in the downstream scene and all other exact photo matches require review."
   ],
-  "verification_status": "Published nominal dimensions checked for five catalogues. Authored GLB bounds are recorded independently. Exact catalogue assembly dimensions for the other seven models and Micro850 plug-in mechanical fit remain unverified."
+  "verification_status": "Published nominal dimensions checked for six catalogues. Exact assembly envelopes for the other six assets and Micro850 plug-in mechanical fit are unverified."
 }
