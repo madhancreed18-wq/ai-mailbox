@@ -1,0 +1,27 @@
+{
+  "catalogue": "2080-L50E-24QBB",
+  "asset_status": "review-ready visual reconstruction",
+  "body_WHD_mm": [
+    158,
+    90,
+    80
+  ],
+  "dimensions": "https://literature.rockwellautomation.com/idc/groups/literature/documents/td/2080-td001_-en-p.pdf#page=13",
+  "front_photo": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
+  "module_reference": "https://www.rockwellautomation.com/en-us/products/details.2080-iq4.html",
+  "anchors": [
+    "anchor_ethernet",
+    "anchor_plugin"
+  ],
+  "render": {
+    "size": [
+      2000,
+      2000
+    ],
+    "alpha": "verified"
+  },
+  "limitations": [
+    "Front layout reconstructed from exact-SKU photo. Rear/mounting details and fitted module depth are simplified.",
+    "Nominal housing envelope excludes mounting projections. No branding embedded."
+  ]
+}
