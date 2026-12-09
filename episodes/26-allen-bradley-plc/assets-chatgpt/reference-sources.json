@@ -16,7 +16,13 @@
         "anchor_ethernet",
         "anchor_plugin"
       ],
-      "notes": "OEM-linked STEP names LC50. Tessellated reference exists. Drawing groups both families for mounting. Check visual feature parity and fitted module before export."
+      "notes": "OEM-linked STEP names LC50. Tessellated reference exists. Drawing groups both families for mounting. Check visual feature parity and fitted module before export.",
+      "product_photo_url": "https://www.rockwellautomation.com/product-images/2080-L50E-24QBB/2080-L50E-24QBB--ISO.jpg",
+      "front_check": {
+        "rockwell_photo": "Light-gray housing and three blank plug-in covers. Top and bottom green I/O terminal blocks. Left exposed stack: RJ45 Ethernet above round serial connector above USB Type B; mode switch below.",
+        "supplied_step": "2012 LC50 24-point reference: tessellated and rendered. The three center covers and terminal areas are visible. The side port bays are covered and the supplied geometry contains no separately fitted plug-in module.",
+        "export_gate": "Use the LC50 geometry as a housing reference. Reconstruct the exposed left port stack against the exact L50E photo and verify the selected plug-in module before production export."
+      }
     },
     {
       "file": "micro820.glb",
