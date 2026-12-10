@@ -1,0 +1,5 @@
+{"headline":"SCHNEIDER or OMRON PLC?","chip":"PLC BRANDS • PART 5","board_title":"WHICH SERIES?","board_lines":["M221?","M580?","CP1E?"],
+ "devices":[
+  {"png":"../assets-chatgpt/thumb-m221.png","box":[540,330,870,600],"label":"M221","label_xy":[705,305]},
+  {"png":"../assets-chatgpt/thumb-m580.png","box":[890,225,1272,440],"label":"M580","label_xy":[1080,205]},
+  {"png":"../assets-chatgpt/thumb-cp1e.png","box":[910,500,1240,700],"label":"CP1E","label_xy":[1075,478]}]}
