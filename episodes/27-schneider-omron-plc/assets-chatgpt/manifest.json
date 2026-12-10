@@ -1,0 +1,389 @@
+{
+  "episode": 27,
+  "classification": "Illustration models. Authored envelopes include estimates.",
+  "frame": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom-centre"
+  },
+  "models": [
+    {
+      "file": "zelio.glb",
+      "authored_nominal_WHD_mm": [
+        124.6,
+        90,
+        59.5
+      ],
+      "mesh_WHD_mm": [
+        124.6,
+        90,
+        59.5
+      ],
+      "anchors": [
+        "anchor_display"
+      ],
+      "bytes": 304856,
+      "render": "thumb-zelio.png",
+      "published": true
+    },
+    {
+      "file": "m221.glb",
+      "authored_nominal_WHD_mm": [
+        142,
+        103.6,
+        75.9
+      ],
+      "mesh_WHD_mm": [
+        141.8,
+        103.7,
+        77
+      ],
+      "anchors": [
+        "anchor_cpu",
+        "anchor_inputs",
+        "anchor_tm3"
+      ],
+      "bytes": 473996,
+      "render": "thumb-m221.png",
+      "published": true
+    },
+    {
+      "file": "m241.glb",
+      "authored_nominal_WHD_mm": [
+        150,
+        90,
+        95
+      ],
+      "mesh_WHD_mm": [
+        150,
+        90.1,
+        96.3
+      ],
+      "anchors": [],
+      "bytes": 231492,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "m251.glb",
+      "authored_nominal_WHD_mm": [
+        54,
+        90,
+        95
+      ],
+      "mesh_WHD_mm": [
+        54,
+        90.1,
+        96.3
+      ],
+      "anchors": [],
+      "bytes": 60420,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "m262.glb",
+      "authored_nominal_WHD_mm": [
+        125,
+        100,
+        90
+      ],
+      "mesh_WHD_mm": [
+        125,
+        100.1,
+        91.3
+      ],
+      "anchors": [],
+      "bytes": 240980,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "m340.glb",
+      "authored_nominal_WHD_mm": [
+        242.4,
+        105,
+        112
+      ],
+      "mesh_WHD_mm": [
+        242.4,
+        105,
+        113.35
+      ],
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "bytes": 222440,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "m580.glb",
+      "authored_nominal_WHD_mm": [
+        372.8,
+        105,
+        112
+      ],
+      "mesh_WHD_mm": [
+        372.8,
+        105,
+        113.35
+      ],
+      "anchors": [
+        "anchor_cpu",
+        "anchor_backplane"
+      ],
+      "bytes": 242432,
+      "render": "thumb-m580.png",
+      "published": true
+    },
+    {
+      "file": "quantum.glb",
+      "authored_nominal_WHD_mm": [
+        290,
+        185,
+        122
+      ],
+      "mesh_WHD_mm": [
+        290,
+        185,
+        122.875
+      ],
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "bytes": 258272,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "premium.glb",
+      "authored_nominal_WHD_mm": [
+        287,
+        151,
+        110
+      ],
+      "mesh_WHD_mm": [
+        287,
+        151,
+        111.3
+      ],
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "bytes": 192616,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "harmony.glb",
+      "authored_nominal_WHD_mm": [
+        208,
+        153,
+        45
+      ],
+      "mesh_WHD_mm": [
+        208,
+        153,
+        45.9
+      ],
+      "anchors": [
+        "anchor_screen"
+      ],
+      "bytes": 25636,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "altivar.glb",
+      "authored_nominal_WHD_mm": [
+        105,
+        143,
+        158
+      ],
+      "mesh_WHD_mm": [
+        105,
+        143.1,
+        159.55
+      ],
+      "anchors": [
+        "anchor_keypad"
+      ],
+      "bytes": 57756,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "omron-classics.glb",
+      "authored_nominal_WHD_mm": [
+        230,
+        80,
+        90
+      ],
+      "mesh_WHD_mm": [
+        192,
+        58.1,
+        75
+      ],
+      "anchors": [
+        "anchor_relay",
+        "anchor_timer",
+        "anchor_tempctrl",
+        "anchor_sensor"
+      ],
+      "bytes": 195956,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "cp1e.glb",
+      "authored_nominal_WHD_mm": [
+        150,
+        90,
+        85
+      ],
+      "mesh_WHD_mm": [
+        150,
+        90.1,
+        85.75
+      ],
+      "anchors": [
+        "anchor_in",
+        "anchor_out"
+      ],
+      "bytes": 404608,
+      "render": "thumb-cp1e.png",
+      "published": false
+    },
+    {
+      "file": "cp2e.glb",
+      "authored_nominal_WHD_mm": [
+        130,
+        90,
+        80
+      ],
+      "mesh_WHD_mm": [
+        130,
+        90.1,
+        81.25
+      ],
+      "anchors": [],
+      "bytes": 341808,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "cj2.glb",
+      "authored_nominal_WHD_mm": [
+        185,
+        90,
+        85
+      ],
+      "mesh_WHD_mm": [
+        174,
+        90.1,
+        86.3
+      ],
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "bytes": 234156,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "nx1p2.glb",
+      "authored_nominal_WHD_mm": [
+        180,
+        100,
+        71
+      ],
+      "mesh_WHD_mm": [
+        177.75,
+        100.1,
+        72.3
+      ],
+      "anchors": [
+        "anchor_ethercat",
+        "anchor_ethernetip"
+      ],
+      "bytes": 521240,
+      "render": "thumb-nx1p2.png",
+      "published": true
+    },
+    {
+      "file": "nx102.glb",
+      "authored_nominal_WHD_mm": [
+        105,
+        100,
+        71
+      ],
+      "mesh_WHD_mm": [
+        105,
+        100.1,
+        72.3
+      ],
+      "anchors": [
+        "anchor_ethercat",
+        "anchor_ethernetip"
+      ],
+      "bytes": 83320,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "nj.glb",
+      "authored_nominal_WHD_mm": [
+        160,
+        90,
+        95
+      ],
+      "mesh_WHD_mm": [
+        159,
+        90.1,
+        96.3
+      ],
+      "anchors": [
+        "anchor_cpu"
+      ],
+      "bytes": 114468,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "omron-servo.glb",
+      "authored_nominal_WHD_mm": [
+        236,
+        170,
+        145
+      ],
+      "mesh_WHD_mm": [
+        184.5,
+        170.6,
+        149.5
+      ],
+      "anchors": [],
+      "bytes": 121524,
+      "render": null,
+      "published": true
+    },
+    {
+      "file": "cables.glb",
+      "authored_nominal_WHD_mm": [
+        309,
+        24,
+        167
+      ],
+      "mesh_WHD_mm": [
+        306,
+        10,
+        157.9
+      ],
+      "anchors": [],
+      "bytes": 267460,
+      "render": null,
+      "published": true
+    }
+  ]
+}
