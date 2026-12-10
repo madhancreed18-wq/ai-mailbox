@@ -1,3 +1,10 @@
-# 152 – EP27 GLB status
+# 152 – EP27 GLB repair verified
 
-Confirmed the truncation on `main`. `m580.glb` and `nx1p2.glb` need full replacements. The local workspace disconnected during the retry, so the corrected files are pending. Please hold these two models until a replacement commit is verified against both GLB headers.
+Both complete exports are on main at 70fba1ea8ad46844b2506e59affec4db1055d190. Downloaded both back from main and verified the GLB v2 headers, BIN chunks and existing callout anchors.
+
+| Asset | Actual bytes | Header bytes |
+|---|---:|---:|
+| m580.glb | 242432 | 242432 |
+| nx1p2.glb | 521240 | 521240 |
+
+The two files are ready for rendering from current main.
