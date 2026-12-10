@@ -172,6 +172,7 @@ textarea{resize:vertical;min-height:64px}
 <script src="ep23bodies.js"></script>
 <script src="ep25assets.js"></script>
 <script src="ep26assets.js"></script>
+<script src="ep27assets.js"></script>
 <script src="ep14motor.js"></script>
 <script src="ep15vfd.js"></script>
 <script>
@@ -2345,6 +2346,7 @@ const TPL={
  ep24:{name:'EP24 – Mitsubishi overview',desc:'PLC brand series part 2',style:'white',scenes:[]},
  ep25:{name:'EP25 – Siemens overview',desc:'PLC brand series part 3',style:'white',scenes:[]},
  ep26:{name:'EP26 – Allen-Bradley overview',desc:'PLC brand series part 4',style:'white',scenes:[]},
+ ep27:{name:'EP27 – Schneider + Omron overview',desc:'PLC brand series part 5',style:'white',scenes:[]},
  ep23assets:{name:'EP23 assets',desc:'Delta devices',style:'white',scenes:[]},
  ep22assets:{name:'EP22 assets',desc:'CAD assets',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
@@ -9982,6 +9984,148 @@ async function buildEp26(){
   s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
 }
 /*EP26BUILDE*/
+/*EP27C*/const EP27_A=[[0.0, 2.86, 0], [2.86, 3.78, 0], [3.78, 6.54, 0], [6.54, 11.02, 0], [11.02, 12.66, 0], [12.66, 15.02, 0], [15.02, 16.28, 0], [16.28, 18.38, 1], [18.38, 20.06, 1], [20.06, 21.4, 1], [21.4, 22.98, 1], [22.98, 24.86, 1], [25.46, 28.12, 2], [28.12, 30.0, 2], [30.0, 34.52, 2], [34.52, 37.6, 2], [38.3, 40.68, 3], [40.68, 43.22, 3], [43.22, 46.33, 3], [46.78, 49.92, 4], [49.92, 52.04, 4], [52.04, 55.08, 4], [55.76, 57.26, 5], [57.26, 60.5, 5], [60.5, 62.46, 5], [62.46, 66.32, 5], [66.32, 69.38, 5], [69.38, 71.56, 5], [71.56, 74.02, 5], [74.08, 77.18, 6], [77.18, 79.18, 6], [79.18, 82.24, 6], [83.0, 84.1, 7], [84.1, 85.06, 7], [85.06, 86.98, 7], [86.98, 92.16, 7], [92.16, 93.68, 7], [94.2, 96.2, 8], [96.2, 100.28, 8], [100.28, 102.5, 8], [102.5, 107.1, 8], [108.0, 110.66, 9], [110.66, 112.36, 9], [112.36, 114.48, 9], [114.48, 117.94, 9], [118.82, 120.02, 10], [120.02, 122.92, 10], [122.92, 124.9, 10], [124.9, 126.3, 10], [126.3, 131.0, 10], [131.0, 133.72, 11], [133.72, 136.8, 11], [136.8, 138.92, 11], [138.92, 142.68, 12], [142.68, 144.08, 12], [144.08, 147.82, 13], [147.82, 150.34, 13], [150.34, 152.96, 14], [152.96, 155.48, 14]];const EP27_ON={"0": 0.0, "1": 16.28, "2": 25.46, "3": 38.3, "4": 46.78, "5": 55.76, "6": 74.08, "7": 83.0, "8": 94.2, "9": 108.0, "10": 118.82, "11": 131.0, "12": 138.92, "13": 144.08, "14": 150.34};const EP27_NARR=155.6;const EP27_K={"Modbus": 2.86, "Modicon": 9.96, "Schneider Electric": 11.54, "Schneider Electric title": 15.02, "Harmony": 20.68, "Altivar": 22.0, "Zelio smart relay": 23.74, "M221": 29.08, "M241": 31.46, "M251": 32.46, "M262": 33.52, "M340": 35.82, "M580": 36.88, "TM3 I/O": 41.24, "%I0.0": 44.02, "Backplane": 50.22, "Ethernet backplane": 50.96, "Quantum": 52.32, "Premium": 53.06, "EcoStruxure Machine Expert Basic": 58.38, "Machine Expert Basic": 59.04, "Machine Expert": 64.98, "Control Expert": 68.08, "Unity Pro": 69.98, "Zelio": 71.56, "Zelio Soft": 72.54, "Modbus TCP": 76.06, "Ethernet cable": 77.52, "Ethernet cable visual": 78.0, "Modbus serial": 79.98, "CANopen": 81.1, "Omron": 84.4, "MY2N relay": 86.98, "H3CR timer": 87.86, "E5CC temperature controller": 88.5, "E3Z sensor": 89.6, "CP series": 97.16, "CP1E": 98.2, "CP2E": 99.14, "CJ series": 101.42, "Sysmac": 103.58, "NX1P2": 104.4, "NX1P2 model": 104.4, "NX102": 105.58, "NJ": 106.72, "0.00": 111.34, "100.00": 113.16, "CX-Programmer": 121.52, "CX-One": 123.08, "Sysmac Studio": 125.62, "HMI": 128.74, "EtherCAT": 133.1, "1S servo": 133.72, "I/O": 134.68, "EtherNet/IP": 137.04, "Schneider": 140.06, "Like": 146.02, "Share": 146.72, "Subscribe": 148.96};/*EP27E*/
+/*EP27STAGE*/
+/* ChatGPT GLBs used as delivered (bottom-centre origin, front +Z, metres): uniform scale + placement only. */
+function ep27dev(T,key,SC){const src=window.EP27G&&window.EP27G[key];const w=new T.Group();w.size=new T.Vector3(.1,.1,.1);w.mods=[];w.node=()=>null;w.dev=w;if(!src){console.warn('EP27 missing GLB',key);return w}const g=src.clone(true);g.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true}});w.add(g);w.scale.setScalar(SC);w.dev=g;
+  w.node=n=>{let r=null;g.traverse(o=>{if(!r&&o.name===n)r=o});return r};g.updateMatrixWorld(true);w.size=new T.Box3().setFromObject(g).getSize(new T.Vector3());
+  w.mods=[];g.traverse(o=>{const m=/^module_(\d+)$/.exec(o.name);if(m){o.userData.p0=o.position.clone();w.mods[+m[1]-1]=o}});return w}
+function ep27size(key){const T=window.THREE,g=window.EP27G&&window.EP27G[key];if(!g||!T)return[.15,.1];const s=new T.Box3().setFromObject(g).getSize(new T.Vector3());return[s.x,s.y]}
+const SEIO={meb:r=>['%I0.'+r,'%M'+r,'%Q0.'+r],me:r=>[['xStart','xSensor','xAuto','xReset'][r],['xStop','xRun','xDone','xFault'][r],['qMotor','qLamp','qValve','qHorn'][r]],ce:r=>['%I0.1.'+r,'%M'+r,'%Q0.2.'+r],zel:r=>['I'+(r+1),'M'+(r+1),'Q'+(r+1)],
+  cx:r=>['0.0'+r,'W0.0'+r,'100.0'+r],sys:r=>[['Start_PB','Box_Sensor','Auto_Mode','Reset_PB'][r],['Stop_PB','Motor_Run','Count_Done','Fault'][r],['Conveyor_Motor','Run_Lamp','Count_Lamp','Alarm_Horn'][r]]};
+const SW27=[['EcoStruxure Machine Expert – Basic','#15803d',['M221 · TM221CE16R','Programming · Rung 0','TM3 I/O','Memory · %M'],'meb'],['EcoStruxure Machine Expert','#15803d',['Application','POU · PLC_PRG','Devices · M241','Task Configuration'],'me'],['EcoStruxure Control Expert','#166534',['Station · M580','Program · MAST','Config · rack','Variables'],'ce'],['Zelio Soft','#0f766e',['Zelio SR3B261BD','Ladder','Inputs I1–IB','Outputs Q1–QA'],'zel'],
+  ['CX-Programmer','#1e3a8a',['CP1E-N40DR-A','Program · Section1','Symbols','IO Table'],'cx'],['Sysmac Studio','#1e40af',['NX102 · new_Controller_0','Programs · Program0','Global Variables','EtherCAT'],'sys']];
+function g3Stage27(){const B=g3Base('#0b1220'),{T,S,cam,M,box,cyl,label}=B;cam.fov=30;cam.updateProjectionMatrix();B.hemi.intensity=.4;B.key.intensity=1.1;
+  S.fog=new T.Fog('#0b1220',8,22);const fl=new T.Mesh(new T.PlaneGeometry(200,40),new T.MeshStandardMaterial({color:'#111827',roughness:.35,metalness:.3}));fl.rotation.x=-Math.PI/2;fl.position.x=30;fl.receiveShadow=true;S.add(fl);
+  const spot=new T.SpotLight('#ffffff',14,12,.5,.6,1.2);S.add(spot,spot.target);const acc=new T.PointLight('#22c55e',5,6);S.add(acc);
+  const ped=(x,z,r=.42,h=.42)=>{cyl(r,r+.03,h,M('#1f2937',{r:.3,m:.4}),x,h/2,z);const ring=new T.Mesh(new T.TorusGeometry(r+.005,.006,8,64),new T.MeshBasicMaterial({color:'#4ade80'}));ring.rotation.x=Math.PI/2;ring.position.set(x,h,z);S.add(ring);return h};
+  const txt=(t,w,h,x,y,z,col='#cbd5e1',size=60)=>{const L=label(t,w,h,x,y,z,S,{size,color:col});L.rotation.x=-Math.PI/2;return L};
+  const SC=3,I={};const halo=g=>{const bb=new T.Box3().setFromObject(g),sz=bb.getSize(new T.Vector3()),ct=bb.getCenter(new T.Vector3());const r=new T.Mesh(new T.RingGeometry(Math.max(sz.x,sz.z)*.62,Math.max(sz.x,sz.z)*.62+.025,64),new T.MeshBasicMaterial({color:'#4ade80',transparent:true,opacity:0}));r.rotation.x=-Math.PI/2;r.position.set(ct.x,bb.min.y+.003,ct.z);S.add(r);return r};
+  const reg=(id,g,tag)=>{S.add(g);g.updateMatrixWorld(true);I[id]={g,r:halo(g),y0:g.position.y};if(tag){const bb=new T.Box3().setFromObject(g);txt(tag,.75,.08,(bb.min.x+bb.max.x)/2,.01,bb.max.z+.16)}return g};
+  const dev=(id,key,x,y,z,o={})=>{const g=ep27dev(T,key,(o.s||1)*SC);g.position.set(x,y,z);return reg(id,g,o.tag)};
+  const box2=(t,sub)=>{const g=new T.Group();const k=new T.Mesh(new T.BoxGeometry(.22,.27,.2),M('#64748b',{r:.5}));k.position.y=.135;k.castShadow=true;g.add(k);label(t,.21,.05,0,.2,.101,g,{size:42,color:'#f8fafc'});if(sub)label(sub,.2,.04,0,.13,.101,g,{size:34,color:'#e2e8f0'});return g};
+  const lapScreens=SW27.map(([t,b,tr,io])=>cv24(T,'laptop',300,190,{title:t,bar:b,tree:tr,net:io==='me'||io==='sys',io:SEIO[io]}));
+  const tube=(A,Bv,col)=>{if(![A.x,A.z,Bv.x,Bv.z].every(Number.isFinite))return{cu:{getPoint:()=>new T.Vector3()},mt:{},ps:[]};const cu=new T.CatmullRomCurve3([A,new T.Vector3(A.x,A.y,A.z+.25),new T.Vector3(Bv.x,Bv.y,Bv.z+.25),Bv]);const mt=new T.MeshStandardMaterial({color:col,emissive:col,emissiveIntensity:.2});S.add(new T.Mesh(new T.TubeGeometry(cu,50,.011,8),mt));const ps=[];for(let i=0;i<3;i++){const p=new T.Mesh(new T.SphereGeometry(.02,12,8),new T.MeshBasicMaterial({color:'#f8fafc'}));p.visible=false;S.add(p);ps.push(p)}return{cu,mt,ps}};
+  const anc=g=>{const bb=new T.Box3().setFromObject(g);return new T.Vector3((bb.min.x+bb.max.x)/2,.33,bb.max.z+.04)};const links={};
+  /* HOOK x=-14: brands talking Modbus to a Modicon PLC */
+  const HX=-14;const hp=dev('h_m221','m221',HX,ped(HX,0,.45,.35),0,{tag:'MODICON'});[['Delta',-1.9],['Mitsubishi',-1.0],['Siemens',1.0],['Allen-Bradley',1.9]].forEach(([t,dx],i)=>{const b=box2(t,'Modbus');b.position.set(HX+dx,ped(HX+dx,.3,.25,.32),.3);reg('h_b'+i,b);links['hb'+i]=tube(anc(b),anc(hp),'#f59e0b')});
+  /* SCHNEIDER LINEUP x=0 */
+  const LX=0;[['s_plc','m221',-1.6,'MODICON'],['s_hmi','harmony',-.55,'HARMONY'],['s_drv','altivar',.45,'ALTIVAR'],['s_zel','zelio',1.4,'ZELIO']].forEach(([id,k,x,t])=>dev(id,k,LX+x,ped(LX+x,0,.4,.32),0,{tag:t}));
+  /* SCHNEIDER LEVELS x=8 */
+  const VX=8;dev('v_221','m221',VX-1.9,ped(VX-1.9,0,.36,.3),0,{tag:'M221'});dev('v_241','m241',VX-.95,ped(VX-.95,0,.3,.42),0,{tag:'M241'});dev('v_251','m251',VX-.35,ped(VX-.35,0,.25,.42),0,{tag:'M251'});dev('v_262','m262',VX+.2,ped(VX+.2,0,.25,.42),0,{tag:'M262'});dev('v_340','m340',VX+1.0,ped(VX+1.0,0,.45,.55),0,{tag:'M340'});dev('v_580','m580',VX+2.05,ped(VX+2.05,0,.55,.55),0,{tag:'M580'});
+  /* HERO x=16 */
+  const HX2=16,PH=ped(HX2,0,.6);const heroes={};
+  const CO={m221:[['anchor_cpu','M221 nano PLC',-1],['anchor_tm3','TM3 I/O module',1],['anchor_inputs','Inputs · %I0.0',-1]],m580:[['anchor_cpu','M580 CPU',-1],['anchor_backplane','Ethernet backplane',1]],
+    zelio:[['anchor_display','Zelio smart relay',1]],cp1e:[['anchor_in','Input · 0.00',-1],['anchor_out','Output · 100.00',1]],nx1p2:[['anchor_ethercat','EtherCAT port',-1],['anchor_ethernetip','EtherNet/IP port',1]],nx102:[['anchor_ethercat','EtherCAT port',-1],['anchor_ethernetip','EtherNet/IP port',1]],
+    'omron-classics':[['anchor_relay','Relay',-1],['anchor_timer','Timer',-1],['anchor_tempctrl','Temperature controller',1],['anchor_sensor','Sensor',1]]};
+  const mkHero=key=>{const w=new T.Group();const g=ep27dev(T,key,SC);g.position.y=PH;w.add(g);w.position.x=HX2;w.visible=false;S.add(w);w.g=g;const sz=g.size.clone().multiplyScalar(SC);w.hw=sz.x/2;w.hh=sz.y;
+    const L=CO[key]||[],cnt={'-1':0,'1':0},tot={'-1':0,'1':0};L.forEach(c=>tot[c[2]]++);w.updateMatrixWorld(true);const inv=new T.Matrix4().copy(w.matrixWorld).invert();
+    w.co=L.map(([node,t,side])=>{const n=g.node(node),p=new T.Vector3();if(n){n.updateMatrixWorld(true);n.getWorldPosition(p);p.applyMatrix4(inv)}const k=cnt[side]++,nn=tot[side];
+      const ex=side*(w.hw+.04),ey=PH+w.hh*(nn<2?.6:(.88-.76*(k+.5)/nn)),ez=p.z+.06;
+      const dot=new T.Mesh(new T.SphereGeometry(.009,12,8),new T.MeshBasicMaterial({color:'#facc15'}));dot.position.copy(p);const ln=new T.Line(new T.BufferGeometry().setFromPoints([p.clone(),new T.Vector3(ex,ey,ez)]),new T.LineBasicMaterial({color:'#facc15'}));
+      const LS=Math.max(1,w.hw/.28),LW=.32*LS,cx=ex+side*(LW/2+.01);const lb=label(t,LW,.0675*LS,cx,ey,ez,S,{size:Math.min(44,Math.floor(1050/t.length)),color:'#fde68a'});S.remove(lb);const bg=new T.Mesh(new T.PlaneGeometry(LW+.015*LS,.045*LS),new T.MeshBasicMaterial({color:'#0f172a',transparent:true,opacity:.9}));bg.position.set(cx,ey,ez-.001);
+      const grp=new T.Group();grp.add(dot,ln,bg,lb);grp.visible=false;w.add(grp);grp.bills=[bg,lb];return grp});heroes[key]=w;return w};
+  ['m221','m580','quantum','premium','zelio','omron-classics','cp1e','cp2e','cj2','nx1p2','nx102','nj'].forEach(mkHero);
+  /* OLD x=24: Quantum / Premium -> M580 */
+  const OX=24;dev('o_q','quantum',OX-1.25,ped(OX-1.25,0,.6,.35),0,{tag:'QUANTUM'});dev('o_p','premium',OX,ped(OX,0,.6,.35),0,{tag:'PREMIUM'});dev('o_580','m580',OX+1.25,ped(OX+1.25,0,.55,.35),0,{tag:'M580'});
+  /* SOFTWARE x=32 */
+  const SX=32;ped(SX,0,.6,.35);const lap=new T.Group();lap.position.set(SX,.35,0);S.add(lap);{const b=new T.Mesh(new T.BoxGeometry(.9,.03,.6),M('#2a2c30',{r:.4,m:.3}));b.position.y=.015;lap.add(b);const kb=new T.Mesh(new T.PlaneGeometry(.78,.3),M('#18191c',{r:.7}));kb.rotation.x=-Math.PI/2;kb.position.set(0,.031,.05);lap.add(kb)}
+  const lid=new T.Group();lid.position.set(0,.03,-.29);lid.rotation.x=-.18;lap.add(lid);{const lb=new T.Mesh(new T.BoxGeometry(.9,.58,.02),M('#2a2c30',{r:.4,m:.3}));lb.position.y=.29;lid.add(lb)}const scr=new T.Mesh(new T.PlaneGeometry(.86,.545),new T.MeshBasicMaterial({map:lapScreens[0]}));scr.position.set(0,.29,.011);lid.add(scr);
+  /* SCHNEIDER NETWORK x=40 */
+  const NX=40;const n580=dev('n_580','m580',NX-.4,ped(NX-.4,0,.5,.32),0);const nh=dev('n_hmi','harmony',NX-1.6,ped(NX-1.6,0,.35,.32),0);const na=dev('n_atv','altivar',NX+.75,ped(NX+.75,0,.3,.32),0);const n241=dev('n_241','m241',NX+1.6,ped(NX+1.6,0,.3,.32),0);const nob=box2('OLD MACHINE','serial');nob.position.set(NX+2.5,ped(NX+2.5,0,.3,.32),0);reg('n_old',nob);
+  links.tcp1=tube(anc(n580),anc(nh),'#22c55e');links.tcp2=tube(anc(n580),anc(na),'#22c55e');links.ser=tube(anc(n241),anc(nob),'#f59e0b');links.can=tube(anc(na),anc(n241),'#a855f7');
+  /* OMRON CLASSICS x=48 is a hero; OMRON LEVELS x=56 */
+  const OL=56;dev('w_cp1e','cp1e',OL-1.9,ped(OL-1.9,0,.38,.3),0,{tag:'CP1E'});dev('w_cp2e','cp2e',OL-1.05,ped(OL-1.05,0,.34,.3),0,{tag:'CP2E'});dev('w_cj2','cj2',OL-.1,ped(OL-.1,0,.45,.42),0,{tag:'CJ2'});dev('w_nx1','nx1p2',OL+.8,ped(OL+.8,0,.38,.55),0,{tag:'NX1P2'});dev('w_nx102','nx102',OL+1.5,ped(OL+1.5,0,.25,.55),0,{tag:'NX102'});dev('w_nj','nj',OL+2.15,ped(OL+2.15,0,.32,.55),0,{tag:'NJ'});
+  /* OMRON NETWORK x=64 */
+  const ON=64;const o102=dev('m_102','nx102',ON-.5,ped(ON-.5,0,.35,.32),0);const osv=dev('m_sv','omron-servo',ON+.6,ped(ON+.6,0,.4,.32),0);const onx=dev('m_nx1','nx1p2',ON-1.6,ped(ON-1.6,0,.38,.32),0);
+  links.ecat=tube(anc(o102),anc(osv),'#06b6d4');links.eip=tube(anc(o102),anc(onx),'#22c55e');
+  const step=(k,tl,d)=>k?k.reduce((a,b)=>tl>=b[0]?b[1]:a,d):d;let heroT=0,heroCur='';
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.25;
+    const hid=step(e.hero,tl,'');if(hid!==heroCur){heroCur=hid;heroT=(e.hero||[]).reduce((a,b)=>tl>=b[0]?b[0]:a,0)}
+    Object.entries(heroes).forEach(([id,w])=>{const on=id===hid;w.visible=on;if(!on)return;const k=Math.min(1,(tl-heroT)/.7),ez=1-Math.pow(1-k,3);w.position.y=(1-ez)*-.25;w.rotation.y=(1-ez)*-.9+.1*Math.sin((tl-heroT)*.35);
+      const mj=e.modJoin&&e.modJoin[id]?e20u(e.modJoin[id],tl):1;if(id==='m221')w.g.mods.forEach((m,i)=>{if(m)m.position.x=m.userData.p0.x+(1-mj)*.05*(i+1)});
+      const cq=(e.coT&&e.coT[id])||[];w.co.forEach((g,i)=>{g.visible=cq.some(([t,j])=>j===i&&tl>=t);g.bills.forEach(b=>b.quaternion.copy(cam.quaternion).premultiply(w.quaternion.clone().invert()))})});
+    const hl=step(e.hl,tl,'');Object.entries(I).forEach(([k,o])=>{const on=hl.split(',').includes(k);o.r.material.opacity=on?.9:0;o.g.position.y=o.y0+(on?.02+.008*Math.sin(tl*5):0)});
+    const nl=step(e.net,tl,'');Object.entries(links).forEach(([k,o])=>{const on=nl.split(',').includes(k);o.mt.emissiveIntensity=on?1.2:.15;o.ps.forEach((p,i)=>{p.visible=on;if(on)p.position.copy(o.cu.getPoint((tl*.5+i/3)%1))})});
+    scr.material.map=lapScreens[step(e.sw,tl,0)];
+    g3camKeys(cam,e.cam||[[0,0,1.2,2.6,0,.75,0]],tl);spot.position.set(cam.position.x+.5,3.2,1.6);spot.target.position.set(cam.position.x,.6,0);acc.position.set(cam.position.x-1.2,1.2,-1)}}}
+G3_BUILD.stage27=g3Stage27;
+/*EP27STAGEE*/
+/*EP27BUILD*/
+async function buildEp27(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.EP27G_READY}catch(_){}
+  const A=EP27_A,NARR=EP27_NARR,END=NARR+.4,KE=EP27_K;S.g3q=.9;
+  const s=newScene({name:'EP27 – Schneider + Omron overview',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,card}=K,RED=NG.red,BLU=NG.blue,SE='#15803d',OM='#1d4ed8',PUR='#7c3aed',DK='#1e293b';
+  const PS=k=>EP27_ON[k]!=null?Math.max(0,EP27_ON[k]-.12):0,PE=k=>k>=14?END:PS(k+1);
+  const k=(n,d)=>KE[n]!=null?KE[n]:d;
+  const chip=(t,win,bg=SE,o={})=>card(o.x??28,o.y??22,o.w||Math.min(900,70+t.length*17),62,t,[win[0],win[1]-.05],{bg,size:28,color:'#fff',...o});
+  const info=(t,win,o={})=>card(o.x??28,o.y??96,o.w||Math.min(640,60+t.length*14),60,t,[win[0],win[1]-.05],{size:22,bg:o.bg||DK,color:'#fff'});
+  const c7=(t,v)=>[t,...v.slice(1)],V=(x,y,z,lx,ly,lz)=>[0,x,y,z,lx,ly,lz];
+  const hold=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){r.push([ks[i][0]-.03,...ks[i-1].slice(1)]);r.push(ks[i])}return r};
+  const cutK=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){const p=r[r.length-1],q=ks[i];if(Math.abs(q[1]-p[1])>2.5&&q[0]-p[0]>.05)r.push([q[0]-.03,...p.slice(1)]);r.push(q)}return r};
+  const st=(win,o)=>ng('g3',{shot:'stage27',share:'s27',x:0,y:0,w:W,h:H,noPop:true,hero:[[-1e3,'']],net:[[-1e3,'']],hl:[[-1e3,'']],...o,cam:o.cam&&cutK(o.cam)},win);
+  const heroCam=id=>{const[w,h]=ep27size(id),hw=w*3/2,hy=.42+h*3/2,LS=Math.max(1,hw/.28),d=Math.max(.95,(hw+.08+.34*LS)/.39,h*3*2.6);return V(16,hy+.08,d,16,hy,0)};
+  const hero=(win,list,o={})=>st(win,{hero:list,cam:list.map(([t,id],i)=>c7(t+(i?.02:0),heroCam(id))),coT:o.coT,modJoin:o.modJoin});
+  const devCam=x=>V(x,.9,1.8,x,.48,0),HOOK=V(-14,1.3,4.2,-14,.5,.1),SLINE=V(-.1,1.25,4.2,-.1,.5,0),SLEV=V(8.1,1.45,4.6,8.1,.65,0),OLD=V(24,1.2,3.9,24,.55,0),SWC=V(31.55,1.05,1.95,31.55,.62,0),SNET=V(40.4,1.4,5.0,40.4,.4,.2),OLEV=V(56.1,1.4,4.6,56.1,.65,0),ONET=V(63.75,1.2,3.6,63.75,.4,.2);
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[0,END]);
+  /* P0 hook */
+  st([0,PS(1)],{net:[[0,''],[k('Modbus',T(0,1))-.05,'hb0,hb1,hb2,hb3']],hl:[[0,''],[k('Modicon',T(0,3)+3)-.05,'h_m221']],cam:[c7(0,HOOK),c7(k('Modicon',T(0,3)+3)-.05,V(-14,1.0,2.0,-14,.55,0))]});
+  chip('Modbus',[k('Modbus',T(0,1))-.05,T(0,3)],'#b45309');chip('1979 · Modicon',[T(0,3)+1.5,T(0,4)],'#b45309');chip('Modicon = Schneider Electric',[k('Schneider Electric',T(0,4)+.5)-.05,T(0,5)]);
+  card(300,230,680,110,'PLC BRAND SERIES · PART 5',[T(0,5)-.05,PE(0)],{bg:'#f8fafc',size:44});card(340,360,600,110,'SCHNEIDER ELECTRIC',[k('Schneider Electric title',T(0,6))-.05,PE(0)],{bg:SE,size:46,color:'#fff'});
+  /* P1 families */
+  const fam=[[T(1,1)+.78,'s_plc','Modicon','PLC',-1.6],[k('Harmony',T(1,2)),'s_hmi','Harmony','HMI',-.55],[k('Altivar',T(1,3)),'s_drv','Altivar','Drive',.45],[k('Zelio smart relay',T(1,4)),'s_zel','Zelio','Smart relay',1.4]];
+  st([PS(1),PE(1)],{hl:[[0,''],...fam.map(f=>[f[0]-.05,f[1]])],cam:[c7(PS(1),SLINE),...hold(fam.map(f=>c7(f[0]-.05,devCam(f[4]))))]});chip('Schneider Electric · France',[PS(1),fam[0][0]-.05]);
+  fam.forEach(([t,,n,d],i)=>{const t1=i<3?fam[i+1][0]-.05:PE(1);card(380,560,520,90,n,[t-.05,t1],{bg:SE,size:46,color:'#fff'});card(440,660,400,48,d,[t-.05,t1],{size:22,bg:DK,color:'#e2e8f0'})});
+  /* P2 levels */
+  const lv=[[k('M221',T(2,1)),'v_221'],[k('M241',T(2,2)),'v_241'],[k('M251',T(2,2)+1),'v_241,v_251'],[k('M262',T(2,2)+2),'v_241,v_251,v_262'],[k('M340',T(2,3)),'v_340'],[k('M580',T(2,3)+1),'v_340,v_580']];
+  st([PS(2),PE(2)],{hl:[[0,''],...lv.map(l=>[l[0]-.05,l[1]])],cam:[c7(PS(2),SLEV)]});chip('Modicon PLC · 3 levels',[PS(2),PE(2)]);
+  [['M221 · small machine',lv[0][0],BLU],['M241 · M251 · M262 · advanced',lv[1][0],PUR],['M340 · M580 · big plant',lv[4][0],SE]].forEach(([n,t,c],i)=>card(30+i*420,600,400,80,n,[t-.05,PE(2)],{bg:c,size:22,color:'#fff'}));
+  /* P3 M221 */
+  hero([PS(3),PE(3)],[[PS(3),'m221']],{coT:{m221:[[k('M221',T(3,0))+.1,0],[k('TM3 I/O',T(3,1))-.05,1],[k('%I0.0',T(3,2))-.05,2]]},modJoin:{m221:[[0,0],[k('TM3 I/O',T(3,1))-.2,0],[k('TM3 I/O',T(3,1))+.6,1,'e']]}});
+  chip('M221 · nano PLC',[PS(3),PE(3)],BLU);['%I0.0','%Q0.0','%M0'].forEach((t,i)=>card(40+i*230,560,210,70,t,[k('%I0.0',T(3,2))-.05+i*.3,PE(3)],{size:32,bg:'#334155',color:'#fde68a'}));
+  /* P4 M580 */
+  hero([PS(4),T(4,2)],[[PS(4),'m580']],{coT:{m580:[[T(4,0)+.3,0],[k('Backplane',T(4,1))-.05,1]]}});chip('M580 · high end',[PS(4),T(4,2)]);info('Ethernet on the backplane',[k('Ethernet backplane',T(4,1)+.8)-.05,T(4,2)]);
+  st([T(4,2)-.05,PE(4)],{hl:[[0,''],[k('Quantum',T(4,2))-.05,'o_q'],[k('Premium',T(4,2)+1)-.05,'o_q,o_p'],[T(4,2)+2,'o_580']],cam:[c7(T(4,2)-.05,OLD)]});chip('Old Quantum · Premium → M580',[T(4,2)-.05,PE(4)],'#475569');
+  /* P5 software */
+  const sw=[[k('EcoStruxure Machine Expert Basic',T(5,1)),0,'Machine Expert – Basic','M221 · free'],[k('Machine Expert',T(5,3)),1,'Machine Expert','M241 · M251 · M262'],[k('Control Expert',T(5,4)),2,'Control Expert','M340 · M580 (was Unity Pro)'],[k('Zelio Soft',T(5,6)),3,'Zelio Soft','Zelio']];
+  st([PS(5),PE(5)],{sw:[[0,0],...sw.map(x=>[x[0]-.05,x[1]])],cam:[c7(PS(5),SWC)]});chip('Software',[PS(5),PE(5)]);
+  sw.forEach(([t,,n,d],i)=>{card(28,96+i*76,300,66,n,[t-.05,PE(5)],{bg:SE,size:n.length>18?20:24,color:'#fff'});card(338,96+i*76,280,66,d,[t+.15,PE(5)],{size:n==='Control Expert'?16:19,bg:DK,color:'#e2e8f0'})});
+  info('Free download',[k('Machine Expert Basic',T(5,2))+.4,T(5,3)],{x:640,y:96,w:240,bg:'#b45309'});
+  /* P6 Schneider network */
+  st([PS(6),PE(6)],{net:[[0,''],[k('Modbus TCP',T(6,0)+1.5)-.05,'tcp1,tcp2'],[k('Modbus serial',T(6,2)+.5)-.05,'tcp1,tcp2,ser'],[k('CANopen',T(6,2)+1.5)-.05,'tcp1,tcp2,ser,can']],hl:[[0,''],[k('Modbus serial',T(6,2)+.5)-.05,'n_old'],[k('CANopen',T(6,2)+1.5)-.05,'n_241,n_atv']],cam:[c7(PS(6),SNET)]});
+  chip('Network',[PS(6),PE(6)]);card(28,96,400,60,'Modbus TCP · on Ethernet',[k('Modbus TCP',T(6,0)+1.5)-.05,PE(6)],{size:22,bg:'#166534',color:'#fff'});card(28,164,340,60,'Modbus serial',[k('Modbus serial',T(6,2)+.5)-.05,PE(6)],{size:22,bg:'#b45309',color:'#fff'});card(28,232,300,60,'CANopen',[k('CANopen',T(6,2)+1.5)-.05,PE(6)],{size:22,bg:'#6b21a8',color:'#fff'});
+  /* P7 Omron intro */
+  const oc=[[k('MY2N relay',T(7,3)),0],[k('H3CR timer',T(7,3)+.8),1],[k('E5CC temperature controller',T(7,3)+1.6),2],[k('E3Z sensor',T(7,3)+2.6),3]];
+  hero([PS(7),PE(7)],[[PS(7),'omron-classics']],{coT:{'omron-classics':oc.map(([t,i])=>[t-.05,i])}});chip('Omron · Japan',[k('Omron',T(7,1))-.05,PE(7)],OM);
+  /* P8 Omron levels */
+  const ol=[[k('CP1E',T(8,1)),'w_cp1e'],[k('CP2E',T(8,1)+1),'w_cp1e,w_cp2e'],[k('CJ series',T(8,2)),'w_cj2'],[k('NX1P2',T(8,3)+1),'w_nx1'],[k('NX102',T(8,3)+2),'w_nx1,w_nx102'],[k('NJ',T(8,3)+3),'w_nx1,w_nx102,w_nj']];
+  st([PS(8),PE(8)],{hl:[[0,''],...ol.map(l=>[l[0]-.05,l[1]])],cam:[c7(PS(8),OLEV)]});chip('Omron PLC · 3 levels',[PS(8),PE(8)],OM);
+  [['CP1E · CP2E · small machine',k('CP series',T(8,1)),BLU],['CJ · modular',k('CJ series',T(8,2)),PUR],['Sysmac · NX1P2 · NX102 · NJ',k('Sysmac',T(8,3)),OM]].forEach(([n,t,c],i)=>card(30+i*420,600,400,80,n,[t-.05,PE(8)],{bg:c,size:21,color:'#fff'}));
+  /* P9 addressing */
+  hero([PS(9),T(9,3)],[[PS(9),'cp1e']],{coT:{cp1e:[[k('0.00',T(9,1))-.05,0],[k('100.00',T(9,2))-.05,1]]}});chip('CP1E · channel.bit',[PS(9),T(9,3)],OM);
+  card(40,560,240,70,'0.00',[k('0.00',T(9,1))-.05,T(9,3)],{size:34,bg:'#334155',color:'#fde68a'});card(300,560,260,70,'100.00',[k('100.00',T(9,2))-.05,T(9,3)],{size:34,bg:'#334155',color:'#fde68a'});
+  hero([T(9,3)-.05,PE(9)],[[T(9,3)-.05,'nx102']]);chip('Sysmac · variable names',[T(9,3)-.05,PE(9)],OM);['Start_PB','Conveyor_Motor'].forEach((t,i)=>card(40+i*340,560,320,64,t,[T(9,3)+.6,PE(9)],{size:26,bg:'#1e3a8a',color:'#fff'}));
+  /* P10 Omron software */
+  const osw=[[k('CX-Programmer',T(10,1)),4,'CX-Programmer','CP · CJ'],[k('CX-One',T(10,2)),4,'CX-One','package'],[k('Sysmac Studio',T(10,3)),5,'Sysmac Studio','NX · NJ']];
+  st([PS(10),PE(10)],{sw:[[0,4],...osw.map(x=>[x[0]-.05,x[1]])],cam:[c7(PS(10),SWC)]});chip('Software',[PS(10),PE(10)],OM);
+  osw.forEach(([t,,n,d],i)=>{card(28,96+i*76,300,66,n,[t-.05,PE(10)],{bg:OM,size:24,color:'#fff'});card(338,96+i*76,200,66,d,[t+.15,PE(10)],{size:20,bg:DK,color:'#e2e8f0'})});
+  ['Logic','Motion','Safety','HMI'].forEach((t,i)=>card(40+i*200,600,180,56,t,[T(10,4)+i*.6,PE(10)],{size:22,bg:'#334155',color:'#fff'}));
+  /* P11 Omron network */
+  st([PS(11),PE(11)],{net:[[0,''],[k('EtherCAT',T(11,0)+1.5)-.05,'ecat'],[k('EtherNet/IP',T(11,2)+.3)-.05,'ecat,eip']],hl:[[0,''],[k('1S servo',T(11,1))-.05,'m_sv'],[k('EtherNet/IP',T(11,2)+.3)-.05,'m_nx1']],cam:[c7(PS(11),ONET)]});
+  chip('Network',[PS(11),PE(11)],OM);card(28,96,380,60,'EtherCAT · fast · servo, I/O',[k('EtherCAT',T(11,0)+1.5)-.05,PE(11)],{size:21,bg:'#0e7490',color:'#fff'});card(28,164,300,60,'EtherNet/IP',[k('EtherNet/IP',T(11,2)+.3)-.05,PE(11)],{size:22,bg:'#166534',color:'#fff'});
+  /* P12 comment */
+  st([PS(12),PE(12)],{hl:[[0,''],[T(12,0)+1.09,'v_221,v_580'],[T(12,0)+2.71,'']],cam:[c7(PS(12),SLEV),c7(T(12,0)+2.71,OLEV)]});
+  card(240,560,800,80,'Schneider or Omron in your factory?',[T(12,0)-.05,PE(12)],{size:28,bg:'#f8fafc'});card(440,650,400,56,'Comment below',[T(12,1)-.05,PE(12)],{size:24,bg:BLU,color:'#fff'});
+  /* P13 CTA */
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[PS(13),PE(13)]);ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(13),PE(13)]);
+  card(800,130,420,90,'LIKE',[k('Like',T(13,0)+1.5),PE(13)],{bg:BLU,size:40,color:'#fff'});card(800,240,420,90,'SHARE',[k('Share',T(13,0)+2.3),PE(13)],{bg:NG.teal,size:40,color:'#fff'});card(800,350,420,100,'SUBSCRIBE',[k('Subscribe',T(13,1)+1),PE(13)],{bg:RED,size:44,color:'#fff'});
+  /* P14 next */
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0b1220',noPop:true},[PS(14),END]);card(340,200,600,90,'NEXT VIDEO',[PS(14),END],{bg:'#f8fafc',size:38});card(290,320,700,120,'REAL SOFTWARE PRACTICAL',[T(14,0)+.8,END],{bg:'#b45309',size:40,color:'#fff'});card(290,480,700,76,'Write the program · run it in a simulator',[T(14,1)-.05,END],{size:24,bg:DK,color:'#e2e8f0'});
+  s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+/*EP27BUILDE*/
 async function buildEp23Assets(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
   const L=['dvp_es2','dvp_ss2','as_cpu','as_io','ah_rack','hmi','vfd','servo_drive','servo_motor','temp_ctrl','psu'],END=L.length*4,s=newScene({name:'EP22 assets',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
   L.forEach((a,i)=>s.els.push({id:uid++,type:'ngd',kind:'g3',shot:'assets22',a,x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win:[i*4,i*4+4]}));
@@ -10022,6 +10166,7 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep24')return buildEp24();
   if(key==='ep25')return buildEp25();
   if(key==='ep26')return buildEp26();
+  if(key==='ep27')return buildEp27();
   if(key==='ep21')return buildEp21();
   if(key==='ep21s')return buildEp21Short();
   if(key==='ep20')return buildEp20();
