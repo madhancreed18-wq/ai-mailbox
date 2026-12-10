@@ -1,0 +1,18 @@
+{
+  "audio": "ep5.wav",
+  "library_original_filename": "ep4.wav",
+  "sha256": "e2da03f8df28dee23aec4a725419dd0a4e2dd2896aaf14136648afbe144e79f2",
+  "duration_seconds": 155.6,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "size_bytes": 7468844,
+  "script_blob_sha": "97f3a9fd377a7fdefdc01a0cec2444930a93bd06",
+  "paragraphs": 15,
+  "sentences": 59,
+  "key_events": 75,
+  "timing_method": "Chunked Tamil ASR, targeted English ASR recovery, and manual mapping to the revised script. Timestamps are estimates.",
+  "notes": [
+    "For the last CTA sentence, the longer script wording is preserved. The ASR captures a shorter audible subscribe ending; the timing covers the audible CTA window.",
+    "Generic relay, timer, temperature controller, sensor and servo cues mark the corresponding illustrations; their catalogue numbers are not spoken."
+  ]
+}

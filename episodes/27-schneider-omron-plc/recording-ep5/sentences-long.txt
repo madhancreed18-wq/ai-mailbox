@@ -1,0 +1,59 @@
+0|0|0.00|2.86|Ellaa brand video-laiyum oru vaarthai thirumba thirumba vandhuchu.
+1|0|2.86|3.78|Modbus.
+2|0|3.78|6.54|Matha brand device-oda pesa, Modbus.
+3|0|6.54|11.02|Andha Modbus-ai nineteen seventy nine-la kondu vandhadhu Modicon.
+4|0|11.02|12.66|Ippo adhu Schneider Electric.
+5|0|12.66|15.02|PLC Brand Series, Part 5.
+6|0|15.02|16.28|Schneider Electric.
+7|1|16.28|18.38|Schneider Electric, oru France company.
+8|1|18.38|20.06|PLC-ku Modicon.
+9|1|20.06|21.40|HMI-ku Harmony.
+10|1|21.40|22.98|Drive-ku Altivar.
+11|1|22.98|24.86|Chinna logic-ku Zelio smart relay.
+12|2|25.46|28.12|Modicon PLC-ai moonu level-aa paakalaam.
+13|2|28.12|30.00|Chinna machine-ku M two two one.
+14|2|30.00|34.52|Advanced machine-ku M two four one, M two five one, M two six two.
+15|2|34.52|37.60|Periya plant-ku M three forty, M five eighty.
+16|3|38.30|40.68|M two two one, oru nano PLC.
+17|3|40.68|43.22|Pakkathula T M three I/O module serthukkalaam.
+18|3|43.22|46.33|Idhula address, percent I zero point zero maadhiri irukkum.
+19|4|46.78|49.92|M five eighty, Schneider-oda high end PLC.
+20|4|49.92|52.04|Idhula backplane-laye Ethernet odum.
+21|4|52.04|55.08|Pazhaya Quantum, Premium plant-ku idhu dhaan replacement.
+22|5|55.76|57.26|Ippo software.
+23|5|57.26|60.50|M two two one-ku Eco Struxure Machine Expert Basic.
+24|5|60.50|62.46|Idhai free-aa download pannalaam.
+25|5|62.46|66.32|M two four one, M two five one, M two six two-ku Machine Expert.
+26|5|66.32|69.38|M three forty, M five eighty-ku Control Expert.
+27|5|69.38|71.56|Idhoda pazhaya peyar Unity Pro.
+28|5|71.56|74.02|Zelio-ku Zelio Soft.
+29|6|74.08|77.18|Network-la Schneider-oda main, Modbus TCP.
+30|6|77.18|79.18|Idhu Ethernet cable mela odum.
+31|6|79.18|82.24|Pazhaya machine-la Modbus serial, CANopen paathirupeenga.
+32|7|83.00|84.10|Schneider mudinjudhu.
+33|7|84.10|85.06|Ippo Omron.
+34|7|85.06|86.98|Omron oru Japan company.
+35|7|86.98|92.16|Relay, timer, temperature controller, sensor, ivai ellaam Omron romba famous.
+36|7|92.16|93.68|PLC-um pannuraanga.
+37|8|94.20|96.20|Omron PLC-um moonu level.
+38|8|96.20|100.28|Chinna machine-ku CP series, CP one E, CP two E.
+39|8|100.28|102.50|Modular-aa venumna CJ series.
+40|8|102.50|107.10|Pudhu generation Sysmac, NX one P two, NX one oh two, NJ.
+41|9|108.00|110.66|CP one E-la address, channel point bit.
+42|9|110.66|112.36|Input zero point zero zero.
+43|9|112.36|114.48|Output nooru point zero zero.
+44|9|114.48|117.94|Aanaa Sysmac-la address illa, variable peyar dhaan.
+45|10|118.82|120.02|Ippo software.
+46|10|120.02|122.92|CP, CJ series-ku CX-Programmer.
+47|10|122.92|124.90|Idhu CX-One package-la varum.
+48|10|124.90|126.30|Sysmac-ku Sysmac Studio.
+49|10|126.30|131.00|Logic, motion, safety, HMI, ellaam ore software-la.
+50|11|131.00|133.72|Network-la Sysmac-oda main, EtherCAT.
+51|11|133.72|136.80|Servo, I/O ellaam idhula vegamaa pesum.
+52|11|136.80|138.92|Kooda EtherNet IP-um irukku.
+53|12|138.92|142.68|Unga factory-la Schneider PLC-aa, illa Omron PLC-aa?
+54|12|142.68|144.08|Comment-la sollunga.
+55|13|144.08|147.82|Indha video useful-aa irundhaa, like pannunga, share pannunga.
+56|13|147.82|150.34|PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
+57|14|150.34|152.96|Adutha video-la, real software-la practical.
+58|14|152.96|155.48|Program ezhudhi, simulator-la run panni paappom.

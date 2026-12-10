@@ -1,0 +1,76 @@
+start,end,event,note
+2.86,3.78,Modbus,Approximate ASR cue
+6.02,6.54,Modbus,Approximate ASR cue
+7.20,7.90,Modbus,Approximate ASR cue
+9.96,11.02,Modicon,Approximate ASR cue
+11.54,12.66,Schneider Electric,Approximate ASR cue
+15.02,16.28,Schneider Electric title,Approximate ASR cue
+16.28,17.36,Schneider Electric,Approximate ASR cue
+19.16,20.06,Modicon,Approximate ASR cue
+20.68,21.16,Harmony,Approximate ASR cue
+22.00,22.98,Altivar,Approximate ASR cue
+23.74,24.86,Zelio smart relay,Approximate ASR cue
+25.46,26.30,Modicon,Approximate ASR cue
+29.08,30.00,M221,Approximate ASR cue
+31.46,32.46,M241,Approximate ASR cue
+32.46,33.52,M251,Approximate ASR cue
+33.52,34.52,M262,Approximate ASR cue
+35.82,36.74,M340,Approximate ASR cue
+36.88,37.60,M580,Approximate ASR cue
+38.30,39.24,M221,Approximate ASR cue
+41.24,42.14,TM3 I/O,Approximate ASR cue
+44.02,45.48,%I0.0,percent I zero point zero
+46.78,47.82,M580,Approximate ASR cue
+50.22,50.96,Backplane,Approximate ASR cue
+50.96,51.46,Ethernet backplane,Approximate ASR cue
+52.32,53.06,Quantum,Approximate ASR cue
+53.06,53.56,Premium,Approximate ASR cue
+57.26,58.38,M221,Approximate ASR cue
+58.38,60.36,EcoStruxure Machine Expert Basic,Approximate ASR cue
+59.04,60.36,Machine Expert Basic,Approximate ASR cue
+62.46,63.06,M241,Approximate ASR cue
+63.26,64.02,M251,Approximate ASR cue
+64.20,64.88,M262,Approximate ASR cue
+64.98,65.84,Machine Expert,Approximate ASR cue
+66.32,67.12,M340,Approximate ASR cue
+67.34,67.82,M580,Approximate ASR cue
+68.08,68.96,Control Expert,Approximate ASR cue
+69.98,71.16,Unity Pro,Approximate ASR cue
+71.56,72.26,Zelio,Approximate ASR cue
+72.54,73.38,Zelio Soft,Approximate ASR cue
+76.06,77.18,Modbus TCP,Approximate ASR cue
+77.52,78.30,Ethernet cable,Approximate ASR cue
+78.00,78.30,Ethernet cable visual,Approximate ASR cue
+79.98,81.10,Modbus serial,Approximate ASR cue
+81.10,81.60,CANopen,Approximate ASR cue
+84.40,85.06,Omron,Approximate ASR cue
+86.98,87.64,MY2N relay,Generic relay spoken
+87.86,88.50,H3CR timer,Generic timer spoken
+88.50,89.60,E5CC temperature controller,Generic controller spoken
+89.60,90.14,E3Z sensor,Generic sensor spoken
+97.16,97.76,CP series,Approximate ASR cue
+98.20,98.96,CP1E,Approximate ASR cue
+99.14,99.88,CP2E,Approximate ASR cue
+101.42,102.04,CJ series,Approximate ASR cue
+103.58,104.40,Sysmac,Approximate ASR cue
+104.40,105.36,NX1P2,Approximate ASR cue
+104.40,105.36,NX1P2 model,Approximate ASR cue
+105.58,106.48,NX102,Approximate ASR cue
+106.72,107.10,NJ,Approximate ASR cue
+108.00,108.86,CP1E,Approximate ASR cue
+111.34,112.36,0.00,zero point zero zero
+113.16,114.48,100.00,nooru point zero zero
+115.30,115.98,Sysmac,Approximate ASR cue
+121.52,122.36,CX-Programmer,Approximate ASR cue
+123.08,123.68,CX-One,Approximate ASR cue
+125.62,126.30,Sysmac Studio,Approximate ASR cue
+128.74,129.10,HMI,Approximate ASR cue
+133.10,133.72,EtherCAT,Approximate ASR cue
+133.72,134.44,1S servo,Generic servo spoken
+134.68,135.02,I/O,Approximate ASR cue
+137.04,138.18,EtherNet/IP,Approximate ASR cue
+140.06,140.70,Schneider,Approximate ASR cue
+141.68,142.12,Omron,Approximate ASR cue
+146.02,146.32,Like,Approximate ASR cue
+146.72,147.10,Share,Approximate ASR cue
+148.96,150.34,Subscribe,Approximate ASR cue
