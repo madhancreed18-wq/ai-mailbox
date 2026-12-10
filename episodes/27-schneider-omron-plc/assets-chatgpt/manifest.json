@@ -254,7 +254,7 @@
       ],
       "bytes": 404608,
       "render": "thumb-cp1e.png",
-      "published": false
+      "published": true
     },
     {
       "file": "cp2e.glb",
