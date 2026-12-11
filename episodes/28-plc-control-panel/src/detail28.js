@@ -29,7 +29,10 @@ const D={
   // 2P tie bar marker between first two modules
   if(n>2){x.fillStyle='#2b2e31';x.fillRect(mw*.5,h*.36,mw,h*.03);}},
  spd(x,w,h){const n=Math.max(1,Math.round(w/h*5.2));const mw=w/n;for(let i=0;i<n;i++){const X=i*mw;x.fillStyle='#ededeb';x.fillRect(X+1,0,mw-2,h);screw(x,X+mw/2,h*.12,mw*.18);screw(x,X+mw/2,h*.88,mw*.18);x.fillStyle='#e3e3df';x.fillRect(X+mw*.12,h*.28,mw*.76,h*.44);x.fillStyle='#3fae49';x.fillRect(X+mw*.3,h*.42,mw*.4,h*.1);x.fillStyle='#555';x.font=`${mw*.16}px sans-serif`;x.textAlign='center';x.fillText('SPD',X+mw/2,h*.66);}},
- isolator(x,w,h){x.fillStyle='#4a5157';x.fillRect(0,0,w,h);for(let i=0;i<3;i++){screw(x,w*(.25+.25*i),h*.1,w*.05);screw(x,w*(.25+.25*i),h*.9,w*.05);}x.fillStyle='#f2c200';x.fillRect(w*.18,h*.22,w*.64,h*.56);x.fillStyle='#c8231e';x.save();x.translate(w/2,h/2);x.rotate(-.5);rr(x,-w*.09,-h*.26,w*.18,h*.52,6);x.fill();x.restore();x.fillStyle='#111';x.font=`bold ${w*.08}px sans-serif`;x.textAlign='center';x.fillText('0',w*.26,h*.3);x.fillText('I',w*.74,h*.3);},
+ isolator(x,w,h){x.fillStyle='#4a5157';x.fillRect(0,0,w,h);for(let i=0;i<3;i++){screw(x,w*(.25+.25*i),h*.1,w*.05);screw(x,w*(.25+.25*i),h*.9,w*.05);}
+  const r=Math.min(w,h)*.36;x.fillStyle='#f2c200';x.beginPath();x.arc(w/2,h/2,r,0,7);x.fill();x.strokeStyle='#b08e00';x.lineWidth=3;x.stroke();
+  x.fillStyle='#111';x.font=`bold ${r*.28}px sans-serif`;x.textAlign='center';x.textBaseline='middle';
+  x.fillText('0',w/2-r*.72,h/2-r*.12);x.fillText('I',w/2,h/2-r*.74);x.font=`bold ${r*.17}px sans-serif`;x.fillText('OFF',w/2-r*.66,h/2+r*.2);x.fillText('ON',w/2+r*.4,h/2-r*.62);x.textBaseline='alphabetic';},
  transformer(x,w,h){x.fillStyle='#6e747a';x.fillRect(0,0,w,h);x.strokeStyle='#5a5f64';x.lineWidth=2;for(let y=h*.2;y<h*.8;y+=6){x.beginPath();x.moveTo(w*.08,y);x.lineTo(w*.92,y);x.stroke();}x.fillStyle='#d9d9d4';x.fillRect(w*.25,h*.38,w*.5,h*.24);x.fillStyle='#222';x.font=`bold ${w*.07}px sans-serif`;x.textAlign='center';x.fillText('230 / 24 V',w/2,h*.48);x.font=`${w*.055}px sans-serif`;x.fillText('100 VA',w/2,h*.57);for(let i=0;i<4;i++){screw(x,w*(.2+.2*i),h*.1,w*.04);screw(x,w*(.2+.2*i),h*.9,w*.04);}},
  smps(x,w,h){x.fillStyle='#c8ccce';x.fillRect(0,0,w,h);x.fillStyle='#2f9a4a';x.fillRect(0,0,w,h*.1);x.fillRect(0,h*.9,w,h*.1);for(let i=0;i<4;i++){screw(x,w*(.15+.23*i),h*.05,w*.06);screw(x,w*(.15+.23*i),h*.95,w*.06);}x.fillStyle='#9aa0a4';for(let y=h*.42;y<h*.82;y+=h*.035)x.fillRect(w*.15,y,w*.7,h*.015);x.fillStyle='#3bd85a';x.beginPath();x.arc(w*.3,h*.2,w*.05,0,7);x.fill();x.fillStyle='#333';x.font=`${w*.09}px sans-serif`;x.fillText('DC OK',w*.4,h*.22);x.fillStyle='#777';x.beginPath();x.arc(w*.7,h*.3,w*.06,0,7);x.fill();x.font=`bold ${w*.12}px sans-serif`;x.fillStyle='#222';x.fillText('24V',w*.15,h*.36);},
  relay(x,w,h){x.fillStyle='#1e7a3a';x.fillRect(0,0,w,h);x.fillStyle='#16582a';x.fillRect(0,0,w,h*.16);x.fillRect(0,h*.84,w,h*.16);const n=8,rw=w/n;for(let i=0;i<n;i++){const X=i*rw;screw(x,X+rw/2,h*.08,rw*.16);screw(x,X+rw/2,h*.92,rw*.16);x.fillStyle='#111';rr(x,X+rw*.15,h*.22,rw*.7,h*.48,3);x.fill();x.fillStyle='rgba(220,230,240,.35)';rr(x,X+rw*.2,h*.25,rw*.6,h*.42,3);x.fill();x.fillStyle='#e6e6e6';x.fillRect(X+rw*.3,h*.3,rw*.4,h*.06);x.fillStyle='#4f4';x.beginPath();x.arc(X+rw/2,h*.77,rw*.07,0,7);x.fill();}},
@@ -59,6 +62,12 @@ function wires(root,specs,ductY){const mats={};const M=c=>mats[c]||(mats[c]=new 
     const v=new THREE.Mesh(G,M(c));v.scale.set(r*2,len,r*2);v.position.set(x,(y0+dy)/2,zf);root.add(v);
     const h=new THREE.Mesh(G,M(c));const zd=-0.1;h.scale.set(r*2,r*2,zf-zd);h.position.set(x,dy,(zf+zd)/2);root.add(h);
     const sl=new THREE.Mesh(G,sm);sl.scale.set(r*3.4,0.007,r*3.4);sl.position.set(x,y0+dir*0.008,zf);root.add(sl);}}});}
+function rotary(root,node){const b=bodyBox(node);const cx=(b.min.x+b.max.x)/2,cy=(b.min.y+b.max.y)/2,z=b.max.z;const r=Math.min(b.max.x-b.min.x,b.max.y-b.min.y)*.36*.94;
+ const red=new THREE.MeshStandardMaterial({color:0xc62820,roughness:.4});const g=new THREE.Group();g.position.set(cx,cy,z);g.name='isolator_handle';
+ const hub=new THREE.Mesh(new THREE.CylinderGeometry(r*.42,r*.48,0.008,32),red);hub.rotation.x=Math.PI/2;hub.position.z=0.004;g.add(hub);
+ const bar=new THREE.Mesh(new THREE.BoxGeometry(r*.34,r*1.55,0.009),red);bar.position.set(0,r*.18,0.011);g.add(bar);
+ const tip=new THREE.Mesh(new THREE.CylinderGeometry(r*.17,r*.17,0.009,24),red);tip.rotation.x=Math.PI/2;tip.position.set(0,r*.95,0.011);g.add(tip);
+ g.rotation.z=0; /* ON = pointing to I (up) */ root.add(g);}
 function toggles(root,node){const b=bodyBox(node);const w=b.max.x-b.min.x,h=b.max.y-b.min.y,H=h*(1-0.12);const n=Math.max(1,Math.round(w*0.88/(H)*5.2));const mw=w*0.88/n,x0=b.min.x+w*0.06,y0=b.max.y-h*0.06;
  const mat=new THREE.MeshStandardMaterial({color:0x22262a,roughness:.45});const tie=new THREE.MeshStandardMaterial({color:0x22262a,roughness:.45});
  for(let i=0;i<n;i++){const cx=x0+mw*(i+.5),cy=y0-H*.35;const g=new THREE.Mesh(new THREE.BoxGeometry(mw*.34,H*.14,0.007),mat);g.position.set(cx,cy+H*.04,b.max.z+0.0035);g.rotation.x=-0.35;g.name='mcb_lever_'+i;root.add(g);
@@ -68,7 +77,7 @@ window.EP28DETAIL=function(root,kind){root.updateMatrixWorld(true);
  if(kind==='panel'){const map={isolator:'isolator',spd:'spd',mcb:'mcb',transformer:'transformer',smps:'smps',relay:'relay',ssr:'ssr',overload:'overload',mpcb:'mpcb',vfd:'vfd'};
   for(const k in map){const n=root.getObjectByName(k);if(n)decal(root,n,map[k],0.06);}
   // contactor body = overload's sibling 'contactor'
-  {const m=root.getObjectByName('mcb');if(m)toggles(root,m);}
+  {const m=root.getObjectByName('mcb');if(m)toggles(root,m);const iso=root.getObjectByName('isolator');if(iso)rotary(root,iso);}
   const c=root.getObjectByName('contactor');if(c)decal(root,c,'contactor',0.05);
   ducts(root);
   wires(root,[['isolator',['brown','blue','brown'],0.018],['spd',['brown','blue'],0.012],['mcb',['brown','blue'],0.0085],['transformer',['grey','grey'],0.012],['switch',['dblue'],0.012],['smps',['red','black','brown','blue'],0.009],['plc',['dblue','dblue','red','black'],0.0055],['relay',['dblue','grey'],0.0075],['ssr',['grey','brown'],0.014],['contactor',['brown','black','grey'],0.012],['mpcb',['brown','black','grey'],0.012],['vfd',['brown','black','grey','grey'],0.01],['tb',['dblue','dblue','red','black','dblue','gy'],0.0065]],[0.07,0.221,0.389,0.549,0.74]);
