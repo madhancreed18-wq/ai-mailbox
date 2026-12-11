@@ -1,0 +1,132 @@
+{
+  "episode": 28,
+  "status": "partial",
+  "classification": "Illustration geometry",
+  "format": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom-centre"
+  },
+  "assets": [
+    {
+      "file": "enclosures.glb",
+      "bytes": 33256,
+      "reference": "Schneider Spacial S3D NSYS3D8625 visual reference for wall cabinet",
+      "WHD_mm": [
+        2750,
+        2000,
+        614.5
+      ],
+      "anchors": [
+        "anchor_wall",
+        "anchor_floor",
+        "anchor_ss",
+        "anchor_doors"
+      ],
+      "objects": [
+        "wall_single",
+        "floor_double",
+        "ss_single"
+      ],
+      "source": "https://assets.cef.co.uk/downloads/pdg/tele_nsys3d8625_datasheet/tele_nsys3d8625_datasheet.pdf",
+      "notes": "Group envelope. Wall cabinet shell 600 × 800 × 250 mm. Floor and stainless cabinets are representative."
+    },
+    {
+      "file": "gland.glb",
+      "bytes": 127204,
+      "reference": "M20 nylon gland (LAPP 53111020 reference)",
+      "WHD_mm": [
+        65,
+        52,
+        103
+      ],
+      "anchors": [
+        "anchor_gland"
+      ],
+      "objects": [
+        "gland_nut"
+      ],
+      "source": "https://products.lappgroup.com/online-catalogue/cable-glands/skintop-cable-glands-plastic-metric/standard/skintop-st-m.html?format=pdf",
+      "notes": "Includes panel plate and cable. Thread and nut shapes simplified."
+    },
+    {
+      "file": "pushbutton.glb",
+      "bytes": 70204,
+      "reference": "Schneider XB5AA31 style",
+      "WHD_mm": [
+        28,
+        28,
+        76
+      ],
+      "anchors": [
+        "anchor_contact"
+      ],
+      "objects": [
+        "contact_block"
+      ],
+      "source": "https://www-ftckamf0hvg4htft.a02.azurefd.net/wordpressprd/wp-content/uploads/2021/04/45DIG178_PUSHBUTTONS-OPERATOR-INTERFACE.pdf#page=43",
+      "notes": "Group envelope includes illustrative wiring tails. Body proportions approximate."
+    },
+    {
+      "file": "estop.glb",
+      "bytes": 75924,
+      "reference": "40 mm mushroom E-stop with NC block",
+      "WHD_mm": [
+        40,
+        40,
+        83
+      ],
+      "anchors": [
+        "anchor_nc"
+      ],
+      "objects": [
+        "contact_block"
+      ],
+      "notes": "Representative body and wiring tails. Exact part number and dimensions unverified."
+    },
+    {
+      "file": "sensor.glb",
+      "bytes": 263020,
+      "reference": "M18 inductive proximity sensor, PNP illustration",
+      "WHD_mm": [
+        23.2,
+        24.95,
+        115
+      ],
+      "anchors": [
+        "anchor_led",
+        "anchor_brown",
+        "anchor_blue",
+        "anchor_black"
+      ],
+      "objects": [
+        "led_sensor"
+      ],
+      "render": "thumb-sensor.png",
+      "notes": "Representative body with illustrative cable tails. Exact part number and dimensions unverified."
+    },
+    {
+      "file": "ferrule.glb",
+      "bytes": 90724,
+      "reference": "Bootlace ferrule and numbered sleeve illustration",
+      "WHD_mm": [
+        21.2,
+        7.2,
+        48
+      ],
+      "anchors": [
+        "anchor_ferrule",
+        "anchor_sleeve"
+      ],
+      "objects": [
+        "loose_ferrule"
+      ],
+      "notes": "Illustrative assembly dimensions."
+    },
+    {
+      "file": "thumb-sensor.png",
+      "bytes": 66831
+    }
+  ]
+}
