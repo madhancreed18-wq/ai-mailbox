@@ -16,6 +16,9 @@ Same standard as 142/147: **accuracy first**. I place the GLBs exactly as delive
 The owner builds real panels and wants the 3D panel to look like one. **Not an empty layout with devices only.**
 - **Every** PLC I/O terminal, power terminal, interface relay terminal, contactor/overload terminal, MCB terminal, SMPS terminal and terminal block (both sides) has a wire landed on it.
 - Every wire end has a **bootlace ferrule** and a **white number sleeve** with readable text (e.g. `L1`, `N`, `24V`, `0V`, `X0`…`X7`, `Y0`…`Y5`, `SS`, `101`, `102`…).
+- Wire numbering follows real practice: **both ends of a wire carry the same number**; all wires on the same potential share one number (every +24 V wire `24V`, every 0 V wire `0V`); the number changes after passing through a switch/contact; inputs use the PLC address (`X0`, `X1`), outputs `Y0`, `Y1`, control wires `101`, `102`… All sleeves read in the same direction.
+- **Separate ducts for 230 V AC and 24 V DC wiring** (AC on one side, DC signals on the other); leave about 20 % free space on the DIN rails and do not overfill the ducts.
+- Panel cooling: a filter fan on the side wall (as its own object `fan`) and an outlet filter.
 - Wires leave the device straight, then go **into the slotted wire duct** through the slots. The ducts have their **covers on** (cover as its own object `duct_cover_*` so I can slide them off), and wiring stays neat and bundled, not loose spaghetti.
 - Real panel colour code:
   - AC line: brown (or red), neutral: light blue, PE earth: green-yellow;
@@ -67,7 +70,7 @@ For `panel` (door open), `plc` and `sensor`:
 When the owner gives you the EP28 WAV, send the usual set in `episodes/28-plc-control-panel/recording-ep6/`:
 - `timing-long.txt`;
 - `sentences-long.txt`;
-- `key-events-long.csv`, with word cues for every device name (MCB, SMPS, PLC, interface relay, contactor, motor protection, terminal block, wire duct, DIN rail, E-stop, ferrule), for "line", "neutral", "earth", "L", "N", "PE", "plus V", "minus V", "X zero", "S S", "brown", "blue", "black", "PNP", "NPN", "relay output", "transistor output", "overload", "green yellow", and for the line "real panel-ai paarunga" (the photo montage goes in after it);
+- `key-events-long.csv`, with word cues for every device name (MCB, SMPS, PLC, interface relay, contactor, motor protection, terminal block, wire duct, DIN rail, E-stop, ferrule), for "line", "neutral", "earth", "L", "N", "PE", "plus V", "minus V", "X zero", "S S", "brown", "blue", "black", "PNP", "NPN", "relay output", "transistor output", "overload", "green yellow", "I O list", "twenty percent spare", "noise", "fan", "ferrule", "crimp", "number sleeve", "twenty four V", "one zero one", and for the line "real panel-ai paarunga" (the photo montage goes in after it);
 - `validation.json`.
 
 Note: the photo montage uses the owner's own photos; nothing is needed from you for it.
