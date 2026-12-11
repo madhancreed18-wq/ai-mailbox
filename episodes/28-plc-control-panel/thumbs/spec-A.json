@@ -1,0 +1,5 @@
+{"headline":"INSIDE A PLC CONTROL PANEL","chip":"PRACTICAL SERIES • PART 1","board_title":"WHAT'S INSIDE?","board_lines":["MCB?","SMPS?","SSR?"],
+ "devices":[
+  {"png":"dev-panel.png","box":[560,190,960,712],"label":"","label_xy":[0,0]},
+  {"png":"dev-estop.png","box":[985,250,1250,450],"label":"E-STOP","label_xy":[1115,232]},
+  {"png":"dev-sensor.png","box":[980,520,1265,690],"label":"SENSOR","label_xy":[1120,500]}]}

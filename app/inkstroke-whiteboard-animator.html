@@ -173,6 +173,7 @@ textarea{resize:vertical;min-height:64px}
 <script src="ep25assets.js"></script>
 <script src="ep26assets.js"></script>
 <script src="ep27assets.js"></script>
+<script src="ep28assets.js"></script>
 <script src="ep14motor.js"></script>
 <script src="ep15vfd.js"></script>
 <script>
@@ -2347,6 +2348,7 @@ const TPL={
  ep25:{name:'EP25 – Siemens overview',desc:'PLC brand series part 3',style:'white',scenes:[]},
  ep26:{name:'EP26 – Allen-Bradley overview',desc:'PLC brand series part 4',style:'white',scenes:[]},
  ep27:{name:'EP27 – Schneider + Omron overview',desc:'PLC brand series part 5',style:'white',scenes:[]},
+ ep28:{name:'EP28 – PLC control panel',desc:'Practical series 1',style:'white',scenes:[]},
  ep23assets:{name:'EP23 assets',desc:'Delta devices',style:'white',scenes:[]},
  ep22assets:{name:'EP22 assets',desc:'CAD assets',style:'white',scenes:[]},
  ep16:{name:'EP16 – VFD parameters',desc:'Parameter setting',style:'white',scenes:[]},
@@ -10126,6 +10128,228 @@ async function buildEp27(){
   s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
 }
 /*EP27BUILDE*/
+/*EP28C*/const EP28_A=[[0.0, 2.06, 0], [2.06, 5.9, 0], [5.9, 7.58, 0], [7.58, 9.52, 0], [9.52, 12.72, 0], [12.72, 18.24, 0], [18.24, 20.82, 0], [20.82, 22.06, 1], [22.06, 24.0, 1], [24.0, 27.0, 1], [27.0, 29.34, 1], [29.34, 33.12, 1], [33.12, 35.31, 1], [35.31, 39.38, 1], [39.38, 42.52, 2], [42.52, 43.94, 2], [43.94, 46.72, 2], [46.72, 50.46, 2], [50.46, 53.84, 2], [53.84, 56.36, 2], [56.36, 59.52, 3], [59.52, 61.01, 3], [61.01, 64.22, 3], [64.22, 65.94, 3], [65.94, 68.02, 3], [68.02, 69.98, 3], [69.98, 72.98, 3], [72.98, 73.9, 4], [73.9, 75.74, 4], [75.74, 78.75, 4], [78.75, 81.34, 4], [81.34, 84.0, 4], [84.0, 89.2, 4], [89.2, 90.42, 4], [90.42, 92.82, 4], [92.82, 95.78, 5], [95.78, 97.82, 5], [97.82, 102.0, 5], [102.0, 103.68, 6], [103.68, 105.78, 6], [105.78, 108.0, 6], [108.0, 110.0, 6], [110.0, 112.98, 6], [112.98, 114.78, 6], [114.78, 118.0, 6], [118.0, 120.0, 6], [120.0, 123.32, 7], [123.32, 130.6, 7], [130.6, 132.45, 8], [132.45, 133.7, 8], [133.7, 138.0, 8], [138.0, 140.4, 8], [140.4, 144.5, 8], [144.5, 149.28, 8], [149.28, 150.6, 9], [150.6, 154.62, 9], [154.62, 158.68, 9], [158.68, 160.58, 9], [160.58, 162.9, 9], [162.9, 165.44, 9], [165.44, 170.96, 9], [170.96, 177.2, 9], [177.2, 182.12, 9], [182.12, 186.0, 10], [186.0, 189.14, 10], [189.14, 191.2, 10], [191.2, 192.1, 10], [192.1, 192.71, 10], [192.71, 198.0, 10], [198.0, 204.0, 10], [204.0, 207.32, 10], [207.32, 209.64, 11], [209.64, 214.5, 11], [214.5, 216.0, 11], [216.0, 219.98, 11], [219.98, 221.1, 11], [221.1, 225.1, 11], [225.1, 227.52, 11], [227.52, 229.44, 11], [229.44, 232.76, 11], [232.76, 234.68, 12], [234.68, 241.42, 12], [241.42, 243.8, 12], [243.8, 246.8, 12], [246.8, 248.28, 12], [248.28, 251.69, 12], [251.69, 256.17, 12], [256.17, 260.92, 12], [260.92, 262.27, 12], [262.27, 265.66, 12], [265.66, 267.27, 12], [267.27, 269.18, 13], [269.18, 274.2, 13], [274.2, 277.62, 13], [277.62, 281.5, 13], [281.5, 283.68, 13], [283.68, 286.14, 13], [286.14, 288.3, 13], [288.3, 291.86, 13], [291.86, 296.5, 13], [296.5, 299.58, 13], [299.58, 301.33, 14], [301.33, 302.62, 14], [302.62, 308.39, 14], [308.39, 310.88, 14], [310.88, 313.15, 14], [313.15, 317.33, 14], [317.33, 319.18, 14], [319.18, 324.27, 14], [324.27, 325.98, 15], [325.98, 327.13, 15], [327.13, 329.54, 15], [329.54, 334.2, 15], [334.2, 338.1, 15], [338.1, 339.0, 15], [339.0, 340.9, 16], [340.9, 345.0, 16], [345.0, 347.54, 16], [347.54, 348.9, 16], [348.9, 351.32, 16], [351.32, 355.7, 16], [355.7, 358.64, 17], [358.64, 359.68, 17], [359.68, 363.4, 17], [363.4, 364.88, 17], [364.88, 366.1, 17], [366.1, 369.36, 17], [369.36, 372.0, 17], [372.0, 375.1, 17], [375.1, 377.4, 18], [377.4, 379.71, 18], [379.71, 382.56, 18], [382.56, 384.0, 18], [384.0, 385.78, 18], [385.78, 390.78, 18], [390.78, 392.16, 19], [392.16, 393.4, 19], [393.4, 397.58, 19], [397.58, 402.7, 19], [402.7, 404.98, 19], [404.98, 407.22, 19], [407.22, 410.1, 19], [410.1, 412.02, 20], [412.02, 413.66, 20], [413.66, 415.74, 20], [415.74, 417.72, 20], [417.72, 421.92, 20], [421.92, 424.7, 20], [424.7, 428.2, 20], [428.2, 430.72, 20], [430.72, 432.0, 21], [432.0, 437.6, 21], [437.6, 439.34, 21], [439.34, 442.64, 21], [442.64, 444.34, 22], [444.34, 445.6, 22], [445.6, 449.2, 22], [449.2, 452.5, 22], [452.5, 455.46, 22], [455.46, 459.54, 22], [459.54, 461.92, 22], [461.92, 465.61, 23], [465.61, 469.17, 23], [469.17, 471.97, 23], [471.97, 474.9, 23], [474.9, 480.0, 23], [480.0, 484.92, 23], [484.92, 487.52, 24], [487.52, 492.0, 25], [492.0, 495.44, 26], [495.44, 499.82, 26]];const EP28_ON={"0": 0.0, "1": 20.82, "2": 39.38, "3": 56.36, "4": 72.98, "5": 92.82, "6": 102.0, "7": 120.0, "8": 130.6, "9": 149.28, "10": 182.12, "11": 207.32, "12": 232.76, "13": 267.27, "14": 299.58, "15": 324.27, "16": 339.0, "17": 355.7, "18": 375.1, "19": 390.78, "20": 410.1, "21": 430.72, "22": 442.64, "23": 461.92, "24": 484.92, "25": 487.52, "26": 492.0};const EP28_NARR=499.85;const EP28_K={"line": [1.45, 136.68, 393.4], "sensor": [3.66, 91.02, 155.66, 241.06, 246.8, 252.38, 264.22, 264.22], "PLC": [14.28, 129.04, 154.9, 208.7, 211.1, 215.82, 232.76, 242.6, 243.8, 264.22, 267.27, 278.66, 283.68, 290.57, 338.1, 339.57, 353.5, 384.0, 447.04, 474.9, 490.34, 495.44], "enclosure": [21.52, 40.54], "wall mount panel": [25.84], "floor standing panel": [27.86], "single door panel": [30.78], "double door panel": [31.62], "powder coating": [34.14], "stainless steel": [36.61], "IP rating": [41.36], "IP fifty four": [46.72], "IP sixty five": [50.46], "mounting plate": [58.22, 433.88], "DIN rail": [64.82, 189.14, 434.64], "thirty five mm": [66.18], "wire duct": [73.44], "noise": [90.42], "cable gland": [94.42], "main isolator": [105.88], "door interlock": [111.13], "incoming terminal": [116.82], "surge protection device": [121.54], "earth": [127.44, 192.56, 396.5, 430.72, 436.26, 438.46, 440.48], "MCB": [131.52, 139.37, 141.88, 142.96, 144.4, 467.38], "SMPS": [140.4, 159.28, 170.96, 444.34, 467.8], "fan": [143.68, 453.74, 455.46], "push button": [156.12, 235.5, 365.48], "L": [161.68], "N": [161.98], "PE": [162.52], "plus V": [164.22], "minus V": [164.7], "DC OK LED": [166.78], "control transformer": [177.98], "terminal block": [183.35, 186.0, 467.8], "feed through terminal": [191.35], "green yellow": [192.1, 396.86, 435.48], "fuse terminal": [192.71], "jumper": [198.0], "share": [202.54, 494.98], "field wire": [206.07], "compact PLC": [210.6], "CPU": [212.39, 218.8], "modular PLC": [215.4], "I O": [218.56, 342.74], "selector switch": [239.62, 373.28], "limit switch": [240.34], "X zero": [242.8, 422.58], "S S": [244.5, 264.22], "brown": [248.28, 394.36], "blue": [249.44, 396.14, 401.92], "black": [250.26], "PNP": [251.86], "NPN": [264.22], "relay output": [269.18], "transistor output": [274.2], "interface relay": [282.18], "SSR": [295.78], "contactor": [301.04, 307.87, 318.86, 325.92, 386.46, 479.56], "overload": [308.04, 324.64], "overload relay": [308.04, 324.64], "motor protection": [324.64], "MPCB": [324.64], "VFD": [327.48], "HMI": [343.06, 359.28], "network switch": [346.43], "Ethernet cable": [349.25], "indicator lamp": [369.36], "temperature controller": [372.0], "emergency stop": [376.5], "E-stop": [382.56], "neutral": [395.36], "ferrule": [403.92, 408.2, 410.1], "crimp": [404.28], "number sleeve": [411.12], "drawing": [412.62, 425.72, 428.36], "twenty four V": [419.22], "Y zero": [423.86], "pocket": [429.38], "earth strap": [438.46], "filter fan": [453.36], "outlet filter": [454.54], "real panel-ai paarunga": [486.19], "like": [494.26], "subscribe": [499.08]};
+/*EP28DIAG*/
+/* 2D diagram board for EP28 (canvas 1600x900). draw28(ctx,id,step,t) – t = seconds since this step started */
+function draw28(c,id,st,t){const W=1600,H=900;c.clearRect(0,0,W,H);c.fillStyle='#f8fafc';c.fillRect(0,0,W,H);c.lineCap='round';c.lineJoin='round';
+ const tx=(s,x,y,sz=44,col='#0f172a',al='center',wt=800)=>{c.font=`${wt} ${sz}px Inter,Arial,sans-serif`;c.fillStyle=col;c.textAlign=al;c.textBaseline='middle';c.fillText(s,x,y)};
+ const rr=(x,y,w,h,r,f,s,lw=4)=>{c.beginPath();c.roundRect?c.roundRect(x,y,w,h,r):c.rect(x,y,w,h);if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=lw;c.stroke()}};
+ const ln=(pts,col,lw=8,dash)=>{c.beginPath();c.moveTo(pts[0][0],pts[0][1]);pts.slice(1).forEach(p=>c.lineTo(p[0],p[1]));c.strokeStyle=col;c.lineWidth=lw;c.setLineDash(dash||[]);c.stroke();c.setLineDash([])};
+ const flow=(pts,col='#facc15',sp=220,gap=70,r=9)=>{let L=0;const seg=[];for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L+=d}
+   for(let s=(t*sp)%gap;s<L;s+=gap){let a=s,i=0;while(i<seg.length&&a>seg[i]){a-=seg[i];i++}if(i>=seg.length)break;const f=a/seg[i],x=pts[i][0]+(pts[i+1][0]-pts[i][0])*f,y=pts[i][1]+(pts[i+1][1]-pts[i][1])*f;c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=col;c.fill();c.strokeStyle='#92400e';c.lineWidth=2;c.stroke()}};
+ const led=(x,y,on,col='#22c55e',r=16)=>{c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=on?col:'#cbd5e1';c.fill();if(on){c.beginPath();c.arc(x,y,r*2,0,7);c.fillStyle=col+'44';c.fill()}c.beginPath();c.arc(x,y,r,0,7);c.strokeStyle='#334155';c.lineWidth=3;c.stroke()};
+ const term=(x,y,lab,side=1)=>{c.beginPath();c.arc(x,y,11,0,7);c.fillStyle='#e2e8f0';c.fill();c.strokeStyle='#334155';c.lineWidth=3;c.stroke();tx(lab,x+side*30,y,30,'#0f172a',side>0?'left':'right',800)};
+ const cross=(x,y,s=60)=>{ln([[x-s,y-s],[x+s,y+s]],'#dc2626',14);ln([[x+s,y-s],[x-s,y+s]],'#dc2626',14)};
+ const tick=(x,y,s=40)=>ln([[x-s,y],[x-s*.3,y+s*.7],[x+s,y-s*.7]],'#16a34a',14);
+ const title=s=>{tx(s,W/2,70,54,'#0f172a')};
+ const RED='#dc2626',BLK='#111827',BRN='#7c3a12',BLU='#2563eb',DBL='#1e3a8a',GY='#16a34a',YL='#eab308';
+ if(id==='ip'){title('IP RATING');const dg=st>=3?(st>=4?['6','5']:['5','4']):['?','?'];
+   tx('IP',420,330,190,'#0f172a');rr(620,200,260,260,30,'#fff','#0f172a',8);rr(940,200,260,260,30,'#fff','#0f172a',8);tx(dg[0],750,335,190,st>=3?'#b45309':'#94a3b8');tx(dg[1],1070,335,190,st>=3?'#1d4ed8':'#94a3b8');
+   if(st>=2){tx('DUST',750,520,48,'#b45309');for(let i=0;i<26;i++){const a=i*2.4,r=20+i*3.2;c.beginPath();c.arc(750+Math.cos(a+t)*r,650+Math.sin(a)*r*.45,6,0,7);c.fillStyle='#a16207';c.fill()}
+     tx('WATER',1070,520,48,'#1d4ed8');const drop=(x,y,s)=>{c.beginPath();c.moveTo(x,y-s);c.quadraticCurveTo(x+s*.8,y+s*.2,x,y+s*.6);c.quadraticCurveTo(x-s*.8,y+s*.2,x,y-s);c.fillStyle='#3b82f6';c.fill()};
+     if(st<4)for(let i=0;i<4;i++)drop(1010+i*40,620+((t*90+i*37)%90),22);else{for(let i=0;i<9;i++){const a=-.5+i*.12;ln([[1180,600],[1180-Math.cos(a)*(120+(t*300+i*40)%120),600+Math.sin(a)*(120+(t*300+i*40)%120)]],'#3b82f6',6)}rr(1170,575,60,50,10,'#475569')}}
+   if(st>=3)tx(st>=4?'IP65 · dust tight · water jet OK':'IP54 · dust protected · splash OK',W/2,820,44,'#0f172a')}
+ if(id==='noise'){title(st>=1?'AC + DC in one duct?':'Separate ducts');
+   const duct=(x,y,w,lab,cols)=>{rr(x,y,w,170,18,'#e2e8f0','#64748b',5);cols.forEach((cl,i)=>ln([[x+20,y+30+i*24],[x+w-20,y+30+i*24]],cl,12));tx(lab,x+w/2,y+210,36,'#334155')};
+   if(st==0){duct(150,300,560,'AC 230 V · power',[BRN,BLU,BRN,BLU,BRN]);duct(890,300,560,'DC 24 V · signal',[DBL,DBL,DBL,RED,BLK]);tick(800,650)}
+   else{duct(300,300,1000,'AC + DC together',[BRN,DBL,BLU,DBL,BRN]);if(st>=2){c.beginPath();for(let x=320;x<1280;x+=6){const y=354+Math.sin(x*.12+t*20)*14*Math.sin(x*.02);x==320?c.moveTo(x,y):c.lineTo(x,y)}c.strokeStyle='#f59e0b';c.lineWidth=5;c.stroke();tx('NOISE → wrong sensor signal',W/2,760,50,'#dc2626');cross(1400,380,45)}}}
+ if(id==='chain'){title(st>=9?'Power flow':'From supply to the machine');const B=[['415 / 230 V AC','#475569'],['ISOLATOR','#ca8a04'],['SPD','#16a34a'],['MCB','#2563eb'],['SMPS','#64748b'],['24 V DC','#dc2626'],['TERMINAL BLOCK','#475569'],['PLC','#1e3a8a'],['RELAY · CONTACTOR · VFD','#7c3aed'],['MACHINE','#0f172a']];
+   const n=Math.min(B.length,st+1);const pos=i=>i<5?[120+i*290,250]:[120+(9-i)*290,600];
+   for(let i=0;i<n;i++){const[x,y]=pos(i);rr(x,y,250,120,20,B[i][1]);tx(B[i][0],x+125,y+60,B[i][0].length>16?17:B[i][0].length>12?22:32,'#fff');if(i>0){const[px,py]=pos(i-1);const a=i==5?[[px+125,py+120],[x+125,y]]:i<5?[[px+250,py+60],[x,y+60]]:[[px,py+60],[x+250,y+60]];ln(a,'#94a3b8',8);flow(a,'#facc15',200,60,8)}}}
+ if(id==='size'){title('SMPS size');const R=[['PLC','0.5 A'],['Sensors (8)','1.0 A'],['Relays (8)','1.2 A'],['HMI','0.6 A'],['Switch','0.2 A']];
+   R.forEach((r,i)=>{rr(380,150+i*95,840,80,14,'#fff','#cbd5e1',3);tx(r[0],420,190+i*95,40,'#0f172a','left');tx(r[1],1180,190+i*95,40,'#1d4ed8','right')});
+   if(st>=1){ln([[380,640],[1220,640]],'#0f172a',5);tx('Total 3.5 A  × 1.3 margin ≈ 4.6 A',W/2,700,44,'#0f172a');rr(560,760,480,90,20,'#16a34a');tx('Select 5 A SMPS',W/2,805,46,'#fff')}}
+ if(id==='input'){title(st>=4?'Mismatch!':st>=1?'3-wire sensor':'Push button input');
+   const P24=200,P0=760;ln([[120,P24],[1480,P24]],RED,10);ln([[120,P0],[1480,P0]],BLK,10);tx('+24 V',110,P24-40,38,RED,'left');tx('0 V',110,P0+45,38,BLK,'left');
+   rr(1020,300,330,380,24,'#e5e7eb','#334155',5);tx('PLC',1185,340,42,'#0f172a');const X0=[1020,420],X1=[1020,520],SS=[1020,630];term(...X0,'X0',1);term(...X1,'X1',1);term(...SS,'S/S',1);
+   const npn=st==3,mis=st>=4;const ssTo=(npn||mis)?P24:P0;ln([[SS[0],SS[1]],[960,SS[1]],[960,ssTo]],ssTo==P24?RED:BLK,8);
+   // push button
+   ln([[380,P24],[380,330]],RED,8);rr(330,330,100,70,12,'#16a34a','#14532d',4);ln([[380,400],[380,X0[1]],[X0[0],X0[1]]],DBL,8);tx('PB',380,300,32,'#14532d');
+   const pbOn=st==0&&(t%3)>1;if(pbOn){flow([[380,P24],[380,X0[1]],[X0[0],X0[1]],[1060,X0[1]]]);flow([[SS[0],SS[1]],[960,SS[1]],[960,P0]])}led(1270,420,pbOn&&st==0);
+   if(st>=1){const sx=640;rr(sx-60,330,120,220,30,'#94a3b8','#334155',4);tx('SENSOR',sx,580,30,'#334155');const sl=st>=2;led(sx,380,sl,'#f59e0b',14);
+     ln([[sx-40,550],[sx-40,620],[sx-90,620],[sx-90,P24]],BRN,8);ln([[sx+40,550],[sx+40,P0]],BLU,8);ln([[sx,550],[sx,X1[1]+80],[X1[0]-60,X1[1]+80],[X1[0]-60,X1[1]],[X1[0],X1[1]]],BLK,8);
+     tx('brown +',sx-150,600,30,BRN,'right');tx('blue 0V',sx+60,700,30,BLU,'left');tx('black signal',sx+90,X1[1]+110,30,BLK,'left');
+     const ok=st==2||st==3;if(st>=2){tx(npn?'NPN → signal 0 V · S/S to +24 V':mis?'PNP sensor + S/S on +24 V → sensor LED ON, PLC LED OFF':'PNP → signal +24 V · S/S to 0 V',W/2,850,mis?36:40,mis?'#dc2626':'#0f172a');
+       if(ok){const sp=[[sx,550],[sx,X1[1]+80],[X1[0]-60,X1[1]+80],[X1[0]-60,X1[1]],[1060,X1[1]]];flow(npn?sp.slice().reverse():sp);flow(npn?[[960,P24],[960,SS[1]],[SS[0],SS[1]]]:[[SS[0],SS[1]],[960,SS[1]],[960,P0]])}}
+     led(1270,520,st==2||st==3);tx('X1 LED',1300,520,28,'#334155','left');if(mis){cross(1270,520,40)}}
+   tx('X0 LED',1300,420,28,'#334155','left')}
+ if(id==='output'){title(st==0?'Relay output vs Transistor output':'PLC output → interface relay → load');
+   if(st==0){rr(150,220,580,520,30,'#fff','#cbd5e1',4);tx('RELAY OUTPUT',440,280,46,'#1e3a8a');ln([[300,450],[400,450],[540,400]],BLK,10);ln([[560,450],[640,450]],BLK,10);tx('AC + DC',440,580,44,'#16a34a');tx('slow · contact wears',440,650,36,'#64748b');
+     rr(870,220,580,520,30,'#fff','#cbd5e1',4);tx('TRANSISTOR OUTPUT',1160,280,46,'#7c3aed');c.beginPath();c.arc(1160,450,80,0,7);c.strokeStyle=BLK;c.lineWidth=8;c.stroke();ln([[1120,400],[1120,500]],BLK,10);ln([[1120,430],[1190,390]],BLK,8);ln([[1120,470],[1190,510]],BLK,8);tx('DC only',1160,580,44,'#dc2626');tx('very fast',1160,650,36,'#64748b')}
+   else{rr(80,300,230,300,24,'#e5e7eb','#334155',5);tx('PLC',195,340,42);term(310,450,'Y0',-1);const on=(t%4)>1.2;
+     rr(520,330,300,240,24,'#1e7a3a','#14532d',4);tx('INTERFACE',670,370,30,'#fff');tx('RELAY',670,410,30,'#fff');rr(590,450,80,80,10,on?'#facc15':'#0f172a');tx('A1 A2',630,555,24,'#fff');ln([[700,520],[760,on?520:480]],'#fff',8);
+     ln([[310,450],[590,490]],DBL,8);if(on)flow([[310,450],[590,490]]);ln([[780,520],[1000,520],[1000,450]],BRN,8);ln([[1000,300],[1000,240],[760,240],[760,480]],BRN,8);tx('230 V',880,210,30,BRN);
+     c.beginPath();c.arc(1000,375,75,0,7);c.fillStyle=on?'#fde047':'#e2e8f0';c.fill();c.strokeStyle='#334155';c.lineWidth=6;c.stroke();tx('LOAD',1000,375,30,'#0f172a');if(on)flow([[760,240],[1000,240],[1000,300]],'#fb923c');
+     tx('PLC output only drives a small coil',W/2,700,40,'#0f172a');if(st>=2){rr(1180,300,300,280,24,'#fff','#16a34a',6);tx('Relay fails?',1330,370,36,'#dc2626');tx('swap relay',1330,440,36,'#16a34a');tx('PLC safe ✓',1330,510,36,'#16a34a')}}}
+ if(id==='motor'){title(st>=3?'Overload trip':'Contactor');const on=(st==1)||(st==2&&t<.2)||(st==0&&false);const trip=st>=3&&t>1.2;const run=st==1||(st>=3&&!trip);
+   ['L1','L2','L3'].forEach((p,i)=>{const x=560+i*120;tx(p,x,170,34,BRN);ln([[x,200],[x,330]],BRN,8);ln([[x,run?330:300],[x+(run?0:40),run?400:390]],BLK,10);ln([[x,400],[x,560]],BRN,8);rr(x-40,560,80,70,8,trip&&i==1?'#fca5a5':'#e5e7eb','#334155',3);ln([[x,630],[x,720]],BRN,8);if(run)flow([[x,200],[x,720]],'#facc15',260,60,7)});
+   rr(500,300,360,120,18,null,'#1e3a8a',5);tx('MAIN CONTACTS',360,360,30,'#1e3a8a','right');tx('OVERLOAD',460,595,30,'#b91c1c','right');if(trip)tx('TRIP!',1000,595,48,'#dc2626','left');
+   rr(1050,250,220,150,20,run?'#facc15':'#e2e8f0','#334155',5);tx('COIL',1160,300,34);tx('A1 · A2',1160,350,30);ln([[1050,325],[860,325]],'#334155',4,[12,10]);
+   c.beginPath();c.arc(680,790,70,0,7);c.fillStyle='#64748b';c.fill();tx('M',680,790,56,'#fff');if(run){for(let k=0;k<3;k++){const a=t*8+k*2.1;ln([[680,790],[680+Math.cos(a)*60,790+Math.sin(a)*60]],'#fff',6)}}
+   tx(st==2?'coil OFF → motor stops':run?'coil ON → motor runs':trip?'overcurrent → overload trips':'',1160,500,38,trip?'#dc2626':'#0f172a')}
+ if(id==='vfd'){title('VFD · speed control');const hz=st==0?Math.min(50,t*12):Math.min(50,t*10);c.beginPath();c.arc(560,520,260,Math.PI,2*Math.PI);c.strokeStyle='#cbd5e1';c.lineWidth=40;c.stroke();c.beginPath();c.arc(560,520,260,Math.PI,Math.PI+Math.PI*hz/50);c.strokeStyle='#2563eb';c.stroke();tx(hz.toFixed(1)+' Hz',560,470,80,'#1d4ed8');tx('frequency → speed',560,580,36,'#64748b');
+   ln([[950,700],[1450,700]],'#334155',4);ln([[950,700],[950,250]],'#334155',4);tx('speed',960,230,30,'#334155','left');tx('time',1450,740,30,'#334155','right');const pts=[[950,700],[1050,700]];for(let k=0;k<=20;k++)pts.push([1050+k*15,700-k*20]);pts.push([1450,300]);ln(pts,'#16a34a',8);tx('soft start',1220,620,34,'#16a34a');ln([[1000,700],[1005,300],[1450,300]],'#dc2626',4,[10,10]);tx('direct start = high current',1220,260,28,'#dc2626')}
+ if(id==='net'){title('Network');const ctr=[800,470];rr(680,410,240,120,20,'#475569');tx('SWITCH',800,470,36,'#fff');const N=[['PLC',300,250,'#1e3a8a'],['HMI',1300,250,'#0f766e'],['VFD',300,690,'#7c3aed'],['REMOTE I/O',1300,690,'#b45309'],['LAPTOP',800,800,'#0f172a']];
+   N.slice(0,st>=1?5:4).forEach(([n,x,y,col],i)=>{ln([[x,y],ctr],'#22c55e',8);flow([[x,y],ctr],'#bbf7d0',160,70,7);rr(x-130,y-55,260,110,20,col);tx(n,x,y,34,'#fff')})}
+ if(id==='estop'){title(st>=1?'E-stop pressed → coil supply cut':'E-stop in the coil circuit');const pr=st>=1;
+   ln([[200,250],[1400,250]],RED,8);tx('control supply',200,210,30,RED,'left');rr(450,200,200,100,16,pr?'#fecaca':'#fff','#dc2626',6);tx('E-STOP (NC)',550,330,30,'#dc2626');ln([[480,250],[620,pr?200:250]],BLK,10);
+   rr(800,200,220,100,16,'#e5e7eb','#334155',4);tx('PLC relay',910,330,30,'#334155');rr(1150,190,240,120,20,pr?'#e2e8f0':'#facc15','#334155',5);tx('COIL',1270,250,36);if(!pr)flow([[200,250],[1150,250]],'#facc15',240,60,8);
+   c.beginPath();c.arc(800,600,110,0,7);c.fillStyle='#64748b';c.fill();tx('M',800,600,70,'#fff');if(!pr){for(let k=0;k<3;k++){const a=t*8+k*2.1;ln([[800,600],[800+Math.cos(a)*95,600+Math.sin(a)*95]],'#fff',8)}}tx(pr?'machine stops at once · no program needed':'running',W/2,800,40,pr?'#dc2626':'#16a34a');if(pr)tx('HARDWIRED',W/2,140,40,'#dc2626')}
+ if(id==='colors'){title('Wire colour standard');const R=[['Line (L)',[BRN,RED],'brown or red'],['Neutral (N)',[BLU],'blue'],['Earth (PE)',['gy'],'green-yellow'],['+24 V DC',[RED],'red'],['0 V',[BLK],'black'],['DC signal',[DBL],'dark blue']];
+   R.forEach(([n,cols,d],i)=>{if(i>(st<1?2:5))return;const y=180+i*110;tx(n,180,y,40,'#0f172a','left');cols.forEach((cl,j)=>{const L=cols.length>1?190:400,x=560+j*210;if(cl==='gy'){for(let s=0;s<10;s++)ln([[x+s*40,y],[x+s*40+40,y]],s%2?YL:GY,26)}else ln([[x,y],[x+L,y]],cl,26)});tx(d,1050,y,36,'#475569','left')})}
+ if(id==='ferrule'){title('Ferrule');rr(300,380,500,60,30,'#2563eb');for(let i=0;i<9;i++)ln([[800,395+i*6],[950+(st==0?i*8:0),388+i*(st==0?11:7)]],'#b45309',4);if(st>=1){rr(820,370,220,80,8,'#cbd5e1','#64748b',3);rr(780,360,60,100,10,'#1d4ed8')}tx(st==0?'loose strands → short circuit':'crimped ferrule · no copper visible',W/2,600,44,st==0?'#dc2626':'#16a34a');if(st==0)cross(1100,420,40);else tick(1150,420,40)}
+ if(id==='numbers'){title('Wire numbers');const sl=(x,y,s)=>{rr(x-50,y-24,100,48,8,'#fff','#334155',3);tx(s,x,y,26,'#0f172a')};
+   rr(80,300,220,320,20,'#e5e7eb','#334155',4);tx('TB',190,330,34);rr(1300,300,220,320,20,'#e5e7eb','#334155',4);tx('PLC',1410,330,34);rr(700,260,200,90,14,'#16a34a');tx('PB',800,305,32,'#fff');
+   const w1=[[300,420],[700,420]],w2=[[900,420],[1300,420]];ln(w1,RED,8);ln(w2,DBL,8);const hiA=st>=2&&st<5,hiB=st>=4;sl(360,380,'24V');sl(640,380,'24V');sl(960,380,'X0');sl(1240,380,'X0');
+   if(st>=2){[[360,380],[640,380]].forEach(([x,y])=>{c.strokeStyle='#f59e0b';c.lineWidth=6;c.strokeRect(x-58,y-32,116,64)})}
+   if(st>=3){[500,560].forEach((y,i)=>{ln([[300,y],[700+i*300,y]],RED,8);sl(360,y-40,'24V');sl(640+i*300,y-40,'24V')});tx('same potential = same number',W/2,700,40,'#0f172a')}
+   if(st>=4){ln([[1300,560],[1100,560]],DBL,8);sl(1240,520,'Y0');sl(1160,520,'Y0')}
+   if(st>=5){rr(560,740,480,120,10,'#fff','#334155',4);tx('DRAWING · follow the number',800,800,34,'#1d4ed8')}}
+ if(id==='earth'){title('Earth = safety');rr(300,250,380,320,20,'#94a3b8','#334155',5);tx('MOTOR / PANEL BODY',490,410,30,'#fff');ln([[490,570],[490,760],[1100,760]],GY,12);for(let s=0;s<14;s++)ln([[490,570+s*14],[490,584+s*14]],s%2?YL:GY,12);
+   ln([[1060,760],[1140,760]],BLK,10);ln([[1075,785],[1125,785]],BLK,8);ln([[1090,810],[1110,810]],BLK,6);tx('EARTH',1100,850,32,'#0f172a');flow([[490,570],[490,760],[1100,760]],'#facc15',260,60,8);tx('leakage current → earth',1150,500,40,'#16a34a');tx('no shock to the operator',1150,570,40,'#16a34a')}
+}
+/*EP28DIAGE*/
+/*EP28STAGE*/
+/* ChatGPT GLBs (bottom-centre origin, front +Z, metres) + Claude cosmetic detail (fix28/detail28). Uniform scale + placement + door/handle/lever/cover animation. */
+const EP28SC=2.5,EP28HX=10,EP28BX=6,EP28EX=-6.5;
+function ep28node(root,n){let r=null;root.traverse(o=>{if(!r&&o.name===n)r=o});return r}
+function ep28box(name){const T=window.THREE,g=window.EP28G&&window.EP28G.panel;if(!g)return{c:[0,1,0],s:[.2,.2,.1]};g.updateMatrixWorld(true);const n=ep28node(g,name);const b=new T.Box3().setFromObject(n||g);const c=b.getCenter(new T.Vector3()).multiplyScalar(EP28SC),s=b.getSize(new T.Vector3()).multiplyScalar(EP28SC);return{c:[c.x,c.y,c.z],s:[s.x,s.y,s.z],zmax:b.max.z*EP28SC}}
+function ep28hsize(key){const T=window.THREE,g=window.EP28G&&window.EP28G[key];if(!g)return[.3,.3,.3];const s=new T.Box3().setFromObject(g).getSize(new T.Vector3());return[s.x,s.y,s.z]}
+function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.fov=30;cam.updateProjectionMatrix();B.hemi.intensity=.75;B.key.intensity=1.6;
+  const fl=new T.Mesh(new T.PlaneGeometry(60,30),new T.MeshStandardMaterial({color:'#1e293b',roughness:.5,metalness:.2}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
+  const wall=new T.Mesh(new T.PlaneGeometry(60,12),new T.MeshStandardMaterial({color:'#172033',roughness:.9}));wall.position.set(0,6,-2.5);S.add(wall);
+  const spot=new T.SpotLight('#ffffff',22,14,.55,.6,1.2);spot.castShadow=false;S.add(spot,spot.target);const fill=new T.PointLight('#e0f2fe',6,8);S.add(fill);
+  /* PANEL */
+  const pg=window.EP28G.panel.clone(true);pg.scale.setScalar(EP28SC);S.add(pg);pg.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+  const N=n=>ep28node(pg,n);const door=N('door'),iso=N('isolator_handle'),lev=N('mcb_lever_3');const covers=[];pg.traverse(o=>{if(/^duct_cover/.test(o.name)){o.userData.p0=o.position.clone();covers.push(o)}});const lev0=lev?{rx:lev.rotation.x,y:lev.position.y}:null;
+  const glowMats={};pg.traverse(o=>{if(o.isMesh){let p=o;while(p&&!/^wire_|^door_earth_strap$/.test(p.name))p=p.parent;if(p){o.material=o.material.clone();(glowMats[p.name]=glowMats[p.name]||[]).push(o.material)}}});
+  /* yellow highlight frames */
+  const frames={};const frame=(id,obj,pad=.012)=>{obj.updateMatrixWorld(true);const b=new T.Box3().setFromObject(obj),s=b.getSize(new T.Vector3()),c=b.getCenter(new T.Vector3());const g=new T.Group();const th=Math.max(.006,Math.min(s.x,s.y)*.035),mt=new T.MeshBasicMaterial({color:'#facc15',transparent:true});const w=s.x+pad*2,h=s.y+pad*2;
+  [[0,h/2,w+th,th],[0,-h/2,w+th,th],[w/2,0,th,h],[-w/2,0,th,h]].forEach(([x,y,a,bb])=>{const m=new T.Mesh(new T.BoxGeometry(a,bb,th),mt);m.position.set(x,y,0);g.add(m)});g.position.set(c.x,c.y,b.max.z+.01);g.visible=false;g.mt=mt;S.add(g);frames[id]=g};
+  S.updateMatrixWorld(true);['isolator','spd','mcb','transformer','switch','smps','plc','relay','ssr','contactor','overload','mpcb','vfd','tb','fan','plate'].forEach(n=>{const o=N(n);if(o)frame(n,o)});
+  /* airflow arrows */
+  const air=new T.Group();S.add(air);const fb=ep28box('panel');const arrows=[];for(let i=0;i<14;i++){const a=new T.Mesh(new T.ConeGeometry(.035,.1,12),new T.MeshBasicMaterial({color:i%2?'#38bdf8':'#f87171',transparent:true,opacity:.9}));a.userData.i=i;air.add(a);arrows.push(a)}air.visible=false;
+  /* ENCLOSURES */
+  const eg=window.EP28G.enclosures.clone(true);eg.position.x=EP28EX;S.add(eg);eg.traverse(o=>{if(o.isMesh)o.castShadow=true});S.updateMatrixWorld(true);['wall_single','floor_double','ss_single'].forEach(n=>{const o=ep28node(eg,n);if(o)frame(n,o,.03)});
+  /* DIAGRAM BOARD */
+  const bc=document.createElement('canvas');bc.width=1600;bc.height=900;const btex=new T.CanvasTexture(bc);btex.colorSpace=T.SRGBColorSpace;const bctx=bc.getContext('2d');
+  const board=new T.Mesh(new T.PlaneGeometry(3.2,1.8),new T.MeshBasicMaterial({map:btex}));board.position.set(EP28BX,1.15,0);S.add(board);box(3.3,1.9,.04,M('#334155',{r:.5}),EP28BX,1.15,-.03);
+  /* HERO pedestal */
+  cyl(.42,.45,.6,M('#334155',{r:.35,m:.3}),EP28HX,.3,0);const ring=new T.Mesh(new T.TorusGeometry(.43,.008,8,64),new T.MeshBasicMaterial({color:'#facc15'}));ring.rotation.x=Math.PI/2;ring.position.set(EP28HX,.6,0);S.add(ring);
+  const heroes={};['gland','terminals','plc','plc-modular','sensor','pushbutton','estop','ssr','ferrule','motor','contactor','vfd','smps','mpcb','switch','relay','tb'].forEach(k=>{const src=window.EP28G[k];if(!src)return;const g=src.clone(true);const s=ep28hsize(k),m=Math.max(s[0],s[1],s[2]*.8);const sc=.62/m;g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(EP28HX,.6,0);w.visible=false;S.add(w);w.g=g;w.shaft=ep28node(g,'shaft');heroes[k]=w});
+  const step=(k,tl,d)=>k?k.reduce((a,b)=>tl>=b[0]?b[1]:a,d):d;const stepAt=(k,tl)=>{let r=null;(k||[]).forEach(b=>{if(tl>=b[0])r=b});return r};let heroCur='',heroT=0,dgKey='';
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.35;
+    if(door)door.rotation.y=-1.95*(e.door?e20u(e.door,tl):0);if(iso)iso.rotation.z=(Math.PI/2)*(e.iso?e20u(e.iso,tl):0);
+    if(lev&&lev0){const tr=e.trip?e20u(e.trip,tl):0;lev.rotation.x=lev0.rx+.9*tr;lev.position.y=lev0.y-.012*tr}
+    const cv=e.cover?e20u(e.cover,tl):0;covers.forEach(o=>{o.position.z=o.userData.p0.z+cv*.09;o.visible=cv<.97});
+    const gl=step(e.glow,tl,'').split(',');Object.entries(glowMats).forEach(([n,ms])=>{const on=gl.includes(n);ms.forEach(m=>{m.emissive=m.emissive||new T.Color();m.emissive.set(on?'#fde047':'#000000');m.emissiveIntensity=on?(.6+.4*Math.sin(tl*8)):0})});
+    const hl=step(e.hl,tl,'').split(',');Object.entries(frames).forEach(([n,f])=>{f.visible=hl.includes(n);f.mt.opacity=.6+.4*Math.sin(tl*6)});
+    air.visible=step(e.air,tl,0)===1;if(air.visible){const P=ep28box('panel');arrows.forEach(a=>{const i=a.userData.i,ph=((tl*.35+i/7)%1);if(i<7){a.position.set(P.c[0]+P.s[0]/2+.12,.25+ph*.9,P.c[2]-.2+(i%3)*.12);a.rotation.z=0}else{a.position.set(P.c[0]-.4+(i-7)*.13,P.c[1]+P.s[1]/2-.1+ph*.6,P.c[2]-.1);a.rotation.z=0}a.material.opacity=.9*Math.sin(ph*Math.PI)})}
+    const hid=step(e.hero,tl,'');if(hid!==heroCur){heroCur=hid;heroT=(e.hero||[]).reduce((a,b)=>tl>=b[0]?b[0]:a,0)}
+    Object.entries(heroes).forEach(([k,w])=>{const on=k===hid;w.visible=on;if(!on)return;const q=Math.min(1,(tl-heroT)/.7),ez=1-Math.pow(1-q,3);w.position.y=.6+(1-ez)*-.2;w.rotation.y=(1-ez)*-.9-.35+.12*Math.sin((tl-heroT)*.4);if(w.shaft){const sp=e.spd?e20u(e.spd,tl):0;w.shaft.rotation.z+=sp*.5}});
+    const dg=stepAt(e.dg,tl);if(dg){draw28(bctx,dg[1],dg[2]||0,tl-dg[0]);btex.needsUpdate=true}
+    g3camKeys(cam,e.cam||[[0,0,1.2,4,0,1,0]],tl);spot.position.set(cam.position.x+.6,3.4,2.2);spot.target.position.set(cam.position.x,.9,0);fill.position.set(cam.position.x-1,1.6,1.8)}}}
+G3_BUILD.stage28=g3Stage28;
+/*EP28STAGEE*/
+/*EP28BUILD*/
+async function buildEp28(){
+  stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='sketch';
+  try{await document.fonts.load('700 30px InkHand')}catch(_){}try{await window.EP28G_READY}catch(_){}
+  const A=EP28_A,NARR=EP28_NARR,END=NARR+.4;S.g3q=.9;
+  const s=newScene({name:'EP28 – PLC control panel',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
+  const K=ep10Kit(s,A,NARR),{ng,T,card}=K,BLU=NG.blue,RED=NG.red,DK='#1e293b',AMB='#b45309',GRN='#15803d';
+  const PS=p=>EP28_ON[p]!=null?Math.max(0,EP28_ON[p]-.12):0,PE=p=>p>=26?END:PS(p+1);
+  const KE=EP28_K,k=(n,d,i=0)=>KE[n]&&KE[n][i]!=null&&Math.abs(KE[n][i]-d)<4?KE[n][i]:d;
+  const chip=(t,win,bg=BLU,o={})=>card(o.x??28,o.y??22,o.w||Math.min(900,70+t.length*17),62,t,[win[0],win[1]-.05],{bg,size:28,color:'#fff',...o});
+  const info=(t,win,o={})=>card(o.x??28,o.y??96,o.w||Math.min(760,60+t.length*14),58,t,[win[0],win[1]-.05],{size:22,bg:o.bg||DK,color:'#fff'});
+  const pop=(t,win,x,y,o={})=>card(x,y,o.w||Math.min(560,50+t.length*16),o.h||60,t,[win[0],win[1]-.05],{size:o.size||26,bg:o.bg||'#f8fafc',color:o.color||'#0f172a'});
+  const V=(x,y,z,lx,ly,lz)=>[x,y,z,lx,ly,lz],c7=(t,v)=>[t,...v];
+  const hold=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){r.push([ks[i][0]-.03,...ks[i-1].slice(1)]);r.push(ks[i])}return r};
+  const cutK=ks=>{const r=[ks[0]];for(let i=1;i<ks.length;i++){const p=r[r.length-1],q=ks[i];if(Math.hypot(q[1]-p[1],q[3]-p[3])>2.5&&q[0]-p[0]>.05)r.push([q[0]-.03,...p.slice(1)]);r.push(q)}return r};
+  const dc=(n,f=1,dx=.06)=>{const b=ep28box(n),m=Math.max(b.s[0],b.s[1]);return V(b.c[0]+dx,b.c[1]+.03,b.zmax+m*1.75*f+.14,b.c[0],b.c[1],b.zmax-.02)};
+  const PW=V(0,1.15,4.7,0,1.0,0),PW2=V(.9,1.2,4.2,0,1.0,0),DOORF=V(0,1.15,3.1,0,1.05,0),BRD=V(6,1.15,3.45,6,1.15,0),ENC=V(-6.5,1.25,6.4,-6.5,1.0,0);
+  const HC=k=>{const s=ep28hsize(k),m=Math.max(s[0],s[1],s[2]*.8),h=s[1]*.62/m;return V(10.05,.6+h/2+.12,1.55,10,.6+h/2,0)};
+  /* shot list – all keys collected, one g3 element for the whole video */
+  const cam=[],hl=[[0,'']],hero=[[0,'']],dg=[],glow=[[0,'']],air=[[0,0]];
+  const C=(t,v)=>cam.push(c7(t,v)),HL=(t,s)=>hl.push([t,s]),HR=(t,s)=>hero.push([t,s]),D=(t,id,st=0)=>dg.push([t,id,st]),G=(t,s)=>glow.push([t,s]);
+  const doorK=[[0,0]],isoK=[[0,0]],tripK=[[0,0]],covK=[[0,0]],spdK=[[0,0]];
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0f172a',noPop:true},[0,END]);
+  const G3O={shot:'stage28',x:0,y:0,w:W,h:H,noPop:true,cam:[],hl,hero,dg,glow,air,door:doorK,iso:isoK,trip:tripK,cover:covK,spd:spdK};const g3el=ng('g3',G3O,[0,PS(25)]);
+  /* P0 intro */
+  C(0,V(.4,1.3,6.2,0,1.0,0));C(T(0,3),PW);HL(T(0,4)+1,'plc');HL(T(0,5),'');
+  chip('Assembly line → who controls it?',[T(0,0),T(0,3)],'#475569');card(380,520,520,96,'CONTROL PANEL',[T(0,3)-.05,T(0,5)],{bg:'#f8fafc',size:46});pop('Brain + nerves of the machine',[T(0,4),T(0,5)],400,630,{w:480});
+  card(240,250,800,110,'PLC CONTROL PANEL',[T(0,5)-.05,PE(0)],{bg:BLU,size:46,color:'#fff'});card(340,380,600,70,'part by part · basic to wiring',[T(0,5)+.3,PE(0)],{size:28,bg:'#f8fafc'});
+  /* P1 enclosure */
+  C(PS(1),ENC);chip('Enclosure',[PS(1),PE(1)]);HL(T(1,2),'wall_single');HL(T(1,3),'floor_double');HL(T(1,4),'floor_double');HL(T(1,5),'wall_single,floor_double');HL(T(1,6),'ss_single');HL(PE(1)-.1,'');
+  pop('Wall mount',[T(1,2),T(1,3)],60,600);pop('Floor standing',[T(1,3),T(1,4)],500,600);pop('Single door · Double door',[T(1,4),T(1,5)],400,600,{w:520});pop('Mild steel · powder coated',[T(1,5),T(1,6)],380,600,{w:520});pop('Stainless steel · food, pharma',[T(1,6),PE(1)],720,600,{w:520});
+  /* P2 IP */
+  C(PS(2),BRD);D(PS(2),'ip',0);D(T(2,2),'ip',2);D(T(2,3),'ip',3);D(T(2,4),'ip',4);D(T(2,5),'ip',4);
+  /* P3 mounting plate */
+  C(PS(3),PW2);doorK.push([PS(3)+.2,0],[PS(3)+1.6,1,'e']);HL(T(3,0)+1.5,'plate');HL(T(3,3),'');C(T(3,3),V(-.1,1.25,2.2,0,1.2,-.1));chip('Mounting plate · DIN rail',[PS(3),PE(3)]);pop('Mounting plate',[T(3,0)+1.5,T(3,3)],60,560);pop('DIN rail · 35 mm',[T(3,3),PE(3)],60,560);pop('click on · click off',[T(3,6),PE(3)],60,640);
+  /* P4 duct */
+  C(PS(4),V(-.3,1.0,2.0,-.3,.95,-.1));chip('Wire duct',[PS(4),T(4,5)]);covK.push([T(4,2)-.3,0],[T(4,2)+.6,1,'e'],[T(4,3),1],[T(4,3)+.6,0,'e']);pop('Slotted channel',[T(4,1),T(4,3)],60,560);pop('Cover on → clean panel',[T(4,3),T(4,4)],60,560);pop('Keep spare space',[T(4,4),T(4,5)],60,560);
+  C(T(4,5),BRD);D(T(4,5),'noise',0);D(T(4,6),'noise',1);D(T(4,7),'noise',2);
+  /* P5 gland */
+  C(PS(5),HC('gland'));HR(PS(5),'gland');chip('Cable gland',[PS(5),PE(5)]);pop('cable in · dust + water sealed',[T(5,2),PE(5)],60,600,{w:520});
+  /* P6 isolator */
+  C(PS(6),PW2);HR(PS(6),'');C(T(6,2),dc('isolator',.9));HL(T(6,2),'isolator');chip('Main isolator',[T(6,2),PE(6)],'#a16207');isoK.push([T(6,3)+.3,0],[T(6,3)+1,1,'e'],[T(6,4)-.2,1],[T(6,4)+.4,0,'e']);pop('OFF = whole panel off',[T(6,3)+1,T(6,4)],60,600);
+  pop('Door interlock · ON = door locked',[T(6,4),T(6,6)],60,600,{w:560});pop('⚠ Incoming terminals still LIVE',[T(6,6),PE(6)],60,600,{bg:'#fee2e2',color:'#991b1b',w:560});G(T(6,6),'wire_L_in,wire_N_in');G(PE(6)-.1,'');
+  /* P7 SPD */
+  C(PS(7),dc('spd',1));HL(PS(7),'spd');chip('Surge protection device (SPD)',[PS(7),PE(7)],GRN);pop('Spike → earth · devices safe',[T(7,1)+1,PE(7)],60,600,{w:520});
+  /* P8 MCB */
+  C(PS(8),dc('mcb',1));HL(PS(8),'mcb');chip('MCB · miniature circuit breaker',[PS(8),PE(8)]);tripK.push([T(8,2)+1.8,0],[T(8,2)+2.1,1,'i'],[T(8,4),1],[T(8,4)+.4,0]);pop('Short circuit / overcurrent → TRIP',[T(8,2),T(8,3)],60,600,{w:560,bg:'#fee2e2',color:'#991b1b'});
+  pop('SMPS · Drive · Fan → own MCB each',[T(8,4),T(8,5)],60,600,{w:560});pop('One fault → only that branch off',[T(8,5),PE(8)],60,600,{w:560});tripK.push([T(8,5)+.4,0],[T(8,5)+.7,1,'i'],[PE(8)-.3,1],[PE(8),0]);
+  /* P9 SMPS */
+  C(PS(9),BRD);HL(PS(9),'');D(PS(9),'chain',0);D(T(9,1),'chain',1);D(T(9,2),'chain',5);
+  C(T(9,3),dc('smps',.9));HL(T(9,3),'smps');chip('SMPS · 230 V AC → 24 V DC',[T(9,3),T(9,7)]);G(T(9,4),'wire_L_smps,wire_N_smps,wire_PE_smps');pop('Input · L  N  PE',[T(9,4),T(9,5)],60,600);G(T(9,5),'wire_24v_out,wire_0v_out');pop('Output · +V  −V  (24 V / 0 V)',[T(9,5),T(9,6)],60,600,{w:520});pop('DC OK LED · voltage adjust pot',[T(9,6),T(9,7)],60,600,{w:520});G(T(9,6),'');
+  C(T(9,7),BRD);HL(T(9,7),'');D(T(9,7),'size',0);D(T(9,7)+3,'size',1);C(T(9,8),dc('transformer',1));HL(T(9,8),'transformer');chip('Control transformer · 230 V AC control',[T(9,8),PE(9)],'#475569');
+  /* P10 terminal block */
+  C(PS(10),dc('tb',.55));HL(PS(10),'tb');chip('Terminal block',[PS(10),T(10,3)]);G(PS(10),'wire_24v_out,wire_0v_out');G(T(10,1),'');
+  C(T(10,3),HC('terminals'));HL(T(10,3),'');HR(T(10,3),'terminals');pop('Grey · feed through',[T(10,3),T(10,4)],60,600);pop('Green-yellow · earth (PE)',[T(10,4),T(10,5)],60,600);pop('Fuse terminal',[T(10,5),T(10,6)],60,600);pop('Jumper · share 24 V',[T(10,6),T(10,7)],60,600);
+  C(T(10,7),dc('tb',.55));HR(T(10,7),'');HL(T(10,7),'tb');pop('↑ panel wire',[T(10,7),PE(10)],60,180);pop('↓ field wire (machine)',[T(10,7)+1.2,PE(10)],60,560);
+  /* P11 PLC */
+  C(PS(11),dc('plc',.9));HL(PS(11),'plc');chip('PLC · the brain',[PS(11),PE(11)],'#1e3a8a');C(T(11,1),dc('plc',.9));pop('Compact · power + CPU + I/O in one body',[T(11,1),T(11,2)],60,600,{w:600});
+  C(T(11,2),HC('plc-modular'));HR(T(11,2),'plc-modular');HL(T(11,2),'');pop('Modular · power | CPU | I/O modules',[T(11,2),T(11,4)],60,600,{w:600});
+  C(T(11,4),dc('plc',.9));HR(T(11,4),'');HL(T(11,4),'plc');pop('Input → program → output',[T(11,5),T(11,6)],60,600,{w:520});pop('Each I/O has an LED',[T(11,6),T(11,8)],60,600);pop('Troubleshoot: check the LED first',[T(11,8),PE(11)],60,600,{w:560});
+  /* P12 inputs */
+  HL(PS(12),'');C(PS(12),HC('pushbutton'));HR(PS(12),'pushbutton');HR(T(12,1)+3.6,'sensor');chip('PLC inputs',[PS(12),T(12,2)],'#1e3a8a');pop('push button · selector · limit switch · sensor',[T(12,1),T(12,2)],60,600,{w:640});
+  C(T(12,2),BRD);HR(T(12,2),'');D(T(12,2),'input',0);D(T(12,4),'input',1);D(T(12,6),'input',2);D(T(12,7),'input',3);D(T(12,8),'input',4);
+  /* P13 outputs */
+  D(PS(13),'output',0);D(T(13,3),'output',1);D(T(13,7),'output',2);C(T(13,8),HC('ssr'));HR(T(13,8),'ssr');chip('SSR · solid state relay',[T(13,8),PE(13)],'#0f766e');pop('no contact · silent · long life',[T(13,9),PE(13)],60,600,{w:520});
+  /* P14 contactor */
+  C(PS(14),dc('contactor',1.1));HR(PS(14),'');HL(PS(14),'contactor,overload');chip('Contactor',[PS(14),T(14,2)]);G(PS(14),'wire_coil');G(T(14,2),'');
+  C(T(14,2),BRD);HL(T(14,2),'');D(T(14,2),'motor',1);D(T(14,3),'motor',2);D(T(14,4),'motor',3);
+  C(T(14,7),dc('mpcb',1));HL(T(14,7),'mpcb');chip('MPCB · motor protection circuit breaker',[T(14,7),PE(14)],'#475569');
+  /* P15 VFD */
+  C(PS(15),dc('vfd',.9));HL(PS(15),'vfd');chip('VFD · variable frequency drive',[T(15,2),T(15,3)],'#7c3aed');C(T(15,3),BRD);HL(T(15,3),'');D(T(15,3),'vfd',0);C(T(15,5),HC('motor'));HR(T(15,5),'motor');spdK.push([T(15,5),0],[T(15,5)+2,1]);pop('run · speed signal / network',[T(15,5),PE(15)],60,600,{w:520});
+  /* P16 network */
+  C(PS(16),BRD);HR(PS(16),'');D(PS(16),'net',0);C(T(16,2),dc('switch',1));HL(T(16,2),'switch');chip('Network switch · 24 V',[T(16,2),T(16,5)]);C(T(16,5),BRD);HL(T(16,5),'');D(T(16,5),'net',1);
+  /* P17 door */
+  doorK.push([PS(17)-.6,1],[PS(17)+.6,0,'e']);C(PS(17),DOORF);chip('Panel door = operator side',[PS(17),PE(17)]);pop('HMI touch screen',[T(17,1),T(17,4)],60,520);pop('status · count · alarm · settings',[T(17,2),T(17,4)],60,600,{w:520});
+  card(60,520,170,56,'START',[T(17,5),PE(17)],{bg:'#16a34a',color:'#fff',size:24});card(240,520,170,56,'STOP',[T(17,5)+.6,PE(17)],{bg:'#dc2626',color:'#fff',size:24});card(420,520,170,56,'RESET',[T(17,5)+1.2,PE(17)],{bg:'#eab308',size:24});
+  card(60,590,260,56,'● running',[T(17,6),PE(17)],{bg:'#dcfce7',color:'#166534',size:24});card(330,590,260,56,'● fault',[T(17,6)+.8,PE(17)],{bg:'#fee2e2',color:'#991b1b',size:24});pop('Temperature controller · selector switch',[T(17,7),PE(17)],60,660,{w:600});
+  /* P18 E-stop */
+  C(PS(18),HC('estop'));HR(PS(18),'estop');chip('Emergency stop',[PS(18),T(18,3)],'#dc2626');pop('red mushroom · yellow background',[T(18,1),T(18,2)],60,600,{w:520});pop('press → locks · twist to release',[T(18,2),T(18,3)],60,600,{w:520});
+  C(T(18,3),BRD);HR(T(18,3),'');D(T(18,3),'estop',0);D(T(18,5)+.5,'estop',1);
+  /* P19 colours + ferrule */
+  D(PS(19),'colors',0);D(T(19,3),'colors',1);D(T(19,4),'ferrule',0);D(T(19,6),'ferrule',1);C(T(19,4)+.01,BRD);
+  /* P20 numbers */
+  D(PS(20),'numbers',0);D(T(20,2),'numbers',2);D(T(20,3),'numbers',3);D(T(20,5),'numbers',4);D(T(20,6),'numbers',5);C(T(20,7),V(.3,.75,2.6,.4,.6,.2));doorK.push([T(20,7)-.4,0],[T(20,7)+.8,.9,'e']);pop('drawing pocket on the door',[T(20,7)+.6,PE(20)],60,600,{w:520});
+  /* P21 earth */
+  C(PS(21),PW2);doorK.push([PS(21),.9],[PS(21)+.3,1]);G(PS(21),'wire_PE_in,wire_PE_smps,door_earth_strap');chip('Earth · green-yellow',[PS(21),T(21,3)],GRN);pop('door earth strap',[T(21,2),T(21,3)],60,600);C(T(21,3),BRD);D(T(21,3),'earth',0);G(T(21,3),'');
+  /* P22 cooling */
+  C(PS(22),V(1.6,1.2,4.0,.2,1.0,0));HL(PS(22),'smps,vfd');chip('Cooling',[PS(22),PE(22)],'#0369a1');pop('too hot → PLC hangs · drive trips',[T(22,2),T(22,4)],60,600,{w:540,bg:'#fee2e2',color:'#991b1b'});
+  HL(T(22,4),'fan');air.push([T(22,4),1],[PE(22),0]);pop('filter fan (bottom) · outlet filter (top)',[T(22,4),T(22,6)],60,600,{w:600});pop('clean the filter regularly',[T(22,6),PE(22)],60,600,{w:480});
+  /* P23 summary */
+  C(PS(23),BRD);HL(PS(23),'');D(PS(23),'chain',0);D(T(23,1),'chain',3);D(T(23,2),'chain',5);D(T(23,3),'chain',7);D(T(23,4),'chain',9);
+  /* P24 – P26 */
+  C(PS(24),V(.6,1.3,5.6,0,1.0,0));HL(PS(24),'');chip('My real panels →',[PS(24),PE(24)],AMB);
+  ng('fill',{x:0,y:0,w:W,h:H,col:'#0f172a',noPop:true},[PS(25),END]);card(340,200,600,90,'NEXT VIDEO',[PS(25),PE(25)],{bg:'#f8fafc',size:38});card(290,320,700,120,'WRITE THE PLC PROGRAM',[T(25,0)+.8,PE(25)],{bg:AMB,size:40,color:'#fff'});card(290,480,700,76,'real software · for this panel',[T(25,0)+1.5,PE(25)],{size:24,bg:DK,color:'#e2e8f0'});
+  ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(26),END]);card(800,130,420,90,'LIKE',[T(26,0)+1,END],{bg:BLU,size:40,color:'#fff'});card(800,240,420,90,'SHARE',[T(26,0)+2,END],{bg:NG.teal,size:40,color:'#fff'});card(800,350,420,100,'SUBSCRIBE',[T(26,1)+2,END],{bg:RED,size:44,color:'#fff'});
+  const CK=cutK(cam.sort((a,b)=>a[0]-b[0]));G3O.cam=CK;if(g3el&&g3el!==G3O)g3el.cam=CK;s.els.forEach(e=>{if(e.kind==='g3'&&e.shot==='stage28')e.cam=CK});[hl,hero,dg,glow,air].forEach(a=>a.sort((x,y)=>x[0]-y[0]));
+  s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
+}
+/*EP28BUILDE*/
 async function buildEp23Assets(){stopAudio();S.playing=false;S.scenes=[];S.sel=null;S.music=null;setAspect('16:9');S.narrOff=0;S.art='';S.g3q=.9;
   const L=['dvp_es2','dvp_ss2','as_cpu','as_io','ah_rack','hmi','vfd','servo_drive','servo_motor','temp_ctrl','psu'],END=L.length*4,s=newScene({name:'EP22 assets',style:'white',transition:'cut',trans:0,hold:0});s.minDur=END;S.scenes.push(s);
   L.forEach((a,i)=>s.els.push({id:uid++,type:'ngd',kind:'g3',shot:'assets22',a,x:0,y:0,w:W,h:H,noPop:true,draw:.1,delay:0,withPrev:true,entrance:'none',motion:'none',win:[i*4,i*4+4]}));
@@ -10167,6 +10391,7 @@ async function loadTemplate(key){S.art='';S.g3q=0;
   if(key==='ep25')return buildEp25();
   if(key==='ep26')return buildEp26();
   if(key==='ep27')return buildEp27();
+  if(key==='ep28')return buildEp28();
   if(key==='ep21')return buildEp21();
   if(key==='ep21s')return buildEp21Short();
   if(key==='ep20')return buildEp20();
