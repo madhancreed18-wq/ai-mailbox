@@ -5,8 +5,29 @@ function cv(w,h,draw){const c=document.createElement('canvas');c.width=w;c.heigh
 const rr=(x,a,b,w,h,r)=>{x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h);};
 function screw(x,cx,cy,r){x.fillStyle='#9aa0a4';x.beginPath();x.arc(cx,cy,r,0,7);x.fill();x.strokeStyle='#4a5055';x.lineWidth=r*.25;x.beginPath();x.moveTo(cx-r*.6,cy);x.lineTo(cx+r*.6,cy);x.stroke();}
 const D={
- mcb(x,w,h){const n=Math.max(1,Math.round(w/h*5.2));const mw=w/n;for(let i=0;i<n;i++){const X=i*mw;x.fillStyle='#ececea';x.fillRect(X+1,0,mw-2,h);x.fillStyle='#d4d4d0';x.fillRect(X+1,h*.08,mw-2,h*.12);x.fillRect(X+1,h*.8,mw-2,h*.12);screw(x,X+mw/2,h*.14,mw*.18);screw(x,X+mw/2,h*.86,mw*.18);
-   x.fillStyle='#2b2f33';rr(x,X+mw*.22,h*.34,mw*.56,h*.3,4);x.fill();x.fillStyle='#e5e5e2';rr(x,X+mw*.3,h*.38,mw*.4,h*.12,3);x.fill();x.fillStyle='#1d6fb8';x.fillRect(X+mw*.2,h*.68,mw*.6,h*.035);x.fillStyle='#333';x.font=`bold ${mw*.22}px sans-serif`;x.textAlign='center';x.fillText(i==0&&n>1?'C32':'C16',X+mw/2,h*.76);}},
+ mcb(x,w,h){const n=Math.max(1,Math.round(w/h*5.2));const mw=w/n;x.textAlign='center';
+  for(let i=0;i<n;i++){const X=i*mw,cx=X+mw/2,inc=(i<2&&n>2);
+   x.fillStyle='#f1f1ee';x.fillRect(X+1,0,mw-2,h);x.fillStyle='#d9d9d5';x.fillRect(X+1,0,1.5,h);x.fillRect(X+mw-2.5,0,1.5,h);
+   // terminal windows + screws
+   for(const ty of[.035,.855]){x.fillStyle='#2b2e31';rr(x,X+mw*.2,h*ty,mw*.6,h*.11,3);x.fill();screw(x,cx,h*(ty+.055),mw*.15);}
+   x.fillStyle='#555';x.font=`${mw*.13}px sans-serif`;x.fillText('1',X+mw*.12,h*.19);x.fillText('2',X+mw*.12,h*.84);
+   // ON / OFF marks
+   x.fillStyle='#222';x.font=`bold ${mw*.12}px sans-serif`;x.fillText('I-ON',cx,h*.2);x.fillText('O-OFF',cx,h*.6);
+   // toggle slot (lever is 3D)
+   x.fillStyle='#3a3e42';rr(x,X+mw*.3,h*.25,mw*.4,h*.29,4);x.fill();
+   // contact indicator: red = ON
+   x.fillStyle='#d62b23';x.fillRect(X+mw*.62,h*.62,mw*.18,h*.035);
+   // rating + data
+   x.fillStyle='#111';x.font=`bold ${mw*.24}px sans-serif`;x.fillText(inc?'C32':'C16',cx,h*.7);
+   x.font=`${mw*.1}px sans-serif`;x.fillStyle='#333';x.fillText('230/400V~',cx,h*.745);
+   x.strokeStyle='#333';x.lineWidth=1.2;x.strokeRect(X+mw*.28,h*.765,mw*.44,h*.04);x.font=`bold ${mw*.11}px sans-serif`;x.fillText('6000',cx,h*.797);
+   x.font=`${mw*.08}px sans-serif`;x.fillText('IEC 60898-1',cx,h*.835);
+   // circuit symbol
+   x.strokeStyle='#444';x.lineWidth=1.4;x.beginPath();x.moveTo(X+mw*.82,h*.25);x.lineTo(X+mw*.82,h*.33);x.lineTo(X+mw*.9,h*.38);x.moveTo(X+mw*.82,h*.4);x.lineTo(X+mw*.82,h*.48);x.stroke();
+   // label clip strip
+   x.fillStyle='#e4e8ec';x.fillRect(X+mw*.1,h*.875-h*.02,0,0);}
+  // 2P tie bar marker between first two modules
+  if(n>2){x.fillStyle='#2b2e31';x.fillRect(mw*.5,h*.36,mw,h*.03);}},
  spd(x,w,h){const n=Math.max(1,Math.round(w/h*5.2));const mw=w/n;for(let i=0;i<n;i++){const X=i*mw;x.fillStyle='#ededeb';x.fillRect(X+1,0,mw-2,h);screw(x,X+mw/2,h*.12,mw*.18);screw(x,X+mw/2,h*.88,mw*.18);x.fillStyle='#e3e3df';x.fillRect(X+mw*.12,h*.28,mw*.76,h*.44);x.fillStyle='#3fae49';x.fillRect(X+mw*.3,h*.42,mw*.4,h*.1);x.fillStyle='#555';x.font=`${mw*.16}px sans-serif`;x.textAlign='center';x.fillText('SPD',X+mw/2,h*.66);}},
  isolator(x,w,h){x.fillStyle='#4a5157';x.fillRect(0,0,w,h);for(let i=0;i<3;i++){screw(x,w*(.25+.25*i),h*.1,w*.05);screw(x,w*(.25+.25*i),h*.9,w*.05);}x.fillStyle='#f2c200';x.fillRect(w*.18,h*.22,w*.64,h*.56);x.fillStyle='#c8231e';x.save();x.translate(w/2,h/2);x.rotate(-.5);rr(x,-w*.09,-h*.26,w*.18,h*.52,6);x.fill();x.restore();x.fillStyle='#111';x.font=`bold ${w*.08}px sans-serif`;x.textAlign='center';x.fillText('0',w*.26,h*.3);x.fillText('I',w*.74,h*.3);},
  transformer(x,w,h){x.fillStyle='#6e747a';x.fillRect(0,0,w,h);x.strokeStyle='#5a5f64';x.lineWidth=2;for(let y=h*.2;y<h*.8;y+=6){x.beginPath();x.moveTo(w*.08,y);x.lineTo(w*.92,y);x.stroke();}x.fillStyle='#d9d9d4';x.fillRect(w*.25,h*.38,w*.5,h*.24);x.fillStyle='#222';x.font=`bold ${w*.07}px sans-serif`;x.textAlign='center';x.fillText('230 / 24 V',w/2,h*.48);x.font=`${w*.055}px sans-serif`;x.fillText('100 VA',w/2,h*.57);for(let i=0;i<4;i++){screw(x,w*(.2+.2*i),h*.1,w*.04);screw(x,w*(.2+.2*i),h*.9,w*.04);}},
@@ -38,10 +59,16 @@ function wires(root,specs,ductY){const mats={};const M=c=>mats[c]||(mats[c]=new 
     const v=new THREE.Mesh(G,M(c));v.scale.set(r*2,len,r*2);v.position.set(x,(y0+dy)/2,zf);root.add(v);
     const h=new THREE.Mesh(G,M(c));const zd=-0.1;h.scale.set(r*2,r*2,zf-zd);h.position.set(x,dy,(zf+zd)/2);root.add(h);
     const sl=new THREE.Mesh(G,sm);sl.scale.set(r*3.4,0.007,r*3.4);sl.position.set(x,y0+dir*0.008,zf);root.add(sl);}}});}
+function toggles(root,node){const b=bodyBox(node);const w=b.max.x-b.min.x,h=b.max.y-b.min.y,H=h*(1-0.12);const n=Math.max(1,Math.round(w*0.88/(H)*5.2));const mw=w*0.88/n,x0=b.min.x+w*0.06,y0=b.max.y-h*0.06;
+ const mat=new THREE.MeshStandardMaterial({color:0x22262a,roughness:.45});const tie=new THREE.MeshStandardMaterial({color:0x22262a,roughness:.45});
+ for(let i=0;i<n;i++){const cx=x0+mw*(i+.5),cy=y0-H*.35;const g=new THREE.Mesh(new THREE.BoxGeometry(mw*.34,H*.14,0.007),mat);g.position.set(cx,cy+H*.04,b.max.z+0.0035);g.rotation.x=-0.35;g.name='mcb_lever_'+i;root.add(g);
+  const cap=new THREE.Mesh(new THREE.BoxGeometry(mw*.36,H*.04,0.009),mat);cap.position.set(cx,cy+H*.1,b.max.z+0.005);root.add(cap);}
+ if(n>2){const t=new THREE.Mesh(new THREE.BoxGeometry(mw*1.1,H*.025,0.004),tie);t.position.set(x0+mw,y0-H*.25,b.max.z+0.008);root.add(t);}}
 window.EP28DETAIL=function(root,kind){root.updateMatrixWorld(true);
  if(kind==='panel'){const map={isolator:'isolator',spd:'spd',mcb:'mcb',transformer:'transformer',smps:'smps',relay:'relay',ssr:'ssr',overload:'overload',mpcb:'mpcb',vfd:'vfd'};
   for(const k in map){const n=root.getObjectByName(k);if(n)decal(root,n,map[k],0.06);}
   // contactor body = overload's sibling 'contactor'
+  {const m=root.getObjectByName('mcb');if(m)toggles(root,m);}
   const c=root.getObjectByName('contactor');if(c)decal(root,c,'contactor',0.05);
   ducts(root);
   wires(root,[['isolator',['brown','blue','brown'],0.018],['spd',['brown','blue'],0.012],['mcb',['brown','blue'],0.0085],['transformer',['grey','grey'],0.012],['switch',['dblue'],0.012],['smps',['red','black','brown','blue'],0.009],['plc',['dblue','dblue','red','black'],0.0055],['relay',['dblue','grey'],0.0075],['ssr',['grey','brown'],0.014],['contactor',['brown','black','grey'],0.012],['mpcb',['brown','black','grey'],0.012],['vfd',['brown','black','grey','grey'],0.01],['tb',['dblue','dblue','red','black','dblue','gy'],0.0065]],[0.07,0.221,0.389,0.549,0.74]);
