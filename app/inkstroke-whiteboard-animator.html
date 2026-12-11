@@ -10214,6 +10214,7 @@ function draw28(c,id,st,t){const W=1600,H=900;c.clearRect(0,0,W,H);c.fillStyle='
 const EP28SC=2.5,EP28HX=10,EP28BX=6,EP28EX=-6.5;
 function ep28node(root,n){let r=null;root.traverse(o=>{if(!r&&o.name===n)r=o});return r}
 function ep28box(name){const T=window.THREE,g=window.EP28G&&window.EP28G.panel;if(!g)return{c:[0,1,0],s:[.2,.2,.1]};g.updateMatrixWorld(true);const n=ep28node(g,name);const b=new T.Box3().setFromObject(n||g);const c=b.getCenter(new T.Vector3()).multiplyScalar(EP28SC),s=b.getSize(new T.Vector3()).multiplyScalar(EP28SC);return{c:[c.x,c.y,c.z],s:[s.x,s.y,s.z],zmax:b.max.z*EP28SC}}
+function ep28enc(name){const T=window.THREE,g=window.EP28G&&window.EP28G.enclosures;if(!g)return{c:[EP28EX,1,0],s:[1,1,1],zmax:.3};g.updateMatrixWorld(true);const n=ep28node(g,name);const b=new T.Box3().setFromObject(n||g);const c=b.getCenter(new T.Vector3());const sz=b.getSize(new T.Vector3());return{c:[c.x+EP28EX,c.y,c.z],s:[sz.x,sz.y,sz.z],zmax:b.max.z}}
 function ep28hsize(key){const T=window.THREE,g=window.EP28G&&window.EP28G[key];if(!g)return[.3,.3,.3];const s=new T.Box3().setFromObject(g).getSize(new T.Vector3());return[s.x,s.y,s.z]}
 function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.fov=30;cam.updateProjectionMatrix();B.hemi.intensity=.75;B.key.intensity=1.6;
   const fl=new T.Mesh(new T.PlaneGeometry(60,30),new T.MeshStandardMaterial({color:'#1e293b',roughness:.5,metalness:.2}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
@@ -10231,6 +10232,45 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
   const air=new T.Group();S.add(air);const fb=ep28box('panel');const arrows=[];for(let i=0;i<14;i++){const a=new T.Mesh(new T.ConeGeometry(.035,.1,12),new T.MeshBasicMaterial({color:i%2?'#38bdf8':'#f87171',transparent:true,opacity:.9}));a.userData.i=i;air.add(a);arrows.push(a)}air.visible=false;
   /* ENCLOSURES */
   const eg=window.EP28G.enclosures.clone(true);eg.position.x=EP28EX;S.add(eg);eg.traverse(o=>{if(o.isMesh)o.castShadow=true});S.updateMatrixWorld(true);['wall_single','floor_double','ss_single'].forEach(n=>{const o=ep28node(eg,n);if(o)frame(n,o,.03)});
+
+  /* WIRING BENCH x 13..20 – real devices + 3D wires with moving current */
+  const TY=.8;box(9.4,.06,1.4,M('#3f4b5b',{r:.45,m:.3}),16.4,TY-.03,0);[-1,1].forEach(sx=>[-1,1].forEach(sz=>box(.07,TY-.06,.07,M('#1f2937',{m:.6,r:.3}),16.4+sx*4.6,(TY-.06)/2,sz*.62)));
+  const BD={};const bdev=(id,key,x,sc,o={})=>{const src=window.EP28G[key];if(!src)return null;const g=src.clone(true);g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(x,TY+(o.y||0),o.z||0);if(o.ry)w.rotation.y=o.ry;if(o.rx)g.rotation.x=o.rx;S.add(w);w.updateMatrixWorld(true);w.g=g;BD[id]=w;
+    const leds={};g.traverse(n=>{if(/^led_/.test(n.name)&&!leds[n.name]){const ms=[];n.traverse(m=>{if(m.isMesh){m.material=m.material.clone();ms.push(m.material)}});leds[n.name]=ms}});w.leds=leds;w.shaft=ep28node(g,'shaft');return w};
+  const ped2=(x,h,z=0,wd=.22)=>box(wd,h,wd,M('#64748b',{r:.5}),x,TY+h/2,z);
+  ped2(13.55,.14,.05,.26);ped2(14.3,.1,.05,.24);ped2(16.6,.14,.05,.26);
+  bdev('smps','smps',12.8,4.5);bdev('pb','pushbutton',13.55,7,{y:.14,z:.05});bdev('sensor','sensor',14.3,5.5,{y:.1,z:.05});bdev('plc','plc',15.1,5);bdev('relay','relay',15.85,5);bdev('estop','estop',16.6,5,{y:.14,z:.05});bdev('cont','contactor',17.35,4.5);bdev('motor','motor',18.35,2.6);bdev('switch','switch',19.35,4.5);bdev('vfd','vfd',20.1,3.4);
+  
+  S.updateMatrixWorld(true);const AP=(id,a)=>{const w=BD[id];const p=new T.Vector3();if(!w)return p;const n=ep28node(w.g,a);(n||w).getWorldPosition(p);return p};
+  const WC={red:'#dc2626',blk:'#111827',brn:'#7c3a12',blu:'#2563eb',dbl:'#1e3a8a',gry:'#9ca3af',grn:'#22c55e'};const BW={};
+  const bwire=(id,a,b,col,dz=0)=>{const A=AP(...a),Bp=AP(...b);const lift=.06+dz;const pts=[A,new T.Vector3(A.x,A.y,A.z+lift+.08),new T.Vector3(A.x,TY+.02,.42+dz),new T.Vector3(Bp.x,TY+.02,.42+dz),new T.Vector3(Bp.x,Bp.y,Bp.z+lift+.08),Bp];
+    const cu=new T.CatmullRomCurve3(pts,false,'catmullrom',.15);const mt=new T.MeshStandardMaterial({color:WC[col],roughness:.45,emissive:WC[col],emissiveIntensity:0});const m=new T.Mesh(new T.TubeGeometry(cu,80,.009,8),mt);m.visible=false;S.add(m);
+    const ps=[];for(let i=0;i<5;i++){const p=new T.Mesh(new T.SphereGeometry(.016,10,8),new T.MeshBasicMaterial({color:'#fde047'}));p.visible=false;S.add(p);ps.push(p)}BW[id]={m,mt,cu,ps}};
+  bwire('pb1',['smps','anchor_vplus'],['pb','anchor_contact'],'red',0);bwire('pb2',['pb','anchor_contact'],['plc','anchor_x0'],'dbl',.03);bwire('ss0',['plc','anchor_ss'],['smps','anchor_vminus'],'blk',.06);bwire('ss24',['plc','anchor_ss'],['smps','anchor_vplus'],'red',.06);
+  bwire('sbr',['sensor','anchor_brown'],['smps','anchor_vplus'],'brn',.09);bwire('sbl',['sensor','anchor_blue'],['smps','anchor_vminus'],'blu',.12);bwire('sbk',['sensor','anchor_black'],['plc','anchor_x1'],'blk',.15);
+  bwire('y0',['plc','anchor_y0'],['relay','anchor_coil'],'dbl',0);bwire('rc',['relay','anchor_contact'],['cont','anchor_coil'],'gry',.03);bwire('rc2',['relay','anchor_contact'],['estop','anchor_nc'],'gry',.03);bwire('es',['estop','anchor_nc'],['cont','anchor_coil'],'gry',.06);
+  bwire('m1',['cont','anchor_overload'],['motor','anchor_tbox'],'brn',.09);bwire('m2',['cont','anchor_overload'],['motor','anchor_tbox'],'blk',.12);bwire('m3',['cont','anchor_overload'],['motor','anchor_tbox'],'gry',.15);
+  bwire('n1',['switch','anchor_ports'],['plc','anchor_power'],'grn',.2);bwire('n2',['switch','anchor_ports'],['vfd','anchor_control'],'grn',.02);bwire('v1',['vfd','anchor_motor_out'],['motor','anchor_tbox'],'brn',.24);
+  const MODES={pb:{v:'pb1,pb2,ss0'},pbOn:{v:'pb1,pb2,ss0',a:'pb1,pb2,ss0',led:'plc.led_x0'},sens:{v:'pb1,pb2,ss0,sbr,sbl,sbk'},pnp:{v:'pb1,pb2,ss0,sbr,sbl,sbk',a:'-sbr,sbk,ss0',led:'plc.led_x1,sensor.led_sensor'},
+    npn:{v:'pb1,pb2,ss24,sbr,sbl,sbk',a:'-ss24,-sbk,sbl',led:'plc.led_x1,sensor.led_sensor'},mis:{v:'pb1,pb2,ss24,sbr,sbl,sbk',led:'sensor.led_sensor'},
+    out:{v:'y0,rc,m1,m2,m3'},outOn:{v:'y0,rc,m1,m2,m3',a:'y0,rc,m1,m2,m3',led:'plc.led_y0,relay.led_run',spin:1},trip:{v:'y0,rc,m1,m2,m3',a:'y0,rc',led:'plc.led_y0,relay.led_run'},
+    estop:{v:'y0,rc2,es,m1,m2,m3',a:'y0,rc2,es,m1,m2,m3',led:'plc.led_y0,relay.led_run',spin:1},estopP:{v:'y0,rc2,es,m1,m2,m3',a:'y0',led:'plc.led_y0,relay.led_run',press:1},
+    net:{v:'n1,n2,v1',a:'n1,-n1,n2,-n2',led:'switch.led_link_1,switch.led_link_2'},vfd:{v:'n2,v1',a:'v1',spin:2}};
+
+  /* 3D callouts (motion graphics): line grows from the device, label slides in */
+  const COS=[];const coMk=(c)=>{const[t0,t1,tg,txt,side]=c;let A=new T.Vector3(),sz=.2;if(tg.startsWith('b:')){const w=BD[tg.slice(2)];if(w){const b=new T.Box3().setFromObject(w);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}else{const n=N(tg);if(n){const b=new T.Box3().setFromObject(n);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}
+    const k=Math.max(.9,Math.min(2.4,sz/.2)),sd=side||1;const E=A.clone().add(new T.Vector3(sd*(sz*.55+.12*k),.07*k,.04));const g=new T.Group();
+    const dot=new T.Mesh(new T.SphereGeometry(.008*k,12,8),new T.MeshBasicMaterial({color:'#facc15'}));dot.position.copy(A);g.add(dot);
+    const lg=new T.BufferGeometry().setFromPoints([A,E]);const ln=new T.Line(lg,new T.LineBasicMaterial({color:'#facc15'}));g.add(ln);
+    const cw=1024,ch=160,cv=document.createElement('canvas');cv.width=cw;cv.height=ch;const x=cv.getContext('2d');x.font='800 74px Inter,Arial,sans-serif';const tw=Math.min(cw-40,x.measureText(txt).width+70);
+    x.fillStyle='rgba(15,23,42,.92)';x.beginPath();x.roundRect?x.roundRect(0,20,tw,120,22):x.rect(0,20,tw,120);x.fill();x.fillStyle='#facc15';x.fillRect(0,20,12,120);x.fillStyle='#f8fafc';x.textBaseline='middle';x.fillText(txt,36,82);
+    const tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace;const LW=.42*k,LH=LW*ch/cw;const pl=new T.Mesh(new T.PlaneGeometry(LW,LH),new T.MeshBasicMaterial({map:tex,transparent:true,depthTest:false}));pl.renderOrder=10;
+    const off=sd>0?LW/2*(tw/cw)*2-LW/2:0;pl.position.copy(E).add(new T.Vector3(sd>0?LW/2:-LW/2+LW*(1-tw/cw),0,.01));g.add(pl);g.visible=false;S.add(g);return{g,A,E,ln,lg,pl,t0,t1}};
+  /* IP demo on the wall enclosure */
+  const wallN=ep28node(eg,'wall_single');const wb=new T.Box3().setFromObject(wallN),wc=wb.getCenter(new T.Vector3()),ws=wb.getSize(new T.Vector3());
+  const dust=[],drops=[];for(let i=0;i<70;i++){const p=new T.Mesh(new T.SphereGeometry(.012,6,5),new T.MeshBasicMaterial({color:'#a16207'}));p.visible=false;S.add(p);dust.push(p)}
+  for(let i=0;i<60;i++){const p=new T.Mesh(new T.SphereGeometry(.016,8,6),new T.MeshBasicMaterial({color:'#38bdf8',transparent:true,opacity:.85}));p.visible=false;S.add(p);drops.push(p)}
+  const noz=new T.Mesh(new T.CylinderGeometry(.03,.05,.2,16),M('#475569',{m:.6,r:.3}));noz.rotation.z=Math.PI/2;noz.position.set(wb.max.x+.75,wc.y+.1,wb.max.z+.25);noz.visible=false;S.add(noz);
   /* DIAGRAM BOARD */
   const bc=document.createElement('canvas');bc.width=1600;bc.height=900;const btex=new T.CanvasTexture(bc);btex.colorSpace=T.SRGBColorSpace;const bctx=bc.getContext('2d');
   const board=new T.Mesh(new T.PlaneGeometry(3.2,1.8),new T.MeshBasicMaterial({map:btex}));board.position.set(EP28BX,1.15,0);S.add(board);box(3.3,1.9,.04,M('#334155',{r:.5}),EP28BX,1.15,-.03);
@@ -10238,7 +10278,7 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
   cyl(.42,.45,.6,M('#334155',{r:.35,m:.3}),EP28HX,.3,0);const ring=new T.Mesh(new T.TorusGeometry(.43,.008,8,64),new T.MeshBasicMaterial({color:'#facc15'}));ring.rotation.x=Math.PI/2;ring.position.set(EP28HX,.6,0);S.add(ring);
   const heroes={};['gland','terminals','plc','plc-modular','sensor','pushbutton','estop','ssr','ferrule','motor','contactor','vfd','smps','mpcb','switch','relay','tb'].forEach(k=>{const src=window.EP28G[k];if(!src)return;const g=src.clone(true);const s=ep28hsize(k),m=Math.max(s[0],s[1],s[2]*.8);const sc=.62/m;g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(EP28HX,.6,0);w.visible=false;S.add(w);w.g=g;w.shaft=ep28node(g,'shaft');heroes[k]=w});
   const step=(k,tl,d)=>k?k.reduce((a,b)=>tl>=b[0]?b[1]:a,d):d;const stepAt=(k,tl)=>{let r=null;(k||[]).forEach(b=>{if(tl>=b[0])r=b});return r};let heroCur='',heroT=0,dgKey='';
-  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.35;
+  return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.9;
     if(door)door.rotation.y=-1.95*(e.door?e20u(e.door,tl):0);if(iso)iso.rotation.z=(Math.PI/2)*(e.iso?e20u(e.iso,tl):0);
     if(lev&&lev0){const tr=e.trip?e20u(e.trip,tl):0;lev.rotation.x=lev0.rx+.9*tr;lev.position.y=lev0.y-.012*tr}
     const cv=e.cover?e20u(e.cover,tl):0;covers.forEach(o=>{o.position.z=o.userData.p0.z+cv*.09;o.visible=cv<.97});
@@ -10247,8 +10287,23 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
     air.visible=step(e.air,tl,0)===1;if(air.visible){const P=ep28box('panel');arrows.forEach(a=>{const i=a.userData.i,ph=((tl*.35+i/7)%1);if(i<7){a.position.set(P.c[0]+P.s[0]/2+.12,.25+ph*.9,P.c[2]-.2+(i%3)*.12);a.rotation.z=0}else{a.position.set(P.c[0]-.4+(i-7)*.13,P.c[1]+P.s[1]/2-.1+ph*.6,P.c[2]-.1);a.rotation.z=0}a.material.opacity=.9*Math.sin(ph*Math.PI)})}
     const hid=step(e.hero,tl,'');if(hid!==heroCur){heroCur=hid;heroT=(e.hero||[]).reduce((a,b)=>tl>=b[0]?b[0]:a,0)}
     Object.entries(heroes).forEach(([k,w])=>{const on=k===hid;w.visible=on;if(!on)return;const q=Math.min(1,(tl-heroT)/.7),ez=1-Math.pow(1-q,3);w.position.y=.6+(1-ez)*-.2;w.rotation.y=(1-ez)*-.9-.35+.12*Math.sin((tl-heroT)*.4);if(w.shaft){const sp=e.spd?e20u(e.spd,tl):0;w.shaft.rotation.z+=sp*.5}});
+
+    const md=MODES[step(e.bench,tl,'')]||{};const vv=(md.v||'').split(','),aa=(md.a||'').split(',');Object.entries(BW).forEach(([id,o])=>{o.m.visible=vv.includes(id);const on=aa.includes(id)||aa.includes('-'+id),rev=aa.includes('-'+id)&&!aa.includes(id);o.mt.emissiveIntensity=on?.35:0;o.ps.forEach((p,i)=>{p.visible=on&&o.m.visible;if(p.visible)p.position.copy(o.cu.getPoint(((((rev?-1:1)*tl*.45+i/5)%1)+1)%1))});
+      if(aa.includes(id)&&aa.includes('-'+id))o.ps.forEach((p,i)=>{if(i%2)p.position.copy(o.cu.getPoint(((((-tl*.45)+i/5)%1)+1)%1))})});
+    const lon=(md.led||'').split(',');Object.entries(BD).forEach(([id,w])=>{Object.entries(w.leds).forEach(([n,ms])=>{const on=lon.includes(id+'.'+n)||(id==='plc'&&(n==='led_power'||n==='led_run'))||(id==='smps');ms.forEach(m=>{m.emissive=m.emissive||new T.Color();if(!m.userData.c0)m.userData.c0=m.color.clone();if(on){m.color.set(n==='led_sensor'?'#f59e0b':'#22c55e');m.emissive.set(n==='led_sensor'?'#f59e0b':'#22c55e');m.emissiveIntensity=1.4}else if(/led_x|led_y|led_sensor|led_link/.test(n)){m.color.set('#1f2937');m.emissiveIntensity=0}})})});
+    const mo=BD.motor;if(mo&&mo.shaft){const sp=md.spin===2?(e.spd?e20u(e.spd,tl):1):md.spin?1:0;mo.shaft.rotation.z+=sp*.6}
+    if(BD.estop)BD.estop.position.z=.05-(md.press?.02:0);
+    const ip=step(e.ip,tl,0);noz.visible=ip===3;dust.forEach((p,i)=>{p.visible=ip>=1;if(!p.visible)return;const a=i*2.39+tl*.6,r=ws.x*.75+(i%7)*.05;p.position.set(wc.x+Math.cos(a)*r,wb.min.y+.1+((i*.137+tl*.08)%1)*ws.y*1.1,wc.z+Math.sin(a)*r*.6+ws.z*.6)});
+    drops.forEach((p,i)=>{p.visible=ip>=2;if(!p.visible)return;if(ip===2){const ph=(tl*.9+i/60)%1;p.position.set(wb.min.x+(i*.618%1)*ws.x,wb.max.y+.6-ph*(ws.y+.7),wb.max.z+.05+(i%3)*.03)}else{const ph=(tl*1.4+i/60)%1;p.position.set(noz.position.x-.1-ph*.75,noz.position.y+Math.sin(i*1.7)*.08*ph-.15*ph*ph,noz.position.z-.05-ph*.2+Math.cos(i)*.05*ph)}});
+
+    if(e.co){if(!COS.length&&e.co.length)e.co.forEach(c=>COS.push(coMk(c)));COS.forEach(c=>{const on=tl>=c.t0&&tl<c.t1;c.g.visible=on;if(!on)return;const u=Math.min(1,(tl-c.t0)/.35),v=Math.min(1,Math.max(0,(tl-c.t0-.25)/.3)),fo=Math.min(1,(c.t1-tl)/.25);
+      const P=c.A.clone().lerp(c.E,u);c.lg.setFromPoints([c.A,P]);c.pl.material.opacity=v*fo;c.ln.material.opacity=fo;c.pl.scale.set(.6+.4*v,1,1)})}
     const dg=stepAt(e.dg,tl);if(dg){draw28(bctx,dg[1],dg[2]||0,tl-dg[0]);btex.needsUpdate=true}
-    g3camKeys(cam,e.cam||[[0,0,1.2,4,0,1,0]],tl);spot.position.set(cam.position.x+.6,3.4,2.2);spot.target.position.set(cam.position.x,.9,0);fill.position.set(cam.position.x-1,1.6,1.8)}}}
+    g3camKeys(cam,e.cam||[[0,0,1.2,4,0,1,0]],tl);
+    {const ks=e.cam||[];let i=-1;ks.forEach((k,j)=>{if(tl>=k[0])i=j});if(i>=0){const A=ks[i],nx=ks[i+1],tn=nx?nx[0]:1e9,tr=nx?Math.min(1.6,tn-A[0]):1.6;const same=nx&&Math.hypot(nx[1]-A[1],nx[3]-A[3])<1e-4&&Math.abs(nx[2]-A[2])<1e-4;
+      const ue=Math.min(tl,same?1e9:tn-tr)-A[0],fade=(!same&&tl>tn-tr)?Math.max(0,1-(tl-(tn-tr))/tr):1;const uu=nx?g3ease(g3c((tl-(tn-tr))/tr)):0,L=new T.Vector3(A[4]+((nx||A)[4]-A[4])*uu,A[5]+((nx||A)[5]-A[5])*uu,A[6]+((nx||A)[6]-A[6])*uu),P=cam.position.clone().sub(L);const d=P.length();
+      const push=Math.min(.14,ue*.011)*fade,ang=Math.sin(ue*.22)*.07*fade,lift=Math.sin(ue*.17)*.03*d*fade;P.applyAxisAngle(new T.Vector3(0,1,0),ang).multiplyScalar(1-push);cam.position.copy(L).add(P);cam.position.y+=lift;cam.lookAt(L)}}
+    if(G3D.r&&G3D.r.toneMapping!==T.ACESFilmicToneMapping){G3D.r.toneMapping=T.ACESFilmicToneMapping;G3D.r.toneMappingExposure=1.15}spot.position.set(cam.position.x+.6,3.4,2.2);spot.target.position.set(cam.position.x,.9,0);fill.position.set(cam.position.x-1,1.6,1.8)}}}
 G3_BUILD.stage28=g3Stage28;
 /*EP28STAGEE*/
 /*EP28BUILD*/
@@ -10272,9 +10327,11 @@ async function buildEp28(){
   /* shot list – all keys collected, one g3 element for the whole video */
   const cam=[],hl=[[0,'']],hero=[[0,'']],dg=[],glow=[[0,'']],air=[[0,0]];
   const C=(t,v)=>cam.push(c7(t,v)),HL=(t,s)=>hl.push([t,s]),HR=(t,s)=>hero.push([t,s]),D=(t,id,st=0)=>dg.push([t,id,st]),G=(t,s)=>glow.push([t,s]);
-  const doorK=[[0,0]],isoK=[[0,0]],tripK=[[0,0]],covK=[[0,0]],spdK=[[0,0]];
+  const doorK=[[0,0]],isoK=[[0,0]],tripK=[[0,0]],covK=[[0,0]],spdK=[[0,0]],bench=[[0,'']],co=[],ipK=[[0,0]];const BN=(t,m)=>bench.push([t,m]),CO=(t0,t1,n,l,sd=1)=>co.push([t0,t1,n,l,n.startsWith('b:')?1:sd]),IP=(t,v)=>ipK.push([t,v]);
+  const TY=.8,VIN=V(13.95,1.45,2.45,13.95,1.05,.05),VPLC=V(15.0,1.3,1.25,15.1,1.08,.05),VOUT=V(16.9,1.5,2.9,16.9,1.05,0),VES=V(17.0,1.35,2.15,17.0,1.05,0),VNET=V(17.7,1.8,4.3,17.7,1.05,0),VVFD=V(19.3,1.35,2.1,19.3,1.05,0);
+  const WE=ep28enc('wall_single'),IPC=V(WE.c[0]+.35,WE.c[1]+.2,WE.zmax+2.3,WE.c[0]+.2,WE.c[1],WE.zmax);
   ng('fill',{x:0,y:0,w:W,h:H,col:'#0f172a',noPop:true},[0,END]);
-  const G3O={shot:'stage28',x:0,y:0,w:W,h:H,noPop:true,cam:[],hl,hero,dg,glow,air,door:doorK,iso:isoK,trip:tripK,cover:covK,spd:spdK};const g3el=ng('g3',G3O,[0,PS(25)]);
+  const G3O={shot:'stage28',x:0,y:0,w:W,h:H,noPop:true,cam:[],hl,hero,dg,glow,air,bench,co,ip:ipK,door:doorK,iso:isoK,trip:tripK,cover:covK,spd:spdK};const g3el=ng('g3',G3O,[0,PS(25)]);
   /* P0 intro */
   C(0,V(.4,1.3,6.2,0,1.0,0));C(T(0,3),PW);HL(T(0,4)+1,'plc');HL(T(0,5),'');
   chip('Assembly line → who controls it?',[T(0,0),T(0,3)],'#475569');card(380,520,520,96,'CONTROL PANEL',[T(0,3)-.05,T(0,5)],{bg:'#f8fafc',size:46});pop('Brain + nerves of the machine',[T(0,4),T(0,5)],400,630,{w:480});
@@ -10283,70 +10340,80 @@ async function buildEp28(){
   C(PS(1),ENC);chip('Enclosure',[PS(1),PE(1)]);HL(T(1,2),'wall_single');HL(T(1,3),'floor_double');HL(T(1,4),'floor_double');HL(T(1,5),'wall_single,floor_double');HL(T(1,6),'ss_single');HL(PE(1)-.1,'');
   pop('Wall mount',[T(1,2),T(1,3)],60,600);pop('Floor standing',[T(1,3),T(1,4)],500,600);pop('Single door · Double door',[T(1,4),T(1,5)],400,600,{w:520});pop('Mild steel · powder coated',[T(1,5),T(1,6)],380,600,{w:520});pop('Stainless steel · food, pharma',[T(1,6),PE(1)],720,600,{w:520});
   /* P2 IP */
-  C(PS(2),BRD);D(PS(2),'ip',0);D(T(2,2),'ip',2);D(T(2,3),'ip',3);D(T(2,4),'ip',4);D(T(2,5),'ip',4);
+  C(PS(2),IPC);HL(PS(2),'wall_single');chip('IP rating',[PS(2),PE(2)]);card(1000,120,200,90,'IP ? ?',[T(2,1),T(2,3)],{bg:'#f8fafc',size:40});pop('1st digit = dust · 2nd digit = water',[T(2,2),T(2,3)],60,600,{w:600});IP(T(2,2),1);
+  card(1000,120,200,90,'IP 54',[T(2,3),T(2,4)],{bg:'#fde68a',size:40});pop('IP54 · dust + splash protected',[T(2,3),T(2,4)],60,600,{w:560});IP(T(2,3),2);card(1000,120,200,90,'IP 65',[T(2,4),PE(2)],{bg:'#bae6fd',size:40});pop('IP65 · dust tight · water jet OK',[T(2,4),PE(2)],60,600,{w:560});IP(T(2,4),3);IP(PE(2),0);HL(PE(2)-.1,'');
   /* P3 mounting plate */
   C(PS(3),PW2);doorK.push([PS(3)+.2,0],[PS(3)+1.6,1,'e']);HL(T(3,0)+1.5,'plate');HL(T(3,3),'');C(T(3,3),V(-.1,1.25,2.2,0,1.2,-.1));chip('Mounting plate · DIN rail',[PS(3),PE(3)]);pop('Mounting plate',[T(3,0)+1.5,T(3,3)],60,560);pop('DIN rail · 35 mm',[T(3,3),PE(3)],60,560);pop('click on · click off',[T(3,6),PE(3)],60,640);
   /* P4 duct */
   C(PS(4),V(-.3,1.0,2.0,-.3,.95,-.1));chip('Wire duct',[PS(4),T(4,5)]);covK.push([T(4,2)-.3,0],[T(4,2)+.6,1,'e'],[T(4,3),1],[T(4,3)+.6,0,'e']);pop('Slotted channel',[T(4,1),T(4,3)],60,560);pop('Cover on → clean panel',[T(4,3),T(4,4)],60,560);pop('Keep spare space',[T(4,4),T(4,5)],60,560);
-  C(T(4,5),BRD);D(T(4,5),'noise',0);D(T(4,6),'noise',1);D(T(4,7),'noise',2);
+  C(T(4,5),V(0,1.2,2.8,0,1.15,0));G(T(4,5),'wire_L_in,wire_N_in,wire_L_smps,wire_N_smps');pop('AC 230 V power · own duct',[T(4,5),T(4,5)+2.5],60,600,{w:480,bg:'#fde68a'});G(T(4,5)+2.5,'wire_24v_out,wire_0v_out,wire_x0,wire_x1,wire_ss');pop('DC 24 V signal · separate duct',[T(4,5)+2.5,T(4,6)],60,600,{w:480,bg:'#bfdbfe'});
+  G(T(4,6),'wire_L_smps,wire_N_smps,wire_x0,wire_x1');pop('Together? ⚠ noise → wrong sensor signal',[T(4,6),PE(4)],60,600,{w:640,bg:'#fee2e2',color:'#991b1b'});G(PE(4)-.1,'');
   /* P5 gland */
   C(PS(5),HC('gland'));HR(PS(5),'gland');chip('Cable gland',[PS(5),PE(5)]);pop('cable in · dust + water sealed',[T(5,2),PE(5)],60,600,{w:520});
   /* P6 isolator */
-  C(PS(6),PW2);HR(PS(6),'');C(T(6,2),dc('isolator',.9));HL(T(6,2),'isolator');chip('Main isolator',[T(6,2),PE(6)],'#a16207');isoK.push([T(6,3)+.3,0],[T(6,3)+1,1,'e'],[T(6,4)-.2,1],[T(6,4)+.4,0,'e']);pop('OFF = whole panel off',[T(6,3)+1,T(6,4)],60,600);
+  C(PS(6),PW2);HR(PS(6),'');C(T(6,2),dc('isolator',.9));HL(T(6,2),'isolator');chip('Main isolator',[T(6,2),PE(6)],'#a16207');CO(T(6,2)+.3,T(6,4),'isolator','Main isolator',1);isoK.push([T(6,3)+.3,0],[T(6,3)+1,1,'e'],[T(6,4)-.2,1],[T(6,4)+.4,0,'e']);pop('OFF = whole panel off',[T(6,3)+1,T(6,4)],60,600);
   pop('Door interlock · ON = door locked',[T(6,4),T(6,6)],60,600,{w:560});pop('⚠ Incoming terminals still LIVE',[T(6,6),PE(6)],60,600,{bg:'#fee2e2',color:'#991b1b',w:560});G(T(6,6),'wire_L_in,wire_N_in');G(PE(6)-.1,'');
   /* P7 SPD */
-  C(PS(7),dc('spd',1));HL(PS(7),'spd');chip('Surge protection device (SPD)',[PS(7),PE(7)],GRN);pop('Spike → earth · devices safe',[T(7,1)+1,PE(7)],60,600,{w:520});
+  C(PS(7),dc('spd',1));HL(PS(7),'spd');chip('Surge protection device (SPD)',[PS(7),PE(7)],GRN);CO(PS(7)+.4,PE(7),'spd','SPD',1);pop('Spike → earth · devices safe',[T(7,1)+1,PE(7)],60,600,{w:520});
   /* P8 MCB */
-  C(PS(8),dc('mcb',1));HL(PS(8),'mcb');chip('MCB · miniature circuit breaker',[PS(8),PE(8)]);tripK.push([T(8,2)+1.8,0],[T(8,2)+2.1,1,'i'],[T(8,4),1],[T(8,4)+.4,0]);pop('Short circuit / overcurrent → TRIP',[T(8,2),T(8,3)],60,600,{w:560,bg:'#fee2e2',color:'#991b1b'});
+  C(PS(8),dc('mcb',1));HL(PS(8),'mcb');chip('MCB · miniature circuit breaker',[PS(8),PE(8)]);CO(PS(8)+.4,T(8,2),'mcb','MCB · C16 / C32',1);tripK.push([T(8,2)+1.8,0],[T(8,2)+2.1,1,'i'],[T(8,4),1],[T(8,4)+.4,0]);pop('Short circuit / overcurrent → TRIP',[T(8,2),T(8,3)],60,600,{w:560,bg:'#fee2e2',color:'#991b1b'});
   pop('SMPS · Drive · Fan → own MCB each',[T(8,4),T(8,5)],60,600,{w:560});pop('One fault → only that branch off',[T(8,5),PE(8)],60,600,{w:560});tripK.push([T(8,5)+.4,0],[T(8,5)+.7,1,'i'],[PE(8)-.3,1],[PE(8),0]);
   /* P9 SMPS */
-  C(PS(9),BRD);HL(PS(9),'');D(PS(9),'chain',0);D(T(9,1),'chain',1);D(T(9,2),'chain',5);
-  C(T(9,3),dc('smps',.9));HL(T(9,3),'smps');chip('SMPS · 230 V AC → 24 V DC',[T(9,3),T(9,7)]);G(T(9,4),'wire_L_smps,wire_N_smps,wire_PE_smps');pop('Input · L  N  PE',[T(9,4),T(9,5)],60,600);G(T(9,5),'wire_24v_out,wire_0v_out');pop('Output · +V  −V  (24 V / 0 V)',[T(9,5),T(9,6)],60,600,{w:520});pop('DC OK LED · voltage adjust pot',[T(9,6),T(9,7)],60,600,{w:520});G(T(9,6),'');
-  C(T(9,7),BRD);HL(T(9,7),'');D(T(9,7),'size',0);D(T(9,7)+3,'size',1);C(T(9,8),dc('transformer',1));HL(T(9,8),'transformer');chip('Control transformer · 230 V AC control',[T(9,8),PE(9)],'#475569');
+  C(PS(9),V(-.2,1.75,2.4,-.2,1.6,0));HL(PS(9),'isolator');G(PS(9),'wire_L_in,wire_N_in');pop('Incoming 415 / 230 V AC',[T(9,1),T(9,2)],60,600,{w:480});HL(T(9,1)+1.5,'mcb');G(T(9,2),'wire_L_smps,wire_N_smps');HL(T(9,2),'smps');C(T(9,2),V(-.35,1.35,2.2,-.3,1.25,0));pop('PLC · sensor · push button = 24 V DC',[T(9,2),T(9,3)],60,600,{w:600});
+  C(T(9,3),dc('smps',.9));HL(T(9,3),'smps');chip('SMPS · 230 V AC → 24 V DC',[T(9,3),T(9,7)]);CO(T(9,3)+.3,T(9,4),'smps','SMPS 24 V',1);G(T(9,4),'wire_L_smps,wire_N_smps,wire_PE_smps');pop('Input · L  N  PE',[T(9,4),T(9,5)],60,600);G(T(9,5),'wire_24v_out,wire_0v_out');pop('Output · +V  −V  (24 V / 0 V)',[T(9,5),T(9,6)],60,600,{w:520});pop('DC OK LED · voltage adjust pot',[T(9,6),T(9,7)],60,600,{w:520});G(T(9,6),'');
+  ['PLC 0.5 A','Sensors 1.0 A','Relays 1.2 A','HMI 0.6 A','Switch 0.2 A'].forEach((r,i)=>card(900,110+i*64,330,56,r,[T(9,7)+i*.35,T(9,8)],{size:24,bg:'#f8fafc'}));card(830,440,400,60,'3.5 A × 1.3 ≈ 4.6 A',[T(9,7)+2.4,T(9,8)],{size:26,bg:DK,color:'#fff'});card(860,510,340,64,'→ 5 A SMPS',[T(9,7)+3.4,T(9,8)],{size:30,bg:GRN,color:'#fff'});C(T(9,8),dc('transformer',1));HL(T(9,8),'transformer');chip('Control transformer · 230 V AC control',[T(9,8),PE(9)],'#475569');CO(T(9,8)+.3,PE(9),'transformer','Control transformer',-1);
   /* P10 terminal block */
   C(PS(10),dc('tb',.55));HL(PS(10),'tb');chip('Terminal block',[PS(10),T(10,3)]);G(PS(10),'wire_24v_out,wire_0v_out');G(T(10,1),'');
   C(T(10,3),HC('terminals'));HL(T(10,3),'');HR(T(10,3),'terminals');pop('Grey · feed through',[T(10,3),T(10,4)],60,600);pop('Green-yellow · earth (PE)',[T(10,4),T(10,5)],60,600);pop('Fuse terminal',[T(10,5),T(10,6)],60,600);pop('Jumper · share 24 V',[T(10,6),T(10,7)],60,600);
   C(T(10,7),dc('tb',.55));HR(T(10,7),'');HL(T(10,7),'tb');pop('↑ panel wire',[T(10,7),PE(10)],60,180);pop('↓ field wire (machine)',[T(10,7)+1.2,PE(10)],60,560);
   /* P11 PLC */
-  C(PS(11),dc('plc',.9));HL(PS(11),'plc');chip('PLC · the brain',[PS(11),PE(11)],'#1e3a8a');C(T(11,1),dc('plc',.9));pop('Compact · power + CPU + I/O in one body',[T(11,1),T(11,2)],60,600,{w:600});
+  C(PS(11),dc('plc',.9));HL(PS(11),'plc');chip('PLC · the brain',[PS(11),PE(11)],'#1e3a8a');CO(PS(11)+.4,T(11,1),'plc','PLC',1);C(T(11,1),dc('plc',.9));pop('Compact · power + CPU + I/O in one body',[T(11,1),T(11,2)],60,600,{w:600});
   C(T(11,2),HC('plc-modular'));HR(T(11,2),'plc-modular');HL(T(11,2),'');pop('Modular · power | CPU | I/O modules',[T(11,2),T(11,4)],60,600,{w:600});
   C(T(11,4),dc('plc',.9));HR(T(11,4),'');HL(T(11,4),'plc');pop('Input → program → output',[T(11,5),T(11,6)],60,600,{w:520});pop('Each I/O has an LED',[T(11,6),T(11,8)],60,600);pop('Troubleshoot: check the LED first',[T(11,8),PE(11)],60,600,{w:560});
   /* P12 inputs */
   HL(PS(12),'');C(PS(12),HC('pushbutton'));HR(PS(12),'pushbutton');HR(T(12,1)+3.6,'sensor');chip('PLC inputs',[PS(12),T(12,2)],'#1e3a8a');pop('push button · selector · limit switch · sensor',[T(12,1),T(12,2)],60,600,{w:640});
-  C(T(12,2),BRD);HR(T(12,2),'');D(T(12,2),'input',0);D(T(12,4),'input',1);D(T(12,6),'input',2);D(T(12,7),'input',3);D(T(12,8),'input',4);
+  C(T(12,2),VIN);HR(T(12,2),'');BN(T(12,2),'pb');BN(T(12,2)+1.2,'pbOn');CO(T(12,2)+.2,T(12,4),'b:pb','Push button',-1);CO(T(12,2)+.6,T(12,4),'b:plc','PLC · X0',1);pop('+24 V → button → X0 · S/S → 0 V',[T(12,2),T(12,4)],60,600,{w:560});
+  BN(T(12,4),'sens');CO(T(12,4),T(12,6),'b:sensor','3-wire sensor',-1);C(T(12,5),V(14.25,1.25,1.15,14.3,1.0,.05));pop('brown + · blue 0 V · black signal',[T(12,5),T(12,6)],60,600,{w:560});
+  C(T(12,6),VIN);BN(T(12,6),'pnp');pop('PNP → S/S to 0 V',[T(12,6),T(12,7)],60,600,{bg:'#dcfce7',color:'#166534'});BN(T(12,7),'npn');pop('NPN → S/S to +24 V',[T(12,7),T(12,8)],60,600,{bg:'#dbeafe',color:'#1e3a8a'});
+  BN(T(12,8),'mis');C(T(12,9),VPLC);pop('PNP sensor + S/S on +24 V',[T(12,8),PE(12)],60,600,{w:520,bg:'#fee2e2',color:'#991b1b'});pop('sensor LED ON · PLC X1 LED OFF ✗',[T(12,9),PE(12)],60,670,{w:560,bg:'#fee2e2',color:'#991b1b'});
   /* P13 outputs */
-  D(PS(13),'output',0);D(T(13,3),'output',1);D(T(13,7),'output',2);C(T(13,8),HC('ssr'));HR(T(13,8),'ssr');chip('SSR · solid state relay',[T(13,8),PE(13)],'#0f766e');pop('no contact · silent · long life',[T(13,9),PE(13)],60,600,{w:520});
+  C(PS(13),VPLC);BN(PS(13),'out');CO(PS(13)+.3,T(13,3),'b:plc','PLC output · Y0',-1);pop('Relay output · AC + DC · slow',[T(13,1),T(13,2)],60,600,{w:520});pop('Transistor output · DC · very fast',[T(13,2),T(13,3)],60,600,{w:540});
+  C(T(13,3),VOUT);CO(T(13,4),T(13,7),'b:relay','Interface relay',-1);BN(T(13,5),'outOn');pop('Y0 → relay coil → contact → load',[T(13,5),T(13,7)],60,600,{w:560});C(T(13,7),V(15.8,1.3,1.25,15.85,1.08,.05));pop('relay fails → swap relay · PLC safe',[T(13,7),T(13,8)],60,600,{w:580,bg:'#dcfce7',color:'#166534'});C(T(13,8),HC('ssr'));HR(T(13,8),'ssr');chip('SSR · solid state relay',[T(13,8),PE(13)],'#0f766e');pop('no contact · silent · long life',[T(13,9),PE(13)],60,600,{w:520});
   /* P14 contactor */
-  C(PS(14),dc('contactor',1.1));HR(PS(14),'');HL(PS(14),'contactor,overload');chip('Contactor',[PS(14),T(14,2)]);G(PS(14),'wire_coil');G(T(14,2),'');
-  C(T(14,2),BRD);HL(T(14,2),'');D(T(14,2),'motor',1);D(T(14,3),'motor',2);D(T(14,4),'motor',3);
-  C(T(14,7),dc('mpcb',1));HL(T(14,7),'mpcb');chip('MPCB · motor protection circuit breaker',[T(14,7),PE(14)],'#475569');
+  C(PS(14),dc('contactor',1.1));HR(PS(14),'');HL(PS(14),'contactor,overload');chip('Contactor',[PS(14),T(14,2)]);CO(PS(14)+.3,T(14,2),'contactor','Contactor',1);CO(PS(14)+.8,T(14,2),'overload','Overload relay',1);G(PS(14),'wire_coil');G(T(14,2),'');
+  C(T(14,2),VOUT);HL(T(14,2),'');HR(T(14,2),'');BN(T(14,2),'out');BN(T(14,2)+1.5,'outOn');CO(T(14,2),T(14,3),'b:cont','A1 · A2 coil ON',-1);CO(T(14,2)+1,T(14,4),'b:motor','Motor runs',1);BN(T(14,3),'out');pop('coil OFF → motor stops',[T(14,3),T(14,4)],60,600);
+  BN(T(14,4)+.2,'outOn');CO(T(14,4),T(14,6),'b:cont','Overload relay',-1);BN(T(14,5)+2.5,'trip');pop('too much current → overload trips',[T(14,5),T(14,7)],60,600,{w:560,bg:'#fee2e2',color:'#991b1b'});
+  C(T(14,7),dc('mpcb',1));HL(T(14,7),'mpcb');chip('MPCB · motor protection circuit breaker',[T(14,7),PE(14)],'#475569');CO(T(14,7)+.3,PE(14),'mpcb','MPCB',1);
   /* P15 VFD */
-  C(PS(15),dc('vfd',.9));HL(PS(15),'vfd');chip('VFD · variable frequency drive',[T(15,2),T(15,3)],'#7c3aed');C(T(15,3),BRD);HL(T(15,3),'');D(T(15,3),'vfd',0);C(T(15,5),HC('motor'));HR(T(15,5),'motor');spdK.push([T(15,5),0],[T(15,5)+2,1]);pop('run · speed signal / network',[T(15,5),PE(15)],60,600,{w:520});
+  C(PS(15),dc('vfd',.9));HL(PS(15),'vfd');chip('VFD · variable frequency drive',[T(15,2),T(15,3)],'#7c3aed');C(T(15,3),VVFD);HL(T(15,3),'');BN(T(15,3),'vfd');spdK.push([T(15,3),0],[T(15,3)+4,1.6,'e']);CO(T(15,3),PE(15),'b:vfd','VFD',-1);['10 Hz','25 Hz','50 Hz'].forEach((h,i)=>card(1000,130,180,80,h,[T(15,3)+i*1.4,i<2?T(15,3)+(i+1)*1.4:T(15,4)],{bg:'#ede9fe',size:36,color:'#5b21b6'}));pop('soft start · low current',[T(15,4),T(15,5)],60,600);pop('run · speed signal / network',[T(15,5),PE(15)],60,600,{w:520});CO(T(15,5),PE(15),'b:motor','Motor speed',1);
   /* P16 network */
-  C(PS(16),BRD);HR(PS(16),'');D(PS(16),'net',0);C(T(16,2),dc('switch',1));HL(T(16,2),'switch');chip('Network switch · 24 V',[T(16,2),T(16,5)]);C(T(16,5),BRD);HL(T(16,5),'');D(T(16,5),'net',1);
+  C(PS(16),VNET);HR(PS(16),'');BN(PS(16),'net');CO(PS(16)+.5,T(16,2),'b:switch','Ethernet switch',1);CO(T(16,1),T(16,2),'b:plc','PLC',-1);pop('PLC · drive · HMI · remote I/O on one network',[T(16,1),T(16,2)],60,600,{w:640});C(T(16,2),dc('switch',1));HL(T(16,2),'switch');chip('Network switch · 24 V',[T(16,2),T(16,5)]);CO(T(16,2)+.3,T(16,5),'switch','Ethernet switch',-1);C(T(16,5),V(19.3,1.3,1.2,19.35,1.1,.05));HL(T(16,5),'');CO(T(16,5),PE(16),'b:switch','Laptop → online',-1);
   /* P17 door */
   doorK.push([PS(17)-.6,1],[PS(17)+.6,0,'e']);C(PS(17),DOORF);chip('Panel door = operator side',[PS(17),PE(17)]);pop('HMI touch screen',[T(17,1),T(17,4)],60,520);pop('status · count · alarm · settings',[T(17,2),T(17,4)],60,600,{w:520});
   card(60,520,170,56,'START',[T(17,5),PE(17)],{bg:'#16a34a',color:'#fff',size:24});card(240,520,170,56,'STOP',[T(17,5)+.6,PE(17)],{bg:'#dc2626',color:'#fff',size:24});card(420,520,170,56,'RESET',[T(17,5)+1.2,PE(17)],{bg:'#eab308',size:24});
   card(60,590,260,56,'● running',[T(17,6),PE(17)],{bg:'#dcfce7',color:'#166534',size:24});card(330,590,260,56,'● fault',[T(17,6)+.8,PE(17)],{bg:'#fee2e2',color:'#991b1b',size:24});pop('Temperature controller · selector switch',[T(17,7),PE(17)],60,660,{w:600});
   /* P18 E-stop */
   C(PS(18),HC('estop'));HR(PS(18),'estop');chip('Emergency stop',[PS(18),T(18,3)],'#dc2626');pop('red mushroom · yellow background',[T(18,1),T(18,2)],60,600,{w:520});pop('press → locks · twist to release',[T(18,2),T(18,3)],60,600,{w:520});
-  C(T(18,3),BRD);HR(T(18,3),'');D(T(18,3),'estop',0);D(T(18,5)+.5,'estop',1);
+  C(T(18,3),VES);HR(T(18,3),'');BN(T(18,3),'estop');CO(T(18,3),PE(18),'b:estop','E-stop NC · in coil line',-1);pop('hardwired · not through the program',[T(18,3),T(18,5)],60,600,{w:560});BN(T(18,5)+.8,'estopP');pop('pressed → coil cut → machine stops',[T(18,5)+.8,PE(18)],60,600,{w:600,bg:'#fee2e2',color:'#991b1b'});
   /* P19 colours + ferrule */
-  D(PS(19),'colors',0);D(T(19,3),'colors',1);D(T(19,4),'ferrule',0);D(T(19,6),'ferrule',1);C(T(19,4)+.01,BRD);
+  doorK.push([PS(19)-1.4,0],[PS(19)-.1,1,'e']);C(PS(19),dc('tb',.6));HL(PS(19),'tb');[['L · brown / red','#7c3a12'],['N · blue','#2563eb'],['PE · green-yellow','#15803d']].forEach(([t,c],i)=>card(60+i*300,560,280,60,t,[T(19,2)+i*.8,T(19,3)],{bg:c,color:'#fff',size:22}));[['+24 V · red','#dc2626'],['0 V · black','#111827'],['DC signal · dark blue','#1e3a8a']].forEach(([t,c],i)=>card(60+i*300,560,280,60,t,[T(19,3)+i*.8,T(19,4)],{bg:c,color:'#fff',size:22}));
+  C(T(19,4),HC('ferrule'));HL(T(19,4),'');HR(T(19,4),'ferrule');pop('ferrule crimped · no loose strands',[T(19,4),PE(19)],60,600,{w:560});
   /* P20 numbers */
-  D(PS(20),'numbers',0);D(T(20,2),'numbers',2);D(T(20,3),'numbers',3);D(T(20,5),'numbers',4);D(T(20,6),'numbers',5);C(T(20,7),V(.3,.75,2.6,.4,.6,.2));doorK.push([T(20,7)-.4,0],[T(20,7)+.8,.9,'e']);pop('drawing pocket on the door',[T(20,7)+.6,PE(20)],60,600,{w:520});
+  C(PS(20),V(-.15,.62,1.05,-.15,.4,-.1));HR(PS(20),'');HL(PS(20),'tb');pop('number sleeve on every wire',[PS(20),T(20,2)],60,600,{w:500});pop('same number at both ends',[T(20,2),T(20,3)],60,600,{w:460});pop('same potential = same number',[T(20,3),T(20,5)],60,600,{w:500});
+  ['24V','24V','0V','X0','Y0'].forEach((t,i)=>card(860+(i%3)*130,120+Math.floor(i/3)*70,120,56,t,[T(20,4)+i*.4,T(20,6)],{bg:'#f8fafc',size:28}));pop('fault? follow the number on the drawing',[T(20,6),T(20,7)],60,600,{w:600});HL(T(20,7),'');C(T(20,7),V(.4,1.0,3.0,0,.9,0));pop('drawing pocket on the door',[T(20,7)+.6,PE(20)],60,600,{w:520});
   /* P21 earth */
-  C(PS(21),PW2);doorK.push([PS(21),.9],[PS(21)+.3,1]);G(PS(21),'wire_PE_in,wire_PE_smps,door_earth_strap');chip('Earth · green-yellow',[PS(21),T(21,3)],GRN);pop('door earth strap',[T(21,2),T(21,3)],60,600);C(T(21,3),BRD);D(T(21,3),'earth',0);G(T(21,3),'');
+  C(PS(21),PW2);doorK.push([PS(21),.9],[PS(21)+.3,1]);G(PS(21),'wire_PE_in,wire_PE_smps,door_earth_strap');chip('Earth · green-yellow',[PS(21),T(21,3)],GRN);pop('door earth strap',[T(21,2),T(21,3)],60,600);pop('leakage → earth · no shock',[T(21,3),PE(21)],60,600,{bg:'#dcfce7',color:'#166534'});
   /* P22 cooling */
   C(PS(22),V(1.6,1.2,4.0,.2,1.0,0));HL(PS(22),'smps,vfd');chip('Cooling',[PS(22),PE(22)],'#0369a1');pop('too hot → PLC hangs · drive trips',[T(22,2),T(22,4)],60,600,{w:540,bg:'#fee2e2',color:'#991b1b'});
   HL(T(22,4),'fan');air.push([T(22,4),1],[PE(22),0]);pop('filter fan (bottom) · outlet filter (top)',[T(22,4),T(22,6)],60,600,{w:600});pop('clean the filter regularly',[T(22,6),PE(22)],60,600,{w:480});
   /* P23 summary */
-  C(PS(23),BRD);HL(PS(23),'');D(PS(23),'chain',0);D(T(23,1),'chain',3);D(T(23,2),'chain',5);D(T(23,3),'chain',7);D(T(23,4),'chain',9);
+  C(PS(23),V(.5,1.25,4.3,0,1.0,0));HL(PS(23),'');G(PS(23),'wire_L_in,wire_N_in');HL(T(23,1),'isolator,spd,mcb');HL(T(23,2),'smps');G(T(23,2),'wire_L_smps,wire_N_smps,wire_24v_out,wire_0v_out');HL(T(23,3),'tb');HL(T(23,4),'plc,relay,contactor,vfd');G(T(23,4),'wire_plc_24v,wire_plc_0v,wire_x0,wire_y0,wire_coil');HL(T(23,5),'');G(T(23,5),'');
+  [['Isolator · SPD · MCB',T(23,1)],['SMPS 24 V',T(23,2)],['Terminal block',T(23,3)],['PLC → relay · contactor · VFD',T(23,4)]].forEach(([t,tt],i)=>card(40+i*300,610,290,64,t,[tt,PE(23)],{bg:['#a16207','#475569','#334155','#1e3a8a'][i],color:'#fff',size:20}));
   /* P24 – P26 */
   C(PS(24),V(.6,1.3,5.6,0,1.0,0));HL(PS(24),'');chip('My real panels →',[PS(24),PE(24)],AMB);
   ng('fill',{x:0,y:0,w:W,h:H,col:'#0f172a',noPop:true},[PS(25),END]);card(340,200,600,90,'NEXT VIDEO',[PS(25),PE(25)],{bg:'#f8fafc',size:38});card(290,320,700,120,'WRITE THE PLC PROGRAM',[T(25,0)+.8,PE(25)],{bg:AMB,size:40,color:'#fff'});card(290,480,700,76,'real software · for this panel',[T(25,0)+1.5,PE(25)],{size:24,bg:DK,color:'#e2e8f0'});
   ng('eqv',{key:'hand-thumbs-up',x:330,y:120,w:420,h:480,noPop:true},[PS(26),END]);card(800,130,420,90,'LIKE',[T(26,0)+1,END],{bg:BLU,size:40,color:'#fff'});card(800,240,420,90,'SHARE',[T(26,0)+2,END],{bg:NG.teal,size:40,color:'#fff'});card(800,350,420,100,'SUBSCRIBE',[T(26,1)+2,END],{bg:RED,size:44,color:'#fff'});
-  const CK=cutK(cam.sort((a,b)=>a[0]-b[0]));G3O.cam=CK;if(g3el&&g3el!==G3O)g3el.cam=CK;s.els.forEach(e=>{if(e.kind==='g3'&&e.shot==='stage28')e.cam=CK});[hl,hero,dg,glow,air].forEach(a=>a.sort((x,y)=>x[0]-y[0]));
+  const CK=cutK(cam.sort((a,b)=>a[0]-b[0]));G3O.cam=CK;if(g3el&&g3el!==G3O)g3el.cam=CK;s.els.forEach(e=>{if(e.kind==='g3'&&e.shot==='stage28')e.cam=CK});[hl,hero,dg,glow,air,bench,ipK].forEach(a=>a.sort((x,y)=>x[0]-y[0]));
   s.els.forEach(e=>{if(e.kind==='card2')e.instant=true});S.captions=false;S.showHand=false;S.penSprite=false;S.cardsDraw=false;S.cur=0;S.pin=false;S.t=1;refresh();
 }
 /*EP28BUILDE*/
