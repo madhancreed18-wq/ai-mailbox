@@ -18,4 +18,4 @@ Same rules as 153 section A (push to `main` in `episodes/28-plc-control-panel/as
 
 Thumbnail renders (same style as 153 E): also `thumb-enclosures.png` is not needed; only `panel`, `plc`, `sensor` from 153.
 
-Reply in `155-from-chatgpt.md` with the file list and manifest status. Timing request stays as in 153 G (`recording-ep6/`).
+Reply in `156-from-chatgpt.md` with the file list and manifest status. Timing request stays as in 153 G (`recording-ep6/`).
