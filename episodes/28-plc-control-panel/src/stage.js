@@ -22,43 +22,53 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
   /* ENCLOSURES */
   const eg=window.EP28G.enclosures.clone(true);eg.position.x=EP28EX;S.add(eg);eg.traverse(o=>{if(o.isMesh)o.castShadow=true});S.updateMatrixWorld(true);['wall_single','floor_double','ss_single'].forEach(n=>{const o=ep28node(eg,n);if(o)frame(n,o,.03)});
 
-  /* WIRING BENCH x 13..20 – real devices + 3D wires with moving current */
-  const TY=.8;box(9.4,.06,1.4,M('#3f4b5b',{r:.45,m:.3}),16.4,TY-.03,0);[-1,1].forEach(sx=>[-1,1].forEach(sz=>box(.07,TY-.06,.07,M('#1f2937',{m:.6,r:.3}),16.4+sx*4.6,(TY-.06)/2,sz*.62)));
-  const BD={};const bdev=(id,key,x,sc,o={})=>{const src=window.EP28G[key];if(!src)return null;const g=src.clone(true);g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(x,TY+(o.y||0),o.z||0);if(o.ry)w.rotation.y=o.ry;if(o.rx)g.rotation.x=o.rx;S.add(w);w.updateMatrixWorld(true);w.g=g;BD[id]=w;
-    const leds={};g.traverse(n=>{if(/^led_/.test(n.name)&&!leds[n.name]){const ms=[];n.traverse(m=>{if(m.isMesh){m.material=m.material.clone();ms.push(m.material)}});leds[n.name]=ms}});w.leds=leds;w.shaft=ep28node(g,'shaft');return w};
-  const ped2=(x,h,z=0,wd=.22)=>box(wd,h,wd,M('#64748b',{r:.5}),x,TY+h/2,z);
-  ped2(13.55,.14,.05,.26);ped2(14.3,.1,.05,.24);ped2(16.6,.14,.05,.26);
-  bdev('smps','smps',12.8,4.5);bdev('pb','pushbutton',13.55,7,{y:.14,z:.05});bdev('sensor','sensor',14.3,5.5,{y:.1,z:.05});bdev('plc','plc',15.1,5);bdev('relay','relay',15.85,5,{ry:-Math.PI/2});bdev('estop','estop',16.6,5,{y:.14,z:.05});bdev('cont','contactor',17.35,4.5);bdev('motor','motor',18.35,2.6);bdev('switch','switch',19.35,4.5);bdev('vfd','vfd',20.1,3.4);
-  
-  S.updateMatrixWorld(true);const AP=(id,a)=>{const w=BD[id];const p=new T.Vector3();if(!w)return p;const n=ep28node(w.g,a);(n||w).getWorldPosition(p);return p};
-  const WC={red:'#dc2626',blk:'#111827',brn:'#7c3a12',blu:'#2563eb',dbl:'#1e3a8a',gry:'#9ca3af',grn:'#22c55e'};const BW={};
-  /* open slotted wire duct above the devices – wires run in it like a real panel */
-  const DY=TY+.62,DZ=-.02,DW=.16,DH=.09;{const dm=M('#c4c9ce',{r:.6});box(9.2,.008,DW,dm,16.4,DY-DH/2,DZ);box(9.2,DH,.006,dm,16.4,DY,DZ-DW/2);for(let x=11.9;x<20.9;x+=.045)box(.03,DH*.85,.006,dm,x,DY+DH*.07,DZ+DW/2);box(9.2,.012,.006,dm,16.4,DY-DH/2+.006,DZ+DW/2)}
-  box(9.0,DY-TY+.12,.02,M('#b8471a',{r:.6}),16.4,(DY+TY)/2+.02,DZ-DW/2-.03);box(8.8,.035,.012,M('#c9ccd0',{m:.85,r:.3}),16.4,TY+.22,DZ-DW/2-.015);for(let x=12.1;x<20.8;x+=.05)box(.018,.008,.003,M('#8a8f94',{m:.7}),x,TY+.22,DZ-DW/2-.008);
-  [-1,1].forEach(sx=>{box(.04,DY-TY,.04,M('#1f2937',{m:.6}),16.4+sx*4.55,(DY+TY)/2-.02,DZ-DW/2-.02)});
-  let lane=0;
-  const bwire=(id,a,b,col)=>{const A=AP(...a),Bp=AP(...b);const ln=lane++%7,lz=DZ-DW/2+.02+ln*.019,ly=DY-DH/2+.012+(ln%3)*.006;
-    const out=.035,poly=[A,new T.Vector3(A.x,A.y,A.z+out),new T.Vector3(A.x,ly,Math.max(lz,A.z+out)),new T.Vector3(A.x,ly,lz),new T.Vector3(Bp.x,ly,lz),new T.Vector3(Bp.x,ly,Math.max(lz,Bp.z+out)),new T.Vector3(Bp.x,Bp.y,Bp.z+out),Bp];
-    const pts=[];const r=.03;for(let i=0;i<poly.length-1;i++){const p=poly[i],q=poly[i+1],d=q.clone().sub(p),L=d.length();if(L<1e-5)continue;d.normalize();const s0=i>0?Math.min(r,L/2):0,s1=i<poly.length-2?Math.min(r,L/2):0;
-      if(i>0){const c=p,pin=pts.length?pts[pts.length-1]:p;const ctrl=c,end=p.clone().addScaledVector(d,s0);for(let k=1;k<=6;k++){const t=k/6;pts.push(new T.Vector3().copy(pin).multiplyScalar((1-t)*(1-t)).addScaledVector(ctrl,2*t*(1-t)).addScaledVector(end,t*t))}}else pts.push(p.clone());
-      pts.push(q.clone().addScaledVector(d,-s1))}
-    pts.push(Bp.clone());const cu=new T.CatmullRomCurve3(pts,false,'centripetal');const mt=new T.MeshStandardMaterial({color:WC[col],roughness:.42,emissive:WC[col],emissiveIntensity:0});const m=new T.Mesh(new T.TubeGeometry(cu,260,.0075,10),mt);m.visible=false;S.add(m);
-    const sl=new T.Group();[A,Bp].forEach(P=>{const c=new T.Mesh(new T.CylinderGeometry(.011,.011,.03,14),new T.MeshStandardMaterial({color:'#f1f5f9',roughness:.6}));c.position.set(P.x,P.y,P.z+.022);c.rotation.x=Math.PI/2;sl.add(c)});sl.visible=false;S.add(sl);m.add(new T.Object3D());
-    const ps=[];for(let i=0;i<6;i++){const p=new T.Mesh(new T.SphereGeometry(.013,10,8),new T.MeshBasicMaterial({color:'#fde047'}));p.visible=false;S.add(p);ps.push(p)}BW[id]={m,mt,cu,ps,sl}};
-  bwire('pb1',['smps','anchor_vplus'],['pb','anchor_contact'],'red',0);bwire('pb2',['pb','anchor_contact'],['plc','anchor_x0'],'dbl',.03);bwire('ss0',['plc','anchor_ss'],['smps','anchor_vminus'],'blk',.06);bwire('ss24',['plc','anchor_ss'],['smps','anchor_vplus'],'red',.06);
-  bwire('sbr',['sensor','anchor_brown'],['smps','anchor_vplus'],'brn',.09);bwire('sbl',['sensor','anchor_blue'],['smps','anchor_vminus'],'blu',.12);bwire('sbk',['sensor','anchor_black'],['plc','anchor_x1'],'blk',.15);
-  bwire('y0',['plc','anchor_y0'],['relay','anchor_coil'],'dbl',0);bwire('rc',['relay','anchor_contact'],['cont','anchor_coil'],'gry',.03);bwire('rc2',['relay','anchor_contact'],['estop','anchor_nc'],'gry',.03);bwire('es',['estop','anchor_nc'],['cont','anchor_coil'],'gry',.06);
-  bwire('m1',['cont','anchor_overload'],['motor','anchor_tbox'],'brn',.09);bwire('m2',['cont','anchor_overload'],['motor','anchor_tbox'],'blk',.12);bwire('m3',['cont','anchor_overload'],['motor','anchor_tbox'],'gry',.15);
-  bwire('n1',['switch','anchor_ports'],['plc','anchor_power'],'grn',.2);bwire('n2',['switch','anchor_ports'],['vfd','anchor_control'],'grn',.02);bwire('v1',['vfd','anchor_motor_out'],['motor','anchor_tbox'],'brn',.24);
-  const MODES={pb:{v:'pb1,pb2,ss0'},pbOn:{v:'pb1,pb2,ss0',a:'pb1,pb2,ss0',led:'plc.led_x0'},sens:{v:'pb1,pb2,ss0,sbr,sbl,sbk'},pnp:{v:'pb1,pb2,ss0,sbr,sbl,sbk',a:'-sbr,sbk,ss0',led:'plc.led_x1,sensor.led_sensor'},
-    npn:{v:'pb1,pb2,ss24,sbr,sbl,sbk',a:'-ss24,-sbk,sbl',led:'plc.led_x1,sensor.led_sensor'},mis:{v:'pb1,pb2,ss24,sbr,sbl,sbk',led:'sensor.led_sensor'},
-    out:{v:'y0,rc,m1,m2,m3'},outOn:{v:'y0,rc,m1,m2,m3',a:'y0,rc,m1,m2,m3',led:'plc.led_y0,relay.led_run',spin:1},trip:{v:'y0,rc,m1,m2,m3',a:'y0,rc',led:'plc.led_y0,relay.led_run'},
-    estop:{v:'y0,rc2,es,m1,m2,m3',a:'y0,rc2,es,m1,m2,m3',led:'plc.led_y0,relay.led_run',spin:1},estopP:{v:'y0,rc2,es,m1,m2,m3',a:'y0',led:'plc.led_y0,relay.led_run',press:1},
-    net:{v:'n1,n2,v1',a:'n1,-n1,n2,-n2',led:'switch.led_link_1,switch.led_link_2'},vfd:{v:'n2,v1',a:'v1',spin:2}};
-
+  /* ASSEMBLY PLATE at x=13: the same mounting plate taken out of the panel; devices click on one by one */
+  const AX=13;const ap=window.EP28G.panel.clone(true);ap.scale.setScalar(EP28SC);ap.position.x=AX;S.add(ap);ap.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});ap.updateMatrixWorld(true);
+  const AN=n=>ep28node(ap,n);const apRoot=AN('panel');const DEVN=['isolator','spd','mcb','transformer','switch','smps','plc','relay','ssr','contactor','overload','mpcb','vfd','tb'];
+  apRoot.children.forEach(c=>{if(c.isMesh)c.visible=false});['door','fan','door_earth_strap'].forEach(n=>{const o=AN(n);if(o)o.visible=false});
+  const dbox={};DEVN.forEach(n=>{const o=AN(n);if(o)dbox[n]=new T.Box3().setFromObject(o)});const plate=AN('plate');
+  const wireG={};DEVN.forEach(n=>{const g=new T.Group();g.visible=false;ap.add(g);wireG[n]=g});const extras=ap.children.filter(c=>c!==apRoot);
+  const DMAP={decal_isolator:'isolator',decal_spd:'spd',decal_mcb:'mcb',decal_transformer:'transformer',decal_switchx:'switch',decal_smps:'smps',decal_plcx:'plc',decal_relay:'relay',decal_ssr:'ssr',decal_contactor:'contactor',decal_overload:'overload',decal_mpcb:'mpcb',decal_vfd:'vfd',isolator_handle:'isolator'};
+  extras.forEach(o=>{if(wireG[o.name]||Object.values(wireG).includes(o))return;const bb=new T.Box3().setFromObject(o),c=bb.getCenter(new T.Vector3()),sz=bb.getSize(new T.Vector3());let dev=DMAP[o.name];if(!dev&&/^mcb_lever/.test(o.name))dev='mcb';
+    if(!dev){let best=null,bd=1e9;for(const n in dbox){const b=dbox[n];const dx=c.x<b.min.x?b.min.x-c.x:c.x>b.max.x?c.x-b.max.x:0;const dy=c.y<b.min.y?b.min.y-c.y:c.y>b.max.y?c.y-b.max.y:0;const d=dx*3+dy;if(d<bd){bd=d;best=n}}
+      const isTog=o.isMesh&&o.material&&o.material.color&&o.material.color.getHex()===0x22262a;if(isTog){dev=best}else if(o.isMesh&&!o.material.map&&bd<.6&&sz.y<1.2){wireG[best].attach(o);return}else{(plate||apRoot).attach(o);return}}
+    const d=AN(dev);if(d)d.attach(o)});
+  const harn=[];plate&&plate.traverse(o=>{if(o.isMesh&&/brown|sky|blue|red|graywire|white|charcoal|green/.test(o.material.name||''))harn.push(o)});ap.traverse(o=>{if(/^wire_/.test(o.name))harn.push(o)});
+  const DEV={};DEVN.forEach(n=>{const o=AN(n);if(o){o.userData.p0=o.position.clone();DEV[n]=o;o.visible=false}});const apCov=[];ap.traverse(o=>{if(/^duct_cover/.test(o.name)){o.userData.p0=o.position.clone();apCov.push(o)}});
+  const aGlow={};ap.traverse(o=>{if(o.isMesh){let p=o;while(p&&!/^wire_/.test(p.name))p=p.parent;if(p){o.material=o.material.clone();(aGlow[p.name]=aGlow[p.name]||[]).push(o.material)}}});
+  /* PLC LEDs on the assembly PLC (X0, X1, Y0) */
+  const PL=new T.Box3().setFromObject(AN('plc'));const ledMk=(dx,dy)=>{const m=new T.Mesh(new T.SphereGeometry(.0055,12,8),new T.MeshStandardMaterial({color:'#1f2937',emissive:'#22c55e',emissiveIntensity:0}));m.position.set(PL.min.x+(PL.max.x-PL.min.x)*dx,PL.min.y+(PL.max.y-PL.min.y)*dy,PL.max.z+.006);S.add(m);return m};
+  const PLED={x0:ledMk(.38,.6),x1:ledMk(.5,.6),y0:ledMk(.62,.6)};
+  DEVN.forEach(n=>{const b=dbox[n];if(!b)return;const s3=b.getSize(new T.Vector3()),c=b.getCenter(new T.Vector3());const g=new T.Group();const th=Math.max(.008,Math.min(s3.x,s3.y)*.035),mt=new T.MeshBasicMaterial({color:'#facc15',transparent:true}),pad=.02,w=s3.x+pad*2,h=s3.y+pad*2;[[0,h/2,w+th,th],[0,-h/2,w+th,th],[w/2,0,th,h],[-w/2,0,th,h]].forEach(([x,y,a1,b1])=>{const m=new T.Mesh(new T.BoxGeometry(a1,b1,th),mt);m.position.set(x,y,0);g.add(m)});g.position.set(c.x,c.y,b.max.z+.012);g.visible=false;g.mt=mt;S.add(g);frames['a:'+n]=g});
+  const iso2=AN('isolator_handle'),lev2=AN('mcb_lever_3'),lev2r=lev2?lev2.rotation.x:0;
+  /* field devices beside the plate (machine side) with field wires to the terminal block */
+  const BD={};const bdev=(id,key,x,y,z,sc,o={})=>{const src=window.EP28G[key];if(!src)return null;const g=src.clone(true);g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(x,y,z);if(o.ry)w.rotation.y=o.ry;S.add(w);w.updateMatrixWorld(true);w.g=g;BD[id]=w;
+    const leds={};g.traverse(n=>{if(/^led_/.test(n.name)&&!leds[n.name]){const ms=[];n.traverse(m=>{if(m.isMesh){m.material=m.material.clone();ms.push(m.material)}});leds[n.name]=ms}});w.leds=leds;w.shaft=ep28node(g,'shaft');w.visible=false;return w};
+  const stand=M('#475569',{m:.5,r:.35});box(.05,1.75,.05,stand,AX+1.25,.875,.05);box(.32,.02,.3,stand,AX+1.25,.01,.05);
+  bdev('pb','pushbutton',AX+1.25,1.42,.1,6.5);bdev('sensor','sensor',AX+1.25,1.0,.1,5.5);bdev('estop','estop',AX+1.25,1.72,.1,4.5);bdev('motor','motor',AX+1.35,0,.35,2.6,{ry:-.6});
+  [1.42,1.0,1.72].forEach(y=>box(.1,.012,.12,stand,AX+1.25,y-.006,.07));
+  S.updateMatrixWorld(true);const APt=(id,a)=>{const w=BD[id];const p=new T.Vector3();if(!w)return p;const n=ep28node(w.g,a);(n||w).getWorldPosition(p);return p};
+  const TB=dbox.tb,CT=new T.Box3().setFromObject(AN('contactor'));const tbPt=f=>new T.Vector3(TB.min.x+(TB.max.x-TB.min.x)*f,TB.min.y+.01,TB.max.z-.02);
+  const WC={red:'#dc2626',blk:'#111827',brn:'#7c3a12',blu:'#2563eb',dbl:'#1e3a8a',gry:'#9ca3af',grn:'#22c55e'};const BW={};let lane=0;
+  const bwire=(id,A,Bp,col,viaY)=>{const ln=lane++%6;const fy=viaY+ln*.025,fz=.12+ln*.018,out=.05;
+    const poly=[A,new T.Vector3(A.x,A.y,A.z+out),new T.Vector3(A.x,fy,fz),new T.Vector3(Bp.x,fy,fz),new T.Vector3(Bp.x,Bp.y,Math.max(Bp.z+out,Bp.z+.03)),Bp];
+    const pts=[];const r=.05;for(let i=0;i<poly.length-1;i++){const p=poly[i],q=poly[i+1],d=q.clone().sub(p),L=d.length();if(L<1e-5)continue;d.normalize();const s0=i>0?Math.min(r,L/2):0,s1=i<poly.length-2?Math.min(r,L/2):0;
+      if(i>0){const pin=pts.length?pts[pts.length-1]:p,end=p.clone().addScaledVector(d,s0);for(let k=1;k<=6;k++){const t=k/6;pts.push(new T.Vector3().copy(pin).multiplyScalar((1-t)*(1-t)).addScaledVector(p,2*t*(1-t)).addScaledVector(end,t*t))}}else pts.push(p.clone());pts.push(q.clone().addScaledVector(d,-s1))}
+    pts.push(Bp.clone());const cu=new T.CatmullRomCurve3(pts,false,'centripetal');const mt=new T.MeshStandardMaterial({color:WC[col],roughness:.42,emissive:WC[col],emissiveIntensity:0});const m=new T.Mesh(new T.TubeGeometry(cu,260,.0085,10),mt);m.visible=false;S.add(m);
+    const sl=new T.Group();[A,Bp].forEach(P=>{const c=new T.Mesh(new T.CylinderGeometry(.012,.012,.032,14),new T.MeshStandardMaterial({color:'#f1f5f9',roughness:.6}));c.position.set(P.x,P.y,P.z+.024);c.rotation.x=Math.PI/2;sl.add(c)});sl.visible=false;S.add(sl);
+    const ps=[];for(let i=0;i<6;i++){const p=new T.Mesh(new T.SphereGeometry(.014,10,8),new T.MeshBasicMaterial({color:'#fde047'}));p.visible=false;S.add(p);ps.push(p)}BW[id]={m,mt,cu,ps,sl}};
+  bwire('pb1',APt('pb','anchor_contact'),tbPt(.86),'red',.2);bwire('pb2',APt('pb','anchor_contact').add(new T.Vector3(0,-.01,0)),tbPt(.83),'dbl',.2);
+  bwire('s1',APt('sensor','anchor_brown'),tbPt(.79),'brn',.2);bwire('s2',APt('sensor','anchor_blue'),tbPt(.76),'blu',.2);bwire('s3',APt('sensor','anchor_black'),tbPt(.73),'blk',.2);
+  const ctB=new T.Vector3((CT.min.x+CT.max.x)/2,CT.min.y+.01,CT.max.z-.02),ctT=new T.Vector3(CT.min.x+.03,CT.max.y-.01,CT.max.z-.02);
+  ['brn','blk','gry'].forEach((c,i)=>bwire('m'+(i+1),APt('motor','anchor_tbox').add(new T.Vector3(i*.015,0,0)),ctB.clone().add(new T.Vector3((i-1)*.03,0,0)),c,.12));
+  bwire('es',APt('estop','anchor_nc'),ctT,'gry',1.98);
+  const MODES={pb:{v:'pb1,pb2',d:'pb'},pbOn:{v:'pb1,pb2',a:'-pb1,pb2',g:'wire_24v_out,wire_x0,wire_ss',led:'x0',d:'pb'},sens:{v:'pb1,pb2,s1,s2,s3',d:'pb,sensor'},
+    pnp:{v:'pb1,pb2,s1,s2,s3',a:'-s1,s3',g:'wire_x1,wire_ss,wire_24v_out',led:'x1,sensor.led_sensor',d:'pb,sensor'},npn:{v:'pb1,pb2,s1,s2,s3',a:'-s3,s2',g:'wire_x1,wire_ss,wire_24v_out',led:'x1,sensor.led_sensor',d:'pb,sensor'},
+    mis:{v:'pb1,pb2,s1,s2,s3',g:'wire_ss',led:'sensor.led_sensor',d:'pb,sensor'},out:{v:'m1,m2,m3',d:'motor'},outOn:{v:'m1,m2,m3',a:'-m1,-m2,-m3',g:'wire_y0,wire_coil',led:'y0',spin:1,d:'motor'},
+    trip:{v:'m1,m2,m3',g:'wire_y0',led:'y0',d:'motor'},estop:{v:'m1,m2,m3,es',a:'es,-m1,-m2,-m3',g:'wire_estop,wire_coil',led:'y0',spin:1,d:'motor,estop'},estopP:{v:'m1,m2,m3,es',led:'y0',press:1,d:'motor,estop'},vfd:{v:'m1,m2,m3',a:'-m1,-m2,-m3',spin:2,d:'motor'}};
   /* 3D callouts (motion graphics): line grows from the device, label slides in */
-  const COS=[];const coMk=(c)=>{const[t0,t1,tg,txt,side]=c;let A=new T.Vector3(),sz=.2;if(tg.startsWith('b:')){const w=BD[tg.slice(2)];if(w){const b=new T.Box3().setFromObject(w);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}else{const n=N(tg);if(n){const b=new T.Box3().setFromObject(n);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}
-    const k=Math.max(.9,Math.min(2.4,sz/.2)),sd=side||1;const E=A.clone().add(new T.Vector3(sd*(sz*.55+.12*k),.07*k,.04));const g=new T.Group();
+  const COS=[];const coMk=(c)=>{const[t0,t1,tg,txt,side]=c;let A=new T.Vector3(),sz=.2;if(tg.startsWith('a:')){const n=dbox[tg.slice(2)];if(n){const b=n;A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}else if(tg.startsWith('b:')){const w=BD[tg.slice(2)];if(w){const b=new T.Box3().setFromObject(w);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}else{const n=N(tg);if(n){const b=new T.Box3().setFromObject(n);A=b.getCenter(new T.Vector3());A.z=b.max.z;sz=Math.max(b.max.x-b.min.x,b.max.y-b.min.y)}}
+    const k=Math.max(tg.includes(':')?1.5:.9,Math.min(2.4,sz/.2)),sd=side||1;const E=A.clone().add(new T.Vector3(sd*(sz*.55+.12*k),.07*k,.04));const g=new T.Group();
     const dot=new T.Mesh(new T.SphereGeometry(.008*k,12,8),new T.MeshBasicMaterial({color:'#facc15'}));dot.position.copy(A);g.add(dot);
     const lg=new T.BufferGeometry().setFromPoints([A,E]);const ln=new T.Line(lg,new T.LineBasicMaterial({color:'#facc15'}));g.add(ln);
     const cw=1024,ch=160,cv=document.createElement('canvas');cv.width=cw;cv.height=ch;const x=cv.getContext('2d');x.font='800 74px Inter,Arial,sans-serif';const tw=Math.min(cw-40,x.measureText(txt).width+70);
@@ -78,7 +88,7 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
   const heroes={};['gland','terminals','plc','plc-modular','sensor','pushbutton','estop','ssr','ferrule','motor','contactor','vfd','smps','mpcb','switch','relay','tb'].forEach(k=>{const src=window.EP28G[k];if(!src)return;const g=src.clone(true);const s=ep28hsize(k),m=Math.max(s[0],s[1],s[2]*.8);const sc=.62/m;g.scale.setScalar(sc);const w=new T.Group();w.add(g);w.position.set(EP28HX,.6,0);w.visible=false;S.add(w);w.g=g;w.shaft=ep28node(g,'shaft');heroes[k]=w});
   const step=(k,tl,d)=>k?k.reduce((a,b)=>tl>=b[0]?b[1]:a,d):d;const stepAt=(k,tl)=>{let r=null;(k||[]).forEach(b=>{if(tl>=b[0])r=b});return r};let heroCur='',heroT=0,dgKey='';
   return{B,update(tl,e){if(!S.environment){const en=g3Env();if(en)S.environment=en}S.environmentIntensity=.9;
-    if(door)door.rotation.y=-1.95*(e.door?e20u(e.door,tl):0);if(iso)iso.rotation.z=(Math.PI/2)*(e.iso?e20u(e.iso,tl):0);
+    if(door)door.rotation.y=-1.95*(e.door?e20u(e.door,tl):0);if(iso)iso.rotation.z=(Math.PI/2)*(e.iso?e20u(e.iso,tl):0);if(iso2)iso2.rotation.z=(Math.PI/2)*(e.iso?e20u(e.iso,tl):0);if(lev2)lev2.rotation.x=lev2r+.9*(e.trip?e20u(e.trip,tl):0);
     if(lev&&lev0){const tr=e.trip?e20u(e.trip,tl):0;lev.rotation.x=lev0.rx+.9*tr;lev.position.y=lev0.y-.012*tr}
     const cv=e.cover?e20u(e.cover,tl):0;covers.forEach(o=>{o.position.z=o.userData.p0.z+cv*.09;o.visible=cv<.97});
     const gl=step(e.glow,tl,'').split(',');Object.entries(glowMats).forEach(([n,ms])=>{const on=gl.includes(n);ms.forEach(m=>{m.emissive=m.emissive||new T.Color();m.emissive.set(on?'#fde047':'#000000');m.emissiveIntensity=on?(.6+.4*Math.sin(tl*8)):0})});
@@ -87,11 +97,17 @@ function g3Stage28(){const B=g3Base('#0f172a'),{T,S,cam,M,box,cyl,label}=B;cam.f
     const hid=step(e.hero,tl,'');if(hid!==heroCur){heroCur=hid;heroT=(e.hero||[]).reduce((a,b)=>tl>=b[0]?b[0]:a,0)}
     Object.entries(heroes).forEach(([k,w])=>{const on=k===hid;w.visible=on;if(!on)return;const q=Math.min(1,(tl-heroT)/.7),ez=1-Math.pow(1-q,3);w.position.y=.6+(1-ez)*-.2;w.rotation.y=(1-ez)*-.9-.35+.12*Math.sin((tl-heroT)*.4);if(w.shaft){const sp=e.spd?e20u(e.spd,tl):0;w.shaft.rotation.z+=sp*.5}});
 
-    const md=MODES[step(e.bench,tl,'')]||{};const vv=(md.v||'').split(','),aa=(md.a||'').split(',');Object.entries(BW).forEach(([id,o])=>{o.m.visible=vv.includes(id);o.sl.visible=o.m.visible;const on=aa.includes(id)||aa.includes('-'+id),rev=aa.includes('-'+id)&&!aa.includes(id);o.mt.emissiveIntensity=on?.35:0;o.ps.forEach((p,i)=>{p.visible=on&&o.m.visible;if(p.visible)p.position.copy(o.cu.getPoint(((((rev?-1:1)*tl*.3+i/6)%1)+1)%1))});
-      if(aa.includes(id)&&aa.includes('-'+id))o.ps.forEach((p,i)=>{if(i%2)p.position.copy(o.cu.getPoint(((((-tl*.45)+i/5)%1)+1)%1))})});
-    const lon=(md.led||'').split(',');Object.entries(BD).forEach(([id,w])=>{Object.entries(w.leds).forEach(([n,ms])=>{const on=lon.includes(id+'.'+n)||(id==='plc'&&(n==='led_power'||n==='led_run'))||(id==='smps');ms.forEach(m=>{m.emissive=m.emissive||new T.Color();if(!m.userData.c0)m.userData.c0=m.color.clone();if(on){m.color.set(n==='led_sensor'?'#f59e0b':'#22c55e');m.emissive.set(n==='led_sensor'?'#f59e0b':'#22c55e');m.emissiveIntensity=1.4}else if(/led_x|led_y|led_sensor|led_link/.test(n)){m.color.set('#1f2937');m.emissiveIntensity=0}})})});
+    const md=MODES[step(e.bench,tl,'')]||{};const vv=(md.v||'').split(','),aa=(md.a||'').split(',');Object.entries(BW).forEach(([id,o])=>{o.m.visible=vv.includes(id);o.sl.visible=o.m.visible;const on=aa.includes(id)||aa.includes('-'+id),rev=aa.includes('-'+id);o.mt.emissiveIntensity=on?.35:0;o.ps.forEach((p,i)=>{p.visible=on&&o.m.visible;if(p.visible)p.position.copy(o.cu.getPoint(((((rev?-1:1)*tl*.3+i/6)%1)+1)%1))})});
+    const dv=(md.d||'').split(',');Object.entries(BD).forEach(([id,w])=>{w.visible=dv.includes(id)});
+    const lon=(md.led||'').split(',');Object.entries(PLED).forEach(([k,m])=>{m.visible=DEV.plc&&DEV.plc.visible;m.material.emissiveIntensity=lon.includes(k)?2:0;m.material.color.set(lon.includes(k)?'#22c55e':'#1f2937')});
+    Object.entries(BD).forEach(([id,w])=>Object.entries(w.leds).forEach(([n,ms])=>{const on=lon.includes(id+'.'+n);ms.forEach(m=>{m.emissive=m.emissive||new T.Color();m.emissive.set(on?'#f59e0b':'#000');m.emissiveIntensity=on?1.6:0})}));
+    const ag=(md.g||step(e.aglow,tl,'')).split(',');Object.entries(aGlow).forEach(([n,ms])=>{const on=ag.includes(n);ms.forEach(m=>{m.emissive=m.emissive||new T.Color();m.emissive.set(on?'#fde047':'#000000');m.emissiveIntensity=on?(.6+.4*Math.sin(tl*8)):0})});
     const mo=BD.motor;if(mo&&mo.shaft){const sp=md.spin===2?(e.spd?e20u(e.spd,tl):1):md.spin?1:0;mo.shaft.rotation.z+=sp*.6}
-    if(BD.estop)BD.estop.position.z=.05-(md.press?.02:0);
+    if(BD.estop)BD.estop.position.z=.1-(md.press?.02:0);
+    /* assembly: plate slides in, devices click on */
+    ap.position.z=-1.4*(1-(e.apIn?e20u(e.apIn,tl):1));const asm=e.asm||[];DEVN.forEach(n=>{const o=DEV[n];if(!o)return;const k=asm.find(a=>a[1]===n);const t0=k?k[0]:1e9;const u=Math.max(0,Math.min(1,(tl-t0)/.7));o.visible=tl>=t0;
+      const c1=1.70158,c3=c1+1,eb=u>=1?1:1+c3*Math.pow(u-1,3)+c1*Math.pow(u-1,2);o.position.copy(o.userData.p0).add(new T.Vector3(0,.06*(1-eb),.22*(1-eb)));wireG[n].visible=tl>=t0+.9});
+    const hv=step(e.harn,tl,0)===1;harn.forEach(o=>o.visible=hv);const acv=e.cover?e20u(e.cover,tl):0;apCov.forEach(o=>{o.position.z=o.userData.p0.z+acv*.09;o.visible=acv<.97});
     const ip=step(e.ip,tl,0);noz.visible=ip===3;dust.forEach((p,i)=>{p.visible=ip>=1;if(!p.visible)return;const a=i*2.39+tl*.6,r=ws.x*.75+(i%7)*.05;p.position.set(wc.x+Math.cos(a)*r,wb.min.y+.1+((i*.137+tl*.08)%1)*ws.y*1.1,wc.z+Math.sin(a)*r*.6+ws.z*.6)});
     drops.forEach((p,i)=>{p.visible=ip>=2;if(!p.visible)return;if(ip===2){const ph=(tl*.9+i/60)%1;p.position.set(wb.min.x+(i*.618%1)*ws.x,wb.max.y+.6-ph*(ws.y+.7),wb.max.z+.05+(i%3)*.03)}else{const ph=(tl*1.4+i/60)%1;p.position.set(noz.position.x-.1-ph*.75,noz.position.y+Math.sin(i*1.7)*.08*ph-.15*ph*ph,noz.position.z-.05-ph*.2+Math.cos(i)*.05*ph)}});
 
