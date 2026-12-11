@@ -1,26 +1,16 @@
-Indha video-la PLC control panel ulla enna irukku, power supply eppadi wire pannuvaanga, PLC wiring eppadi pannuvaanga-nu simple-aa paappom.
+Indha video-la oru PLC control panel-ai overview-aa paappom. Ulla enna irukku, eppadi design pannuvaanga, eppadi wire pannuvaanga.
 
-Panel door open pannaa, mela irundhu keezha oru order irukkum. Muthalla incoming MCB. Apram twenty four volt SMPS power supply. Apram PLC. Pakkathula interface relay, contactor, motor protection. Keezha terminal block. Ellaa wire-um wire duct kulla pogum. Ellaa device-um DIN rail mela.
+Panel door open pannaa, mela irundhu keezha oru order irukkum. Incoming MCB. Twenty four volt SMPS. PLC. Interface relay. Contactor, motor protection. Keezha terminal block. Ellaa device-um DIN rail mela, ellaa wire-um wire duct kulla.
 
-Panel design eppadi start pannuvaanga? Muthalla drawing-um I O list-um. Evlo input, evlo output-nu count pannunga. Adhoda twenty percent spare vechukkonga. Apram layout. Power mela irundhu keezha flow aaganum. Incoming mela, terminal block keezha, cable entry pakkathula. Two thirty volt AC wire-um twenty four volt DC signal wire-um thani thani duct-la pogaanum. Ottaa ponaa noise varum. Duct full-aa adaikkaadheenga, DIN rail-layum space vidunga. Naalaiku extra device poda idam venum. SMPS, drive maadhiri soodaagura device-ku fan, filter vechu air flow kudunga.
+Design-ku muthalla drawing-um I O list-um. Twenty percent spare vechukkonga. Power mela irundhu keezha flow aaganum. AC wire-um DC wire-um thani thani duct-la. Soodaagura device-ku fan vechu air flow kudunga.
 
-Panel-la rendu vagai power irukku. Two thirty volt AC, contactor coil, panel fan maadhiri load-ku. Twenty four volt DC, PLC, sensor, push button-ku. Low voltage, safe, noise kammi.
+Power supply. Line, neutral, earth MCB vazhiyaa SMPS-ku pogum. SMPS-la irundhu twenty four volt plus, zero volt varum. Adhu terminal block vazhiyaa PLC, sensor, button ellaathukkum pogum.
 
-Ippo power supply wiring. Incoming supply-la moonu wire. Line, neutral, earth. Line muthalla MCB-kku pogum. MCB-la irundhu SMPS-oda L terminal-ku. Neutral N terminal-ku. Earth PE terminal-ku. SMPS output-la rendu terminal. Plus V, minus V. Idhu dhaan twenty four volt plus, zero volt. Indha rendaiyum terminal block-ku kondu poi, anga irundhu PLC, sensor, button ellaathukkum distribute pannuvaanga. PLC power terminal-la plus, minus correct-aa kudukkanum. PLC-oda rating label-ai check pannunga. Sila PLC twenty four volt DC-la odum, sila PLC two thirty volt AC-la odum.
+PLC input. Button-oda oru pakkam twenty four volt plus, innoru pakkam X zero. S S terminal zero volt-ku. Sensor-la brown plus, blue zero volt, black signal. PNP-na S S zero volt-ku, NPN-na S S plus-ku. Idhu thappunaa, sensor light eriyum, aanaa PLC LED eriyaadhu.
 
-Ippo PLC input wiring. Push button-oda oru pakkam twenty four volt plus. Innoru pakkam PLC input X zero. PLC-oda S S terminal-ai zero volt-ku kudukkanum. Button amukkuna current input-kulla pogum. Input LED eriyum.
+PLC output. Output-la irundhu interface relay. Relay vazhiyaa contactor coil. Contactor motor-ai odum. Overload trip aanaa supply cut. E-stop eppavum hardwired, PLC program-ai nambi irukka koodaadhu.
 
-Sensor-la moonu wire. Brown plus, blue zero volt, black signal. PNP sensor-na signal plus-aa varum. NPN sensor-na signal zero volt-aa varum. PNP-na S S zero volt-ku. NPN-na S S twenty four volt plus-ku. Idhu mismatch aanaa, sensor light eriyum, aanaa PLC input LED eriyaadhu. Panel-la romba common-aa varra problem idhu.
-
-Ippo output wiring. Relay output-na oru chinna switch maadhiri. AC, DC rendum odum. Transistor output-na DC mattum, aanaa vegamaa switch aagum. PLC output-la irundhu direct-aa periya contactor-ai odaama, interface relay vachu odurathu safe. PLC output-la irundhu interface relay coil. Relay contact vazhiyaa two thirty volt contactor coil. Contactor motor-ai on pannum. Overload trip aanaa contactor supply cut aagum.
-
-Emergency stop eppavum hardwired. PLC program-ai nambi irukka koodaadhu. E-stop amukkuna contactor coil supply direct-aa cut aaganum.
-
-Ippo ferrule-um wire number-um. Wire-oda copper strand-ai apdiye terminal-la podakoodaadhu. Strand pirinju short aagum. Adhaan ferrule. Wire size-ku yetha ferrule-ai crimp pannunga. Copper veliya theriyakoodaadhu.
-
-Ferrule mela oru number sleeve podanum. Indha number drawing-la irundhu varum. Oru wire-oda rendu end-layum adhe number. Oru point-la irundhu innoru point varaikkum ore potential-na ore number. Ellaa twenty four volt plus wire-um twenty four V. Ellaa zero volt wire-um zero V. Oru switch-ai thaandi ponaa, number maarum. Input wire-ku PLC address number, X zero, X one. Output wire-ku Y zero, Y one. Control wire-ku one zero one, one zero two maadhiri. Sleeve ellaam ore direction-la padikkira maadhiri podunga.
-
-Terminal block-la mela panel wire, keezha field wire. Earth wire green yellow, panel body, DIN rail, door ellaathukkum. Machine nikkum bodhu, drawing-ai eduthu indha number-ai follow panni dhaan fault-ai kandupidippom.
+Kadaisiyaa ferrule-um wire number-um. Ovvoru wire end-kum ferrule crimp pannuvom. Mela number sleeve. Rendu end-layum adhe number. Ore potential-na ore number. Input-ku X zero, output-ku Y zero. Earth wire green yellow. Fault vandhaa indha number dhaan vazhi kaattum.
 
 Ippo naan wire panna sila real panel-ai paarunga.
 

@@ -70,7 +70,7 @@ For `panel` (door open), `plc` and `sensor`:
 When the owner gives you the EP28 WAV, send the usual set in `episodes/28-plc-control-panel/recording-ep6/`:
 - `timing-long.txt`;
 - `sentences-long.txt`;
-- `key-events-long.csv`, with word cues for every device name (MCB, SMPS, PLC, interface relay, contactor, motor protection, terminal block, wire duct, DIN rail, E-stop, ferrule), for "line", "neutral", "earth", "L", "N", "PE", "plus V", "minus V", "X zero", "S S", "brown", "blue", "black", "PNP", "NPN", "relay output", "transistor output", "overload", "green yellow", "I O list", "twenty percent spare", "noise", "fan", "ferrule", "crimp", "number sleeve", "twenty four V", "one zero one", and for the line "real panel-ai paarunga" (the photo montage goes in after it);
+- `key-events-long.csv` (the script was shortened to an overview on 11 Dec; cue only the words that are in the final `paragraphs-long.txt`), with word cues for every device name (MCB, SMPS, PLC, interface relay, contactor, motor protection, terminal block, wire duct, DIN rail, E-stop, ferrule), for "line", "neutral", "earth", "L", "N", "PE", "plus V", "minus V", "X zero", "S S", "brown", "blue", "black", "PNP", "NPN", "relay output", "transistor output", "overload", "green yellow", "I O list", "twenty percent spare", "noise", "fan", "ferrule", "crimp", "number sleeve", "twenty four V", "one zero one", and for the line "real panel-ai paarunga" (the photo montage goes in after it);
 - `validation.json`.
 
 Note: the photo montage uses the owner's own photos; nothing is needed from you for it.
