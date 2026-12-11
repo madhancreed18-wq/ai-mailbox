@@ -1,0 +1,27 @@
+0|0.00|20.44|Oru factory-la periya assembly line odudhu.|Adhu enna, edhukku, eppadi wire pannuvaanga.
+1|20.82|39.38|Muthalla enclosure.|Food, pharma factory-la stainless steel, yen-na adhai thanni vittu kazhuvuvaanga.
+2|39.38|56.02|Ovvoru enclosure-kum oru IP rating irukkum.|Machine enga irukko, adhukku yetha rating select pannuvaanga.
+3|56.36|72.36|Door open pannaa ulla oru mounting plate.|Click panni maattalaam, easy-aa kazhattalaam.
+4|72.98|92.82|Device-ku naduvula wire duct.|Noise vandhu sensor signal thappaa varum.
+5|92.82|101.50|Panel-ku keezha illa mela cable gland.|Gland cable-ai pidichu vechukkum, thoosi, thanni ulla pogaama seal pannum.
+6|102.00|120.00|Ippo electrical parts.|Adhanaala andha pakkam kai vaikka koodaadhu.
+7|120.00|130.60|Adutha part surge protection device.|Minnal adichaa illa supply-la thideer voltage spike vandhaa, andha extra voltage-ai earth-ku anuppi, ulla irukka PLC, drive-ai kaappaathum.
+8|130.60|149.28|Apram MCB.|Oru section-la fault vandhaa adhu mattum off aagum, matha machine odum.
+9|149.28|182.12|Ippo control voltage.|Sila panel-la control transformer vechu two thirty volt AC control supply-um eduppaanga.
+10|182.12|206.50|Indha power ellaa device-kum terminal block vazhiyaa distribute aagum.|Mela panel wire, keezha machine-la irundhu varra field wire.
+11|207.32|232.00|Ippo panel-oda brain, PLC.|Troubleshoot pannum bodhu indha LED dhaan first paappom.
+12|232.76|267.27|PLC-ku input enga irundhu varudhu?|Field-la idhu romba common.
+13|267.27|299.00|PLC output rendu vagai.|Adhula contact illa, sound illa, life adhigam.
+14|299.58|324.67|Motor-ai on, off panradhu contactor.|Sila panel-la overload relay-ku badhilaa MPCB, motor protection circuit breaker.
+15|324.64|339.00|Motor speed-ai maatha venumnaa?|PLC-la irundhu run signal, speed signal kudukkalaam, illa network vazhiyaa control pannalaam.
+16|339.00|355.70|Indha naal PLC thani-aa illa.|Laptop-ai indha switch-la connect panni PLC program-ai online-la paakkalaam.
+17|355.70|374.67|Operator machine-ai panel door-la irundhu dhaan odduvaanga.|Temperature controller, selector switch-um door-la irukkum.
+18|375.10|389.88|Door-la mukkiyamaana onnu emergency stop.|Amukkuna contactor coil supply direct-aa cut aagi machine udane nikkanum.
+19|390.78|410.10|Ippo wiring rules.|Wire size-ku yetha ferrule, copper veliya theriyakoodaadhu.
+20|410.10|430.72|Ferrule mela number sleeve.|Andha drawing door-la irukkura pocket-la eppavum irukkanum.
+21|430.72|442.64|Earth romba mukkiyam.|Leakage vandhaa current earth-ku poidum, aal-ku shock varaadhu.
+22|442.64|461.92|Kadaisiyaa cooling.|Thoosi-ulla idathula filter-ai adikkadi clean pannunga.
+23|461.92|484.44|Summary-aa sonnaa, ovvoru panel-kum main power ulla varum.|Panel size maarum, brand maarum, aanaa ulla irukka parts kitta thatta idhe dhaan.
+24|484.92|486.88|Ippo naan wire panna sila real panel-ai paarunga.|Ippo naan wire panna sila real panel-ai paarunga.
+25|487.52|491.52|Adutha video-la indha panel-kku real software-la PLC program ezhudhi paappom.|Adutha video-la indha panel-kku real software-la PLC program ezhudhi paappom.
+26|492.00|499.82|Indha video useful-aa irundhaa like pannunga, share pannunga.|PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.

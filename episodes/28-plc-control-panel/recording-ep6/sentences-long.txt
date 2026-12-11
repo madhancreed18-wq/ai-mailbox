@@ -1,0 +1,171 @@
+0|0|0.00|2.06|Oru factory-la periya assembly line odudhu.
+1|0|2.06|5.90|Motor, conveyor, sensor, ellaam correct-aa velai seiyudhu.
+2|0|5.90|7.58|Idhai ellaam control panradhu edhu?
+3|0|7.58|9.21|Oru control panel.
+4|0|9.52|12.45|Namma udambula brain, nerve maadhiri, machine-ku indha panel.
+5|0|12.72|18.24|Seri, indha video-la oru PLC control panel ulla irukka ovvoru part-aiyum basic-la irundhu paappom.
+6|0|18.24|20.44|Adhu enna, edhukku, eppadi wire pannuvaanga.
+7|1|20.82|22.06|Muthalla enclosure.
+8|1|22.06|24.00|Idhu dhaan veliya theriyura metal petti.
+9|1|24.00|27.00|Chinna machine-ku wall mount panel.
+10|1|27.00|29.34|Periya plant-ku floor standing panel.
+11|1|29.34|33.12|Ethana door irukko, adha vechu single door panel, double door panel-nu solluvaanga.
+12|1|33.12|35.31|Mild steel-la powder coating pannuvaanga.
+13|1|35.31|39.38|Food, pharma factory-la stainless steel, yen-na adhai thanni vittu kazhuvuvaanga.
+14|2|39.38|42.52|Ovvoru enclosure-kum oru IP rating irukkum.
+15|2|42.52|43.94|IP-ku apram rendu number.
+16|2|43.94|46.72|Mudhal number thoosi-ku, rendaavadhu number thanni-ku.
+17|2|46.72|50.46|IP fifty four-na thoosi-um thanni therippum ulla pogaadhu.
+18|2|50.46|53.70|IP sixty five-na thanni spray adichaalum paravaayilla.
+19|2|53.84|56.02|Machine enga irukko, adhukku yetha rating select pannuvaanga.
+20|3|56.36|59.02|Door open pannaa ulla oru mounting plate.
+21|3|59.52|61.01|Ellaa device-um idhu mela dhaan.
+22|3|61.01|64.22|Panel-la irundhu idhai veliya eduthu, table-la vechu wire pannalaam.
+23|3|64.22|65.94|Plate mela DIN rail.
+24|3|65.94|68.02|Idhu thirty five mm standard rail.
+25|3|68.02|69.98|Ellaa brand device-um idhula fit aagum.
+26|3|69.98|72.36|Click panni maattalaam, easy-aa kazhattalaam.
+27|4|72.98|73.90|Device-ku naduvula wire duct.
+28|4|73.90|75.74|Slot irukkura plastic channel.
+29|4|75.74|78.75|Wire ellaam slot vazhiyaa ulla poi, neat-aa pogum.
+30|4|78.75|81.30|Mela cover potta panel clean-aa irukkum.
+31|4|81.34|84.00|Duct-ai full-aa adaikkaadheenga, naalaiku extra wire poda idam venum.
+32|4|84.00|89.20|AC power wire-um DC signal wire-um thani thani duct-la pogaanum.
+33|4|89.20|90.42|Ottaa ponaa?
+34|4|90.42|92.82|Noise vandhu sensor signal thappaa varum.
+35|5|92.82|95.44|Panel-ku keezha illa mela cable gland.
+36|5|95.78|97.60|Machine-la irundhu varra cable idhu vazhiyaa dhaan ulla varum.
+37|5|97.82|101.50|Gland cable-ai pidichu vechukkum, thoosi, thanni ulla pogaama seal pannum.
+38|6|102.00|103.30|Ippo electrical parts.
+39|6|103.68|105.36|Power ulla varra vazhi-la irundhu start pannuvom.
+40|6|105.78|108.00|Muthalla main isolator illa main breaker.
+41|6|108.00|110.00|Panel-ai full-aa off panna idhu.
+42|6|110.00|111.75|Niraiya panel-la idhu door interlock.
+43|6|112.98|114.78|Switch on-la irundhaa door thirakkaadhu.
+44|6|114.78|118.00|Off pannaalum, isolator-oda incoming terminal-la power irukkum.
+45|6|118.00|120.00|Adhanaala andha pakkam kai vaikka koodaadhu.
+46|7|120.00|123.32|Adutha part surge protection device.
+47|7|123.32|130.60|Minnal adichaa illa supply-la thideer voltage spike vandhaa, andha extra voltage-ai earth-ku anuppi, ulla irukka PLC, drive-ai kaappaathum.
+48|8|130.60|132.45|Apram MCB.
+49|8|132.45|133.70|Miniature circuit breaker.
+50|8|133.70|137.50|Short circuit illa over current vandhaa trip aagi line-ai cut pannum.
+51|8|138.00|140.10|Ovvoru section-kum thani MCB vechuruppaanga.
+52|8|140.40|144.50|SMPS-ku oru MCB, drive-ku oru MCB, panel fan-ku oru MCB.
+53|8|144.50|149.28|Oru section-la fault vandhaa adhu mattum off aagum, matha machine odum.
+54|9|149.28|150.60|Ippo control voltage.
+55|9|150.60|154.24|Incoming four fifteen volt three phase illa two thirty volt.
+56|9|154.62|158.68|Aanaa PLC, sensor, push button-ku twenty four volt DC dhaan.
+57|9|158.68|160.58|Adhukku SMPS power supply.
+58|9|160.58|162.90|Input-la L, N, PE.
+59|9|162.90|165.44|Output-la plus V, minus V.
+60|9|165.44|170.40|Mela oru DC OK LED, output voltage adjust panna oru chinna pot.
+61|9|170.96|177.20|SMPS size select panna, ellaa twenty four volt device current-aiyum koottunga, adhoda konjam margin vechukkonga.
+62|9|177.20|182.12|Sila panel-la control transformer vechu two thirty volt AC control supply-um eduppaanga.
+63|10|182.12|184.95|Indha power ellaa device-kum terminal block vazhiyaa distribute aagum.
+64|10|186.00|189.00|Terminal block-na wire join panra oru chinna block.
+65|10|189.14|191.20|DIN rail-la varisaiyaa maattuvaanga.
+66|10|191.20|192.10|Grey feed through terminal normal wire-ku.
+67|10|192.10|192.71|Green yellow terminal earth-ku.
+68|10|192.71|194.04|Fuse terminal-la ulla oru fuse irukkum.
+69|10|198.00|203.00|Jumper vechu twenty four volt-ai oru terminal-la irundhu niraiya terminal-ku share pannuvaanga.
+70|10|204.00|206.50|Mela panel wire, keezha machine-la irundhu varra field wire.
+71|11|207.32|209.16|Ippo panel-oda brain, PLC.
+72|11|209.64|214.50|Chinna machine-ku compact PLC, power, CPU, I O ellaam ore body-la.
+73|11|214.50|216.00|Periya machine-ku modular PLC.
+74|11|216.00|219.98|Power supply module, CPU, I O module thani thani-aa.
+75|11|219.98|221.10|Ulla program irukkum.
+76|11|221.10|225.10|Input-la signal varum, program adhai paathu, output-ai on, off pannum.
+77|11|225.10|227.52|Ovvoru input, output-kum oru LED.
+78|11|227.52|229.44|Signal vandhaa LED eriyum.
+79|11|229.44|232.00|Troubleshoot pannum bodhu indha LED dhaan first paappom.
+80|12|232.76|234.68|PLC-ku input enga irundhu varudhu?
+81|12|234.68|241.42|Machine-la irukka push button, selector switch, limit switch, sensor.
+82|12|241.42|243.80|Button-oda oru pakkam twenty four volt plus, innoru pakkam PLC input X zero.
+83|12|243.80|246.80|PLC-oda S S terminal zero volt-ku.
+84|12|246.80|248.28|Sensor-la moonu wire.
+85|12|248.28|251.18|Brown plus, blue zero volt, black signal.
+86|12|251.86|264.22|PNP sensor-na signal plus-aa varum, adhukku S S zero volt-ku.
+87|12|264.22|264.25|NPN sensor-na signal zero volt-aa varum, adhukku S S twenty four volt plus-ku.
+88|12|264.22|264.25|Idhu thappunaa?
+89|12|264.22|265.44|Sensor light eriyum, aanaa PLC LED eriyaadhu.
+90|12|265.66|267.27|Field-la idhu romba common.
+91|13|267.27|268.90|PLC output rendu vagai.
+92|13|269.18|273.66|Relay output, oru chinna switch maadhiri, AC, DC rendum odum, aanaa slow.
+93|13|274.20|277.62|Transistor output, DC mattum, aanaa romba fast.
+94|13|277.62|281.50|Eppadi irundhaalum PLC output-la irundhu direct-aa periya load-ai odakoodaadhu.
+95|13|281.50|283.68|Adhukku interface relay.
+96|13|283.68|286.14|PLC output relay coil-ai on pannum.
+97|13|286.14|288.30|Relay contact vazhiyaa load-ku supply pogum.
+98|13|288.30|291.18|Relay pochunaa relay-ai mattum maathalaam, PLC safe.
+99|13|291.86|296.50|Heater maadhiri adikkadi on, off aagura load-ku solid state relay, SSR.
+100|13|296.50|299.00|Adhula contact illa, sound illa, life adhigam.
+101|14|299.58|301.33|Motor-ai on, off panradhu contactor.
+102|14|301.33|302.62|Idhu oru periya switch.
+103|14|302.62|307.36|A one, A two coil-ku supply kudutha, main contact close aagi motor-ku three phase pogum.
+104|14|307.36|307.87|Coil supply cut aanaa motor nikkum.
+105|14|307.87|308.21|Contactor-ku keezha overload relay.
+106|14|308.21|324.00|Motor adhigamaa current eduththaa, konja neram kazhichu trip aagi contactor-ai off pannum.
+107|14|324.00|324.64|Motor eriyaama kaappaathum.
+108|14|324.64|324.67|Sila panel-la overload relay-ku badhilaa MPCB, motor protection circuit breaker.
+109|15|324.64|325.92|Motor speed-ai maatha venumnaa?
+110|15|325.92|326.84|Contactor podhaadhu.
+111|15|326.84|329.54|Adhukku VFD, variable frequency drive.
+112|15|329.54|332.32|Frequency-ai maathi motor speed-ai maathum.
+113|15|334.20|338.10|Soft-aa start pannum, current kammi.
+114|15|338.10|339.00|PLC-la irundhu run signal, speed signal kudukkalaam, illa network vazhiyaa control pannalaam.
+115|16|339.00|340.60|Indha naal PLC thani-aa illa.
+116|16|340.90|344.60|Drive, HMI, remote I O ellaathoda network-la pesum.
+117|16|345.00|347.20|Adhukku panel-la oru network switch.
+118|16|347.54|348.90|Idhu twenty four volt-la odum.
+119|16|348.90|351.32|Ellaa Ethernet cable-um ingae dhaan connect aagum.
+120|16|351.32|355.70|Laptop-ai indha switch-la connect panni PLC program-ai online-la paakkalaam.
+121|17|355.70|358.64|Operator machine-ai panel door-la irundhu dhaan odduvaanga.
+122|17|358.64|359.68|Door-la HMI touch screen.
+123|17|359.68|363.40|Machine status, count, alarm ellaam ingae theriyum.
+124|17|363.40|364.88|Setting-um ingae maathalaam.
+125|17|364.88|366.10|Pakkathula push button.
+126|17|366.10|369.36|Pachai start, sivappu stop, manjal reset.
+127|17|369.36|372.00|Indicator lamp, pachai running, sivappu fault.
+128|17|372.00|374.67|Temperature controller, selector switch-um door-la irukkum.
+129|18|375.10|377.40|Door-la mukkiyamaana onnu emergency stop.
+130|18|377.40|379.71|Sivappu mushroom button, manjal background.
+131|18|379.71|382.56|Amukkuna lock aagum, thirumba thiruppi dhaan release.
+132|18|382.56|384.00|E-stop eppavum hardwired.
+133|18|384.00|385.78|PLC program-ai nambi irukka koodaadhu.
+134|18|385.78|389.88|Amukkuna contactor coil supply direct-aa cut aagi machine udane nikkanum.
+135|19|390.78|392.16|Ippo wiring rules.
+136|19|392.16|393.40|Wire colour-ku oru standard.
+137|19|393.40|397.58|Line brown illa sivappu, neutral blue, earth green yellow.
+138|19|397.58|402.16|Twenty four volt plus sivappu, zero volt karuppu, DC signal dark blue.
+139|19|402.70|404.98|Ovvoru wire end-layum ferrule crimp pannuvaanga.
+140|19|404.98|407.22|Copper strand pirinju short aagaama irukka.
+141|19|407.22|410.10|Wire size-ku yetha ferrule, copper veliya theriyakoodaadhu.
+142|20|410.10|412.02|Ferrule mela number sleeve.
+143|20|412.02|413.66|Indha number drawing-la irukkum.
+144|20|413.66|415.74|Wire-oda rendu end-layum adhe number.
+145|20|415.74|417.72|Ore potential-na ore number.
+146|20|417.72|421.50|Ellaa twenty four volt plus wire-um twenty four V, ellaa zero volt wire-um zero V.
+147|20|421.92|424.70|Input wire-ku X zero, output wire-ku Y zero.
+148|20|424.70|428.20|Fault vandhaa drawing-ai eduthu indha number-ai follow panni dhaan kandupidippom.
+149|20|428.20|430.72|Andha drawing door-la irukkura pocket-la eppavum irukkanum.
+150|21|430.72|432.00|Earth romba mukkiyam.
+151|21|432.00|437.60|Panel body, door, mounting plate, DIN rail ellaam green yellow wire-la earth bar-ku connect aagum.
+152|21|437.60|439.34|Door-ku oru thani earth strap.
+153|21|439.34|442.64|Leakage vandhaa current earth-ku poidum, aal-ku shock varaadhu.
+154|22|442.64|444.34|Kadaisiyaa cooling.
+155|22|444.34|445.60|SMPS, drive ellaam soodu aagum.
+156|22|445.60|449.20|Panel kulla soodu adhigamaanaa PLC hang aagum, drive trip aagum.
+157|22|449.20|452.10|Night shift-la adhu dhaan periya thalaivali.
+158|22|452.50|454.86|Adhukku keezha filter fan, mela outlet filter.
+159|22|455.46|459.54|Fan kuzhumaiyaana air-ai ulla izhukkum, soodaana air mela vazhiyaa veliya pogum.
+160|22|459.54|461.92|Thoosi-ulla idathula filter-ai adikkadi clean pannunga.
+161|23|461.92|465.48|Summary-aa sonnaa, ovvoru panel-kum main power ulla varum.
+162|23|465.48|467.80|Isolator, surge protection, MCB vazhiyaa protect aagum.
+163|23|467.80|467.83|SMPS-la twenty four volt-aa convert aagum.
+164|23|467.80|474.90|Terminal block vazhiyaa ellaa device-kum distribute aagum.
+165|23|474.90|480.00|PLC input-ai paathu, relay, contactor, drive vazhiyaa machine-ai control pannum.
+166|23|480.00|484.44|Panel size maarum, brand maarum, aanaa ulla irukka parts kitta thatta idhe dhaan.
+167|24|484.92|486.88|Ippo naan wire panna sila real panel-ai paarunga.
+168|25|487.52|491.52|Adutha video-la indha panel-kku real software-la PLC program ezhudhi paappom.
+169|26|492.00|495.44|Indha video useful-aa irundhaa like pannunga, share pannunga.
+170|26|495.44|499.82|PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.

@@ -1,0 +1,165 @@
+start,end,event,note
+1.45,1.72,line,Estimated from nearby ASR words
+3.66,4.40,sensor,Approximate ASR-aligned cue
+14.28,14.66,PLC,Approximate ASR-aligned cue
+21.52,22.06,enclosure,Estimated from nearby ASR words
+25.84,27.00,wall mount panel,Estimated from nearby ASR words
+27.86,29.34,floor standing panel,Estimated from nearby ASR words
+30.78,31.62,single door panel,Estimated from nearby ASR words
+31.62,32.30,double door panel,Estimated from nearby ASR words
+34.14,34.90,powder coating,Approximate ASR-aligned cue
+36.61,37.60,stainless steel,Estimated from nearby ASR words
+40.54,41.14,enclosure,Estimated from nearby ASR words
+41.36,41.77,IP rating,Estimated from nearby ASR words
+46.72,48.00,IP fifty four,Estimated from nearby ASR words
+50.46,51.86,IP sixty five,Estimated from nearby ASR words
+58.22,59.02,mounting plate,Approximate ASR-aligned cue
+64.82,65.94,DIN rail,Approximate ASR-aligned cue
+66.18,66.99,thirty five mm,Estimated from nearby ASR words
+73.44,73.90,wire duct,Estimated from nearby ASR words
+90.42,90.80,noise,Approximate ASR-aligned cue
+91.02,91.50,sensor,Approximate ASR-aligned cue
+94.42,95.44,cable gland,Estimated from nearby ASR words
+105.88,106.90,main isolator,Estimated from nearby ASR words
+111.13,111.75,door interlock,Estimated from nearby ASR words
+116.82,117.54,incoming terminal,Estimated from nearby ASR words
+121.54,123.32,surge protection device,Estimated from nearby ASR words
+127.44,127.53,earth,Estimated from nearby ASR words
+129.04,129.50,PLC,Approximate ASR-aligned cue
+131.52,132.45,MCB,Estimated from nearby ASR words
+136.68,137.04,line,Estimated from nearby ASR words
+139.37,140.00,MCB,Estimated from nearby ASR words
+140.40,140.50,SMPS,Approximate ASR-aligned cue
+141.88,142.24,MCB,Estimated from nearby ASR words
+142.96,143.32,MCB,Estimated from nearby ASR words
+143.68,144.04,fan,Estimated from nearby ASR words
+144.40,144.50,MCB,Approximate ASR-aligned cue
+154.90,155.52,PLC,Approximate ASR-aligned cue
+155.66,156.12,sensor,Approximate ASR-aligned cue
+156.12,157.16,push button,Estimated from nearby ASR words
+159.28,159.94,SMPS,Approximate ASR-aligned cue
+161.68,161.98,L,Approximate ASR-aligned cue
+161.98,162.52,N,Approximate ASR-aligned cue
+162.52,162.90,PE,Approximate ASR-aligned cue
+164.22,164.70,plus V,Approximate ASR-aligned cue
+164.70,165.44,minus V,Approximate ASR-aligned cue
+166.78,167.70,DC OK LED,Estimated from nearby ASR words
+170.96,171.66,SMPS,Approximate ASR-aligned cue
+177.98,178.33,control transformer,Estimated from nearby ASR words
+183.35,184.10,terminal block,Estimated from nearby ASR words
+186.00,186.57,terminal block,Estimated from nearby ASR words
+189.14,190.17,DIN rail,Estimated from nearby ASR words
+191.35,191.80,feed through terminal,Estimated from nearby ASR words
+192.10,192.41,green yellow,Estimated from nearby ASR words
+192.56,192.71,earth,Estimated from nearby ASR words
+192.71,193.01,fuse terminal,Estimated from nearby ASR words
+198.00,198.10,jumper,Approximate ASR-aligned cue
+202.54,202.90,share,Estimated from nearby ASR words
+206.07,206.50,field wire,Estimated from nearby ASR words
+208.70,209.16,PLC,Approximate ASR-aligned cue
+210.60,211.56,compact PLC,Approximate ASR-aligned cue
+211.10,211.56,PLC,Approximate ASR-aligned cue
+212.39,213.22,CPU,Estimated from nearby ASR words
+215.40,216.00,modular PLC,Approximate ASR-aligned cue
+215.82,216.00,PLC,Approximate ASR-aligned cue
+218.56,218.84,I O,Approximate cue from targeted ASR recovery
+218.80,219.16,CPU,Estimated from nearby ASR words
+232.76,233.36,PLC,Approximate ASR-aligned cue
+235.50,236.50,push button,Approximate ASR-aligned cue
+239.62,240.34,selector switch,Estimated from nearby ASR words
+240.34,241.06,limit switch,Estimated from nearby ASR words
+241.06,241.42,sensor,Estimated from nearby ASR words
+242.60,242.69,PLC,Estimated from nearby ASR words
+242.80,243.80,X zero,Estimated from nearby ASR words
+243.80,244.50,PLC,Approximate ASR-aligned cue
+244.50,244.95,S S,Estimated from nearby ASR words
+246.80,247.28,sensor,Approximate ASR-aligned cue
+248.28,248.64,brown,Approximate ASR-aligned cue
+249.44,249.68,blue,Approximate ASR-aligned cue
+250.26,250.72,black,Approximate ASR-aligned cue
+251.86,252.36,PNP,Approximate ASR-aligned cue
+252.38,252.74,sensor,Approximate ASR-aligned cue
+264.22,264.25,NPN,Estimated from nearby ASR words
+264.22,264.25,S S,Estimated from nearby ASR words
+264.22,264.25,sensor,Estimated from nearby ASR words
+264.22,264.31,PLC,Estimated from nearby ASR words
+264.22,264.31,sensor,Estimated from nearby ASR words
+267.27,268.02,PLC,Estimated from nearby ASR words
+269.18,270.04,relay output,Approximate ASR-aligned cue
+274.20,275.30,transistor output,Approximate ASR-aligned cue
+278.66,279.06,PLC,Approximate ASR-aligned cue
+282.18,283.68,interface relay,Estimated from nearby ASR words
+283.68,284.08,PLC,Approximate ASR-aligned cue
+290.57,290.84,PLC,Estimated from nearby ASR words
+295.78,296.50,SSR,Estimated from nearby ASR words
+301.04,301.33,contactor,Estimated from nearby ASR words
+307.87,307.96,contactor,Estimated from nearby ASR words
+308.04,308.13,overload,Estimated from nearby ASR words
+308.04,308.21,overload relay,Estimated from nearby ASR words
+318.86,319.22,contactor,Estimated from nearby ASR words
+324.64,324.67,motor protection,Estimated from nearby ASR words
+324.64,324.67,MPCB,Estimated from nearby ASR words
+324.64,324.67,overload,Estimated from nearby ASR words
+324.64,324.67,overload relay,Estimated from nearby ASR words
+325.92,326.40,contactor,Estimated from nearby ASR words
+327.48,327.94,VFD,Approximate ASR-aligned cue
+338.10,338.19,PLC,Estimated from nearby ASR words
+339.57,340.03,PLC,Estimated from nearby ASR words
+342.74,343.56,I O,Approximate cue from targeted ASR recovery
+343.06,343.42,HMI,Estimated from nearby ASR words
+346.43,347.20,network switch,Estimated from nearby ASR words
+349.25,349.94,Ethernet cable,Estimated from nearby ASR words
+353.50,353.92,PLC,Approximate ASR-aligned cue
+359.28,359.68,HMI,Approximate ASR-aligned cue
+365.48,366.10,push button,Estimated from nearby ASR words
+369.36,370.26,indicator lamp,Approximate ASR-aligned cue
+372.00,373.28,temperature controller,Approximate ASR-aligned cue
+373.28,373.94,selector switch,Estimated from nearby ASR words
+376.50,377.40,emergency stop,Estimated from nearby ASR words
+382.56,383.10,E-stop,Approximate ASR-aligned cue
+384.00,384.56,PLC,Approximate ASR-aligned cue
+386.46,386.93,contactor,Estimated from nearby ASR words
+393.40,394.30,line,Approximate ASR-aligned cue
+394.36,394.68,brown,Approximate ASR-aligned cue
+395.36,396.14,neutral,Approximate ASR-aligned cue
+396.14,396.50,blue,Estimated from nearby ASR words
+396.50,396.86,earth,Estimated from nearby ASR words
+396.86,397.58,green yellow,Estimated from nearby ASR words
+401.92,402.16,blue,Approximate ASR-aligned cue
+403.92,404.28,ferrule,Estimated from nearby ASR words
+404.28,404.54,crimp,Approximate ASR-aligned cue
+408.20,408.68,ferrule,Approximate ASR-aligned cue
+410.10,410.86,ferrule,Approximate ASR-aligned cue
+411.12,412.02,number sleeve,Approximate ASR-aligned cue
+412.62,413.02,drawing,Estimated from nearby ASR words
+419.22,419.90,twenty four V,Estimated from nearby ASR words
+422.58,423.22,X zero,Estimated from nearby ASR words
+423.86,424.70,Y zero,Estimated from nearby ASR words
+425.72,426.02,drawing,Approximate ASR-aligned cue
+428.36,428.78,drawing,Approximate ASR-aligned cue
+429.38,429.78,pocket,Estimated from nearby ASR words
+430.72,431.14,earth,Estimated from nearby ASR words
+433.88,434.54,mounting plate,Approximate ASR-aligned cue
+434.64,435.14,DIN rail,Approximate ASR-aligned cue
+435.48,436.00,green yellow,Estimated from nearby ASR words
+436.26,436.60,earth,Approximate ASR-aligned cue
+438.46,438.76,earth,Approximate ASR-aligned cue
+438.46,439.34,earth strap,Approximate ASR-aligned cue
+440.48,440.78,earth,Estimated from nearby ASR words
+444.34,444.43,SMPS,Estimated from nearby ASR words
+447.04,447.40,PLC,Estimated from nearby ASR words
+453.36,454.18,filter fan,Approximate ASR-aligned cue
+453.74,454.18,fan,Approximate ASR-aligned cue
+454.54,454.86,outlet filter,Estimated from nearby ASR words
+455.46,455.94,fan,Approximate ASR-aligned cue
+467.38,467.80,MCB,Approximate ASR-aligned cue
+467.80,467.83,SMPS,Estimated from nearby ASR words
+467.80,467.89,terminal block,Estimated from nearby ASR words
+474.90,475.56,PLC,Approximate ASR-aligned cue
+479.56,479.92,contactor,Estimated from nearby ASR words
+486.19,486.88,real panel-ai paarunga,Estimated from nearby ASR words
+490.34,490.70,PLC,Estimated from nearby ASR words
+494.26,494.62,like,Estimated from nearby ASR words
+494.98,495.34,share,Estimated from nearby ASR words
+495.44,495.98,PLC,Approximate ASR-aligned cue
+499.08,499.66,subscribe,Approximate ASR-aligned cue

@@ -1,0 +1,18 @@
+{
+  "audio": "ep5.wav",
+  "duration_seconds": 499.85,
+  "sha256": "699c1661e198b35ce4dd617c259d361f12bf05606b23e2c7dca9d5485d428832",
+  "sample_rate_hz": 24000,
+  "paragraphs": 27,
+  "sentences": 171,
+  "key_events": 164,
+  "script_blob_sha": "dfef8b0aaaa7c326db161cb972995a37df77cbe0",
+  "aligned_word_markers": 554,
+  "script_word_count": 1170,
+  "timing_method": "Tamil ASR word timestamps aligned to the transliterated script, with a targeted English ASR pass and manual anchors. Unmatched boundaries are interpolated. Timing is approximate.",
+  "requested_terms_without_cues": [
+    "I O list",
+    "twenty percent spare",
+    "one zero one"
+  ]
+}
