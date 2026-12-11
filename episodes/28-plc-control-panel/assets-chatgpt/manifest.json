@@ -1,11 +1,10 @@
 {
   "episode": 28,
-  "status": "partial",
-  "classification": "Illustration geometry",
+  "status": "complete illustration set",
   "format": {
     "units": "metres",
-    "up": "+Y",
     "front": "+Z",
+    "up": "+Y",
     "origin": "bottom-centre"
   },
   "assets": [
@@ -30,7 +29,8 @@
         "ss_single"
       ],
       "source": "https://assets.cef.co.uk/downloads/pdg/tele_nsys3d8625_datasheet/tele_nsys3d8625_datasheet.pdf",
-      "notes": "Group envelope. Wall cabinet shell 600 × 800 × 250 mm. Floor and stainless cabinets are representative."
+      "notes": "Group envelope. Wall cabinet shell 600 \u00d7 800 \u00d7 250 mm. Floor and stainless cabinets are representative.",
+      "sha256": "4ac04c7ce1f8b1271f2282c624f709d1c4a36ae17facd1d5ebb01fc5888d9335"
     },
     {
       "file": "gland.glb",
@@ -48,7 +48,8 @@
         "gland_nut"
       ],
       "source": "https://products.lappgroup.com/online-catalogue/cable-glands/skintop-cable-glands-plastic-metric/standard/skintop-st-m.html?format=pdf",
-      "notes": "Includes panel plate and cable. Thread and nut shapes simplified."
+      "notes": "Includes panel plate and cable. Thread and nut shapes simplified.",
+      "sha256": "f5aa77167e4ac6c12aec5b476de0e3bcbe40b867e74ebb75eb1c32d7091571fd"
     },
     {
       "file": "pushbutton.glb",
@@ -66,7 +67,8 @@
         "contact_block"
       ],
       "source": "https://www-ftckamf0hvg4htft.a02.azurefd.net/wordpressprd/wp-content/uploads/2021/04/45DIG178_PUSHBUTTONS-OPERATOR-INTERFACE.pdf#page=43",
-      "notes": "Group envelope includes illustrative wiring tails. Body proportions approximate."
+      "notes": "Group envelope includes illustrative wiring tails. Body proportions approximate.",
+      "sha256": "0e7c1b7484f89ec2e34e7d5ebc9cd774dbf307dc6f49bfbbfdd147f0ec77a7f4"
     },
     {
       "file": "estop.glb",
@@ -83,7 +85,8 @@
       "objects": [
         "contact_block"
       ],
-      "notes": "Representative body and wiring tails. Exact part number and dimensions unverified."
+      "notes": "Representative body and wiring tails. Exact part number and dimensions unverified.",
+      "sha256": "f493154e3af6cbb6d8232e13236138e3956290fa29baa3274bd8f41ad7aeb2be"
     },
     {
       "file": "sensor.glb",
@@ -104,7 +107,8 @@
         "led_sensor"
       ],
       "render": "thumb-sensor.png",
-      "notes": "Representative body with illustrative cable tails. Exact part number and dimensions unverified."
+      "notes": "Representative body with illustrative cable tails. Exact part number and dimensions unverified.",
+      "sha256": "0190c313795d2a9f423f8413f893b771e7b194122f5257f310d26734e23c92b2"
     },
     {
       "file": "ferrule.glb",
@@ -122,11 +126,429 @@
       "objects": [
         "loose_ferrule"
       ],
-      "notes": "Illustrative assembly dimensions."
+      "notes": "Illustrative assembly dimensions.",
+      "sha256": "f07152880ea1e8a84fe33034db0e52e76c4685fa3d54f0c09916fc41f7032fb0"
     },
     {
-      "file": "thumb-sensor.png",
-      "bytes": 66831
+      "file": "plc.glb",
+      "bytes": 363816,
+      "sha256": "2f68aed0b3e1e67dd7d31ce1b82af5f28aeb3cf92efb2749bce9e4bb4a6ed6af",
+      "anchors": [
+        "anchor_ss",
+        "anchor_x0",
+        "anchor_x1",
+        "anchor_y0",
+        "anchor_power",
+        "anchor_in_leds"
+      ],
+      "reference": "Delta DVP14SS211R style",
+      "WHD_mm": [
+        25.2,
+        112.087,
+        63.83
+      ],
+      "nominal_illustration_WHD_mm": [
+        25.2,
+        90,
+        60
+      ],
+      "source": "https://files.deltaacdrives.com/Delta-DVP-SS2-Instruction-Sheet-Mutilanguage.pdf",
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "led_power",
+        "led_run",
+        "led_x0",
+        "led_x1",
+        "led_x2",
+        "led_x3",
+        "led_x4",
+        "led_x5",
+        "led_x6",
+        "led_x7",
+        "led_y0",
+        "led_y1",
+        "led_y2",
+        "led_y3",
+        "led_y4",
+        "led_y5"
+      ],
+      "render": "thumb-plc.png"
+    },
+    {
+      "file": "smps.glb",
+      "bytes": 76424,
+      "sha256": "d215c210cb75ddbb1fb4e02ec8d3bb71f6bd19a3cb0b93a4c50fb2564cf49665",
+      "anchors": [
+        "anchor_l",
+        "anchor_n",
+        "anchor_pe",
+        "anchor_vplus",
+        "anchor_vminus"
+      ],
+      "reference": "MEAN WELL NDR-120-24 style",
+      "WHD_mm": [
+        40.0,
+        138.087,
+        116.83
+      ],
+      "nominal_illustration_WHD_mm": [
+        40,
+        125.2,
+        113.5
+      ],
+      "source": "https://tele-online.com/wp-content/uploads/2023/01/2023_Product-Catalog-AHR-Edition_Letter_web.pdf#page=36",
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "relay.glb",
+      "bytes": 63284,
+      "sha256": "4d78df38823182b896f3335f314de532c32d408f39b41602731bac41868bb894",
+      "anchors": [
+        "anchor_coil",
+        "anchor_contact"
+      ],
+      "reference": "24 V DC DIN interface relay",
+      "WHD_mm": [
+        6.2,
+        100.087,
+        93.83
+      ],
+      "nominal_illustration_WHD_mm": [
+        6.2,
+        80,
+        96
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "tb.glb",
+      "bytes": 111980,
+      "sha256": "23a90e995d8245633bd6d07208a4d1dddc94101cef49f4f17be68e0b20591645",
+      "anchors": [
+        "anchor_pe",
+        "anchor_top",
+        "anchor_bottom"
+      ],
+      "reference": "Feed-through terminal block row",
+      "WHD_mm": [
+        47.0,
+        61.087,
+        43.33
+      ],
+      "nominal_illustration_WHD_mm": [
+        48,
+        45,
+        45
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "terminals.glb",
+      "bytes": 63012,
+      "sha256": "41222eff837d6993144e396d42d78831c89f5f7b96147400d40be2252fe85fc8",
+      "anchors": [
+        "anchor_feed",
+        "anchor_pe",
+        "anchor_fuse",
+        "anchor_jumper"
+      ],
+      "reference": "DIN feed-through, PE and fuse terminals with jumper",
+      "WHD_mm": [
+        66.5,
+        58.0,
+        55.0
+      ],
+      "nominal_illustration_WHD_mm": [
+        66,
+        59,
+        55
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "tb_feed",
+        "tb_pe",
+        "tb_fuse",
+        "jumper"
+      ]
+    },
+    {
+      "file": "plc-modular.glb",
+      "bytes": 94012,
+      "sha256": "e907f5951ed342391c03e6250d44585a94e61c229d2ee9ff2ddabac28c7b6365",
+      "anchors": [
+        "anchor_power",
+        "anchor_cpu",
+        "anchor_io"
+      ],
+      "reference": "Delta AH500 style",
+      "WHD_mm": [
+        260.0,
+        100.0,
+        86.91
+      ],
+      "nominal_illustration_WHD_mm": [
+        260,
+        100,
+        86
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "module_1",
+        "module_2",
+        "module_3",
+        "module_4"
+      ]
+    },
+    {
+      "file": "ssr.glb",
+      "bytes": 54356,
+      "sha256": "f9c5ed90346881f9ebfd0b4c1ae8e6acfd912b5d2b919cb61475c1fa2038d745",
+      "anchors": [
+        "anchor_in",
+        "anchor_out"
+      ],
+      "reference": "Omron G3NA-225B style",
+      "WHD_mm": [
+        57.0,
+        80.0,
+        39.23
+      ],
+      "nominal_illustration_WHD_mm": [
+        57,
+        80,
+        40
+      ],
+      "source": "https://www.ia.omron.com/products/family/992/dimension.html",
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "led_ssr"
+      ]
+    },
+    {
+      "file": "mpcb.glb",
+      "bytes": 30556,
+      "sha256": "fd7221f67c449a5a55ff0d6c1a938548be2f5d29b62e73af2e079697e1c45639",
+      "anchors": [
+        "anchor_knob",
+        "anchor_dial"
+      ],
+      "reference": "Rotary motor-protection breaker",
+      "WHD_mm": [
+        45.0,
+        88.0,
+        83.0
+      ],
+      "nominal_illustration_WHD_mm": [
+        45,
+        88,
+        89
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "vfd.glb",
+      "bytes": 63628,
+      "sha256": "f8e410c1005d4809290cab417706919ca9b90f898f1c406615a387301c95f937",
+      "anchors": [
+        "anchor_keypad",
+        "anchor_power_in",
+        "anchor_motor_out",
+        "anchor_control"
+      ],
+      "reference": "Delta VFD-EL style",
+      "WHD_mm": [
+        72.0,
+        136.0,
+        122.75
+      ],
+      "nominal_illustration_WHD_mm": [
+        72,
+        136,
+        123
+      ],
+      "source": "https://deltaacdrives.com/Delta-VFD-EL-Manual.pdf#page=13",
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "switch.glb",
+      "bytes": 52628,
+      "sha256": "6e7a7a51c5b287dc8023c70c1b731a57fc0697903f5fde220df3a306865400a1",
+      "anchors": [
+        "anchor_power",
+        "anchor_ports"
+      ],
+      "reference": "Five-port DIN Ethernet switch",
+      "WHD_mm": [
+        60.142,
+        112.0,
+        112.099
+      ],
+      "nominal_illustration_WHD_mm": [
+        66,
+        112,
+        112
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "cable_1",
+        "cable_2",
+        "cable_3",
+        "cable_4",
+        "led_link_1",
+        "led_link_2",
+        "led_link_3",
+        "led_link_4",
+        "led_link_5"
+      ]
+    },
+    {
+      "file": "motor.glb",
+      "bytes": 18080,
+      "sha256": "250d1280b20064f1670167030031b15bf3bfde955a400c618ef54242959dc330",
+      "anchors": [
+        "anchor_shaft",
+        "anchor_tbox"
+      ],
+      "reference": "Three-phase induction motor",
+      "WHD_mm": [
+        98.0,
+        127.0,
+        181.38
+      ],
+      "nominal_illustration_WHD_mm": [
+        98,
+        127,
+        182
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced.",
+      "objects": [
+        "shaft"
+      ]
+    },
+    {
+      "file": "contactor.glb",
+      "bytes": 78248,
+      "sha256": "83cbfc14e2285e9cd865409c32ca143eedc28e6a78bfdbb7edaca4bc149c3902",
+      "anchors": [
+        "anchor_coil",
+        "anchor_overload",
+        "anchor_trip"
+      ],
+      "reference": "Three-pole contactor with overload attachment",
+      "WHD_mm": [
+        45.0,
+        112.5,
+        83.04
+      ],
+      "nominal_illustration_WHD_mm": [
+        45,
+        112.5,
+        85
+      ],
+      "source": null,
+      "notes": "Illustration geometry. Exact product envelope and appearance are unverified unless separately sourced."
+    },
+    {
+      "file": "panel.glb",
+      "bytes": 1287508,
+      "sha256": "deebe8b3242cef1c28e369aca7d0db522aad312af1b27f59e1f570d30698632a",
+      "anchors": [
+        "anchor_plate",
+        "anchor_enclosure",
+        "anchor_din",
+        "anchor_duct",
+        "anchor_isolator",
+        "anchor_spd",
+        "anchor_mcb",
+        "anchor_transformer",
+        "anchor_switch",
+        "anchor_smps",
+        "anchor_plc",
+        "anchor_relay",
+        "anchor_ssr",
+        "anchor_contactor",
+        "anchor_overload",
+        "anchor_mpcb",
+        "anchor_vfd",
+        "anchor_tb",
+        "anchor_isolator_in",
+        "anchor_earth",
+        "anchor_gland",
+        "anchor_fan",
+        "anchor_hmi",
+        "anchor_pb",
+        "anchor_lamp",
+        "anchor_estop",
+        "anchor_pocket"
+      ],
+      "reference": "Representative 600 \u00d7 800 \u00d7 250 mm control panel",
+      "WHD_mm": [
+        601.5,
+        800.0,
+        266.0
+      ],
+      "nominal_illustration_WHD_mm": [
+        600,
+        800,
+        250
+      ],
+      "source": null,
+      "notes": "Scene illustration. Named runs are separate nodes. Additional harnesses are shown entering ducts; circuit connectivity, full conductor numbering, manufacturer fidelity and electrical compliance have not been validated. The GLB has a closed hinge pivot; the thumbnail shows the open pose.",
+      "objects": [
+        "door",
+        "plate",
+        "fan",
+        "door_earth_strap",
+        "duct_cover_ac",
+        "duct_cover_dc",
+        "wire_L_in",
+        "wire_N_in",
+        "wire_PE_in",
+        "wire_L_smps",
+        "wire_N_smps",
+        "wire_PE_smps",
+        "wire_24v_out",
+        "wire_0v_out",
+        "wire_plc_24v",
+        "wire_plc_0v",
+        "wire_ss",
+        "wire_x0",
+        "wire_x1",
+        "wire_y0",
+        "wire_coil",
+        "wire_estop"
+      ],
+      "render": "thumb-panel.png",
+      "named_wires": [
+        "wire_L_in",
+        "wire_N_in",
+        "wire_PE_in",
+        "wire_L_smps",
+        "wire_N_smps",
+        "wire_PE_smps",
+        "wire_24v_out",
+        "wire_0v_out",
+        "wire_plc_24v",
+        "wire_plc_0v",
+        "wire_ss",
+        "wire_x0",
+        "wire_x1",
+        "wire_y0",
+        "wire_coil",
+        "wire_estop"
+      ]
     }
+  ],
+  "renders": [
+    "thumb-panel.png",
+    "thumb-plc.png",
+    "thumb-sensor.png"
   ]
 }
