@@ -1,0 +1,23 @@
+Indha video-la PLC control panel ulla enna irukku, power supply eppadi wire pannuvaanga, PLC wiring eppadi pannuvaanga-nu simple-aa paappom.
+
+Panel door open pannaa, mela irundhu keezha oru order irukkum. Muthalla incoming MCB. Apram twenty four volt SMPS power supply. Apram PLC. Pakkathula interface relay, contactor, motor protection. Keezha terminal block. Ellaa wire-um wire duct kulla pogum. Ellaa device-um DIN rail mela.
+
+Panel-la rendu vagai power irukku. Two thirty volt AC, contactor coil, panel fan maadhiri load-ku. Twenty four volt DC, PLC, sensor, push button-ku. Low voltage, safe, noise kammi.
+
+Ippo power supply wiring. Incoming supply-la moonu wire. Line, neutral, earth. Line muthalla MCB-kku pogum. MCB-la irundhu SMPS-oda L terminal-ku. Neutral N terminal-ku. Earth PE terminal-ku. SMPS output-la rendu terminal. Plus V, minus V. Idhu dhaan twenty four volt plus, zero volt. Indha rendaiyum terminal block-ku kondu poi, anga irundhu PLC, sensor, button ellaathukkum distribute pannuvaanga. PLC power terminal-la plus, minus correct-aa kudukkanum. PLC-oda rating label-ai check pannunga. Sila PLC twenty four volt DC-la odum, sila PLC two thirty volt AC-la odum.
+
+Ippo PLC input wiring. Push button-oda oru pakkam twenty four volt plus. Innoru pakkam PLC input X zero. PLC-oda S S terminal-ai zero volt-ku kudukkanum. Button amukkuna current input-kulla pogum. Input LED eriyum.
+
+Sensor-la moonu wire. Brown plus, blue zero volt, black signal. PNP sensor-na signal plus-aa varum. NPN sensor-na signal zero volt-aa varum. PNP-na S S zero volt-ku. NPN-na S S twenty four volt plus-ku. Idhu mismatch aanaa, sensor light eriyum, aanaa PLC input LED eriyaadhu. Panel-la romba common-aa varra problem idhu.
+
+Ippo output wiring. Relay output-na oru chinna switch maadhiri. AC, DC rendum odum. Transistor output-na DC mattum, aanaa vegamaa switch aagum. PLC output-la irundhu direct-aa periya contactor-ai odaama, interface relay vachu odurathu safe. PLC output-la irundhu interface relay coil. Relay contact vazhiyaa two thirty volt contactor coil. Contactor motor-ai on pannum. Overload trip aanaa contactor supply cut aagum.
+
+Emergency stop eppavum hardwired. PLC program-ai nambi irukka koodaadhu. E-stop amukkuna contactor coil supply direct-aa cut aaganum.
+
+Wire-ku ferrule podanum, ovvoru wire-kum number. Terminal block-la field wire, panel wire thani thani. Earth wire green yellow, panel body, DIN rail ellaathukkum. Troubleshoot pannum bodhu indha number dhaan help pannum.
+
+Ippo naan wire panna sila real panel-ai paarunga.
+
+Ippo oru question. NPN sensor-ai PLC-la connect panrom. S S terminal-ai twenty four volt plus-ku kudukkanumaa, zero volt-ku kudukkanumaa? Comment-la sollunga. Adutha video-la indha panel-kku real software-la PLC program ezhudhi paappom.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
