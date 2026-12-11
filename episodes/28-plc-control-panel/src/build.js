@@ -65,7 +65,7 @@ async function buildEp28(){
   /* P12 inputs */
   HL(PS(12),'');C(PS(12),HC('pushbutton'));HR(PS(12),'pushbutton');HR(T(12,1)+3.6,'sensor');chip('PLC inputs',[PS(12),T(12,2)],'#1e3a8a');pop('push button · selector · limit switch · sensor',[T(12,1),T(12,2)],60,600,{w:640});
   C(T(12,2),VIN);HR(T(12,2),'');BN(T(12,2),'pb');BN(T(12,2)+1.2,'pbOn');CO(T(12,2)+.2,T(12,4),'b:pb','Push button',-1);CO(T(12,2)+.6,T(12,4),'b:plc','PLC · X0',1);pop('+24 V → button → X0 · S/S → 0 V',[T(12,2),T(12,4)],60,600,{w:560});
-  BN(T(12,4),'sens');CO(T(12,4),T(12,6),'b:sensor','3-wire sensor',-1);C(T(12,5),V(14.25,1.25,1.15,14.3,1.0,.05));pop('brown + · blue 0 V · black signal',[T(12,5),T(12,6)],60,600,{w:560});
+  BN(T(12,4),'sens');CO(T(12,4),T(12,5),'b:sensor','3-wire sensor',-1);C(T(12,5),V(14.25,1.25,1.15,14.3,1.0,.05));pop('brown + · blue 0 V · black signal',[T(12,5),T(12,6)],60,600,{w:560});
   C(T(12,6),VIN);BN(T(12,6),'pnp');pop('PNP → S/S to 0 V',[T(12,6),T(12,7)],60,600,{bg:'#dcfce7',color:'#166534'});BN(T(12,7),'npn');pop('NPN → S/S to +24 V',[T(12,7),T(12,8)],60,600,{bg:'#dbeafe',color:'#1e3a8a'});
   BN(T(12,8),'mis');C(T(12,9),VPLC);pop('PNP sensor + S/S on +24 V',[T(12,8),PE(12)],60,600,{w:520,bg:'#fee2e2',color:'#991b1b'});pop('sensor LED ON · PLC X1 LED OFF ✗',[T(12,9),PE(12)],60,670,{w:560,bg:'#fee2e2',color:'#991b1b'});
   /* P13 outputs */
