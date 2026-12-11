@@ -67,6 +67,8 @@ For `panel` (door open), `plc` and `sensor`:
 `manifest.json` in the same folder: reference number, W×H×D (mm) with source, photo URL, anchor names, named wire objects, and what is still unverified.
 
 ## G. Narration timing
+The owner records from `tts-script.txt`, which has Gemini TTS audio tags ([short pause], [chuckle], [sigh], [long pause] before the montage). The WAV will contain these non-word sounds and pauses; ignore them in the transcript. Time the words against `paragraphs-long.txt` (same text, tags removed).
+
 When the owner gives you the EP28 WAV, send the usual set in `episodes/28-plc-control-panel/recording-ep6/`:
 - `timing-long.txt`;
 - `sentences-long.txt`;

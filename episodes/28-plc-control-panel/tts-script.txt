@@ -1,0 +1,55 @@
+Oru factory-la periya assembly line odudhu. Motor, conveyor, sensor, ellaam correct-aa velai seiyudhu. [short pause] Idhai ellaam control panradhu edhu? [curious] Oru control panel. Namma udambula brain, nerve maadhiri, machine-ku indha panel. Seri, indha video-la oru PLC control panel ulla irukka ovvoru part-aiyum basic-la irundhu paappom. Adhu enna, edhukku, eppadi wire pannuvaanga.
+
+Muthalla enclosure. Idhu dhaan veliya theriyura metal petti. Chinna machine-ku wall mount panel. Periya plant-ku floor standing panel. Ethana door irukko, adha vechu single door panel, double door panel-nu solluvaanga. Mild steel-la powder coating pannuvaanga. Food, pharma factory-la stainless steel, yen-na adhai thanni vittu kazhuvuvaanga.
+
+Ovvoru enclosure-kum oru IP rating irukkum. IP-ku apram rendu number. Mudhal number thoosi-ku, rendaavadhu number thanni-ku. IP fifty four-na thoosi-um thanni therippum ulla pogaadhu. IP sixty five-na thanni spray adichaalum paravaayilla. Machine enga irukko, adhukku yetha rating select pannuvaanga.
+
+Door open pannaa ulla oru mounting plate. Ellaa device-um idhu mela dhaan. Panel-la irundhu idhai veliya eduthu, table-la vechu wire pannalaam. Plate mela DIN rail. Idhu thirty five mm standard rail. Ellaa brand device-um idhula fit aagum. Click panni maattalaam, easy-aa kazhattalaam.
+
+Device-ku naduvula wire duct. Slot irukkura plastic channel. Wire ellaam slot vazhiyaa ulla poi, neat-aa pogum. Mela cover potta panel clean-aa irukkum. Duct-ai full-aa adaikkaadheenga, naalaiku extra wire poda idam venum. AC power wire-um DC signal wire-um thani thani duct-la pogaanum. Ottaa ponaa? [short pause] Noise vandhu sensor signal thappaa varum.
+
+Panel-ku keezha illa mela cable gland. Machine-la irundhu varra cable idhu vazhiyaa dhaan ulla varum. Gland cable-ai pidichu vechukkum, thoosi, thanni ulla pogaama seal pannum.
+
+Ippo electrical parts. Power ulla varra vazhi-la irundhu start pannuvom. Muthalla main isolator illa main breaker. Panel-ai full-aa off panna idhu. Niraiya panel-la idhu door interlock. Switch on-la irundhaa door thirakkaadhu. [serious] Off pannaalum, isolator-oda incoming terminal-la power irukkum. Adhanaala andha pakkam kai vaikka koodaadhu.
+
+Adutha part surge protection device. Minnal adichaa illa supply-la thideer voltage spike vandhaa, andha extra voltage-ai earth-ku anuppi, ulla irukka PLC, drive-ai kaappaathum.
+
+Apram MCB. Miniature circuit breaker. Short circuit illa over current vandhaa trip aagi line-ai cut pannum. Ovvoru section-kum thani MCB vechuruppaanga. SMPS-ku oru MCB, drive-ku oru MCB, panel fan-ku oru MCB. Oru section-la fault vandhaa adhu mattum off aagum, matha machine odum.
+
+Ippo control voltage. Incoming four fifteen volt three phase illa two thirty volt. Aanaa PLC, sensor, push button-ku twenty four volt DC dhaan. Adhukku SMPS power supply. Input-la L, N, PE. Output-la plus V, minus V. Mela oru DC OK LED, output voltage adjust panna oru chinna pot. SMPS size select panna, ellaa twenty four volt device current-aiyum koottunga, adhoda konjam margin vechukkonga. Sila panel-la control transformer vechu two thirty volt AC control supply-um eduppaanga.
+
+Indha power ellaa device-kum terminal block vazhiyaa distribute aagum. Terminal block-na wire join panra oru chinna block. DIN rail-la varisaiyaa maattuvaanga. Grey feed through terminal normal wire-ku. Green yellow terminal earth-ku. Fuse terminal-la ulla oru fuse irukkum. Jumper vechu twenty four volt-ai oru terminal-la irundhu niraiya terminal-ku share pannuvaanga. Mela panel wire, keezha machine-la irundhu varra field wire.
+
+[excited] Ippo panel-oda brain, PLC. Chinna machine-ku compact PLC, power, CPU, I O ellaam ore body-la. Periya machine-ku modular PLC. Power supply module, CPU, I O module thani thani-aa. Ulla program irukkum. Input-la signal varum, program adhai paathu, output-ai on, off pannum. Ovvoru input, output-kum oru LED. Signal vandhaa LED eriyum. Troubleshoot pannum bodhu indha LED dhaan first paappom.
+
+PLC-ku input enga irundhu varudhu? Machine-la irukka push button, selector switch, limit switch, sensor. Button-oda oru pakkam twenty four volt plus, innoru pakkam PLC input X zero. PLC-oda S S terminal zero volt-ku. Sensor-la moonu wire. Brown plus, blue zero volt, black signal. PNP sensor-na signal plus-aa varum, adhukku S S zero volt-ku. NPN sensor-na signal zero volt-aa varum, adhukku S S twenty four volt plus-ku. Idhu thappunaa? [short pause] Sensor light eriyum, aanaa PLC LED eriyaadhu. [chuckle] Field-la idhu romba common.
+
+PLC output rendu vagai. Relay output, oru chinna switch maadhiri, AC, DC rendum odum, aanaa slow. Transistor output, DC mattum, aanaa romba fast. Eppadi irundhaalum PLC output-la irundhu direct-aa periya load-ai odakoodaadhu. Adhukku interface relay. PLC output relay coil-ai on pannum. Relay contact vazhiyaa load-ku supply pogum. Relay pochunaa relay-ai mattum maathalaam, PLC safe. Heater maadhiri adikkadi on, off aagura load-ku solid state relay, SSR. Adhula contact illa, sound illa, life adhigam.
+
+Motor-ai on, off panradhu contactor. Idhu oru periya switch. A one, A two coil-ku supply kudutha, main contact close aagi motor-ku three phase pogum. Coil supply cut aanaa motor nikkum. Contactor-ku keezha overload relay. Motor adhigamaa current eduththaa, konja neram kazhichu trip aagi contactor-ai off pannum. Motor eriyaama kaappaathum. Sila panel-la overload relay-ku badhilaa MPCB, motor protection circuit breaker.
+
+Motor speed-ai maatha venumnaa? Contactor podhaadhu. Adhukku VFD, variable frequency drive. Frequency-ai maathi motor speed-ai maathum. Soft-aa start pannum, current kammi. PLC-la irundhu run signal, speed signal kudukkalaam, illa network vazhiyaa control pannalaam.
+
+Indha naal PLC thani-aa illa. Drive, HMI, remote I O ellaathoda network-la pesum. Adhukku panel-la oru network switch. Idhu twenty four volt-la odum. Ellaa Ethernet cable-um ingae dhaan connect aagum. Laptop-ai indha switch-la connect panni PLC program-ai online-la paakkalaam.
+
+Operator machine-ai panel door-la irundhu dhaan odduvaanga. Door-la HMI touch screen. Machine status, count, alarm ellaam ingae theriyum. Setting-um ingae maathalaam. Pakkathula push button. Pachai start, sivappu stop, manjal reset. Indicator lamp, pachai running, sivappu fault. Temperature controller, selector switch-um door-la irukkum.
+
+[serious] Door-la mukkiyamaana onnu emergency stop. Sivappu mushroom button, manjal background. Amukkuna lock aagum, thirumba thiruppi dhaan release. E-stop eppavum hardwired. PLC program-ai nambi irukka koodaadhu. Amukkuna contactor coil supply direct-aa cut aagi machine udane nikkanum.
+
+Ippo wiring rules. Wire colour-ku oru standard. Line brown illa sivappu, neutral blue, earth green yellow. Twenty four volt plus sivappu, zero volt karuppu, DC signal dark blue. Ovvoru wire end-layum ferrule crimp pannuvaanga. Copper strand pirinju short aagaama irukka. Wire size-ku yetha ferrule, copper veliya theriyakoodaadhu.
+
+Ferrule mela number sleeve. Indha number drawing-la irukkum. Wire-oda rendu end-layum adhe number. Ore potential-na ore number. Ellaa twenty four volt plus wire-um twenty four V, ellaa zero volt wire-um zero V. Input wire-ku X zero, output wire-ku Y zero. Fault vandhaa drawing-ai eduthu indha number-ai follow panni dhaan kandupidippom. Andha drawing door-la irukkura pocket-la eppavum irukkanum.
+
+[serious] Earth romba mukkiyam. Panel body, door, mounting plate, DIN rail ellaam green yellow wire-la earth bar-ku connect aagum. Door-ku oru thani earth strap. Leakage vandhaa current earth-ku poidum, aal-ku shock varaadhu.
+
+Kadaisiyaa cooling. SMPS, drive ellaam soodu aagum. Panel kulla soodu adhigamaanaa PLC hang aagum, drive trip aagum. [sigh] Night shift-la adhu dhaan periya thalaivali. Adhukku keezha filter fan, mela outlet filter. Fan kuzhumaiyaana air-ai ulla izhukkum, soodaana air mela vazhiyaa veliya pogum. Thoosi-ulla idathula filter-ai adikkadi clean pannunga.
+
+Summary-aa sonnaa, ovvoru panel-kum main power ulla varum. Isolator, surge protection, MCB vazhiyaa protect aagum. SMPS-la twenty four volt-aa convert aagum. Terminal block vazhiyaa ellaa device-kum distribute aagum. PLC input-ai paathu, relay, contactor, drive vazhiyaa machine-ai control pannum. Panel size maarum, brand maarum, aanaa ulla irukka parts kitta thatta idhe dhaan.
+
+[excited] Ippo naan wire panna sila real panel-ai paarunga.
+
+[long pause]
+
+Adutha video-la indha panel-kku real software-la PLC program ezhudhi paappom.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
