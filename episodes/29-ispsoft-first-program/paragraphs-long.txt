@@ -1,0 +1,29 @@
+Pona video-la PLC control panel ulla enna irukku-nu paathom. Indha video-la adhe panel-kku real software-la program ezhudhuvom. Delta ISPSoft vechu, oru motor-ai start, stop panra program. Idhu dhaan ellaa PLC programmer-um muthalla ezhudhura program.
+
+Muthalla enna venum-nu paappom. Door-la oru pachai START button, oru sivappu STOP button. Panel-la contactor, overload relay, motor. Oru running lamp. START amukkuna motor odanum. Button-ai vittaalum motor odikittae irukkanum. STOP amukkuna nikkanum. Overload trip aanaalum nikkanum.
+
+Ippo I O list. START button X zero. STOP button X one. Overload relay contact X two. Output Y zero, interface relay vazhiyaa contactor coil. Output Y one, running lamp. Program ezhudhura munnaadi indha list ready-aa irukkanum. Idhu dhaan panel drawing-um program-um connect panra paalam.
+
+Oru mukkiyamaana vishayam. STOP button-ai NC contact-aa wire pannuvom. Normal-aa X one ON-aa irukkum. Amukkuna OFF aagum. Wire cut aanaalum OFF aagi machine nikkum. Adhu safe. Overload contact-um NC dhaan. Indha logic-ai nyabagam vechukkonga, program-la idhu dhaan periya twist.
+
+Ippo ISPSoft open pannunga. New project. PLC type-la DVP14SS2 select pannunga. Language Ladder diagram. Project-ku oru peyar kudunga, motor start stop.
+
+Program ezhudhura munnaadi symbol table-la ovvoru address-kum peyar kudunga. X zero START underscore PB. X one STOP underscore PB. X two OL underscore TRIP. Y zero MOTOR underscore RUN. Y one RUN underscore LAMP. Ladder-la peyar theriyum bodhu program padikka easy. Troubleshoot pannum bodhu romba help pannum.
+
+Ippo first rung. Mudhal-la X zero normally open contact, START button. Adhukku apram X one. Ingae dhaan twist. STOP button NC wire pannirukkom, normal-aa ON. Adhanaala program-la X one-ku normally open contact podanum. Apram X two, overload, adhuvum normally open. Kadaisiyaa Y zero coil.
+
+Ippo START button-ai vittaa motor nikkum. Adhukku holding contact, seal in. X zero-kku parallel-aa Y zero normally open contact podunga. Motor on aanadhum Y zero contact close aagi, START button-ai vittaalum coil-ai on-la vechukkum. STOP amukkuna X one OFF aagi chain break aagum, motor nikkum.
+
+Second rung simple. Y zero normally open contact, Y one coil. Motor odum bodhu running lamp eriyum.
+
+Ippo compile pannunga. Error edhuvum illanaa, program ready. Error vandhaa keezha message window-la endha rung-nu kaattum.
+
+Real PLC illaama test panna ISPSoft-la simulator irukku. Simulator on pannunga, program download pannunga, online monitor mode-ku ponga. Pachai colour-la irukkura contact ellaam ON. Ippo X one-ai ON pannunga, STOP button normal state. X two-um ON, overload normal. Ippo X zero-ai ON panni OFF pannunga. Y zero ON aagi apdiye irukkum. Adhu dhaan seal in. Y one lamp-um ON. Ippo X one-ai OFF pannunga. Y zero OFF. Motor stop.
+
+Overload test-um pannunga. Motor odum bodhu X two-ai OFF pannunga. Y zero udane OFF. Overload reset pannina apram START amukkuna dhaan thirumba odum. Automatic-aa start aagaadhu. Idhu safety-ku romba mukkiyam.
+
+Real PLC-kku download panna, laptop-ai PLC-oda USB illa RS two thirty two port-la connect pannunga. COMMGR-la communication setting check pannunga. PLC-ai STOP mode-la vechu download pannunga. Apram RUN mode. Panel-la START amukkuna X zero LED, apram Y zero LED, relay, contactor click, motor odum.
+
+Indha video-la PLC program-oda base paathom. I O list, NC stop button, seal in, overload interlock. Indha pattern dhaan ellaa machine program-layum irukkum. Adutha video-la timer vechu star delta starter program ezhudhuvom.
+
+Indha video useful-aa irundhaa like pannunga, share pannunga. PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
