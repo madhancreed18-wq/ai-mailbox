@@ -1,4 +1,8 @@
-Pona video-la PLC control panel ulla enna irukku-nu paathom. Indha video-la adhe panel-kku real software-la program ezhudhuvom. Delta ISPSoft vechu, oru motor-ai start, stop panra program. Idhu dhaan ellaa PLC programmer-um muthalla ezhudhura program.
+Pona video-la PLC control panel ulla enna irukku-nu paathom. Indha video-la adhe panel-kku real software-la program ezhudhuvom. Delta-oda ISPSoft software vechu, oru motor-ai start, stop panra program. Software download panradhu-la irundhu, program ezhudhi, simulator-la test panra varaikkum step by step paappom.
+
+Muthalla software download. Browser-la Delta Electronics official website-ku ponga, deltaww dot com. Downloads section-la ISPSoft-nu search pannunga. ISPSoft free software. Latest version-ai download pannunga. Adhoda COMMGR-nu oru software-um download pannunga. Idhu dhaan laptop-um PLC-um pesa vaikkira communication manager. Eppavum Delta official website-la irundhu mattum download pannunga.
+
+Ippo install. Download aana zip file-ai muthalla extract pannunga. Zip kulla irundhu direct-aa install pannaadheenga. Muthalla COMMGR install pannunga, setup file-ai right click panni run as administrator. Apram adhe maadhiri ISPSoft install pannunga. Install mudinjadhum computer-ai oru thadava restart pannunga. Desktop-la ISPSoft icon varum.
 
 Muthalla enna venum-nu paappom. Door-la oru pachai START button, oru sivappu STOP button. Panel-la contactor, overload relay, motor. Oru running lamp. START amukkuna motor odanum. Button-ai vittaalum motor odikittae irukkanum. STOP amukkuna nikkanum. Overload trip aanaalum nikkanum.
 
