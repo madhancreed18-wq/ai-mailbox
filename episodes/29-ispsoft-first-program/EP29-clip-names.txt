@@ -1,0 +1,21 @@
+EP29 - ISPSoft first program - clip names (rename your recordings exactly like this)
+Folder: E:\electricity\EP29 clips\
+Settings: 1920x1080, 30 fps, MP4, no audio. Incognito browser, browser zoom 150%, overlay OFF.
+
+clip01_download.mp4     - Browser -> deltaww.com -> Download Center -> search ISPSoft -> Download
+clip01b_commgr.mp4      - Download Center -> search COMMGR -> Download
+clip02_install.mp4      - Extract zip -> COMMGR setup (Run as administrator) -> ISPSoft setup -> Finish -> desktop icon
+clip03_new_project.mp4  - Open ISPSoft -> New project -> PLC type DVP14SS2 -> Ladder -> name "motor start stop"
+clip04_symbols.mp4      - Symbol table: X0 START_PB, X1 STOP_PB, X2 OL_TRIP, Y0 MOTOR_RUN, Y1 RUN_LAMP
+clip05_rung1.mp4        - Rung 1: X0 NO -> X1 NO -> X2 NO in series -> Y0 coil (slowly, one by one)
+clip06_sealin.mp4       - Add Y0 NO contact in parallel with X0 (seal-in)
+clip07_rung2.mp4        - Rung 2: Y0 NO -> Y1 coil
+clip08_compile.mp4      - Compile -> message window "0 error"
+clip09_simulator.mp4    - Simulator ON -> download -> online monitor -> set X1 ON, X2 ON -> pulse X0 -> Y0/Y1 stay ON -> set X1 OFF -> Y0 OFF
+clip10_overload.mp4     - Motor running -> X2 OFF -> Y0 OFF -> X2 ON -> stays OFF until X0 pulse again
+clip11_real_plc.mp4     - (optional) COMMGR settings + download dialog; phone video: START -> LEDs -> contactor click -> motor runs
+
+Tips:
+- Mouse slow, pause 1-2 sec after each click.
+- Mistake panna paravaayilla, appadiye continue pannunga - naan cut pannuven.
+- ISPSoft-la ladder zoom perusaa vechukkonga.
