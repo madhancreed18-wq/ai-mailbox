@@ -1,0 +1,150 @@
+0|0|0.00|3.04|Pona video-la PLC control panel-ai part by part paathom.
+1|0|3.04|5.72|Aanaa program illaadha PLC verum petti dhaan.
+2|0|5.72|11.02|Indha video-la Delta ISPSoft software vechu, adhe panel-kku namma first program ezhudhuvom.
+3|0|11.02|11.86|Motor start, stop.
+4|0|11.86|17.49|Software download-la irundhu simulator test varaikkum.
+5|0|17.49|23.46|Kadaisiyaa, neraya per pannura oru periya mistake-um kaattuven.
+6|1|23.46|23.62|Muthalla download.
+7|1|23.62|23.92|Browser-la deltaww dot com ponga.
+8|1|23.92|24.28|Products, Industrial Automation, PLC.
+9|1|24.28|25.72|Anga Downloads button irukkum.
+10|1|25.72|27.88|Search box-la ISPSoft-nu type pannunga.
+11|1|28.66|30.89|ISPSoft V three point two five.
+12|1|30.89|32.10|Idhu free software.
+13|1|32.10|36.24|Description-la oru line gavaninga: COMMGR-oda serthu use pannunga-nu irukkum.
+14|1|36.24|37.68|Adhu enna-nu ippo paappom.
+15|1|37.68|40.25|File-ai click pannunga, agreement tick pannunga, Download.
+16|2|40.25|43.48|Adhe Download Center-la COMMGR-nu search pannunga.
+17|2|43.76|46.54|COMMGR V two point eleven.
+18|2|46.54|49.02|COMMGR-na Communication Manager.
+19|2|49.02|50.50|ISPSoft-la program ezhudhuvom.
+20|2|50.50|52.84|Aanaa PLC-oda pesuradhu COMMGR dhaan.
+21|2|52.84|57.19|USB, Ethernet, simulator, ellaa connection-um idhu vazhiyaa dhaan pogum.
+22|2|57.19|59.91|Idhu illanaa program-ai PLC-kku anuppave mudiyaadhu.
+23|3|59.91|62.07|Rendu zip file-aiyum extract pannunga.
+24|3|62.07|65.90|Zip kulla irundhe setup run pannaadheenga, install paadhiyila fail aagum.
+25|3|65.90|67.15|Muthalla ISPSoft setup.
+26|3|67.15|68.13|Next, next, Install.
+27|3|68.13|72.65|Kooda HWCONFIG-nu oru tool-um automatic-aa install aagum, adhu PLC hardware setting-kku.
+28|3|72.65|73.70|Apram COMMGR setup.
+29|3|73.70|76.90|Konjam runtime files install pannum, wait pannunga, Finish.
+30|4|76.90|79.41|Program ezhudhura munnaadi enna venum-nu paappom.
+31|4|79.41|82.27|Panel door-la pachai START button, sivappu STOP button.
+32|4|82.27|85.68|Ulla contactor, overload relay, veliya motor, oru running lamp.
+33|4|85.68|87.66|START amukkuna motor odanum.
+34|4|87.66|89.42|Button-ai vittaalum odikittae irukkanum.
+35|4|89.42|90.94|STOP amukkuna nikkanum.
+36|4|90.94|92.90|Overload trip aanaalum nikkanum.
+37|5|92.90|93.76|Ippo I O list.
+38|5|93.76|95.42|START button X zero.
+39|5|95.42|96.92|STOP button X one.
+40|5|96.92|98.78|Overload contact X two.
+41|5|98.78|100.94|Output Y zero, motor contactor.
+42|5|100.94|102.32|Y one, running lamp.
+43|5|102.32|107.65|Indha list dhaan panel wiring-um program-um connect panra paalam.
+44|6|107.65|107.68|Oru mukkiyamaana vishayam.
+45|6|107.68|109.70|STOP button-ai NC-aa wire pannuvom.
+46|6|109.70|112.29|Normal-aa X one ON-aa irukkum, amukkuna OFF.
+47|6|112.29|115.56|Wire cut aanaalum OFF aagi machine nikkum, adhu safe.
+48|6|115.56|117.08|Overload contact-um NC dhaan.
+49|6|117.08|118.10|Idhai nyabagam vechukkonga.
+50|6|118.10|120.00|Program-la idhu dhaan twist.
+51|7|120.00|121.98|Ippo ISPSoft open pannunga.
+52|7|121.98|135.10|File, New.
+53|7|135.10|152.25|Project-kku peyar kudunga.
+54|7|152.25|152.33|Controller type DVP.
+55|7|152.33|152.38|PLC type SS two.
+56|7|152.38|152.58|Namma panel-la irukkura DVP fourteen SS two, SS two series.
+57|7|152.58|152.81|Model thappa select pannaa, download pannum bodhu PLC accept pannaadhu.
+58|7|152.81|152.82|OK.
+59|8|152.82|152.94|Left side project tree-ai paappom.
+60|8|152.94|153.10|Device Comment List, ovvoru address-kkum comment.
+61|8|153.10|153.32|Used Device Report, program-la endha X, Y use aagirukku-nu list.
+62|8|153.32|153.49|SS two kulla PLC hardware setting, memory range.
+63|8|153.49|153.61|Tasks, program eppo run aaganum-nu.
+64|8|153.61|153.82|Global Symbols, Main Table, address-kku peyar kudukura edam.
+65|8|153.82|155.14|Programs, namma ladder inga dhaan.
+66|8|155.14|157.54|Device Monitor Table, test pannum bodhu value paakka.
+67|9|157.54|159.66|Main Table open pannunga.
+68|9|159.66|160.92|Right click, Add Symbol.
+69|9|161.36|163.12|Identifier, Start underscore PB.
+70|9|163.56|164.84|Address X zero.
+71|9|164.84|167.00|Type BOOL, ON illa OFF mattum.
+72|9|167.00|167.89|Comment, Motor Start.
+73|9|167.89|168.58|Adhe maadhiri Stop PB X one, OL Trip X two.
+74|9|168.58|169.53|Output Motor Run Y zero, Motor Status Y one, motor lamp.
+75|9|169.53|169.67|Yen idhu?
+76|9|169.67|170.81|Ladder-la X zero-nu paakkuradhai vida Start PB-nu paatha udane puriyum.
+77|9|170.81|171.88|Aaru maasam kazhichu troubleshoot pannum bodhu idhu dhaan kaapaathum.
+78|10|171.88|172.57|Programs-la right click, create program.
+79|10|172.57|172.99|Language, Ladder Diagram.
+80|10|172.99|173.14|Ippo rung.
+81|10|173.14|173.79|Muthalla Start PB, normally open contact.
+82|10|173.79|174.02|Apram Stop PB.
+83|10|174.02|174.25|Apram OL Trip.
+84|10|174.25|174.69|Kadaisiyaa Motor Run coil.
+85|10|174.69|175.82|Moonum series-la irukku, adhanaala moonum ok-aa irundhaa dhaan motor odum.
+86|11|175.82|176.37|START button-ai vittaa motor nikkum.
+87|11|176.37|176.62|Adhukku seal in.
+88|11|176.62|188.22|Start PB-kku keezha, parallel-aa Motor Run contact.
+89|11|188.22|195.79|Motor on aanadhum indha contact close aagi, coil-ai pidichu vechukkum.
+90|11|195.79|198.54|Lamp-kku thani rung vendaam.
+91|11|198.54|203.62|Motor Run coil-kku parallel-aa Motor Status coil.
+92|11|203.62|207.20|Motor odum bodhu lamp-um eriyum.
+93|12|207.20|209.12|Compile pannunga.
+94|12|209.12|214.49|Keezha compile message-la zero errors, zero warning.
+95|12|214.49|218.34|Ethana steps use aachu-nu kooda kaattum.
+96|12|218.34|222.32|Error vandhaa endha network-nu kaattum.
+97|13|222.32|227.00|Real PLC illaama test panna simulator irukku.
+98|13|227.00|229.26|Muthalla COMMGR open pannunga.
+99|13|229.42|230.40|Add driver.
+100|13|230.90|231.68|Type, Simulator.
+101|13|232.36|235.92|Simulator type DVP, device type SS two series.
+102|13|235.92|237.06|OK, apram Start.
+103|13|237.06|240.20|ISPSoft-la communication setting-la indha driver-ai select pannunga.
+104|13|240.20|242.96|Indha step skip pannaa, error code ten zero six one varum.
+105|13|242.96|246.20|Artham, COMMGR-la driver illa, illa start aagala.
+106|14|246.20|247.75|Download pannunga, PC to PLC.
+107|14|247.75|248.32|Apram RUN.
+108|14|248.32|250.08|Online monitor-la pachai-na ON.
+109|14|250.08|250.93|Ippo gavaninga.
+110|14|250.93|253.72|Naan edhuvum amukkala.
+111|14|253.72|258.91|Aanaa Stop PB contact pass aagudhu.
+112|14|258.91|259.20|Yen-na, naan Stop-kku NC contact pottirukken.
+113|14|259.20|260.14|Simulator-la idhu correct maadhiri theriyum.
+114|14|260.14|263.95|Aanaa real panel-la STOP button NC wiring, normal-aa X one ON.
+115|14|263.95|267.63|Program-la NC contact pottaa, ON aana udane open aagidum.
+116|14|267.63|269.12|Motor start-e aagaadhu.
+117|14|269.12|272.00|Idhu dhaan neraya per pannura mistake.
+118|15|272.00|274.04|Stop PB-ai normally open-aa maathunga.
+119|15|274.04|275.30|Thirumba download.
+120|15|275.30|276.92|Ippo panel maadhiri simulate pannuvom.
+121|15|276.92|278.84|Muthalla toolbar-la Set MPU X On Off button-ai on pannunga.
+122|15|278.84|279.03|X input normal-aa PLC terminal-la irundhu dhaan varum.
+123|15|279.03|287.84|Indha button on pannaa dhaan software-la irundhu X-ai Set On, Set Off panna mudiyum.
+124|15|287.84|289.78|Ippo Stop PB right click, Set On.
+125|15|289.78|290.25|OL Trip-um Set On.
+126|15|290.25|290.30|Rendum NC wiring, normal-aa ON.
+127|15|290.30|290.38|Ippo Start PB Set On, apram Set Off.
+128|15|290.38|290.43|Motor Run ON, lamp ON.
+129|15|290.43|290.50|Start vittaalum odudhu, seal in work aagudhu.
+130|15|290.50|290.57|Stop PB Set Off, STOP amukkura maadhiri.
+131|15|290.57|290.59|Motor off.
+132|15|290.59|304.30|Thirumba Set On pannaalum off-laye irukkum.
+133|16|304.30|306.42|Overload test.
+134|16|306.42|318.70|Motor odum bodhu OL Trip Set Off.
+135|16|318.70|320.23|Motor udane nikkudhu.
+136|16|320.23|324.38|Contact mela mouse vechaa address, peyar, comment ellaam kaattum.
+137|16|324.38|327.80|OL Trip thirumba On, overload reset aana maadhiri.
+138|16|327.80|329.39|Motor automatic-aa start aagala.
+139|16|329.39|329.59|START amukkuna dhaan odum.
+140|16|329.59|329.72|Idhu dhaan safety.
+141|17|329.72|330.36|Real PLC-na, COMMGR-la simulator badhilaa USB illa RS two thirty two driver add pannunga.
+142|17|330.36|330.52|Matha step ellaam same.
+143|17|330.52|330.62|Download, RUN.
+144|17|330.62|339.31|START amukkuna X zero LED, Y zero LED, contactor click, motor odum.
+145|18|339.31|348.18|Indha video-la software download, install, symbol table, ladder, seal in, NC stop button twist, simulator test, ellaam paathom.
+146|18|348.18|348.46|Indha pattern dhaan ellaa machine program-layum irukkum.
+147|18|348.46|348.55|Adutha video-la timer vechu star delta starter program ezhudhuvom.
+148|19|348.55|349.22|Video useful-aa irundhaa like pannunga, share pannunga.
+149|19|349.22|353.71|PLC-um factory automation-um Tamil-la easy-aa kathukka, Factory Decode Tamil-ai subscribe pannunga.
