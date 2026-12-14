@@ -1,31 +1,2205 @@
 {
-  "audio": "d1.wav (repository ep29.wav)",
+  "audio": "d1.wav",
   "sha256": "fc8a5c5ed5178688469a75e25edbabb2f3b1818ea3d4a26c3a4f288a0a021450",
   "duration_seconds": 353.71,
-  "sample_rate_hz": 24000,
-  "script_blob_sha": "731e4c63b757659fb75f575fda23b6e904108bfd",
-  "tts_script_blob_sha": "40bcba4be94eaa262844f7de25b8bd139933997c",
-  "tts_script_matches_final_script_after_stripping_tags": true,
-  "paragraphs": 20,
-  "sentences": 150,
-  "words": 868,
-  "key_events": 182,
-  "cue_names_unique": true,
-  "interpolated_key_events": 135,
-  "zero_duration_word_rows": 0,
+  "method": "Systran faster-whisper-small CTranslate2 decoder cross-attention with dynamic time warping against script tokens in overlapping audio windows; checked against waveform silence and an independent short-window Tamil transcription.",
+  "script_words": 868,
+  "interpolated_words": 0,
+  "interpolated_events": 0,
+  "sentence_confidence": [
+    {
+      "sentence_id": 0,
+      "paragraph_id": 0,
+      "start": 0,
+      "end": 2.81,
+      "duration_per_word": 0.3122,
+      "asr_token_mean": 0.4314,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.01
+    },
+    {
+      "sentence_id": 1,
+      "paragraph_id": 0,
+      "start": 3.01,
+      "end": 5.53,
+      "duration_per_word": 0.36,
+      "asr_token_mean": 0.3548,
+      "pause_at_onset": [
+        2.95,
+        3.01
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.085
+    },
+    {
+      "sentence_id": 2,
+      "paragraph_id": 0,
+      "start": 5.76,
+      "end": 10.88,
+      "duration_per_word": 0.4267,
+      "asr_token_mean": 0.3909,
+      "pause_at_onset": [
+        5.53,
+        5.76
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.18
+    },
+    {
+      "sentence_id": 3,
+      "paragraph_id": 0,
+      "start": 11.04,
+      "end": 12.22,
+      "duration_per_word": 0.3933,
+      "asr_token_mean": 0.4123,
+      "pause_at_onset": [
+        10.88,
+        11.04
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.21
+    },
+    {
+      "sentence_id": 4,
+      "paragraph_id": 0,
+      "start": 12.28,
+      "end": 14.77,
+      "duration_per_word": 0.415,
+      "asr_token_mean": 0.3254,
+      "pause_at_onset": [
+        12.22,
+        12.28
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.03
+    },
+    {
+      "sentence_id": 5,
+      "paragraph_id": 0,
+      "start": 14.87,
+      "end": 17.37,
+      "duration_per_word": 0.3125,
+      "asr_token_mean": 0.1837,
+      "pause_at_onset": [
+        14.77,
+        14.87
+      ],
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 6,
+      "paragraph_id": 1,
+      "start": 17.96,
+      "end": 18.72,
+      "duration_per_word": 0.38,
+      "asr_token_mean": 0.4163,
+      "pause_at_onset": [
+        17.37,
+        17.96
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.29
+    },
+    {
+      "sentence_id": 7,
+      "paragraph_id": 1,
+      "start": 19.02,
+      "end": 21.31,
+      "duration_per_word": 0.458,
+      "asr_token_mean": 0.4128,
+      "pause_at_onset": [
+        18.72,
+        19.02
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.04
+    },
+    {
+      "sentence_id": 8,
+      "paragraph_id": 1,
+      "start": 21.57,
+      "end": 24.31,
+      "duration_per_word": 0.685,
+      "asr_token_mean": 0.6561,
+      "pause_at_onset": [
+        21.31,
+        21.57
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.07
+    },
+    {
+      "sentence_id": 9,
+      "paragraph_id": 1,
+      "start": 24.31,
+      "end": 25.48,
+      "duration_per_word": 0.2925,
+      "asr_token_mean": 0.4563,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.12
+    },
+    {
+      "sentence_id": 10,
+      "paragraph_id": 1,
+      "start": 25.76,
+      "end": 28.31,
+      "duration_per_word": 0.51,
+      "asr_token_mean": 0.5172,
+      "pause_at_onset": [
+        25.7,
+        25.76
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 11,
+      "paragraph_id": 1,
+      "start": 28.54,
+      "end": 30.55,
+      "duration_per_word": 0.335,
+      "asr_token_mean": 0.4181,
+      "pause_at_onset": [
+        28.46,
+        28.54
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.12
+    },
+    {
+      "sentence_id": 12,
+      "paragraph_id": 1,
+      "start": 30.92,
+      "end": 31.68,
+      "duration_per_word": 0.2533,
+      "asr_token_mean": 0.3997,
+      "pause_at_onset": [
+        30.55,
+        30.92
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 13,
+      "paragraph_id": 1,
+      "start": 32.19,
+      "end": 36.43,
+      "duration_per_word": 0.4711,
+      "asr_token_mean": 0.4011,
+      "pause_at_onset": [
+        32.04,
+        32.19
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.4
+    },
+    {
+      "sentence_id": 14,
+      "paragraph_id": 1,
+      "start": 36.43,
+      "end": 37.19,
+      "duration_per_word": 0.19,
+      "asr_token_mean": 0.0661,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.08
+    },
+    {
+      "sentence_id": 15,
+      "paragraph_id": 1,
+      "start": 37.74,
+      "end": 40.13,
+      "duration_per_word": 0.3414,
+      "asr_token_mean": 0.5028,
+      "pause_at_onset": [
+        37.19,
+        37.74
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.14
+    },
+    {
+      "sentence_id": 16,
+      "paragraph_id": 2,
+      "start": 40.61,
+      "end": 43.47,
+      "duration_per_word": 0.4767,
+      "asr_token_mean": 0.4553,
+      "pause_at_onset": [
+        40.13,
+        40.61
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.08
+    },
+    {
+      "sentence_id": 17,
+      "paragraph_id": 2,
+      "start": 43.88,
+      "end": 46.16,
+      "duration_per_word": 0.456,
+      "asr_token_mean": 0.2391,
+      "pause_at_onset": [
+        43.72,
+        43.88
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 18,
+      "paragraph_id": 2,
+      "start": 46.62,
+      "end": 48.5,
+      "duration_per_word": 0.6267,
+      "asr_token_mean": 0.42,
+      "pause_at_onset": [
+        46.53,
+        46.62
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.23
+    },
+    {
+      "sentence_id": 19,
+      "paragraph_id": 2,
+      "start": 48.99,
+      "end": 50.36,
+      "duration_per_word": 0.4567,
+      "asr_token_mean": 0.3076,
+      "pause_at_onset": [
+        48.5,
+        48.99
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.16
+    },
+    {
+      "sentence_id": 20,
+      "paragraph_id": 2,
+      "start": 50.52,
+      "end": 52.47,
+      "duration_per_word": 0.39,
+      "asr_token_mean": 0.3367,
+      "pause_at_onset": [
+        50.36,
+        50.52
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 21,
+      "paragraph_id": 2,
+      "start": 52.64,
+      "end": 56.66,
+      "duration_per_word": 0.4467,
+      "asr_token_mean": 0.4491,
+      "pause_at_onset": [
+        52.57,
+        52.64
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 22,
+      "paragraph_id": 2,
+      "start": 56.73,
+      "end": 58.69,
+      "duration_per_word": 0.3267,
+      "asr_token_mean": 0.3277,
+      "pause_at_onset": [
+        56.66,
+        56.73
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.13
+    },
+    {
+      "sentence_id": 23,
+      "paragraph_id": 3,
+      "start": 59.16,
+      "end": 60.67,
+      "duration_per_word": 0.302,
+      "asr_token_mean": 0.4811,
+      "pause_at_onset": [
+        58.69,
+        59.16
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 24,
+      "paragraph_id": 3,
+      "start": 61.09,
+      "end": 64.23,
+      "duration_per_word": 0.314,
+      "asr_token_mean": 0.3519,
+      "pause_at_onset": [
+        61.03,
+        61.09
+      ],
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.04
+    },
+    {
+      "sentence_id": 25,
+      "paragraph_id": 3,
+      "start": 64.35,
+      "end": 65.66,
+      "duration_per_word": 0.4367,
+      "asr_token_mean": 0.5145,
+      "pause_at_onset": [
+        64.23,
+        64.35
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 26,
+      "paragraph_id": 3,
+      "start": 66.01,
+      "end": 67.32,
+      "duration_per_word": 0.4367,
+      "asr_token_mean": 0.4256,
+      "pause_at_onset": [
+        65.66,
+        66.01
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 27,
+      "paragraph_id": 3,
+      "start": 67.65,
+      "end": 72.13,
+      "duration_per_word": 0.4073,
+      "asr_token_mean": 0.455,
+      "pause_at_onset": [
+        67.32,
+        67.65
+      ],
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.01
+    },
+    {
+      "sentence_id": 28,
+      "paragraph_id": 3,
+      "start": 72.66,
+      "end": 74.07,
+      "duration_per_word": 0.47,
+      "asr_token_mean": 0.1465,
+      "pause_at_onset": [
+        72.13,
+        72.66
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 29,
+      "paragraph_id": 3,
+      "start": 74.14,
+      "end": 76.58,
+      "duration_per_word": 0.305,
+      "asr_token_mean": 0.5457,
+      "pause_at_onset": [
+        74.07,
+        74.14
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.275
+    },
+    {
+      "sentence_id": 30,
+      "paragraph_id": 4,
+      "start": 76.92,
+      "end": 79.06,
+      "duration_per_word": 0.3567,
+      "asr_token_mean": 0.2059,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 31,
+      "paragraph_id": 4,
+      "start": 79.44,
+      "end": 82.14,
+      "duration_per_word": 0.3375,
+      "asr_token_mean": 0.3961,
+      "pause_at_onset": [
+        79.06,
+        79.44
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 32,
+      "paragraph_id": 4,
+      "start": 82.39,
+      "end": 86.03,
+      "duration_per_word": 0.4044,
+      "asr_token_mean": 0.5657,
+      "pause_at_onset": [
+        82.14,
+        82.39
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 33,
+      "paragraph_id": 4,
+      "start": 86.15,
+      "end": 87.46,
+      "duration_per_word": 0.3275,
+      "asr_token_mean": 0.3171,
+      "pause_at_onset": [
+        86.03,
+        86.15
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.085
+    },
+    {
+      "sentence_id": 34,
+      "paragraph_id": 4,
+      "start": 87.7,
+      "end": 89.18,
+      "duration_per_word": 0.37,
+      "asr_token_mean": 0.2644,
+      "pause_at_onset": [
+        87.46,
+        87.7
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.01
+    },
+    {
+      "sentence_id": 35,
+      "paragraph_id": 4,
+      "start": 89.56,
+      "end": 90.88,
+      "duration_per_word": 0.44,
+      "asr_token_mean": 0.8076,
+      "pause_at_onset": [
+        89.48,
+        89.56
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.065
+    },
+    {
+      "sentence_id": 36,
+      "paragraph_id": 4,
+      "start": 90.97,
+      "end": 92.27,
+      "duration_per_word": 0.325,
+      "asr_token_mean": 0.5382,
+      "pause_at_onset": [
+        90.88,
+        90.97
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.065
+    },
+    {
+      "sentence_id": 37,
+      "paragraph_id": 5,
+      "start": 92.9,
+      "end": 94.1,
+      "duration_per_word": 0.3,
+      "asr_token_mean": 0.2596,
+      "pause_at_onset": [
+        92.27,
+        92.9
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.315
+    },
+    {
+      "sentence_id": 38,
+      "paragraph_id": 5,
+      "start": 94.22,
+      "end": 95.48,
+      "duration_per_word": 0.315,
+      "asr_token_mean": 0.5838,
+      "pause_at_onset": [
+        94.1,
+        94.22
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.385
+    },
+    {
+      "sentence_id": 39,
+      "paragraph_id": 5,
+      "start": 95.76,
+      "end": 96.93,
+      "duration_per_word": 0.2925,
+      "asr_token_mean": 0.8585,
+      "pause_at_onset": [
+        95.48,
+        95.76
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 40,
+      "paragraph_id": 5,
+      "start": 97.32,
+      "end": 98.66,
+      "duration_per_word": 0.335,
+      "asr_token_mean": 0.6573,
+      "pause_at_onset": [
+        96.93,
+        97.32
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.095
+    },
+    {
+      "sentence_id": 41,
+      "paragraph_id": 5,
+      "start": 99.2,
+      "end": 100.94,
+      "duration_per_word": 0.348,
+      "asr_token_mean": 0.6131,
+      "pause_at_onset": [
+        99.1,
+        99.2
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 42,
+      "paragraph_id": 5,
+      "start": 101.22,
+      "end": 102.41,
+      "duration_per_word": 0.2975,
+      "asr_token_mean": 0.8866,
+      "pause_at_onset": [
+        101.11,
+        101.22
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.08
+    },
+    {
+      "sentence_id": 43,
+      "paragraph_id": 5,
+      "start": 102.92,
+      "end": 106.2,
+      "duration_per_word": 0.3644,
+      "asr_token_mean": 0.4108,
+      "pause_at_onset": [
+        102.41,
+        102.92
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.095
+    },
+    {
+      "sentence_id": 44,
+      "paragraph_id": 6,
+      "start": 106.29,
+      "end": 107.67,
+      "duration_per_word": 0.46,
+      "asr_token_mean": 0.1865,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.055
+    },
+    {
+      "sentence_id": 45,
+      "paragraph_id": 6,
+      "start": 107.75,
+      "end": 109.51,
+      "duration_per_word": 0.352,
+      "asr_token_mean": 0.3182,
+      "pause_at_onset": [
+        107.67,
+        107.75
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 46,
+      "paragraph_id": 6,
+      "start": 109.73,
+      "end": 112.15,
+      "duration_per_word": 0.3457,
+      "asr_token_mean": 0.4832,
+      "pause_at_onset": [
+        109.51,
+        109.73
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 47,
+      "paragraph_id": 6,
+      "start": 112.79,
+      "end": 115.44,
+      "duration_per_word": 0.2944,
+      "asr_token_mean": 0.3139,
+      "pause_at_onset": [
+        112.15,
+        112.79
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.115
+    },
+    {
+      "sentence_id": 48,
+      "paragraph_id": 6,
+      "start": 115.61,
+      "end": 116.97,
+      "duration_per_word": 0.34,
+      "asr_token_mean": 0.5551,
+      "pause_at_onset": [
+        115.44,
+        115.61
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 49,
+      "paragraph_id": 6,
+      "start": 117.1,
+      "end": 118.09,
+      "duration_per_word": 0.33,
+      "asr_token_mean": 0.0671,
+      "pause_at_onset": [
+        116.97,
+        117.1
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 50,
+      "paragraph_id": 6,
+      "start": 118.19,
+      "end": 119.36,
+      "duration_per_word": 0.2925,
+      "asr_token_mean": 0.4643,
+      "pause_at_onset": [
+        118.12,
+        118.19
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 51,
+      "paragraph_id": 7,
+      "start": 119.63,
+      "end": 121.74,
+      "duration_per_word": 0.5275,
+      "asr_token_mean": 0.3786,
+      "pause_at_onset": [
+        119.36,
+        119.63
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.19
+    },
+    {
+      "sentence_id": 52,
+      "paragraph_id": 7,
+      "start": 122.05,
+      "end": 123.11,
+      "duration_per_word": 0.53,
+      "asr_token_mean": 0.5341,
+      "pause_at_onset": [
+        121.99,
+        122.05
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.07
+    },
+    {
+      "sentence_id": 53,
+      "paragraph_id": 7,
+      "start": 123.41,
+      "end": 124.34,
+      "duration_per_word": 0.31,
+      "asr_token_mean": 0.4788,
+      "pause_at_onset": [
+        123.11,
+        123.41
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.21
+    },
+    {
+      "sentence_id": 54,
+      "paragraph_id": 7,
+      "start": 124.77,
+      "end": 125.91,
+      "duration_per_word": 0.38,
+      "asr_token_mean": 0.4868,
+      "pause_at_onset": [
+        124.65,
+        124.77
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 55,
+      "paragraph_id": 7,
+      "start": 126.14,
+      "end": 127.64,
+      "duration_per_word": 0.375,
+      "asr_token_mean": 0.6392,
+      "pause_at_onset": [
+        125.91,
+        126.14
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.085
+    },
+    {
+      "sentence_id": 56,
+      "paragraph_id": 7,
+      "start": 127.7,
+      "end": 130.91,
+      "duration_per_word": 0.321,
+      "asr_token_mean": 0.4624,
+      "pause_at_onset": [
+        127.64,
+        127.7
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.025
+    },
+    {
+      "sentence_id": 57,
+      "paragraph_id": 7,
+      "start": 130.98,
+      "end": 134.16,
+      "duration_per_word": 0.318,
+      "asr_token_mean": 0.5915,
+      "pause_at_onset": [
+        130.92,
+        130.98
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 2.29
+    },
+    {
+      "sentence_id": 58,
+      "paragraph_id": 7,
+      "start": 134.79,
+      "end": 135.38,
+      "duration_per_word": 0.59,
+      "asr_token_mean": 0.3049,
+      "pause_at_onset": [
+        134.16,
+        134.79
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 59,
+      "paragraph_id": 8,
+      "start": 135.73,
+      "end": 137.27,
+      "duration_per_word": 0.308,
+      "asr_token_mean": 0.3226,
+      "pause_at_onset": [
+        135.38,
+        135.73
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 60,
+      "paragraph_id": 8,
+      "start": 137.5,
+      "end": 139.72,
+      "duration_per_word": 0.37,
+      "asr_token_mean": 0.3461,
+      "pause_at_onset": [
+        137.27,
+        137.5
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 61,
+      "paragraph_id": 8,
+      "start": 140.2,
+      "end": 143.83,
+      "duration_per_word": 0.363,
+      "asr_token_mean": 0.478,
+      "pause_at_onset": [
+        140.03,
+        140.2
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 62,
+      "paragraph_id": 8,
+      "start": 143.83,
+      "end": 146.79,
+      "duration_per_word": 0.37,
+      "asr_token_mean": 0.548,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 63,
+      "paragraph_id": 8,
+      "start": 147.07,
+      "end": 149.4,
+      "duration_per_word": 0.466,
+      "asr_token_mean": 0.532,
+      "pause_at_onset": [
+        146.79,
+        147.07
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 64,
+      "paragraph_id": 8,
+      "start": 149.66,
+      "end": 152.66,
+      "duration_per_word": 0.375,
+      "asr_token_mean": 0.5329,
+      "pause_at_onset": [
+        149.4,
+        149.66
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.04
+    },
+    {
+      "sentence_id": 65,
+      "paragraph_id": 8,
+      "start": 153.09,
+      "end": 154.63,
+      "duration_per_word": 0.308,
+      "asr_token_mean": 0.4179,
+      "pause_at_onset": [
+        152.99,
+        153.09
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.015
+    },
+    {
+      "sentence_id": 66,
+      "paragraph_id": 8,
+      "start": 155.19,
+      "end": 157.59,
+      "duration_per_word": 0.3,
+      "asr_token_mean": 0.5294,
+      "pause_at_onset": [
+        154.63,
+        155.19
+      ],
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.13
+    },
+    {
+      "sentence_id": 67,
+      "paragraph_id": 9,
+      "start": 158.21,
+      "end": 159.48,
+      "duration_per_word": 0.3175,
+      "asr_token_mean": 0.6345,
+      "pause_at_onset": [
+        157.59,
+        158.21
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.06
+    },
+    {
+      "sentence_id": 68,
+      "paragraph_id": 9,
+      "start": 159.88,
+      "end": 161.15,
+      "duration_per_word": 0.3175,
+      "asr_token_mean": 0.5981,
+      "pause_at_onset": [
+        159.71,
+        159.88
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 69,
+      "paragraph_id": 9,
+      "start": 161.42,
+      "end": 163.3,
+      "duration_per_word": 0.47,
+      "asr_token_mean": 0.6094,
+      "pause_at_onset": [
+        161.15,
+        161.42
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 70,
+      "paragraph_id": 9,
+      "start": 163.53,
+      "end": 164.56,
+      "duration_per_word": 0.3433,
+      "asr_token_mean": 0.6628,
+      "pause_at_onset": [
+        163.3,
+        163.53
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.01
+    },
+    {
+      "sentence_id": 71,
+      "paragraph_id": 9,
+      "start": 164.8,
+      "end": 167.04,
+      "duration_per_word": 0.3733,
+      "asr_token_mean": 0.4608,
+      "pause_at_onset": [
+        164.56,
+        164.8
+      ],
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 72,
+      "paragraph_id": 9,
+      "start": 167.04,
+      "end": 168.79,
+      "duration_per_word": 0.5833,
+      "asr_token_mean": 0.5403,
+      "pause_at_onset": [
+        166.94,
+        167.04
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 73,
+      "paragraph_id": 9,
+      "start": 168.98,
+      "end": 171.68,
+      "duration_per_word": 0.27,
+      "asr_token_mean": 0.3044,
+      "pause_at_onset": [
+        168.83,
+        168.98
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.115
+    },
+    {
+      "sentence_id": 74,
+      "paragraph_id": 9,
+      "start": 172.26,
+      "end": 175.79,
+      "duration_per_word": 0.3209,
+      "asr_token_mean": 0.7549,
+      "pause_at_onset": [
+        172.11,
+        172.26
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.065
+    },
+    {
+      "sentence_id": 75,
+      "paragraph_id": 9,
+      "start": 176.05,
+      "end": 176.52,
+      "duration_per_word": 0.235,
+      "asr_token_mean": 0.0544,
+      "pause_at_onset": [
+        175.79,
+        176.05
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.145
+    },
+    {
+      "sentence_id": 76,
+      "paragraph_id": 9,
+      "start": 176.8,
+      "end": 180.34,
+      "duration_per_word": 0.354,
+      "asr_token_mean": 0.3369,
+      "pause_at_onset": [
+        176.52,
+        176.8
+      ],
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 77,
+      "paragraph_id": 9,
+      "start": 180.8,
+      "end": 182.91,
+      "duration_per_word": 0.2344,
+      "asr_token_mean": 0.2643,
+      "pause_at_onset": [
+        180.34,
+        180.8
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 78,
+      "paragraph_id": 10,
+      "start": 183.82,
+      "end": 186.08,
+      "duration_per_word": 0.452,
+      "asr_token_mean": 0.6071,
+      "pause_at_onset": [
+        182.91,
+        183.82
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 79,
+      "paragraph_id": 10,
+      "start": 186.36,
+      "end": 187.59,
+      "duration_per_word": 0.41,
+      "asr_token_mean": 0.6784,
+      "pause_at_onset": [
+        186.08,
+        186.36
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 80,
+      "paragraph_id": 10,
+      "start": 188.14,
+      "end": 188.6,
+      "duration_per_word": 0.23,
+      "asr_token_mean": 0.2015,
+      "pause_at_onset": [
+        187.59,
+        188.14
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.09
+    },
+    {
+      "sentence_id": 81,
+      "paragraph_id": 10,
+      "start": 189.16,
+      "end": 191.4,
+      "duration_per_word": 0.3733,
+      "asr_token_mean": 0.5238,
+      "pause_at_onset": [
+        189.09,
+        189.16
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.185
+    },
+    {
+      "sentence_id": 82,
+      "paragraph_id": 10,
+      "start": 191.4,
+      "end": 192.91,
+      "duration_per_word": 0.5033,
+      "asr_token_mean": 0.2069,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 2.57
+    },
+    {
+      "sentence_id": 83,
+      "paragraph_id": 10,
+      "start": 193.28,
+      "end": 194.45,
+      "duration_per_word": 0.39,
+      "asr_token_mean": 0.4916,
+      "pause_at_onset": [
+        192.91,
+        193.28
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 84,
+      "paragraph_id": 10,
+      "start": 194.69,
+      "end": 195.92,
+      "duration_per_word": 0.3075,
+      "asr_token_mean": 0.3162,
+      "pause_at_onset": [
+        194.45,
+        194.69
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.245
+    },
+    {
+      "sentence_id": 85,
+      "paragraph_id": 10,
+      "start": 196.45,
+      "end": 200.01,
+      "duration_per_word": 0.356,
+      "asr_token_mean": 0.2741,
+      "pause_at_onset": [
+        195.92,
+        196.45
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.055
+    },
+    {
+      "sentence_id": 86,
+      "paragraph_id": 11,
+      "start": 200.01,
+      "end": 201.84,
+      "duration_per_word": 0.366,
+      "asr_token_mean": 0.3908,
+      "pause_at_onset": [
+        199.71,
+        200.01
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.16
+    },
+    {
+      "sentence_id": 87,
+      "paragraph_id": 11,
+      "start": 202.17,
+      "end": 203.11,
+      "duration_per_word": 0.3133,
+      "asr_token_mean": 0.1553,
+      "pause_at_onset": [
+        201.84,
+        202.17
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.165
+    },
+    {
+      "sentence_id": 88,
+      "paragraph_id": 11,
+      "start": 203.23,
+      "end": 206.02,
+      "duration_per_word": 0.3986,
+      "asr_token_mean": 0.2351,
+      "pause_at_onset": [
+        203.11,
+        203.23
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 89,
+      "paragraph_id": 11,
+      "start": 206.24,
+      "end": 209.32,
+      "duration_per_word": 0.308,
+      "asr_token_mean": 0.3146,
+      "pause_at_onset": [
+        206.02,
+        206.24
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.105
+    },
+    {
+      "sentence_id": 90,
+      "paragraph_id": 11,
+      "start": 209.47,
+      "end": 211.19,
+      "duration_per_word": 0.43,
+      "asr_token_mean": 0.3655,
+      "pause_at_onset": [
+        209.32,
+        209.47
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 91,
+      "paragraph_id": 11,
+      "start": 211.56,
+      "end": 213.89,
+      "duration_per_word": 0.3329,
+      "asr_token_mean": 0.7976,
+      "pause_at_onset": [
+        211.19,
+        211.56
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.04
+    },
+    {
+      "sentence_id": 92,
+      "paragraph_id": 11,
+      "start": 214.17,
+      "end": 215.64,
+      "duration_per_word": 0.294,
+      "asr_token_mean": 0.4673,
+      "pause_at_onset": [
+        213.89,
+        214.17
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 93,
+      "paragraph_id": 12,
+      "start": 216.24,
+      "end": 217.34,
+      "duration_per_word": 0.55,
+      "asr_token_mean": 0.5466,
+      "pause_at_onset": [
+        216.16,
+        216.24
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.04
+    },
+    {
+      "sentence_id": 94,
+      "paragraph_id": 12,
+      "start": 217.74,
+      "end": 220.23,
+      "duration_per_word": 0.3557,
+      "asr_token_mean": 0.4582,
+      "pause_at_onset": [
+        217.34,
+        217.74
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.025
+    },
+    {
+      "sentence_id": 95,
+      "paragraph_id": 12,
+      "start": 220.41,
+      "end": 222.2,
+      "duration_per_word": 0.2983,
+      "asr_token_mean": 0.4334,
+      "pause_at_onset": [
+        220.34,
+        220.41
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.465
+    },
+    {
+      "sentence_id": 96,
+      "paragraph_id": 12,
+      "start": 222.37,
+      "end": 224.58,
+      "duration_per_word": 0.442,
+      "asr_token_mean": 0.4973,
+      "pause_at_onset": [
+        222.2,
+        222.37
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 97,
+      "paragraph_id": 13,
+      "start": 225.07,
+      "end": 227.12,
+      "duration_per_word": 0.2929,
+      "asr_token_mean": 0.454,
+      "pause_at_onset": [
+        224.58,
+        225.07
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 98,
+      "paragraph_id": 13,
+      "start": 227.57,
+      "end": 229.29,
+      "duration_per_word": 0.43,
+      "asr_token_mean": 0.1609,
+      "pause_at_onset": [
+        227.12,
+        227.57
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 99,
+      "paragraph_id": 13,
+      "start": 229.87,
+      "end": 230.54,
+      "duration_per_word": 0.335,
+      "asr_token_mean": 0.4902,
+      "pause_at_onset": [
+        229.29,
+        229.87
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.06
+    },
+    {
+      "sentence_id": 100,
+      "paragraph_id": 13,
+      "start": 230.92,
+      "end": 232.31,
+      "duration_per_word": 0.695,
+      "asr_token_mean": 0.6341,
+      "pause_at_onset": [
+        230.54,
+        230.92
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.425
+    },
+    {
+      "sentence_id": 101,
+      "paragraph_id": 13,
+      "start": 232.56,
+      "end": 235.39,
+      "duration_per_word": 0.3537,
+      "asr_token_mean": 0.5168,
+      "pause_at_onset": [
+        232.31,
+        232.56
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.15
+    },
+    {
+      "sentence_id": 102,
+      "paragraph_id": 13,
+      "start": 235.54,
+      "end": 236.75,
+      "duration_per_word": 0.4033,
+      "asr_token_mean": 0.234,
+      "pause_at_onset": [
+        235.39,
+        235.54
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 103,
+      "paragraph_id": 13,
+      "start": 236.86,
+      "end": 239.95,
+      "duration_per_word": 0.4414,
+      "asr_token_mean": 0.2967,
+      "pause_at_onset": [
+        236.75,
+        236.86
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.285
+    },
+    {
+      "sentence_id": 104,
+      "paragraph_id": 13,
+      "start": 240.28,
+      "end": 242.71,
+      "duration_per_word": 0.2209,
+      "asr_token_mean": 0.5472,
+      "pause_at_onset": [
+        239.95,
+        240.28
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.175
+    },
+    {
+      "sentence_id": 105,
+      "paragraph_id": 13,
+      "start": 242.94,
+      "end": 245.64,
+      "duration_per_word": 0.3857,
+      "asr_token_mean": 0.6429,
+      "pause_at_onset": [
+        242.71,
+        242.94
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.035
+    },
+    {
+      "sentence_id": 106,
+      "paragraph_id": 14,
+      "start": 245.86,
+      "end": 247.78,
+      "duration_per_word": 0.384,
+      "asr_token_mean": 0.4502,
+      "pause_at_onset": [
+        245.64,
+        245.86
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 107,
+      "paragraph_id": 14,
+      "start": 248.09,
+      "end": 248.84,
+      "duration_per_word": 0.375,
+      "asr_token_mean": 0.2555,
+      "pause_at_onset": [
+        247.78,
+        248.09
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 108,
+      "paragraph_id": 14,
+      "start": 249.24,
+      "end": 251.05,
+      "duration_per_word": 0.4525,
+      "asr_token_mean": 0.5491,
+      "pause_at_onset": [
+        249.15,
+        249.24
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.16
+    },
+    {
+      "sentence_id": 109,
+      "paragraph_id": 14,
+      "start": 251.65,
+      "end": 252.3,
+      "duration_per_word": 0.325,
+      "asr_token_mean": 0.3114,
+      "pause_at_onset": [
+        251.43,
+        251.65
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 110,
+      "paragraph_id": 14,
+      "start": 252.58,
+      "end": 253.49,
+      "duration_per_word": 0.3033,
+      "asr_token_mean": 0.2117,
+      "pause_at_onset": [
+        252.52,
+        252.58
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.13
+    },
+    {
+      "sentence_id": 111,
+      "paragraph_id": 14,
+      "start": 253.71,
+      "end": 255.34,
+      "duration_per_word": 0.2717,
+      "asr_token_mean": 0.3461,
+      "pause_at_onset": [
+        253.49,
+        253.71
+      ],
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 112,
+      "paragraph_id": 14,
+      "start": 255.61,
+      "end": 257.57,
+      "duration_per_word": 0.3267,
+      "asr_token_mean": 0.416,
+      "pause_at_onset": [
+        255.34,
+        255.61
+      ],
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.02
+    },
+    {
+      "sentence_id": 113,
+      "paragraph_id": 14,
+      "start": 257.84,
+      "end": 260.16,
+      "duration_per_word": 0.464,
+      "asr_token_mean": 0.3516,
+      "pause_at_onset": [
+        257.77,
+        257.84
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 114,
+      "paragraph_id": 14,
+      "start": 260.16,
+      "end": 263.56,
+      "duration_per_word": 0.3091,
+      "asr_token_mean": 0.4254,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 115,
+      "paragraph_id": 14,
+      "start": 264.04,
+      "end": 267.14,
+      "duration_per_word": 0.3444,
+      "asr_token_mean": 0.4449,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 116,
+      "paragraph_id": 14,
+      "start": 267.44,
+      "end": 268.61,
+      "duration_per_word": 0.39,
+      "asr_token_mean": 0.3965,
+      "pause_at_onset": [
+        267.14,
+        267.44
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.145
+    },
+    {
+      "sentence_id": 117,
+      "paragraph_id": 14,
+      "start": 269.45,
+      "end": 271.38,
+      "duration_per_word": 0.3217,
+      "asr_token_mean": 0.246,
+      "pause_at_onset": [
+        268.61,
+        269.45
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.045
+    },
+    {
+      "sentence_id": 118,
+      "paragraph_id": 15,
+      "start": 271.38,
+      "end": 273.92,
+      "duration_per_word": 0.508,
+      "asr_token_mean": 0.3896,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.185
+    },
+    {
+      "sentence_id": 119,
+      "paragraph_id": 15,
+      "start": 274.3,
+      "end": 275.02,
+      "duration_per_word": 0.36,
+      "asr_token_mean": 0.4514,
+      "pause_at_onset": [
+        273.92,
+        274.3
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.23
+    },
+    {
+      "sentence_id": 120,
+      "paragraph_id": 15,
+      "start": 275.27,
+      "end": 276.75,
+      "duration_per_word": 0.296,
+      "asr_token_mean": 0.352,
+      "pause_at_onset": [
+        275.02,
+        275.27
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.11
+    },
+    {
+      "sentence_id": 121,
+      "paragraph_id": 15,
+      "start": 276.75,
+      "end": 280.19,
+      "duration_per_word": 0.344,
+      "asr_token_mean": 0.2406,
+      "pause_at_onset": [
+        276.67,
+        276.75
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.13
+    },
+    {
+      "sentence_id": 122,
+      "paragraph_id": 15,
+      "start": 280.35,
+      "end": 282.98,
+      "duration_per_word": 0.3287,
+      "asr_token_mean": 0.4464,
+      "pause_at_onset": [
+        280.19,
+        280.35
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.25
+    },
+    {
+      "sentence_id": 123,
+      "paragraph_id": 15,
+      "start": 283.28,
+      "end": 287.03,
+      "duration_per_word": 0.2679,
+      "asr_token_mean": 0.4427,
+      "pause_at_onset": [
+        283.21,
+        283.28
+      ],
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.065
+    },
+    {
+      "sentence_id": 124,
+      "paragraph_id": 15,
+      "start": 287.74,
+      "end": 289.76,
+      "duration_per_word": 0.2886,
+      "asr_token_mean": 0.4144,
+      "pause_at_onset": [
+        287.66,
+        287.74
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.325
+    },
+    {
+      "sentence_id": 125,
+      "paragraph_id": 15,
+      "start": 290.1,
+      "end": 290.95,
+      "duration_per_word": 0.2125,
+      "asr_token_mean": 0.4071,
+      "pause_at_onset": [
+        289.76,
+        290.1
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.205
+    },
+    {
+      "sentence_id": 126,
+      "paragraph_id": 15,
+      "start": 291.42,
+      "end": 293.25,
+      "duration_per_word": 0.366,
+      "asr_token_mean": 0.3953,
+      "pause_at_onset": [
+        290.95,
+        291.42
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 127,
+      "paragraph_id": 15,
+      "start": 293.47,
+      "end": 295.72,
+      "duration_per_word": 0.2813,
+      "asr_token_mean": 0.7307,
+      "pause_at_onset": [
+        293.25,
+        293.47
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.065
+    },
+    {
+      "sentence_id": 128,
+      "paragraph_id": 15,
+      "start": 296.21,
+      "end": 297.76,
+      "duration_per_word": 0.31,
+      "asr_token_mean": 0.4834,
+      "pause_at_onset": [
+        295.72,
+        296.21
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 129,
+      "paragraph_id": 15,
+      "start": 298.5,
+      "end": 300.58,
+      "duration_per_word": 0.2971,
+      "asr_token_mean": 0.3458,
+      "pause_at_onset": [
+        297.76,
+        298.5
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.195
+    },
+    {
+      "sentence_id": 130,
+      "paragraph_id": 15,
+      "start": 300.75,
+      "end": 303.29,
+      "duration_per_word": 0.3629,
+      "asr_token_mean": 0.5335,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 6,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 131,
+      "paragraph_id": 15,
+      "start": 303.69,
+      "end": 304.24,
+      "duration_per_word": 0.275,
+      "asr_token_mean": 0.147,
+      "pause_at_onset": [
+        303.29,
+        303.69
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.14
+    },
+    {
+      "sentence_id": 132,
+      "paragraph_id": 15,
+      "start": 304.66,
+      "end": 306.33,
+      "duration_per_word": 0.2783,
+      "asr_token_mean": 0.3312,
+      "pause_at_onset": [
+        304.59,
+        304.66
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.14
+    },
+    {
+      "sentence_id": 133,
+      "paragraph_id": 16,
+      "start": 307.12,
+      "end": 307.83,
+      "duration_per_word": 0.355,
+      "asr_token_mean": 0.5161,
+      "pause_at_onset": [
+        306.33,
+        307.12
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 134,
+      "paragraph_id": 16,
+      "start": 308.18,
+      "end": 310.24,
+      "duration_per_word": 0.2943,
+      "asr_token_mean": 0.4637,
+      "pause_at_onset": [
+        307.83,
+        308.18
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.125
+    },
+    {
+      "sentence_id": 135,
+      "paragraph_id": 16,
+      "start": 310.54,
+      "end": 311.35,
+      "duration_per_word": 0.27,
+      "asr_token_mean": 0.3774,
+      "pause_at_onset": [
+        310.24,
+        310.54
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 136,
+      "paragraph_id": 16,
+      "start": 311.92,
+      "end": 314.84,
+      "duration_per_word": 0.3244,
+      "asr_token_mean": 0.3612,
+      "pause_at_onset": [
+        311.84,
+        311.92
+      ],
+      "initial_alignment_direct_asr_support_words": 4,
+      "initial_alignment_asr_to_forced_median_delta": 0.085
+    },
+    {
+      "sentence_id": 137,
+      "paragraph_id": 16,
+      "start": 315.45,
+      "end": 317.94,
+      "duration_per_word": 0.3113,
+      "asr_token_mean": 0.1924,
+      "pause_at_onset": [
+        314.84,
+        315.45
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.145
+    },
+    {
+      "sentence_id": 138,
+      "paragraph_id": 16,
+      "start": 318.24,
+      "end": 319.83,
+      "duration_per_word": 0.3975,
+      "asr_token_mean": 0.3403,
+      "pause_at_onset": [
+        317.94,
+        318.24
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.375
+    },
+    {
+      "sentence_id": 139,
+      "paragraph_id": 16,
+      "start": 319.93,
+      "end": 321.33,
+      "duration_per_word": 0.35,
+      "asr_token_mean": 0.2818,
+      "pause_at_onset": [
+        319.83,
+        319.93
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.125
+    },
+    {
+      "sentence_id": 140,
+      "paragraph_id": 16,
+      "start": 321.34,
+      "end": 322.02,
+      "duration_per_word": 0.2267,
+      "asr_token_mean": 0.3529,
+      "pause_at_onset": null,
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 141,
+      "paragraph_id": 17,
+      "start": 322.69,
+      "end": 327.28,
+      "duration_per_word": 0.3279,
+      "asr_token_mean": 0.2842,
+      "pause_at_onset": [
+        322.59,
+        322.69
+      ],
+      "initial_alignment_direct_asr_support_words": 3,
+      "initial_alignment_asr_to_forced_median_delta": 0.12
+    },
+    {
+      "sentence_id": 142,
+      "paragraph_id": 17,
+      "start": 327.76,
+      "end": 328.69,
+      "duration_per_word": 0.2325,
+      "asr_token_mean": 0.3938,
+      "pause_at_onset": [
+        327.7,
+        327.76
+      ],
+      "initial_alignment_direct_asr_support_words": 1,
+      "initial_alignment_asr_to_forced_median_delta": 0.09
+    },
+    {
+      "sentence_id": 143,
+      "paragraph_id": 17,
+      "start": 328.84,
+      "end": 329.81,
+      "duration_per_word": 0.485,
+      "asr_token_mean": 0.53,
+      "pause_at_onset": [
+        328.69,
+        328.84
+      ],
+      "initial_alignment_direct_asr_support_words": 0,
+      "initial_alignment_asr_to_forced_median_delta": null
+    },
+    {
+      "sentence_id": 144,
+      "paragraph_id": 17,
+      "start": 330.04,
+      "end": 333.75,
+      "duration_per_word": 0.3092,
+      "asr_token_mean": 0.5615,
+      "pause_at_onset": [
+        329.81,
+        330.04
+      ],
+      "initial_alignment_direct_asr_support_words": 7,
+      "initial_alignment_asr_to_forced_median_delta": 0.03
+    },
+    {
+      "sentence_id": 145,
+      "paragraph_id": 18,
+      "start": 334.26,
+      "end": 341.27,
+      "duration_per_word": 0.3894,
+      "asr_token_mean": 0.5582,
+      "pause_at_onset": [
+        333.75,
+        334.26
+      ],
+      "initial_alignment_direct_asr_support_words": 14,
+      "initial_alignment_asr_to_forced_median_delta": 0.01
+    },
+    {
+      "sentence_id": 146,
+      "paragraph_id": 18,
+      "start": 341.72,
+      "end": 343.53,
+      "duration_per_word": 0.2586,
+      "asr_token_mean": 0.5156,
+      "pause_at_onset": [
+        341.65,
+        341.72
+      ],
+      "initial_alignment_direct_asr_support_words": 2,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 147,
+      "paragraph_id": 18,
+      "start": 343.72,
+      "end": 347.05,
+      "duration_per_word": 0.37,
+      "asr_token_mean": 0.4214,
+      "pause_at_onset": [
+        343.64,
+        343.72
+      ],
+      "initial_alignment_direct_asr_support_words": 7,
+      "initial_alignment_asr_to_forced_median_delta": 0.05
+    },
+    {
+      "sentence_id": 148,
+      "paragraph_id": 19,
+      "start": 347.32,
+      "end": 349.32,
+      "duration_per_word": 0.2857,
+      "asr_token_mean": 0.423,
+      "pause_at_onset": [
+        347.05,
+        347.32
+      ],
+      "initial_alignment_direct_asr_support_words": 5,
+      "initial_alignment_asr_to_forced_median_delta": 0.205
+    },
+    {
+      "sentence_id": 149,
+      "paragraph_id": 19,
+      "start": 349.43,
+      "end": 353.68,
+      "duration_per_word": 0.3864,
+      "asr_token_mean": 0.4265,
+      "pause_at_onset": [
+        349.32,
+        349.43
+      ],
+      "initial_alignment_direct_asr_support_words": 7,
+      "initial_alignment_asr_to_forced_median_delta": 0.025
+    }
+  ],
+  "duration_and_onset_flags": [
+    [
+      9,
+      "start with no confirmed pause",
+      24.31
+    ],
+    [
+      14,
+      "start with no confirmed pause",
+      36.43
+    ],
+    [
+      30,
+      "start with no confirmed pause",
+      76.92
+    ],
+    [
+      44,
+      "start with no confirmed pause",
+      106.29
+    ],
+    [
+      62,
+      "start with no confirmed pause",
+      143.83
+    ],
+    [
+      82,
+      "start with no confirmed pause",
+      191.4
+    ],
+    [
+      114,
+      "start with no confirmed pause",
+      260.16
+    ],
+    [
+      115,
+      "start with no confirmed pause",
+      264.04
+    ],
+    [
+      118,
+      "start with no confirmed pause",
+      271.38
+    ],
+    [
+      130,
+      "start with no confirmed pause",
+      300.75
+    ],
+    [
+      140,
+      "start with no confirmed pause",
+      321.34
+    ]
+  ],
+  "collapsed_words": [],
+  "overlaps": [],
+  "independent_asr_coverage_seconds": 353.71,
   "sentence_overlaps": 0,
-  "word_overlaps": 0,
-  "timing_method": "Local Tamil ASR word timestamps aligned to the final numbered order of script tokens. Where a token lacks a confident match, its timestamps are interpolated. Sentence ends and starts follow the first and last aligned words, preserving gaps between speech.",
-  "files": {
-    "timing-long.txt": "word_id|paragraph_id|sentence_id|start_s|end_s|script_word",
-    "sentences-long.txt": "sentence_id|paragraph_id|start_s|end_s|script_sentence",
-    "key-events-long.csv": "start,end,event,note"
+  "sentence_duration_outliers": [
+    [
+      14,
+      0.19
+    ],
+    [
+      75,
+      0.235
+    ],
+    [
+      77,
+      0.2344
+    ],
+    [
+      80,
+      0.23
+    ],
+    [
+      104,
+      0.2209
+    ],
+    [
+      125,
+      0.2125
+    ],
+    [
+      140,
+      0.2267
+    ],
+    [
+      142,
+      0.2325
+    ]
+  ],
+  "tagged_pause_checks": {
+    "after_intro_sentence_1": {
+      "speech_start_s": 5.76,
+      "measured_silence": [
+        5.53,
+        5.76
+      ]
+    },
+    "before_mistake_sentence_117": {
+      "speech_start_s": 269.45,
+      "measured_silence": [
+        268.61,
+        269.45
+      ]
+    }
   },
-  "tts_word_changes_status": "ASR disagreements alone cannot distinguish pronunciation changes from recognition errors. Confirmed changes are listed separately.",
-  "confirmed_tts_word_changes": [],
-  "aligned_words": 214,
-  "interpolated_words": 654,
-  "missing_cue_terms": [],
-  "first_speech_s": 0.0,
-  "last_speech_s": 353.71
+  "tts_word_changes_status": "No skipped words were confirmed. Automatic transcription disagreements were not treated as confirmed wording changes.",
+  "boundary_trims": [
+    [
+      393,
+      167.13,
+      167.04
+    ],
+    [
+      474,
+      200.03,
+      200.01
+    ],
+    [
+      660,
+      276.76,
+      276.75
+    ]
+  ],
+  "validation_note": "Duration outliers are measured short speech intervals. They are reported without padding. Missing detected pause means the sentence start came from forced alignment, with no qualifying waveform pause within the onset search radius."
 }

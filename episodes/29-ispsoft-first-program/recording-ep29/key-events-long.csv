@@ -1,183 +1,183 @@
 start,end,event,note
-7.14,7.88,ISPSoft,Direct ASR phrase match near script position
-11.42,11.58,START,ASR aligned
-11.58,11.86,STOP,ASR aligned
-12.84,14.06,Download,Includes interpolated boundary
-14.92,16.02,simulator,Includes interpolated boundary
-21.54,22.64,mistake,Includes interpolated boundary
-23.53,23.62,Download_2,Includes interpolated boundary
-23.73,23.79,deltaww,Includes interpolated boundary
-24.56,25.00,Downloads,Direct ASR phrase match near script position
-26.58,27.44,ISPSoft_2,Direct ASR phrase match near script position
-28.66,29.30,ISPSoft_3,Direct ASR phrase match near script position
-34.00,34.64,COMMGR,Direct ASR phrase match near script position
-39.54,40.25,Download_3,Includes interpolated boundary
-40.61,41.32,Download_4,Includes interpolated boundary
-41.90,42.86,COMMGR_2,Direct ASR phrase match near script position
-43.76,44.56,COMMGR_3,ASR aligned
-46.54,47.42,COMMGR_4,ASR aligned
-47.42,49.02,Communication Manager,Includes interpolated boundary
-49.02,49.72,ISPSoft_4,ASR aligned
-51.78,52.38,COMMGR_5,ASR aligned
-52.84,53.24,USB,Direct ASR phrase match near script position
-54.08,54.48,simulator_2,Direct ASR phrase match near script position
-61.09,61.58,extract,Includes interpolated boundary
-63.39,63.60,RUN,Includes interpolated boundary
-64.29,64.71,Install,Includes interpolated boundary
-66.31,66.80,ISPSoft_5,Includes interpolated boundary
-67.71,68.13,Install_2,Includes interpolated boundary
-68.40,69.10,HWCONFIG,Includes interpolated boundary
-70.36,70.77,Install_3,Includes interpolated boundary
-73.00,73.35,COMMGR_6,Includes interpolated boundary
-74.95,75.37,Install_4,Includes interpolated boundary
-76.49,76.90,Finish,Includes interpolated boundary
-80.11,80.53,pachai,Includes interpolated boundary
-80.53,80.87,START_2,Includes interpolated boundary
-81.64,81.92,STOP_2,Includes interpolated boundary
-83.10,83.66,overload,Includes interpolated boundary
-84.98,85.68,running lamp,Includes interpolated boundary
-85.68,86.42,START_3,Direct ASR phrase match near script position
-89.42,89.82,STOP_3,Direct ASR phrase match near script position
-90.94,91.50,overload_2,ASR aligned
-93.12,93.76,I O list,ASR aligned
-93.76,94.50,START_4,Direct ASR phrase match near script position
-94.92,95.42,X zero,Includes interpolated boundary
-95.42,96.00,STOP_4,Direct ASR phrase match near script position
-96.42,96.92,X one,Includes interpolated boundary
-96.92,97.58,overload_3,Direct ASR phrase match near script position
-97.98,98.78,X two,Includes interpolated boundary
-99.44,100.02,Y zero,Includes interpolated boundary
-100.94,101.70,Y one,Includes interpolated boundary
-101.70,102.32,running lamp_2,Direct ASR phrase match near script position
-107.68,108.04,STOP_5,Direct ASR phrase match near script position
-108.48,108.96,NC,ASR aligned
-110.20,110.60,X one_2,Includes interpolated boundary
-115.56,116.10,overload_4,ASR aligned
-116.48,116.78,NC_2,ASR aligned
-119.00,120.00,twist,ASR aligned
-120.58,121.21,ISPSoft_6,ASR aligned
-121.98,135.10,"File, New",Includes interpolated boundary
-152.31,152.33,DVP,Includes interpolated boundary
-152.36,152.38,SS two,Includes interpolated boundary
-152.46,152.47,DVP_2,Includes interpolated boundary
-152.50,152.53,SS two_2,Includes interpolated boundary
-152.53,152.55,SS two_3,Includes interpolated boundary
-152.55,152.58,series,Includes interpolated boundary
-152.66,152.70,Download_5,Includes interpolated boundary
-152.94,153.01,Device Comment List,Includes interpolated boundary
-152.96,152.99,Comment,Includes interpolated boundary
-153.07,153.10,Comment_2,Includes interpolated boundary
-153.10,153.17,Used Device Report,Includes interpolated boundary
-153.32,153.35,SS two_4,Includes interpolated boundary
-153.49,153.52,Tasks,Includes interpolated boundary
-153.56,153.58,RUN_2,Includes interpolated boundary
-153.61,153.67,Global Symbols,Includes interpolated boundary
-153.67,153.71,Main Table,Includes interpolated boundary
-153.82,153.86,Programs,Includes interpolated boundary
-155.14,156.06,Device Monitor Table,ASR aligned
-157.54,158.98,Main Table_2,Includes interpolated boundary
-160.54,160.92,Add Symbol,Direct ASR phrase match near script position
-161.36,161.94,Identifier,Direct ASR phrase match near script position
-162.26,162.42,START_5,Direct ASR phrase match near script position
-163.92,164.84,X zero_2,Includes interpolated boundary
-165.44,165.62,BOOL,ASR aligned
-167.00,167.68,Comment_3,ASR aligned
-167.78,167.89,START_6,Includes interpolated boundary
-168.12,168.20,STOP_6,Includes interpolated boundary
-168.25,168.35,X one_3,Includes interpolated boundary
-168.48,168.58,X two_2,Includes interpolated boundary
-168.81,168.88,RUN_3,Includes interpolated boundary
-168.88,169.00,Y zero_2,Includes interpolated boundary
-169.00,169.23,Motor Status,Includes interpolated boundary
-169.23,169.34,Y one_2,Includes interpolated boundary
-169.82,169.99,X zero_3,Includes interpolated boundary
-170.28,170.39,START_7,Includes interpolated boundary
-171.88,172.09,Programs_2,Includes interpolated boundary
-172.74,172.99,Ladder Diagram,Includes interpolated boundary
-173.26,173.37,START_8,Includes interpolated boundary
-173.41,173.64,normally open,Includes interpolated boundary
-173.89,173.98,STOP_7,Includes interpolated boundary
-174.54,174.61,RUN_4,Includes interpolated boundary
-174.79,174.96,series_2,Includes interpolated boundary
-175.82,175.93,START_9,Includes interpolated boundary
-176.49,176.62,seal in,Includes interpolated boundary
-176.62,183.96,START_10,ASR aligned
-185.06,186.16,parallel,Includes interpolated boundary
-186.85,187.26,RUN_5,Includes interpolated boundary
-199.22,199.64,RUN_6,Includes interpolated boundary
-200.46,201.56,parallel_2,Includes interpolated boundary
-201.56,203.07,Motor Status_2,Includes interpolated boundary
-207.20,208.16,Compile,Includes interpolated boundary
-209.67,210.64,Compile_2,Includes interpolated boundary
-211.74,212.97,zero errors,Includes interpolated boundary
-225.07,226.31,simulator_3,Includes interpolated boundary
-227.96,228.70,COMMGR_7,Direct ASR phrase match near script position
-229.42,230.40,Add driver,Direct ASR phrase match near script position
-231.22,231.68,simulator_4,Direct ASR phrase match near script position
-232.36,232.84,simulator_5,Direct ASR phrase match near script position
-233.48,233.92,DVP_3,Direct ASR phrase match near script position
-234.72,235.35,SS two_5,Includes interpolated boundary
-235.35,235.92,series_3,Includes interpolated boundary
-236.58,237.06,Start_COMMGR,Includes interpolated boundary
-237.06,238.04,ISPSoft_7,ASR aligned
-241.38,242.00,ten zero six one,Includes interpolated boundary
-243.38,244.20,COMMGR_8,ASR aligned
-244.94,245.57,START_12,ASR aligned
-246.20,246.76,Download_6,Includes interpolated boundary
-247.26,247.75,PC to PLC,Includes interpolated boundary
-248.11,248.32,RUN_7,Includes interpolated boundary
-249.38,249.94,pachai_2,Includes interpolated boundary
-258.70,258.74,STOP_8,Includes interpolated boundary
-258.97,259.03,STOP_9,Includes interpolated boundary
-259.03,259.05,NC_3,Includes interpolated boundary
-259.20,259.31,simulator_6,Includes interpolated boundary
-261.24,261.59,STOP_10,Includes interpolated boundary
-262.03,262.20,NC_4,Includes interpolated boundary
-263.34,263.78,X one_4,Includes interpolated boundary
-264.74,264.92,NC_5,Includes interpolated boundary
-268.07,268.59,START_13,Includes interpolated boundary
-271.11,272.00,mistake_2,Includes interpolated boundary
-272.00,272.12,STOP_11,Direct ASR phrase match near script position
-272.67,273.63,normally open_2,ASR aligned
-274.66,275.30,Download_7,Includes interpolated boundary
-278.02,278.77,Set MPU X On Off,Includes interpolated boundary
-286.52,286.54,Set On,Includes interpolated boundary
-286.54,286.56,Set Off,Includes interpolated boundary
-288.10,288.24,STOP_12,Direct ASR phrase match near script position
-289.33,289.78,Set On_2,Includes interpolated boundary
-290.23,290.25,Set On_3,Includes interpolated boundary
-290.26,290.27,NC_6,Includes interpolated boundary
-290.31,290.32,START_14,Includes interpolated boundary
-290.33,290.35,Set On_4,Includes interpolated boundary
-290.36,290.38,Set Off_2,Includes interpolated boundary
-290.39,290.40,RUN_8,Includes interpolated boundary
-290.43,290.44,START_15,Includes interpolated boundary
-290.46,290.48,seal in_2,Includes interpolated boundary
-290.50,290.51,STOP_13,Includes interpolated boundary
-290.52,290.54,Set Off_3,Includes interpolated boundary
-290.54,290.55,STOP_14,Includes interpolated boundary
-290.60,290.62,Set On_5,Includes interpolated boundary
-304.30,305.71,overload_5,Includes interpolated boundary
-309.80,318.70,Set Off_4,Includes interpolated boundary
-323.02,323.57,Comment_4,Includes interpolated boundary
-325.73,326.45,overload_6,Includes interpolated boundary
-329.30,329.35,START_16,Includes interpolated boundary
-329.39,329.44,START_17,Includes interpolated boundary
-329.66,329.72,safety,Includes interpolated boundary
-329.81,329.88,COMMGR_9,Includes interpolated boundary
-329.88,329.97,simulator_7,Includes interpolated boundary
-330.03,330.06,USB_2,Includes interpolated boundary
-330.52,330.59,Download_8,Includes interpolated boundary
-330.59,330.62,RUN_9,Includes interpolated boundary
-330.62,330.67,START_18,Includes interpolated boundary
-330.74,331.06,X zero_4,Includes interpolated boundary
-331.50,331.84,Y zero_3,Includes interpolated boundary
-345.55,348.04,Download_9,Includes interpolated boundary
-348.04,348.05,Install_5,ASR aligned
-348.08,348.10,seal in_3,Includes interpolated boundary
-348.10,348.11,NC_7,Includes interpolated boundary
-348.11,348.12,STOP_15,Includes interpolated boundary
-348.13,348.14,twist_2,Includes interpolated boundary
-348.14,348.15,simulator_8,Includes interpolated boundary
-348.50,348.52,star delta,Includes interpolated boundary
-352.78,353.30,subscribe,Includes interpolated boundary
+6.96,7.84,ISPSoft,Acoustic forced alignment
+11.24,11.60,START,Acoustic forced alignment
+11.60,12.22,STOP,Acoustic forced alignment
+12.59,13.09,Download,Acoustic forced alignment
+13.39,13.71,simulator,Acoustic forced alignment
+16.65,17.03,mistake,Acoustic forced alignment
+18.25,18.72,Download_2,Acoustic forced alignment
+19.65,20.39,deltaww,Acoustic forced alignment
+24.49,24.99,Downloads,Acoustic forced alignment
+26.49,27.47,ISPSoft_2,Acoustic forced alignment
+28.54,29.25,ISPSoft_3,Acoustic forced alignment
+33.63,34.71,COMMGR,Acoustic forced alignment
+39.73,40.13,Download_3,Acoustic forced alignment
+40.93,41.21,Download_4,Acoustic forced alignment
+41.79,42.97,COMMGR_2,Acoustic forced alignment
+43.88,44.69,COMMGR_3,Acoustic forced alignment
+46.62,47.31,COMMGR_4,Acoustic forced alignment
+47.31,48.50,Communication Manager,Acoustic forced alignment
+48.99,49.75,ISPSoft_4,Acoustic forced alignment
+51.75,52.39,COMMGR_5,Acoustic forced alignment
+52.64,53.59,USB,Acoustic forced alignment
+54.09,54.71,simulator_2,Acoustic forced alignment
+60.03,60.27,extract,Acoustic forced alignment
+61.91,62.13,RUN,Acoustic forced alignment
+62.77,63.01,Install,Acoustic forced alignment
+64.61,65.25,ISPSoft_5,Acoustic forced alignment
+66.92,67.32,Install_2,Acoustic forced alignment
+67.98,68.92,HWCONFIG,Acoustic forced alignment
+69.86,70.08,Install_3,Acoustic forced alignment
+72.92,73.48,COMMGR_6,Acoustic forced alignment
+74.86,75.20,Install_4,Acoustic forced alignment
+76.18,76.58,Finish,Acoustic forced alignment
+80.04,80.48,pachai,Acoustic forced alignment
+80.48,80.70,START_2,Acoustic forced alignment
+81.62,81.80,STOP_2,Acoustic forced alignment
+83.36,83.58,overload,Acoustic forced alignment
+85.04,86.03,running lamp,Acoustic forced alignment
+86.15,86.44,START_3,Acoustic forced alignment
+89.56,89.80,STOP_3,Acoustic forced alignment
+90.97,91.42,overload_2,Acoustic forced alignment
+93.10,94.10,I O list,Acoustic forced alignment
+94.22,94.48,START_4,Acoustic forced alignment
+94.78,95.48,X zero,Acoustic forced alignment
+95.76,95.98,STOP_4,Acoustic forced alignment
+96.34,96.93,X one,Acoustic forced alignment
+97.32,97.70,overload_3,Acoustic forced alignment
+98.00,98.66,X two,Acoustic forced alignment
+99.52,100.26,Y zero,Acoustic forced alignment
+101.22,101.82,Y one,Acoustic forced alignment
+101.82,102.41,running lamp_2,Acoustic forced alignment
+107.75,108.01,STOP_5,Acoustic forced alignment
+108.49,109.01,NC,Acoustic forced alignment
+110.19,110.59,X one_2,Acoustic forced alignment
+115.61,116.07,overload_4,Acoustic forced alignment
+116.49,116.71,NC_2,Acoustic forced alignment
+118.97,119.36,twist,Acoustic forced alignment
+120.41,121.19,ISPSoft_6,Acoustic forced alignment
+122.05,123.11,"File, New",Acoustic forced alignment
+125.37,125.91,DVP,Acoustic forced alignment
+126.77,127.64,SS two,Acoustic forced alignment
+128.47,128.93,DVP_2,Acoustic forced alignment
+129.15,129.79,SS two_2,Acoustic forced alignment
+129.79,130.25,SS two_3,Acoustic forced alignment
+130.25,130.91,series,Acoustic forced alignment
+132.37,132.69,Download_5,Acoustic forced alignment
+137.50,138.63,Device Comment List,Acoustic forced alignment
+137.73,137.99,Comment,Acoustic forced alignment
+139.37,139.72,Comment_2,Acoustic forced alignment
+140.20,141.27,Used Device Report,Acoustic forced alignment
+143.83,144.53,SS two_4,Acoustic forced alignment
+147.07,147.77,Tasks,Acoustic forced alignment
+148.39,148.59,RUN_2,Acoustic forced alignment
+149.66,150.58,Global Symbols,Acoustic forced alignment
+150.58,151.48,Main Table,Acoustic forced alignment
+153.09,153.88,Programs,Acoustic forced alignment
+155.19,156.46,Device Monitor Table,Acoustic forced alignment
+158.21,158.90,Main Table_2,Acoustic forced alignment
+160.55,161.15,Add Symbol,Acoustic forced alignment
+161.42,162.25,Identifier,Acoustic forced alignment
+162.25,162.41,START_5,Acoustic forced alignment
+163.93,164.56,X zero_2,Acoustic forced alignment
+165.09,165.99,BOOL,Acoustic forced alignment
+167.04,167.79,Comment_3,Acoustic forced alignment
+167.95,168.79,START_6,Acoustic forced alignment
+169.43,169.65,STOP_6,Acoustic forced alignment
+169.93,170.83,X one_3,Acoustic forced alignment
+171.23,171.68,X two_2,Acoustic forced alignment
+172.81,173.03,RUN_3,Acoustic forced alignment
+173.03,173.77,Y zero_2,Acoustic forced alignment
+173.77,174.19,Motor Status,Acoustic forced alignment
+174.19,174.95,Y one_2,Acoustic forced alignment
+177.33,178.11,X zero_3,Acoustic forced alignment
+178.65,178.99,START_7,Acoustic forced alignment
+183.82,184.61,Programs_2,Acoustic forced alignment
+186.99,187.59,Ladder Diagram,Acoustic forced alignment
+189.41,189.99,START_8,Acoustic forced alignment
+190.69,191.21,normally open,Acoustic forced alignment
+192.32,192.54,STOP_7,Acoustic forced alignment
+195.40,195.62,RUN_4,Acoustic forced alignment
+196.90,197.36,series_2,Acoustic forced alignment
+200.01,200.68,START_9,Acoustic forced alignment
+202.38,203.11,seal in,Acoustic forced alignment
+203.23,203.52,START_10,Acoustic forced alignment
+204.50,205.00,parallel,Acoustic forced alignment
+205.22,205.44,RUN_5,Acoustic forced alignment
+211.86,212.04,RUN_6,Acoustic forced alignment
+212.42,212.98,parallel_2,Acoustic forced alignment
+212.98,213.50,Motor Status_2,Acoustic forced alignment
+216.24,216.96,Compile,Acoustic forced alignment
+217.97,218.19,Compile_2,Acoustic forced alignment
+218.71,219.45,zero errors,Acoustic forced alignment
+226.37,226.69,simulator_3,Acoustic forced alignment
+227.85,228.67,COMMGR_7,Acoustic forced alignment
+229.87,230.54,Add driver,Acoustic forced alignment
+231.51,232.31,simulator_4,Acoustic forced alignment
+232.56,232.95,simulator_5,Acoustic forced alignment
+233.21,234.05,DVP_3,Acoustic forced alignment
+234.59,235.05,SS two_5,Acoustic forced alignment
+235.05,235.39,series_3,Acoustic forced alignment
+236.27,236.75,Start_COMMGR,Acoustic forced alignment
+236.86,238.01,ISPSoft_7,Acoustic forced alignment
+241.79,242.49,ten zero six one,Acoustic forced alignment
+243.33,244.19,COMMGR_8,Acoustic forced alignment
+245.01,245.17,START_12,Acoustic forced alignment
+245.86,246.43,Download_6,Acoustic forced alignment
+246.97,247.78,PC to PLC,Acoustic forced alignment
+248.35,248.84,RUN_7,Acoustic forced alignment
+250.07,250.69,pachai_2,Acoustic forced alignment
+254.11,254.23,STOP_8,Acoustic forced alignment
+256.17,256.57,STOP_9,Acoustic forced alignment
+256.57,256.85,NC_3,Acoustic forced alignment
+257.84,258.69,simulator_6,Acoustic forced alignment
+261.24,261.50,STOP_10,Acoustic forced alignment
+261.78,262.10,NC_4,Acoustic forced alignment
+262.94,263.24,X one_4,Acoustic forced alignment
+264.48,264.72,NC_5,Acoustic forced alignment
+267.70,268.28,START_13,Acoustic forced alignment
+270.54,271.38,mistake_2,Acoustic forced alignment
+271.38,272.04,STOP_11,Acoustic forced alignment
+272.52,273.48,normally open_2,Acoustic forced alignment
+274.64,275.02,Download_7,Acoustic forced alignment
+277.99,279.39,Set MPU X On Off,Acoustic forced alignment
+285.71,286.19,Set On,Acoustic forced alignment
+286.19,286.53,Set Off,Acoustic forced alignment
+287.95,288.23,STOP_12,Acoustic forced alignment
+289.11,289.76,Set On_2,Acoustic forced alignment
+290.60,290.95,Set On_3,Acoustic forced alignment
+291.72,292.04,NC_6,Acoustic forced alignment
+293.84,294.06,START_14,Acoustic forced alignment
+294.32,294.92,Set On_4,Acoustic forced alignment
+295.14,295.72,Set Off_2,Acoustic forced alignment
+296.45,296.67,RUN_8,Acoustic forced alignment
+298.50,298.77,START_15,Acoustic forced alignment
+299.71,300.03,seal in_2,Acoustic forced alignment
+300.75,301.25,STOP_13,Acoustic forced alignment
+301.49,302.21,Set Off_3,Acoustic forced alignment
+302.21,302.45,STOP_14,Acoustic forced alignment
+304.83,305.13,Set On_5,Acoustic forced alignment
+307.12,307.49,overload_5,Acoustic forced alignment
+309.73,310.24,Set Off_4,Acoustic forced alignment
+313.90,314.06,Comment_4,Acoustic forced alignment
+316.79,317.11,overload_6,Acoustic forced alignment
+319.25,319.41,START_16,Acoustic forced alignment
+319.93,320.21,START_17,Acoustic forced alignment
+321.64,322.02,safety,Acoustic forced alignment
+323.62,324.48,COMMGR_9,Acoustic forced alignment
+324.48,324.70,simulator_7,Acoustic forced alignment
+325.18,325.44,USB_2,Acoustic forced alignment
+328.84,329.49,Download_8,Acoustic forced alignment
+329.49,329.81,RUN_9,Acoustic forced alignment
+330.04,330.25,START_18,Acoustic forced alignment
+330.65,331.07,X zero_4,Acoustic forced alignment
+331.51,331.83,Y zero_3,Acoustic forced alignment
+335.40,336.14,Download_9,Acoustic forced alignment
+336.14,336.70,Install_5,Acoustic forced alignment
+337.90,338.52,seal in_3,Acoustic forced alignment
+338.52,338.80,NC_7,Acoustic forced alignment
+338.80,339.08,STOP_15,Acoustic forced alignment
+339.30,339.86,twist_2,Acoustic forced alignment
+339.86,340.16,simulator_8,Acoustic forced alignment
+345.33,345.93,star delta,Acoustic forced alignment
+353.06,353.26,subscribe,Acoustic forced alignment
