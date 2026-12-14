@@ -1,0 +1,414 @@
+{
+  "units": "metres",
+  "dimensions_order": "W x H x D in mm",
+  "axes": "Y-up, front +Z, bottom-centre at root, unit root scale",
+  "model_scope": "Logo-free procedural educational models based on product photos and datasheets. Small contours, contacts and indicator movement are illustrative and are not mechanical CAD.",
+  "models": {
+    "contactor-ol.glb": {
+      "reference": "LC1D09BD + LADN11P + LRD14",
+      "nominal_dimensions_mm": [
+        45,
+        139,
+        126
+      ],
+      "mesh_dimensions_mm": [
+        45,
+        139,
+        126
+      ],
+      "bytes": 484464,
+      "header_bytes": 484464,
+      "sha256": "5aa5b5d80685e047413ffdd27643271abd9eff1f32f3b3e6d923d1e5ced7350b",
+      "terminal_anchors_m": {
+        "t_1L1": [
+          -0.0132,
+          0.126,
+          0.0350192
+        ],
+        "t_2T1": [
+          -0.0132,
+          0.075,
+          0.0350192
+        ],
+        "t_3L2": [
+          0,
+          0.126,
+          0.0350192
+        ],
+        "t_4T2": [
+          0,
+          0.075,
+          0.0350192
+        ],
+        "t_5L3": [
+          0.0132,
+          0.126,
+          0.0350192
+        ],
+        "t_6T3": [
+          0.0132,
+          0.075,
+          0.0350192
+        ],
+        "t_A1": [
+          -0.016,
+          0.107,
+          0.0317098
+        ],
+        "t_A2": [
+          0.016,
+          0.107,
+          0.0317098
+        ],
+        "t_13": [
+          -0.007,
+          0.10400000000000001,
+          0.0595098
+        ],
+        "t_21": [
+          0.007,
+          0.10400000000000001,
+          0.0595098
+        ],
+        "t_14": [
+          -0.007,
+          0.094,
+          0.0595098
+        ],
+        "t_22": [
+          0.007,
+          0.094,
+          0.0595098
+        ],
+        "t_95": [
+          -0.015,
+          0.055,
+          0.0267735
+        ],
+        "t_96": [
+          -0.005,
+          0.055,
+          0.0267735
+        ],
+        "t_97": [
+          0.005,
+          0.055,
+          0.0267735
+        ],
+        "t_98": [
+          0.015,
+          0.055,
+          0.0267735
+        ],
+        "t_U": [
+          -0.0132,
+          0.008,
+          0.026019200000000003
+        ],
+        "t_V": [
+          0,
+          0.008,
+          0.026019200000000003
+        ],
+        "t_W": [
+          0.0132,
+          0.008,
+          0.026019200000000003
+        ]
+      },
+      "named_animation_objects": [
+        "contactor",
+        "aux_block",
+        "overload",
+        "plunger_flag",
+        "ol_reset",
+        "ol_dial"
+      ],
+      "sources": [
+        "https://www.se.com/uk/en/product/LC1D09BD/",
+        "https://www.se.com/us/en/faqs/FA122251/",
+        "https://www.se.com/uk/en/product/LRD14/"
+      ],
+      "notes": "Standalone contactor 45 x 77 x 95 mm. With front block depth is 126 mm. Standalone LRD14 is 45 x 66 x 70 mm. Stack height is the authored mounted envelope.",
+      "plunger_flag_positions_m": {
+        "off": [
+          0,
+          0.095,
+          0.0626
+        ],
+        "on": [
+          0,
+          0.095,
+          0.0608
+        ],
+        "travel": "illustrative +Z-facing actuator retracts 1.8 mm"
+      },
+      "git_blob_sha": "2931449853e0678d0bcc93adf855f9e407639673"
+    },
+    "pb-start.glb": {
+      "reference": "XB5AA31",
+      "nominal_dimensions_mm": [
+        30,
+        42,
+        52
+      ],
+      "mesh_dimensions_mm": [
+        30,
+        42,
+        52.2
+      ],
+      "bytes": 136632,
+      "header_bytes": 136632,
+      "sha256": "6797aaaf5b57f05ae765258866bb54adf47d7a17cd7fe90ac86ffc1d77cad965",
+      "terminal_anchors_m": {
+        "t_13": [
+          0.0054,
+          0.019,
+          -0.025859999999999994
+        ],
+        "t_14": [
+          -0.0054,
+          0.019,
+          -0.025859999999999994
+        ],
+        "anchor_contact": [
+          0,
+          0.021,
+          -0.0257
+        ]
+      },
+      "named_animation_objects": [
+        "cap"
+      ],
+      "sources": [
+        "https://iportal.se.com/Contents/docs/SQD-XB5AA31_DATA%20SHEET.PDF"
+      ],
+      "notes": "Legend plate and 13-14 label convention added for EP29.",
+      "press_delta_m": [
+        0,
+        0,
+        -0.0015
+      ],
+      "git_blob_sha": "0bcaaea8fded9bc7d7645f5ebdf68e1e7fe080c0"
+    },
+    "pb-stop.glb": {
+      "reference": "XB5AA42",
+      "nominal_dimensions_mm": [
+        30,
+        42,
+        52
+      ],
+      "mesh_dimensions_mm": [
+        30,
+        42,
+        52.2
+      ],
+      "bytes": 133612,
+      "header_bytes": 133612,
+      "sha256": "4bb57af1f0ea77fccebc4bae6104c9cf73f52c68b7049a392577cb106a8236b9",
+      "terminal_anchors_m": {
+        "t_11": [
+          0.0054,
+          0.019,
+          -0.025859999999999994
+        ],
+        "t_12": [
+          -0.0054,
+          0.019,
+          -0.025859999999999994
+        ],
+        "anchor_contact": [
+          0,
+          0.021,
+          -0.0257
+        ]
+      },
+      "named_animation_objects": [
+        "cap"
+      ],
+      "sources": [
+        "https://www.se.com/us/en/product/XB5AA42/"
+      ],
+      "notes": "Legend plate and 11-12 label convention added for EP29.",
+      "press_delta_m": [
+        0,
+        0,
+        -0.0015
+      ],
+      "git_blob_sha": "01f207622d7cb5f5117aa2c109a2fd79e4328f6b"
+    },
+    "lamp-run.glb": {
+      "reference": "XB5AVB3",
+      "nominal_dimensions_mm": [
+        30,
+        42,
+        54
+      ],
+      "mesh_dimensions_mm": [
+        30,
+        42,
+        54.2
+      ],
+      "bytes": 167928,
+      "header_bytes": 167928,
+      "sha256": "be46b96ef6db7d4693385c774c8a67cb160e3a8d5f9d39cfbdaeb268d07fe0c6",
+      "terminal_anchors_m": {
+        "t_X1": [
+          0.0054,
+          0.019,
+          -0.02685999999999999
+        ],
+        "t_X2": [
+          -0.0054,
+          0.019,
+          -0.02685999999999999
+        ]
+      },
+      "named_animation_objects": [
+        "led_lamp"
+      ],
+      "sources": [
+        "https://iportal.se.com/Contents/docs/SQD-XB5AVB3.PDF"
+      ],
+      "notes": "Lens emissive factor starts at zero. Suggested animated green factor: [0.04, 0.85, 0.12].",
+      "git_blob_sha": "a76d6c88a3322c424a5a0777f9cb3dbde9225495"
+    },
+    "plc29.glb": {
+      "reference": "DVP14SS211R",
+      "nominal_dimensions_mm": [
+        25.2,
+        90,
+        60
+      ],
+      "mesh_dimensions_mm": [
+        25.2,
+        90,
+        60.319
+      ],
+      "bytes": 497472,
+      "header_bytes": 497472,
+      "sha256": "e751b9ff47ede1a09f82a5c0b2264f18c77d28a8b9a83db1cc24695f47e1dbe8",
+      "terminal_anchors_m": {
+        "t_SS": [
+          0.0083,
+          0.0867,
+          0.0291054
+        ],
+        "t_X0": [
+          0.0083,
+          0.08329,
+          0.0291054
+        ],
+        "t_X1": [
+          0.0083,
+          0.07987999999999999,
+          0.0291054
+        ],
+        "t_X2": [
+          0.0083,
+          0.07647,
+          0.0291054
+        ],
+        "t_X3": [
+          0.0083,
+          0.07306,
+          0.0291054
+        ],
+        "t_X4": [
+          0.0083,
+          0.06965,
+          0.0291054
+        ],
+        "t_X5": [
+          0.0083,
+          0.06624000000000001,
+          0.0291054
+        ],
+        "t_X6": [
+          0.0083,
+          0.06283,
+          0.0291054
+        ],
+        "t_X7": [
+          0.0083,
+          0.05942,
+          0.0291054
+        ],
+        "t_C0": [
+          0.0083,
+          0.046200000000000005,
+          0.0291054
+        ],
+        "t_Y0": [
+          0.0083,
+          0.042690000000000006,
+          0.0291054
+        ],
+        "t_Y1": [
+          0.0083,
+          0.039180000000000006,
+          0.0291054
+        ],
+        "t_Y2": [
+          0.0083,
+          0.03567,
+          0.0291054
+        ],
+        "t_C1": [
+          0.0083,
+          0.03216,
+          0.0291054
+        ],
+        "t_Y3": [
+          0.0083,
+          0.028650000000000005,
+          0.0291054
+        ],
+        "t_Y4": [
+          0.0083,
+          0.025140000000000006,
+          0.0291054
+        ],
+        "t_Y5": [
+          0.0083,
+          0.021630000000000003,
+          0.0291054
+        ],
+        "t_24V": [
+          -0.005,
+          0.004,
+          -0.0301347
+        ],
+        "t_0V": [
+          0.001,
+          0.004,
+          -0.0301347
+        ]
+      },
+      "named_animation_objects": [
+        "led_power",
+        "led_run",
+        "led_error",
+        "led_x0",
+        "led_x1",
+        "led_x2",
+        "led_x3",
+        "led_x4",
+        "led_x5",
+        "led_x6",
+        "led_x7",
+        "led_y0",
+        "led_y1",
+        "led_y2",
+        "led_y3",
+        "led_y4",
+        "led_y5"
+      ],
+      "sources": [
+        "https://filecenter.deltaww.com/Products/download/06/060301/Manual/DELTA_IA-PLC_DVP-StarterKit-UT-14SS2-A1_OM_EN_20240812.pdf#page=148"
+      ],
+      "notes": "90 mm modeled body. Delta outline can show 96 mm across mounting extensions, which are simplified. Relay output has two commons, C0 and C1.",
+      "git_blob_sha": "08c59783dfd68c68e0e4208b19254a37405be610"
+    }
+  }
+}
