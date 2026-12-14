@@ -46,7 +46,7 @@ function contactBlock(p,z,nc){const g=new THREE.Group();p.add(g);
  const l=plane(g,.0068,.024,lab,.0061,0,z-.036,{transparent:false});l.rotation.y=Math.PI/2;
  screw(g,0,.02,z-.026,.0022).rotation.x=-Math.PI/2;screw(g,0,-.02,z-.026,.0022).rotation.x=Math.PI/2;return g}
 
-function buildDoor(door){/* hide original furniture */
+function buildDoor(door,GL){GL=GL||{};/* hide original furniture */
  const keep=/^(paint|metal_32|slate_19|white_31|anchor_)/;door.children.forEach(o=>{if(o.isMesh&&!keep.test(o.name))o.visible=false});
  const dp=new THREE.Vector3();door.updateMatrixWorld(true);dp.copy(door.position);
  const g=new THREE.Group();g.name='door29';door.add(g);const L=(wx,wy)=>[wx-dp.x,wy-dp.y];const z=.004;
@@ -61,9 +61,21 @@ function buildDoor(door){/* hide original furniture */
   c.font='bold 34px Arial';c.textAlign='center';c.fillText('DANGER 415 V',W/2,H*.84)}),x,y,z+.0008,{transparent:false})}
  // RUN lamp + START / STOP
  const op=(wx,wy)=>{const [x,y]=L(wx,wy);const o=new THREE.Group();o.position.set(x,y,z);o.scale.setScalar(1.6);g.add(o);return o};
+ if(GL['pb-start']){const pl=(k,nm,wx,wy)=>{const [x,y]=L(wx,wy);return place(g,GL[k],nm,x,y-.021,z-.0071)};
+  pl('lamp-run','door_lamp_run',0,.56);pl('pb-start','door_pb_start',-.065,.44);pl('pb-stop','door_pb_stop',.065,.44);
+  // door wiring: each contact terminal -> back -> to a bundle near the hinge -> down to the hinge loop
+  door.updateMatrixWorld(true);const W=[['door_pb_stop','t_11','red','24V'],['door_pb_stop','t_12','dblue','X1'],['door_pb_start','t_13','red','24V'],['door_pb_start','t_14','dblue','X0'],['door_lamp_run','t_X1','dblue','Y1'],['door_lamp_run','t_X2','black','0V']];
+  const r=.0011;W.forEach(([dv,an,col,lab],i)=>{const a=g.getObjectByName(dv).getObjectByName(an);if(!a)return;const p=new THREE.Vector3();a.getWorldPosition(p);door.worldToLocal(p);
+   const zb=p.z-.007-(i%2)*.0024,xb=.035+i*.0026,yb=.09,yd=p.y-.032-(i%2)*.004;const pts=[p.clone(),new THREE.Vector3(p.x,p.y,zb),new THREE.Vector3(p.x,yd,zb),new THREE.Vector3(xb,yd,zb),new THREE.Vector3(xb,yb,zb)];const M=mat('w_'+col,{color:COL[col],roughness:.45});
+   const wg=new THREE.Group();wg.name='w29_door_'+dv.replace('door_','')+'_'+an;door.add(wg);
+   for(let k=0;k<pts.length-1;k++){const A=pts[k],B=pts[k+1],Ln=A.distanceTo(B);if(Ln<1e-5)continue;const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r,Ln,10),M);c.position.copy(A).add(B).multiplyScalar(.5);c.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),B.clone().sub(A).normalize());wg.add(c);const kk=new THREE.Mesh(new THREE.SphereGeometry(r,10,8),M);kk.position.copy(B);wg.add(kk)}
+   sleeve(wg,new THREE.Vector3(p.x,p.y,p.z-.006),lab,false).rotation.x=Math.PI/2;});
+  // spiral hose look: cable ties on the bundle
+  for(let y=.12;y<.5;y+=.06)box(g,.02,.003,.004,blk(),.042,y,-.024);
+ }else{
  {const o=op(0,.56);pilot(o,0,0,0,'#35d05a','door_lamp_run');legend(o,0,-.025,0,'MOTOR RUN',.048)}
  {const o=op(-.07,.43);const b=pushBtn(o,0,0,0,'#1fa34a','door_pb_start');legend(o,0,-.025,0,'START');contactBlock(b,0,false)}
- {const o=op(.07,.43);const b=pushBtn(o,0,0,0,'#d42a20','door_pb_stop');legend(o,0,-.025,0,'STOP');contactBlock(b,0,true)}
+ {const o=op(.07,.43);const b=pushBtn(o,0,0,0,'#d42a20','door_pb_stop');legend(o,0,-.025,0,'STOP');contactBlock(b,0,true)}}
  // swing handle + lock
  {const [x,y]=L(.262,.40);const h=new THREE.Group();h.position.set(x,y,z);g.add(h);
   box(h,.022,.09,.005,chrome(),0,0,.0025);cylZ(h,.006,.006,.012,chrome(),0,.025,.008,24);box(h,.012,.07,.008,chrome(),0,-.005,.014);
@@ -184,13 +196,34 @@ function tStrip(root,cx,cy,cz){const g=new THREE.Group();g.name='tb29';g.positio
  [x0-.002,-x0+.002].forEach(x=>{box(g,.003,H*1.05,D*1.02,mat('tbEnd',{color:'#e0b400'}),x,0,0)});
  return g}
 
+/* ---------------- ChatGPT GLBs (159) ---------------- */
+const REG=[];
+function load29(){const src=window.EP29GLB||{};const out={};return Promise.all(Object.keys(src).map(k=>new Promise(res=>{try{const b=atob(src[k]),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+ new GLTFLoaderX().parse(u.buffer,'',g=>{g.scene.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true}});out[k]=g.scene;res()},e=>{console.warn('EP29 glb',k,e);res()})}catch(e){console.warn(e);res()}}))).then(()=>out)}
+function place(parent,src,name,x,y,z,sc){const o=src.clone(true);o.name=name;o.position.set(x,y,z);if(sc)o.scale.setScalar(sc);parent.add(o);REG.push(o);return o}
+function sleeve(g,p,txt,vert){const t=text(96,40,[[txt,.5,.55,30,1]],{bg:'#f6f6f2',fg:'#111'});const m=new THREE.Mesh(new THREE.BoxGeometry(vert?.0034:.0075,vert?.0075:.0034,.0034),[mat('slv',{color:'#f6f6f2'}),mat('slv',{color:'#f6f6f2'}),mat('slv',{color:'#f6f6f2'}),mat('slv',{color:'#f6f6f2'}),PM({map:t,roughness:.6}),mat('slv',{color:'#f6f6f2'})]);
+ if(vert){m.material[4].map.center.set(.5,.5);m.material[4].map.rotation=Math.PI/2}m.position.copy(p);g.add(m);return m}
+/* wire from a terminal anchor: out sideways (dx) then vertical to the duct, then back into it */
+function tWire(root,dev,an,col,duct,o){o=o||{};const a=dev.getObjectByName(an);if(!a)return null;const p=new THREE.Vector3();a.getWorldPosition(p);root.worldToLocal(p);
+ const r=.0011,M=mat('w_'+col,{color:COL[col],roughness:.45});const g=new THREE.Group();g.name='w29_'+(o.name||an);root.add(g);
+ const zf=p.z+.003,dx=o.dx||0;const pts=[new THREE.Vector3(p.x,p.y,p.z+.001),new THREE.Vector3(p.x,p.y,zf)];
+ if(dx){pts.push(new THREE.Vector3(p.x+dx,p.y,zf))}
+ const x2=p.x+dx;pts.push(new THREE.Vector3(x2,duct,zf),new THREE.Vector3(x2,duct,-.1));
+ for(let i=0;i<pts.length-1;i++){const A=pts[i],B=pts[i+1],L=A.distanceTo(B);if(L<1e-5)continue;const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r,L,10),M);c.position.copy(A).add(B).multiplyScalar(.5);c.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),B.clone().sub(A).normalize());g.add(c);
+  const k=new THREE.Mesh(new THREE.SphereGeometry(r,10,8),M);k.position.copy(B);g.add(k)}
+ // ferrule + number sleeve
+ const fd=pts[1].clone();const fe=new THREE.Mesh(new THREE.CylinderGeometry(r*1.25,r*1.25,.006,12),zinc());
+ if(dx){fe.rotation.z=Math.PI/2;fe.position.set(p.x+Math.sign(dx)*.003,p.y,zf);}else{fe.position.set(p.x,p.y+Math.sign(duct-p.y)*.003,zf)}g.add(fe);
+ if(o.label){const sp=dx?new THREE.Vector3(p.x+dx*.65,p.y,zf):new THREE.Vector3(p.x,p.y+Math.sign(duct-p.y)*.011,zf);sleeve(g,sp,o.label,!dx)}
+ return g}
+
 /* ---------------- build ---------------- */
 function heroFrom(src,names){/* copy named nodes (+ their detail groups) into a hero object, bottom-centre origin */
  const g=new THREE.Group();src.updateMatrixWorld(true);const B=new THREE.Box3();
  names.forEach(n=>{const o=src.getObjectByName(n);if(!o)return;const c=o.clone(true);o.matrixWorld.decompose(c.position,c.quaternion,c.scale);g.add(c);B.expandByObject(o)});
  const ctr=B.getCenter(new THREE.Vector3());g.children.forEach(c=>{c.position.x-=ctr.x;c.position.y-=B.min.y;c.position.z-=ctr.z});
  const s=.112/(B.max.y-B.min.y);const w=new THREE.Group();w.add(g);g.scale.setScalar(s);g.position.multiplyScalar(1);return w}
-function apply(){const G=window.EP28G;if(!G||!G.panel||G.panel29)return;
+function apply(GL){GL=GL||{};const G=window.EP28G;if(!G||!G.panel||G.panel29)return;
  const P=G.panel.clone(true);P.name='panel29';P.updateMatrixWorld(true);
  const drop=['spd','transformer','switch','ssr','mpcb','vfd','fan','wire_estop','anchor_estop','door_earth_strap_x'];
  drop.forEach(n=>{const o=P.getObjectByName(n);if(o)o.visible=false});
@@ -207,25 +240,40 @@ function apply(){const G=window.EP28G;if(!G||!G.panel||G.panel29)return;
  // remove plc-level LED spheres of the GLB (replaced)
  const plc=P.getObjectByName('plc');plc.traverse(o=>{if(o.isMesh&&/led/.test(o.name))o.visible=false});
  const bb=n=>{const o=P.getObjectByName(n);let best=null,bv=0;o.traverse(q=>{if(!q.isMesh||!q.visible)return;const b=new THREE.Box3().setFromObject(q),s=b.getSize(new THREE.Vector3()),v=s.x*s.y*s.z;if(v>bv){bv=v;best=b}});return best};
- plcFace(P,bb('plc'));contFace(P,bb('contactor'));olFace(P,bb('overload'));
- wires(P,[['isolator',['brown','blue','brown'],.018],['mcb',['brown','blue'],.0085],['smps',['red','black','brown','blue'],.009],['plc',['dblue','dblue','red','black'],.0055],['relay',['dblue','grey'],.0075],['contactor',['brown','black','grey'],.012]],[.07,.221,.389,.549,.74]);
+ let plcM=null,coM=null;
+ if(GL['plc29']){P.getObjectByName('plc').visible=false;plcM=place(P,GL['plc29'],'plc29m',-.085,.424,-.0819)}else plcFace(P,bb('plc'));
+ if(GL['contactor-ol']){['contactor','overload'].forEach(n=>P.getObjectByName(n).visible=false);coM=place(P,GL['contactor-ol'],'contol29m',-.145,.2355,-.049)}else{contFace(P,bb('contactor'));olFace(P,bb('overload'))}
+ P.updateMatrixWorld(true);
+ if(plcM){[['t_SS','dblue','S/S'],['t_X0','dblue','X0'],['t_X1','dblue','X1'],['t_X2','dblue','X2']].forEach(([a,c,l])=>tWire(P,plcM,a,c,.549,{dx:.008,label:l}));
+  [['t_C0','red','24V'],['t_Y0','dblue','Y0'],['t_Y1','dblue','Y1']].forEach(([a,c,l])=>tWire(P,plcM,a,c,.389,{dx:.008,label:l}));}
+ if(coM){[['t_1L1','brown','L1'],['t_3L2','black','L2'],['t_5L3','grey','L3']].forEach(([a,c,l])=>tWire(P,coM,a,c,.389,{label:l}));
+  [['t_A1','grey','A1'],['t_A2','blue','A2']].forEach(([a,c,l])=>tWire(P,coM,a,c,.389,{dx:a=='t_A1'?-.012:.012,label:l}));
+  [['t_13','dblue','13'],['t_14','dblue','14']].forEach(([a,c,l])=>tWire(P,coM,a,c,.389,{dx:a=='t_13'?-.02:.02,label:l}));
+  [['t_95','dblue','95'],['t_96','dblue','X2']].forEach(([a,c,l])=>tWire(P,coM,a,c,.221,{dx:a=='t_95'?-.034:-.028,label:l,name:a}));
+  [['t_U','brown','U'],['t_V','black','V'],['t_W','grey','W']].forEach(([a,c,l])=>tWire(P,coM,a,c,.221,{label:l}));}
+ wires(P,[['isolator',['brown','blue','brown'],.018],['mcb',['brown','blue'],.0085],['smps',['red','black','brown','blue'],.009],['relay',['dblue','grey'],.0075]],[.07,.221,.389,.549,.74]);
  {const b=new THREE.Box3().setFromObject(P.getObjectByName('relay'));}
  tStrip(P,-.09,.143,-.087);
- buildDoor(P.getObjectByName('door'));
+ buildDoor(P.getObjectByName('door'),GL);
  G.panel29=P;
  G.motor29=motor();
  // hero copies
  const H=(names)=>{const w=heroFrom(P,names);return w};
- G.plc29=H(['plc','plc29face']);G.contactor29=H(['contactor','overload','cont29face','ol29face']);
- const pb=(nm,col,nc)=>{const g=new THREE.Group();const b=pushBtn(g,0,.02,0,col,nm);contactBlock(b,0,nc);return g};
- G.pbStart29=pb('hero_pb_start','#1fa34a',false);G.pbStop29=pb('hero_pb_stop','#d42a20',true);
- const lg=new THREE.Group();pilot(lg,0,.02,0,'#35d05a','hero_lamp');G.lamp29=lg;
+ G.plc29=GL['plc29']?(REG.push(GL['plc29']),GL['plc29']):H(['plc','plc29face']);G.contactor29=GL['contactor-ol']?(REG.push(GL['contactor-ol']),GL['contactor-ol']):H(['contactor','overload','cont29face','ol29face']);
+ ['pb-start','pb-stop','lamp-run'].forEach(k=>{if(GL[k])REG.push(GL[k])});
+ G.pbStart29=GL['pb-start'];G.pbStop29=GL['pb-stop'];G.lamp29=GL['lamp-run'];
 }
 function state(s){s=s||{};Object.assign(STATE,s);
  const led=(k,on)=>{const m=MAT['led_'+k];if(m){m.emissiveIntensity=on?2.6:0;m.color.set(on?m.userData.on:'#2a2d30')}};
  ['x0','x1','x2','x3','x4','x5','x6','x7','y0','y1','y2','y3','y4','y5','error'].forEach(k=>led(k,!!s[k]));led('power',s.power!==false);led('run',s.run!==false);
  Object.keys(MAT).filter(k=>/^lens_/.test(k)).forEach(k=>{const m=MAT[k];const on=k==='lens_door_lamp_run'||k==='lens_hero_lamp'?!!s.lamp:false;m.emissiveIntensity=on?2.2:.05});
- const f=MAT.flag;if(f)f.color.set(s.cont?'#2aa148':'#6b7077');}
+ const f=MAT.flag;if(f)f.color.set(s.cont?'#2aa148':'#6b7077');
+ const ledCol={power:'#2bff6a',run:'#2bff6a',error:'#ff3b2f'};
+ REG.forEach(r=>r.traverse(o=>{const n=o.name;let m=/^led_(power|run|error|x\d|y\d)$/.exec(n);
+  if(m){const k=m[1];const on=k=='power'?s.power!==false:k=='run'?s.run!==false:!!s[k];o.traverse(q=>{if(q.isMesh){if(!q.userData.m0){q.userData.m0=q.material;q.material=q.material.clone()}q.material.emissive=new THREE.Color(ledCol[k]||'#ffb020');q.material.emissiveIntensity=on?3:0}})}
+  if(n==='led_lamp'){o.traverse(q=>{if(q.isMesh){if(!q.userData.m0){q.userData.m0=1;q.material=q.material.clone()}q.material.emissive=new THREE.Color('#2bff5a');q.material.emissiveIntensity=s.lamp?2.4:0}})}
+  if(n==='plunger_flag'){o.position.z=s.cont?.0608:.0626}
+  if(n==='cap'){if(o.userData.z0===undefined)o.userData.z0=o.position.z;let p=o.parent;while(p&&!/pb|door_pb/.test(p.name))p=p.parent;const nm=p?p.name:'';o.position.z=o.userData.z0-((/start/.test(nm)&&s.pressStart)||(/stop/.test(nm)&&s.pressStop)?.0015:0)}}));}
 window.EP29DETAIL={apply,state,MAT,STATE};
-if(window.EP28G_READY)window.EP28G_READY=window.EP28G_READY.then(()=>{try{apply();state({})}catch(e){console.warn('EP29 detail',e)}});
+if(window.EP28G_READY)window.EP28G_READY=window.EP28G_READY.then(()=>load29()).then(GL=>{try{apply(GL);state({})}catch(e){console.warn('EP29 detail',e)}});
 })();
