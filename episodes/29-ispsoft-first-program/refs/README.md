@@ -9,3 +9,16 @@
 | DVP14SS211R PLC | [Front photo](https://shuk.com.ar/32844-large_default/dvp14ss211r.jpg) · [Delta outline, section 4.2.2](https://filecenter.deltaww.com/Products/download/06/060301/Manual/DELTA_IA-PLC_DVP-StarterKit-UT-14SS2-A1_OM_EN_20240812.pdf#page=148) | [Delta I/O terminal names](https://filecenter.deltaww.com/Products/download/06/060301/Manual/DELTA_IA-PLC_DVP-StarterKit-UT-14SS2-A1_OM_EN_20240812.pdf#page=149) |
 
 The reference auxiliary block is specifically LADN11P, which carries 13–14 and 21–22. The relay-output PLC has the additional C1 common between Y2 and Y3.
+
+## Rendered reference views
+
+- [contactor-front.png](contactor-front.png)
+- [contactor-three-quarter.png](contactor-three-quarter.png)
+- [overload-terminal-closeup.png](overload-terminal-closeup.png)
+- [pushbutton-start-front.png](pushbutton-start-front.png)
+- [pushbutton-start-rear.png](pushbutton-start-rear.png)
+- [pushbutton-stop-rear.png](pushbutton-stop-rear.png)
+- [pushbutton-stop-three-quarter.png](pushbutton-stop-three-quarter.png)
+- [plc-front.png](plc-front.png)
+- [plc-three-quarter.png](plc-three-quarter.png)
+- [plc-terminal-closeup.png](plc-terminal-closeup.png)
