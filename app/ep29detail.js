@@ -19,7 +19,7 @@ const plane=(p,w,h,tex,x,y,z,o)=>mesh(new THREE.PlaneGeometry(w,h),PM(Object.ass
 function screw(p,x,y,z,r){const g=new THREE.Group();g.position.set(x,y,z);p.add(g);const h=cylZ(g,r,r,r*.5,zinc(),0,0,r*.25,20);
  const s1=box(g,r*1.5,r*.28,r*.3,dgrey(),0,0,r*.52);const s2=box(g,r*.28,r*1.5,r*.3,dgrey(),0,0,r*.52);return g}
 function text(w,h,lines,o){o=o||{};return cvT(w,h,(x,W,H)=>{if(o.bg){x.fillStyle=o.bg;x.fillRect(0,0,W,H)}else x.clearRect(0,0,W,H);
- x.fillStyle=o.fg||'#111';x.textAlign=o.align||'center';x.textBaseline='middle';lines.forEach(([t,xx,yy,sz,b])=>{x.font=`${b?'bold ':''}${sz}px Arial`;x.fillText(t,xx*W,yy*H)})})}
+ x.fillStyle=o.fg||'#111';x.textAlign=o.align||'center';x.textBaseline='middle';lines.forEach(([t,xx,yy,sz,b])=>{x.font=`${b?'bold ':''}${sz}px Arial`;const mw=x.measureText(t).width,lim=W*(lines.length>1&&o.cols?.9/lines.length:.92);if(mw>lim){sz=sz*lim/mw;x.font=`${b?'bold ':''}${sz}px Arial`}x.fillText(t,xx*W,yy*H)})})}
 const emis=(name,color)=>{const m=mat('led_'+name,{color:'#2a2d30',emissive:color,emissiveIntensity:0,roughness:.3,clearcoat:.8});m.userData.on=color;return m};
 const STATE={};
 
@@ -60,9 +60,10 @@ function buildDoor(door){/* hide original furniture */
   c.fillStyle='#111';c.beginPath();c.moveTo(W*.53,64);c.lineTo(W*.44,H*.43);c.lineTo(W*.51,H*.43);c.lineTo(W*.46,H*.58);c.lineTo(W*.58,H*.37);c.lineTo(W*.51,H*.37);c.lineTo(W*.57,64);c.fill();
   c.font='bold 34px Arial';c.textAlign='center';c.fillText('DANGER 415 V',W/2,H*.84)}),x,y,z+.0008,{transparent:false})}
  // RUN lamp + START / STOP
- {const [x,y]=L(0,.53);pilot(g,x,y,z,'#35d05a','door_lamp_run');legend(g,x,y-.025,z,'MOTOR RUN',.046)}
- {const [x,y]=L(-.055,.43);const b=pushBtn(g,x,y,z,'#1fa34a','door_pb_start');legend(g,x,y-.025,z,'START');contactBlock(b,0,false)}
- {const [x,y]=L(.055,.43);const b=pushBtn(g,x,y,z,'#d42a20','door_pb_stop');legend(g,x,y-.025,z,'STOP');contactBlock(b,0,true)}
+ const op=(wx,wy)=>{const [x,y]=L(wx,wy);const o=new THREE.Group();o.position.set(x,y,z);o.scale.setScalar(1.6);g.add(o);return o};
+ {const o=op(0,.56);pilot(o,0,0,0,'#35d05a','door_lamp_run');legend(o,0,-.025,0,'MOTOR RUN',.048)}
+ {const o=op(-.07,.43);const b=pushBtn(o,0,0,0,'#1fa34a','door_pb_start');legend(o,0,-.025,0,'START');contactBlock(b,0,false)}
+ {const o=op(.07,.43);const b=pushBtn(o,0,0,0,'#d42a20','door_pb_stop');legend(o,0,-.025,0,'STOP');contactBlock(b,0,true)}
  // swing handle + lock
  {const [x,y]=L(.262,.40);const h=new THREE.Group();h.position.set(x,y,z);g.add(h);
   box(h,.022,.09,.005,chrome(),0,0,.0025);cylZ(h,.006,.006,.012,chrome(),0,.025,.008,24);box(h,.012,.07,.008,chrome(),0,-.005,.014);
@@ -78,7 +79,7 @@ function plcFace(p,b){const w=b.max.x-b.min.x,h=b.max.y-b.min.y,cx=(b.min.x+b.ma
  const lt=['S/S','X0','X1','X2','X3','X4','X5','X6','X7'],lb=['+24V','0V','C0','Y0','Y1','Y2','Y3','Y4','Y5'];
  [[1,lt],[-1,lb]].forEach(([s,labs])=>{const yy=s*h*.4;box(g,w*.94,h*.16,u*.16,tbM,0,yy,u*.08);
   const n=labs.length,pw=w*.9/n;for(let i=0;i<n;i++){const xx=-w*.45+pw*(i+.5);box(g,pw*.82,h*.075,u*.02,mat('plcWin',{color:'#121416',roughness:.7}),xx,yy-s*h*.02,u*.165);screw(g,xx,yy-s*h*.02,u*.17,pw*.32)}
-  plane(g,w*.92,h*.045,text(512,48,labs.map((t,i)=>[t,(i+.5)/n,.5,26,1]),{fg:'#f2f2f2'}),0,yy+s*h*.058,u*.161,{transparent:true})});
+  plane(g,w*.92,h*.045,text(512,48,labs.map((t,i)=>[t,(i+.5)/n,.5,26,1]),{fg:'#f2f2f2',cols:1}),0,yy+s*h*.058,u*.161,{transparent:true})});
  // model label
  plane(g,w*.8,h*.07,text(512,64,[['DVP14SS2',.5,.5,46,1]],{fg:'#2a2d30'}),0,h*.235,.0018);
  // LED window
@@ -87,11 +88,11 @@ function plcFace(p,b){const w=b.max.x-b.min.x,h=b.max.y-b.min.y,cx=(b.min.x+b.ma
  const lw=new THREE.Group();lw.name='plc29leds';g.add(lw);
  rows.forEach((r,ri)=>{const yy=h*(.155-ri*.075);r.forEach((nm,i)=>{const n=r.length,xx=-w*.38+w*.76*(i+.5)/n;const m=emis(nm.toLowerCase(),cols[nm]||(ri==1?'#ffb020':'#ffb020'));
   const l=box(lw,Math.min(w*.05,.0032),h*.018,.0012,m,xx,yy,.0035);l.name='plcled_'+nm.toLowerCase();});
-  plane(g,w*.8,h*.03,text(512,40,r.map((t,i)=>[t,(i+.5)/r.length,.5,ri?26:22,1]),{fg:'#c9ced3'}),0,yy-h*.026,.0031)});
+  plane(g,w*.8,h*.03,text(512,40,r.map((t,i)=>[t,(i+.5)/r.length,.5,ri?26:22,1]),{fg:'#c9ced3',cols:1}),0,yy-h*.026,.0031)});
  // lower cover + RUN/STOP + COM
  box(g,w*.86,h*.17,.003,mat('plcCov',{color:'#c9cac6',roughness:.45}),0,-h*.165,.0024);
  box(g,w*.2,h*.05,.002,blk(),-w*.2,-h*.15,.0042);const sl=box(g,w*.08,h*.035,.003,mat('plcSl',{color:'#e9e9e6'}),-w*.25,-h*.15,.0055);sl.name='plc29_runstop';
- plane(g,w*.36,h*.03,text(256,32,[['RUN',.25,.5,22,1],['STOP',.75,.5,22,1]],{fg:'#333'}),-w*.2,-h*.195,.0043);
+ plane(g,w*.36,h*.03,text(256,32,[['RUN',.25,.5,22,1],['STOP',.75,.5,22,1]],{fg:'#333',cols:1}),-w*.2,-h*.195,.0043);
  cylZ(g,w*.09,w*.09,.002,blk(),w*.22,-h*.155,.0043,32);for(let i=0;i<6;i++){const a=i/6*Math.PI*2;cylZ(g,w*.008,w*.008,.0012,zinc(),w*.22+Math.cos(a)*w*.05,-h*.155+Math.sin(a)*w*.05,.0053,8)}
  plane(g,w*.2,h*.025,text(128,32,[['COM1',.5,.5,22,1]],{fg:'#333'}),w*.22,-h*.205,.0043);
  return g}
@@ -102,7 +103,7 @@ function contFace(p,b){const w=b.max.x-b.min.x,h=b.max.y-b.min.y,cx=(b.min.x+b.m
  const win=mat('contWin',{color:'#16181a',roughness:.7});
  [[1,['1/L1','3/L2','5/L3','A1']],[-1,['2/T1','4/T2','6/T3','A2']]].forEach(([s,labs])=>{const yy=s*h*.38;box(g,w*.94,h*.2,.008,mat('contTB',{color:'#d8d9d5',roughness:.5}),0,yy,.004);
   labs.forEach((t,i)=>{const xx=-w*.33+w*.66*i/3;box(g,w*.16,h*.11,.002,win,xx,yy,.0085);screw(g,xx,yy,.0092,w*.055)});
-  plane(g,w*.9,h*.06,text(512,48,labs.map((t,i)=>[t,(.17+.66*i/3),.5,28,1]),{fg:'#333'}),0,yy-s*h*.12,.0083)});
+  plane(g,w*.9,h*.06,text(512,48,labs.map((t,i)=>[t,(.17+.66*i/3),.5,28,1]),{fg:'#333',cols:1}),0,yy-s*h*.12,.0083)});
  // aux contact block on the front
  const ax=box(g,w*.66,h*.26,.012,mat('aux',{color:'#efefec',roughness:.45}),0,h*.05,.008);
  plane(g,w*.6,h*.08,text(512,64,[['13 NO    21 NC',.5,.5,36,1]],{fg:'#333'}),0,h*.13,.0142);
@@ -120,7 +121,7 @@ function olFace(p,b){const w=b.max.x-b.min.x,h=b.max.y-b.min.y,cx=(b.min.x+b.max
  // RESET (blue) + STOP/test (red) buttons
  cylZ(g,h*.14,h*.14,.006,mat('olRes',{color:'#1b5fb0',roughness:.3,clearcoat:.8}),w*.14,0,.004,32);
  cylZ(g,h*.1,h*.1,.006,mat('olStop',{color:'#c62a22',roughness:.3,clearcoat:.8}),w*.34,0,.004,32);
- plane(g,w*.5,h*.16,text(256,40,[['RESET',.3,.5,22,1],['STOP',.75,.5,22,1]],{fg:'#333'}),w*.22,-h*.32,.0018);
+ plane(g,w*.5,h*.16,text(256,40,[['RESET',.3,.5,22,1],['STOP',.75,.5,22,1]],{fg:'#333',cols:1}),w*.22,-h*.32,.0018);
  // trip window
  box(g,w*.08,h*.12,.0015,mat('olTrip',{color:'#9fe0a8'}),w*.04,h*.3,.0024).name='ol29_trip';
  plane(g,w*.6,h*.14,text(256,40,[['95 96  97 98',.5,.5,24,1]],{fg:'#444'}),-w*.05,h*.34,.0018);
@@ -164,6 +165,25 @@ function wires(root,specs,ductY){const mats={};const M=c=>mats[c]||(mats[c]=new 
     const hh=new THREE.Mesh(G,M(c));hh.rotation.x=Math.PI/2;const zd=-.1;hh.scale.set(r,zf-zd,r);hh.position.set(x,dy,(zf+zd)/2);grp.add(hh);
     const sl=new THREE.Mesh(Gb,sm);sl.scale.set(r*3.4,.007,r*3.4);sl.position.set(x,y0+dir*.008,zf);grp.add(sl)}}});return grp}
 
+/* ---------------- compact terminal strip ---------------- */
+function tStrip(root,cx,cy,cz){const g=new THREE.Group();g.name='tb29';g.position.set(cx,cy,cz);root.add(g);
+ const labs=['L','N','PE','24V','0V','X0','X1','X2','Y0','U','V','W'];const pw=.0062,H=.045,D=.04;const n=labs.length;const x0=-(n*pw)/2;
+ const grey=mat('tbG',{color:'#a9aeb2',roughness:.55}),gy=mat('tbGY',{color:'#7fb24a',roughness:.5}),blu=mat('tbB',{color:'#5b8fd0',roughness:.5});
+ box(g,n*pw+.03,.035,.008,zinc(),0,0,-D/2-.004);                     // DIN rail
+ const wc={L:'brown',N:'blue','24V':'red','0V':'black',X0:'dblue',X1:'dblue',X2:'dblue',Y0:'dblue',U:'brown',V:'black',W:'grey',PE:'gy'};
+ const mats={};const M=c=>mats[c]||(mats[c]=new THREE.MeshStandardMaterial({color:COL[c],roughness:.5}));const G=new THREE.CylinderGeometry(1,1,1,8);
+ labs.forEach((t,i)=>{const x=x0+pw*(i+.5);const m=t=='PE'?gy:(t=='N'?blu:grey);
+  box(g,pw*.92,H,D,m,x,0,0);box(g,pw*.92,H*.3,D*.25,m,x,H*.18,D*.55);box(g,pw*.92,H*.3,D*.25,m,x,-H*.18,D*.55);
+  [1,-1].forEach(s=>{box(g,pw*.6,pw*.6,.004,mat('tbHole',{color:'#202326'}),x,s*H*.36,D/2+.001);screw(g,x,s*H*.18,D*.68,pw*.3)});
+  // marker
+  box(g,pw*.8,.008,.004,mat('tbMk',{color:'#f4f4f0'}),x,0,D/2+.002);
+  plane(g,pw*.78,.0075,text(64,72,[[t,.5,.5,t.length>2?26:34,1]],{fg:'#111'}),x,0,D/2+.0042,{transparent:false});
+  // wire up into duct, field wire down
+  const c=wc[t];const v=new THREE.Mesh(G,M(c));v.scale.set(.0012,.05,.0012);v.position.set(x,H*.5+.025,D*.4);g.add(v);
+  const d=new THREE.Mesh(G,M(c));d.scale.set(.0012,.04,.0012);d.position.set(x,-H*.5-.02,D*.4);g.add(d);});
+ [x0-.002,-x0+.002].forEach(x=>{box(g,.003,H*1.05,D*1.02,mat('tbEnd',{color:'#e0b400'}),x,0,0)});
+ return g}
+
 /* ---------------- build ---------------- */
 function heroFrom(src,names){/* copy named nodes (+ their detail groups) into a hero object, bottom-centre origin */
  const g=new THREE.Group();src.updateMatrixWorld(true);const B=new THREE.Box3();
@@ -179,12 +199,18 @@ function apply(){const G=window.EP28G;if(!G||!G.panel||G.panel29)return;
   if(o.isMesh&&o.geometry&&o.geometry.type==='BoxGeometry'&&o.geometry.parameters.width===1&&o.geometry.parameters.height===1)o.visible=false});
  // ethernet switch from EP28PROC might be attached by name 'switch' elsewhere
  P.traverse(o=>{if(o.name==='switch')o.visible=false});
+ // GLB wiring: merged plate wiring + named runs off (only short device drops remain)
+ const plate=P.getObjectByName('plate');plate.children.forEach(o=>{if(/^(brown|white|sky|blue|contact)/.test(o.name))o.visible=false});
+ P.traverse(o=>{if(/^wire_/.test(o.name))o.visible=false});
+ const tb=P.getObjectByName('tb');tb.visible=false;
  P.updateMatrixWorld(true);
  // remove plc-level LED spheres of the GLB (replaced)
  const plc=P.getObjectByName('plc');plc.traverse(o=>{if(o.isMesh&&/led/.test(o.name))o.visible=false});
  const bb=n=>{const o=P.getObjectByName(n);let best=null,bv=0;o.traverse(q=>{if(!q.isMesh||!q.visible)return;const b=new THREE.Box3().setFromObject(q),s=b.getSize(new THREE.Vector3()),v=s.x*s.y*s.z;if(v>bv){bv=v;best=b}});return best};
  plcFace(P,bb('plc'));contFace(P,bb('contactor'));olFace(P,bb('overload'));
- wires(P,[['isolator',['brown','blue','brown'],.018],['mcb',['brown','blue'],.0085],['smps',['red','black','brown','blue'],.009],['plc',['dblue','dblue','red','black'],.0055],['relay',['dblue','grey'],.0075],['contactor',['brown','black','grey'],.012],['tb',['dblue','dblue','red','black','dblue','gy'],.0065]],[.07,.221,.389,.549,.74]);
+ wires(P,[['isolator',['brown','blue','brown'],.018],['mcb',['brown','blue'],.0085],['smps',['red','black','brown','blue'],.009],['plc',['dblue','dblue','red','black'],.0055],['relay',['dblue','grey'],.0075],['contactor',['brown','black','grey'],.012]],[.07,.221,.389,.549,.74]);
+ {const b=new THREE.Box3().setFromObject(P.getObjectByName('relay'));}
+ tStrip(P,-.09,.143,-.087);
  buildDoor(P.getObjectByName('door'));
  G.panel29=P;
  G.motor29=motor();
