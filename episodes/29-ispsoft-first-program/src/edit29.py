@@ -1,6 +1,8 @@
 """EP29 screen-clip edit: per paragraph, map narration time -> clip time (piecewise), zoom windows, PIP for 3D.
 Window = (x, y, w) in source pixels (h = w*9/16). Pieces: (narr_a, narr_b, clip, src_a, src_b, win_from, win_to)."""
 import subprocess, os, sys, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from remap29 import R
 U = '/mnt/user-data/uploads/'
 C = {'c1': 'eb713218-2026-12-12_13-10-54.mp4', 'c2': '54d60e66-2026-12-12_22-50-39.mp4', 'c3a': '1c314e33-2026-12-13_11-22-56.mp4',
      'c3b': '30a4c4d3-2026-12-13_11-23-21.mp4', 'c3c': '0fc508a7-2026-12-13_11-26-27.mp4', 'c3d': '0171cbd6-2026-12-13_11-27-28.mp4',
@@ -57,6 +59,7 @@ def zexpr(w1, w2, dz):
 
 def piece(i, k, pc):
     na, nb, clip, sa, sb, w1, w2 = pc
+    na, nb = R(na), R(nb)
     dur = nb - na; out = f'{OUT}/p{k:02d}_{i:02d}.mp4'
     if clip == 'img':
         vf = (f"crop=iw:ih*0.42:0:ih*0.58,scale=1820:-1,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=#0f172a,loop=-1:1,fps=30,"
