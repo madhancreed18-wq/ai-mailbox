@@ -1,0 +1,183 @@
+start,end,event,note
+7.14,7.88,ISPSoft,Direct ASR phrase match near script position
+11.42,11.58,START,ASR aligned
+11.58,11.86,STOP,ASR aligned
+12.84,14.06,Download,Includes interpolated boundary
+14.92,16.02,simulator,Includes interpolated boundary
+21.54,22.64,mistake,Includes interpolated boundary
+23.53,23.62,Download_2,Includes interpolated boundary
+23.73,23.79,deltaww,Includes interpolated boundary
+24.56,25.00,Downloads,Direct ASR phrase match near script position
+26.58,27.44,ISPSoft_2,Direct ASR phrase match near script position
+28.66,29.30,ISPSoft_3,Direct ASR phrase match near script position
+34.00,34.64,COMMGR,Direct ASR phrase match near script position
+39.54,40.25,Download_3,Includes interpolated boundary
+40.61,41.32,Download_4,Includes interpolated boundary
+41.90,42.86,COMMGR_2,Direct ASR phrase match near script position
+43.76,44.56,COMMGR_3,ASR aligned
+46.54,47.42,COMMGR_4,ASR aligned
+47.42,49.02,Communication Manager,Includes interpolated boundary
+49.02,49.72,ISPSoft_4,ASR aligned
+51.78,52.38,COMMGR_5,ASR aligned
+52.84,53.24,USB,Direct ASR phrase match near script position
+54.08,54.48,simulator_2,Direct ASR phrase match near script position
+61.09,61.58,extract,Includes interpolated boundary
+63.39,63.60,RUN,Includes interpolated boundary
+64.29,64.71,Install,Includes interpolated boundary
+66.31,66.80,ISPSoft_5,Includes interpolated boundary
+67.71,68.13,Install_2,Includes interpolated boundary
+68.40,69.10,HWCONFIG,Includes interpolated boundary
+70.36,70.77,Install_3,Includes interpolated boundary
+73.00,73.35,COMMGR_6,Includes interpolated boundary
+74.95,75.37,Install_4,Includes interpolated boundary
+76.49,76.90,Finish,Includes interpolated boundary
+80.11,80.53,pachai,Includes interpolated boundary
+80.53,80.87,START_2,Includes interpolated boundary
+81.64,81.92,STOP_2,Includes interpolated boundary
+83.10,83.66,overload,Includes interpolated boundary
+84.98,85.68,running lamp,Includes interpolated boundary
+85.68,86.42,START_3,Direct ASR phrase match near script position
+89.42,89.82,STOP_3,Direct ASR phrase match near script position
+90.94,91.50,overload_2,ASR aligned
+93.12,93.76,I O list,ASR aligned
+93.76,94.50,START_4,Direct ASR phrase match near script position
+94.92,95.42,X zero,Includes interpolated boundary
+95.42,96.00,STOP_4,Direct ASR phrase match near script position
+96.42,96.92,X one,Includes interpolated boundary
+96.92,97.58,overload_3,Direct ASR phrase match near script position
+97.98,98.78,X two,Includes interpolated boundary
+99.44,100.02,Y zero,Includes interpolated boundary
+100.94,101.70,Y one,Includes interpolated boundary
+101.70,102.32,running lamp_2,Direct ASR phrase match near script position
+107.68,108.04,STOP_5,Direct ASR phrase match near script position
+108.48,108.96,NC,ASR aligned
+110.20,110.60,X one_2,Includes interpolated boundary
+115.56,116.10,overload_4,ASR aligned
+116.48,116.78,NC_2,ASR aligned
+119.00,120.00,twist,ASR aligned
+120.58,121.21,ISPSoft_6,ASR aligned
+121.98,135.10,"File, New",Includes interpolated boundary
+152.31,152.33,DVP,Includes interpolated boundary
+152.36,152.38,SS two,Includes interpolated boundary
+152.46,152.47,DVP_2,Includes interpolated boundary
+152.50,152.53,SS two_2,Includes interpolated boundary
+152.53,152.55,SS two_3,Includes interpolated boundary
+152.55,152.58,series,Includes interpolated boundary
+152.66,152.70,Download_5,Includes interpolated boundary
+152.94,153.01,Device Comment List,Includes interpolated boundary
+152.96,152.99,Comment,Includes interpolated boundary
+153.07,153.10,Comment_2,Includes interpolated boundary
+153.10,153.17,Used Device Report,Includes interpolated boundary
+153.32,153.35,SS two_4,Includes interpolated boundary
+153.49,153.52,Tasks,Includes interpolated boundary
+153.56,153.58,RUN_2,Includes interpolated boundary
+153.61,153.67,Global Symbols,Includes interpolated boundary
+153.67,153.71,Main Table,Includes interpolated boundary
+153.82,153.86,Programs,Includes interpolated boundary
+155.14,156.06,Device Monitor Table,ASR aligned
+157.54,158.98,Main Table_2,Includes interpolated boundary
+160.54,160.92,Add Symbol,Direct ASR phrase match near script position
+161.36,161.94,Identifier,Direct ASR phrase match near script position
+162.26,162.42,START_5,Direct ASR phrase match near script position
+163.92,164.84,X zero_2,Includes interpolated boundary
+165.44,165.62,BOOL,ASR aligned
+167.00,167.68,Comment_3,ASR aligned
+167.78,167.89,START_6,Includes interpolated boundary
+168.12,168.20,STOP_6,Includes interpolated boundary
+168.25,168.35,X one_3,Includes interpolated boundary
+168.48,168.58,X two_2,Includes interpolated boundary
+168.81,168.88,RUN_3,Includes interpolated boundary
+168.88,169.00,Y zero_2,Includes interpolated boundary
+169.00,169.23,Motor Status,Includes interpolated boundary
+169.23,169.34,Y one_2,Includes interpolated boundary
+169.82,169.99,X zero_3,Includes interpolated boundary
+170.28,170.39,START_7,Includes interpolated boundary
+171.88,172.09,Programs_2,Includes interpolated boundary
+172.74,172.99,Ladder Diagram,Includes interpolated boundary
+173.26,173.37,START_8,Includes interpolated boundary
+173.41,173.64,normally open,Includes interpolated boundary
+173.89,173.98,STOP_7,Includes interpolated boundary
+174.54,174.61,RUN_4,Includes interpolated boundary
+174.79,174.96,series_2,Includes interpolated boundary
+175.82,175.93,START_9,Includes interpolated boundary
+176.49,176.62,seal in,Includes interpolated boundary
+176.62,183.96,START_10,ASR aligned
+185.06,186.16,parallel,Includes interpolated boundary
+186.85,187.26,RUN_5,Includes interpolated boundary
+199.22,199.64,RUN_6,Includes interpolated boundary
+200.46,201.56,parallel_2,Includes interpolated boundary
+201.56,203.07,Motor Status_2,Includes interpolated boundary
+207.20,208.16,Compile,Includes interpolated boundary
+209.67,210.64,Compile_2,Includes interpolated boundary
+211.74,212.97,zero errors,Includes interpolated boundary
+225.07,226.31,simulator_3,Includes interpolated boundary
+227.96,228.70,COMMGR_7,Direct ASR phrase match near script position
+229.42,230.40,Add driver,Direct ASR phrase match near script position
+231.22,231.68,simulator_4,Direct ASR phrase match near script position
+232.36,232.84,simulator_5,Direct ASR phrase match near script position
+233.48,233.92,DVP_3,Direct ASR phrase match near script position
+234.72,235.35,SS two_5,Includes interpolated boundary
+235.35,235.92,series_3,Includes interpolated boundary
+236.58,237.06,Start_COMMGR,Includes interpolated boundary
+237.06,238.04,ISPSoft_7,ASR aligned
+241.38,242.00,ten zero six one,Includes interpolated boundary
+243.38,244.20,COMMGR_8,ASR aligned
+244.94,245.57,START_12,ASR aligned
+246.20,246.76,Download_6,Includes interpolated boundary
+247.26,247.75,PC to PLC,Includes interpolated boundary
+248.11,248.32,RUN_7,Includes interpolated boundary
+249.38,249.94,pachai_2,Includes interpolated boundary
+258.70,258.74,STOP_8,Includes interpolated boundary
+258.97,259.03,STOP_9,Includes interpolated boundary
+259.03,259.05,NC_3,Includes interpolated boundary
+259.20,259.31,simulator_6,Includes interpolated boundary
+261.24,261.59,STOP_10,Includes interpolated boundary
+262.03,262.20,NC_4,Includes interpolated boundary
+263.34,263.78,X one_4,Includes interpolated boundary
+264.74,264.92,NC_5,Includes interpolated boundary
+268.07,268.59,START_13,Includes interpolated boundary
+271.11,272.00,mistake_2,Includes interpolated boundary
+272.00,272.12,STOP_11,Direct ASR phrase match near script position
+272.67,273.63,normally open_2,ASR aligned
+274.66,275.30,Download_7,Includes interpolated boundary
+278.02,278.77,Set MPU X On Off,Includes interpolated boundary
+286.52,286.54,Set On,Includes interpolated boundary
+286.54,286.56,Set Off,Includes interpolated boundary
+288.10,288.24,STOP_12,Direct ASR phrase match near script position
+289.33,289.78,Set On_2,Includes interpolated boundary
+290.23,290.25,Set On_3,Includes interpolated boundary
+290.26,290.27,NC_6,Includes interpolated boundary
+290.31,290.32,START_14,Includes interpolated boundary
+290.33,290.35,Set On_4,Includes interpolated boundary
+290.36,290.38,Set Off_2,Includes interpolated boundary
+290.39,290.40,RUN_8,Includes interpolated boundary
+290.43,290.44,START_15,Includes interpolated boundary
+290.46,290.48,seal in_2,Includes interpolated boundary
+290.50,290.51,STOP_13,Includes interpolated boundary
+290.52,290.54,Set Off_3,Includes interpolated boundary
+290.54,290.55,STOP_14,Includes interpolated boundary
+290.60,290.62,Set On_5,Includes interpolated boundary
+304.30,305.71,overload_5,Includes interpolated boundary
+309.80,318.70,Set Off_4,Includes interpolated boundary
+323.02,323.57,Comment_4,Includes interpolated boundary
+325.73,326.45,overload_6,Includes interpolated boundary
+329.30,329.35,START_16,Includes interpolated boundary
+329.39,329.44,START_17,Includes interpolated boundary
+329.66,329.72,safety,Includes interpolated boundary
+329.81,329.88,COMMGR_9,Includes interpolated boundary
+329.88,329.97,simulator_7,Includes interpolated boundary
+330.03,330.06,USB_2,Includes interpolated boundary
+330.52,330.59,Download_8,Includes interpolated boundary
+330.59,330.62,RUN_9,Includes interpolated boundary
+330.62,330.67,START_18,Includes interpolated boundary
+330.74,331.06,X zero_4,Includes interpolated boundary
+331.50,331.84,Y zero_3,Includes interpolated boundary
+345.55,348.04,Download_9,Includes interpolated boundary
+348.04,348.05,Install_5,ASR aligned
+348.08,348.10,seal in_3,Includes interpolated boundary
+348.10,348.11,NC_7,Includes interpolated boundary
+348.11,348.12,STOP_15,Includes interpolated boundary
+348.13,348.14,twist_2,Includes interpolated boundary
+348.14,348.15,simulator_8,Includes interpolated boundary
+348.50,348.52,star delta,Includes interpolated boundary
+352.78,353.30,subscribe,Includes interpolated boundary
