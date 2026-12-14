@@ -18,4 +18,6 @@ All 1920×1080, 30 fps. Audio track present but is system sound only → muted i
 | clip05-08_ladder | 74067c35-2026-12-13_11-53-08 | 310 s | Programs → create POU (Ladder) → rung: Start_PB NO, **Stop_PB NC**, OL_Trip NO → Motor_Run coil, Motor_Status parallel coil, Motor_Run seal-in → compile 0 errors | Stop_PB is NC here = the "wrong way" |
 | clip09_simulator | 3b992b9d-2026-12-13_23-33-42 | 186 s | COMMGR add driver (Type Simulator, DVP SS2) → ISPSoft Communication Setting → download → RUN → monitor (NC version: contact passes with nothing pressed = wrong) → edit Stop_PB to NO → download → Set On X1, X2 → Set On/Off Start → seal-in holds → Stop Set Off → motor off → Stop back On → stays off | Contains the full **wrong way → right way** moment ✓ |
 
-Missing: clip10_overload (OL_Trip Set Off while running), clip11_real_plc (optional).
+| clip10_overload | e2d730e6-2026-12-14_10-22-12 | 31 s | Running → OL_Trip Set Off → motor off → hover tooltips (X2 OL_Trip Motor Trip, Y0 Motor_Run) → OL_Trip Set On → stays off → Start pulse → runs | ✓ |
+
+clip11_real_plc: owner has no PLC → skipped; real-PLC paragraph uses the 3D panel.
