@@ -21,3 +21,5 @@ All 1920×1080, 30 fps. Audio track present but is system sound only → muted i
 | clip10_overload | e2d730e6-2026-12-14_10-22-12 | 31 s | Running → OL_Trip Set Off → motor off → hover tooltips (X2 OL_Trip Motor Trip, Y0 Motor_Run) → OL_Trip Set On → stays off → Start pulse → runs | ✓ |
 
 clip11_real_plc: owner has no PLC → skipped; real-PLC paragraph uses the 3D panel.
+
+Note (owner, 2026-12-14): X inputs could be Set On/Off only after enabling the toolbar button **"Set MPU X On/Off"** (in clip09_simulator). Zoom + highlight that click in the edit. Do NOT explain Force in the video.
