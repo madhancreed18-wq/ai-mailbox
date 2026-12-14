@@ -271,9 +271,10 @@ function state(s){s=s||{};Object.assign(STATE,s);
  const ledCol={power:'#2bff6a',run:'#2bff6a',error:'#ff3b2f'};
  REG.forEach(r=>r.traverse(o=>{const n=o.name;let m=/^led_(power|run|error|x\d|y\d)$/.exec(n);
   if(m){const k=m[1];const on=k=='power'?s.power!==false:k=='run'?s.run!==false:!!s[k];o.traverse(q=>{if(q.isMesh){if(!q.userData.m0){q.userData.m0=q.material;q.material=q.material.clone()}q.material.emissive=new THREE.Color(ledCol[k]||'#ffb020');q.material.emissiveIntensity=on?3:0}})}
-  if(n==='led_lamp'){o.traverse(q=>{if(q.isMesh){if(!q.userData.m0){q.userData.m0=1;q.material=q.material.clone()}q.material.emissive=new THREE.Color('#2bff5a');q.material.emissiveIntensity=s.lamp?2.4:0}})}
+  if(n==='led_lamp'){o.traverse(q=>{if(q.isMesh){if(!q.userData.m0){q.userData.m0=1;q.material=q.material.clone();q.userData.c0=q.material.color.clone()}q.material.emissive=new THREE.Color('#12b83c');q.material.emissiveIntensity=s.lamp?1.8:0;q.material.color.copy(s.lamp?new THREE.Color('#2fd45a'):q.userData.c0)}})}
   if(n==='plunger_flag'){o.position.z=s.cont?.0608:.0626}
+  if(n==='ol_reset'){if(o.userData.z0===undefined)o.userData.z0=o.position.z;o.position.z=o.userData.z0+(s.trip?.002:0)}
   if(n==='cap'){if(o.userData.z0===undefined)o.userData.z0=o.position.z;let p=o.parent;while(p&&!/pb|door_pb/.test(p.name))p=p.parent;const nm=p?p.name:'';o.position.z=o.userData.z0-((/start/.test(nm)&&s.pressStart)||(/stop/.test(nm)&&s.pressStop)?.0015:0)}}));}
-window.EP29DETAIL={apply,state,MAT,STATE};
+window.EP29DETAIL={apply,state,MAT,STATE,REG};
 if(window.EP28G_READY)window.EP28G_READY=window.EP28G_READY.then(()=>load29()).then(GL=>{try{apply(GL);state({})}catch(e){console.warn('EP29 detail',e)}});
 })();

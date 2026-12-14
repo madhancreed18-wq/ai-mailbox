@@ -1,0 +1,5 @@
+{"headline":"FIRST PLC PROGRAM • ISPSOFT","chip":"PRACTICAL SERIES • PART 2","board_title":"STOP BUTTON?","board_lines":["NO?","NC?","X1 ON?"],
+ "devices":[
+  {"png":"dev-ladder.png","box":[575,250,1265,480],"label":"","label_xy":[0,0]},
+  {"png":"dev-plc.png","box":[600,490,800,712],"label":"","label_xy":[0,0]},
+  {"png":"dev-nc.png","box":[880,540,1250,712],"label":"NC 11-12","label_xy":[1065,512]}]}
