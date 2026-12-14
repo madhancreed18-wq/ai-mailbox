@@ -18,10 +18,8 @@ for k in range(20):
 open(f'{O}/list.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
 T = B[-1]
 # progress bar (thin, bottom) + chapter ticks
-ticks = ''.join(f",drawbox=x={int(b / T * 1920)}:y=1072:w=3:h=8:color=white@0.8:t=fill" for b in B[1:-1])
-run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{O}/list.txt', '-vf',
-     f"drawbox=x=0:y=1072:w=1920:h=8:color=black@0.35:t=fill,drawbox=x=0:y=1072:w='t/{T}*1920':h=8:color=#facc15:t=fill{ticks}",
-     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', f'{O}/v.mp4'])
+# no progress bar (owner: not wanted)
+run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{O}/list.txt', '-c', 'copy', f'{O}/v.mp4'])
 run(['python3', f'{EP}/src/sfx29.py', f'{O}/v.mp4', f'{EP}/recording-ep29/sentences-fixed.txt', f'{EP}/ep29.wav', f'{O}/a.mp4'])
 run(['python3', REPO + '/tools/musicmix.py', f'{O}/a.mp4', REPO + '/assets/brand/music/bg-technology-atlasaudio-631954.mp3', f'{O}/m.mp4', '-22', '3'])
 run(['python3', REPO + '/tools/add_intro.py', f'{O}/m.mp4', f'{O}/i.mp4', '--at', '21.58'])

@@ -21,7 +21,16 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
  motor=EP28G.motor29.clone(true);motor.scale.setScalar(1.7);motor.position.set(.72,.595,.18);motor.rotation.y=-.5;S.add(motor);motor.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
  shaftG=motor.getObjectByName('shaft');
  // coupling disc with marker so the spin reads
- {const a=motor.getObjectByName('anchor_shaft');const cpl=new T.Group();cpl.name='cpl';const d=new T.Mesh(new T.CylinderGeometry(.016,.016,.012,32),new T.MeshStandardMaterial({color:'#f2b705',roughness:.4}));d.rotation.x=Math.PI/2;cpl.add(d);const mk=new T.Mesh(new T.BoxGeometry(.004,.03,.013),new T.MeshStandardMaterial({color:'#111'}));cpl.add(mk);cpl.position.copy(a.position);shaftG.add(cpl);}
+ {const a=motor.getObjectByName('anchor_shaft');const cpl=new T.Group();cpl.name='cpl';
+  // jaw coupling hub (steel) with 3 jaws + a painted index stripe
+  const st=new T.MeshStandardMaterial({color:'#c9ced3',metalness:.9,roughness:.28});const hub=new T.Mesh(new T.CylinderGeometry(.015,.015,.012,40),st);hub.rotation.x=Math.PI/2;cpl.add(hub);
+  for(let i=0;i<3;i++){const j=new T.Mesh(new T.BoxGeometry(.009,.008,.008),st);const an=i/3*Math.PI*2;j.position.set(Math.cos(an)*.01,Math.sin(an)*.01,.009);j.rotation.z=an;cpl.add(j)}
+  const sp=new T.Mesh(new T.BoxGeometry(.004,.03,.0125),new T.MeshStandardMaterial({color:'#f2b705',roughness:.45}));cpl.add(sp);
+  // motion-blur disc: a soft smeared ring that fades in with speed
+  const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const gr=x.createRadialGradient(128,128,20,128,128,124);gr.addColorStop(0,'rgba(200,206,212,.0)');gr.addColorStop(.35,'rgba(200,206,212,.55)');gr.addColorStop(.8,'rgba(242,183,5,.45)');gr.addColorStop(1,'rgba(242,183,5,0)');x.fillStyle=gr;x.beginPath();x.arc(128,128,124,0,7);x.fill();
+  for(let k=0;k<6;k++){x.strokeStyle='rgba(255,255,255,'+(.10+.05*k)+')';x.lineWidth=3;x.beginPath();x.arc(128,128,40+k*13,k*.9,k*.9+2.2);x.stroke()}
+  const bt=new T.CanvasTexture(c);bt.colorSpace=T.SRGBColorSpace;const bd=new T.Mesh(new T.CircleGeometry(.0165,48),new T.MeshBasicMaterial({map:bt,transparent:true,opacity:0,depthWrite:false}));bd.position.z=.0072;bd.name='blurDisc';cpl.add(bd);
+  cpl.position.set(0,0,a.position.z);shaftG.add(cpl);window.__cpl={sp,jaws:cpl.children,bd};}
  // cable panel -> motor
  {const p0=new T.Vector3(.12,.6,-.03),p1=new T.Vector3(.12,.45,.02),m=motor.getObjectByName('anchor_tbox');const p3=new T.Vector3();motor.updateMatrixWorld(true);m.getWorldPosition(p3);
   const c=new T.CatmullRomCurve3([p0,p1,new T.Vector3(.4,.5,.12),new T.Vector3(p3.x-.05,p3.y+.04,p3.z),p3]);cable=new T.Mesh(new T.TubeGeometry(c,60,.008,12),new T.MeshStandardMaterial({color:'#1d1f22',roughness:.6}));cable.castShadow=true;S.add(cable)}
@@ -42,13 +51,17 @@ let SEG=null,COS=[];
 function setSeg(seg){SEG=seg;COS.forEach(c=>{S.remove(c.sp,c.ln,c.dot)});COS=(seg.callouts||[]).map(c=>Object.assign(makeCallout(c[3],c[6]),{c}));cam.aspect=W/H;cam.updateProjectionMatrix()}
 function val(tl,t,d){let v=d;(tl||[]).forEach(([a,x])=>{if(t>=a)v=x});return v}
 function ramp(tl,t){/* [[t,v],...] linear-eased between keys */if(!tl||!tl.length)return 0;let i=0;while(i<tl.length-1&&tl[i+1][0]<=t)i++;const a=tl[i],b=tl[i+1];if(t<=a[0]||!b)return t<a[0]?tl[0][1]:a[1];return a[1]+(b[1]-a[1])*ease((t-a[0])/(b[0]-a[0]))}
-let spinA=0,lastT=null;
+let spinA=0,lastT=null,spinV=0,lastT0=null;
 function frame(t){const s=SEG;
  // state
  const st=Object.assign({},val(s.state,t,{}));EP29DETAIL.state(st);
  door.rotation.y=-1.95*ramp(s.door,t);
  // motor spin with spin-up/down
- const on=val(s.spin,t,0);const dt=lastT==null?0:Math.max(0,Math.min(.1,t-lastT));lastT=t;spinA+=dt*(on?28:0);shaftG.rotation.z=-spinA;
+ const on=val(s.spin,t,0);const dt=lastT==null?0:Math.max(0,Math.min(.1,t-lastT));lastT=t;
+ if(lastT0==null||t<lastT0-.001){spinV=on?1:0}lastT0=t;spinV+=((on?1:0)-spinV)*Math.min(1,dt/(on?.55:1.1));
+ spinA+=dt*spinV*7.5;shaftG.rotation.z=-spinA;
+ // vibration + blur when at speed
+ motor.position.y=.595+(spinV>.5?Math.sin(t*95)*.00035:0);const C=window.__cpl;if(C){C.bd.material.opacity=Math.max(0,spinV-.25)*.95;C.bd.rotation.z=spinA*.3;C.jaws.forEach(o=>{if(o!==C.bd&&o.material){o.material.transparent=true;o.material.opacity=1-.55*Math.max(0,spinV-.3)}})}
  // glow
  Object.values(glowMats).flat().forEach(m=>{m.emissive&&m.emissive.set('#000');m.emissiveIntensity=0});
  (s.glow||[]).forEach(([a,b,names,col])=>{if(t<a||t>b)return;const k=Math.min(1,(t-a)/.4,(b-t)/.4)*(.65+.35*Math.sin(t*7));names.forEach(n=>(glowMats[n]||[]).forEach(m=>{m.emissive=new T.Color(col||'#38bdf8');m.emissiveIntensity=2.2*k}))});

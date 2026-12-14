@@ -146,7 +146,7 @@ function motor(){const g=new THREE.Group();g.name='motor';const R=.042,L=.11,cy=
  for(let i=0;i<30;i++){const a=i/30*Math.PI*2;if(Math.sin(a)<-.7||Math.abs(a-Math.PI/2)<.32)continue;const f=box(g,.0026,.0075,L*.92,paint,Math.cos(a)*(R+.0032),cy+Math.sin(a)*(R+.0032),0);f.rotation.z=a+Math.PI/2}
  cylZ(g,R*.98,R*.98,.012,paint,0,cy,L/2+.006,48);cylZ(g,R*.42,R*.46,.01,dark,0,cy,L/2+.017,32);
  for(let i=0;i<4;i++){const a=Math.PI/4+i*Math.PI/2;cylZ(g,.0028,.0028,.004,zinc(),Math.cos(a)*R*.82,cy+Math.sin(a)*R*.82,L/2+.013,12)}
- const sh=new THREE.Group();sh.name='shaft';g.add(sh);cylZ(sh,.008,.008,.034,PM({color:'#cfd4d8',metalness:1,roughness:.22}),0,cy,L/2+.039,32);box(sh,.003,.002,.016,zinc(),0,cy+.0085,L/2+.045);
+ const sh=new THREE.Group();sh.name='shaft';sh.position.set(0,cy,0);g.add(sh);cylZ(sh,.008,.008,.034,PM({color:'#cfd4d8',metalness:1,roughness:.22}),0,0,L/2+.039,32);box(sh,.003,.002,.016,zinc(),0,.0085,L/2+.045);
  const ash=new THREE.Object3D();ash.name='anchor_shaft';ash.position.set(0,cy,L/2+.056);g.add(ash);
  // fan cowl with grille
  cylZ(g,R+.004,R+.004,.03,paint,0,cy,-L/2-.015,48);
