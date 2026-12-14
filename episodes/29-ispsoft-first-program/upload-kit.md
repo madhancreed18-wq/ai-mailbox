@@ -20,23 +20,23 @@ Indha video-la:
 
 Chapters:
 0:00 Intro
-0:24 ISPSoft download
-0:46 COMMGR download
-1:05 Extract & install
-1:22 Requirement & I/O list
-1:52 STOP button NC – the twist
-2:05 New project
-2:21 Project tree
-2:44 Symbol table
-3:09 First rung
-3:26 Seal-in
-3:42 Compile
-3:51 COMMGR simulator setup
-4:11 The common mistake
-4:37 Right way + simulator test
-5:13 Overload test
-5:28 Real PLC download
-5:40 Summary & next video
+0:23 ISPSoft download
+1:03 COMMGR download
+1:27 Extract & install
+2:03 Requirement & I/O list
+2:33 STOP button NC – the twist
+2:46 New project
+3:21 Project tree
+3:55 Symbol table
+4:44 First rung
+5:28 Seal-in
+5:55 Compile
+6:12 COMMGR simulator setup
+6:55 The common mistake
+7:20 Right way + simulator test
+7:56 Overload test
+8:12 Real PLC download
+8:23 Summary & next video
 
 Previous: Part 1 – PLC control panel part by part
 Next: Star-delta starter with timer
