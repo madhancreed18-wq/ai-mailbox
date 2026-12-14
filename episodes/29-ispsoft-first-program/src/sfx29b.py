@@ -17,6 +17,8 @@ ev += [(t, 'winddown', .22) for t in (16.2, 89.7, 91.6, 308.0, 317.2)]
 ev += [(t, 'pop', .16) for t in (94.24, 95.42, 96.92, 98.78, 100.94)]
 ev += [(209.3, 'ding', .25), (302.3, 'ding', .25), (240.3, 'buzz', .18), (264.0, 'buzz', .18), (269.2, 'buzz', .2)]
 ev = [(M(R(t)) if n != 'whoosh2' else t, n, v) for t, n, v in ev]
+b19 = _J['bounds'][-2]
+ev += [(b19 + .92, 'pop', .3), (b19 + 1.32, 'pop', .3), (b19 + 5.14, 'pop', .3), (b19 + 6.29, 'click', .35), (b19 + 6.32, 'ding', .3)]
 ins = ['-i', vid, '-i', narr]; fl = []; lab = []
 for i, (t, n, v) in enumerate(ev):
     ins += ['-i', X + n + '.wav']; ms = int(max(0, t) * 1000)

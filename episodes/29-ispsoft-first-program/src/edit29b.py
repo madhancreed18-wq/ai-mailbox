@@ -51,6 +51,7 @@ HEAD = {1: 'STEP 1  ·  Download ISPSoft', 2: 'STEP 2  ·  Download COMMGR', 3: 
 THREE = {0: '/tmp/r29/intro.mp4', 4: '/tmp/r29/req.mp4', 5: '/tmp/r29/io.mp4', 6: '/tmp/r29/nc.mp4', 17: '/tmp/r29/real.mp4', 18: '/tmp/r29/sum.mp4', 19: '/tmp/r29/cta.mp4',
          14: '/tmp/e29/P14.mp4', 15: '/tmp/e29/P15.mp4', 16: '/tmp/e29/P16.mp4'}
 LEAD, TAIL = 0.25, 0.45
+ENDHOLD = 5.0
 F = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 
 def heading_png(k):
@@ -105,6 +106,12 @@ def overlay_heading(k, vin, vout):
          "[1:v]format=rgba,fade=in:st=0.2:d=0.4:alpha=1[h];[0:v][h]overlay=" + ("36:H-h-34" if k in (14, 15, 16) else "W-w-36:H-h-34") + ":shortest=1,format=yuv420p",
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', vout])
 
+def cta_overlay(vin, vout, p0):
+    W = {w: float(l.split('|')[3]) for l in open(EP + '/recording-ep29/timing-long.txt') if l.count('|') >= 5 and int(l.split('|')[1]) == 19 for w in [l.strip().split('|')[5].lower()]}
+    D = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vin]))
+    run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cta29.py'), str(W['like'] - p0), str(W['share'] - p0), str(W['subscribe'] - p0), f'{D:.3f}'])
+    run(['ffmpeg', '-v', 'error', '-y', '-i', vin, '-i', f'{O}/cta.mov', '-filter_complex', '[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', vout])
+
 def reheading():
     V = []
     for k in range(20):
@@ -143,15 +150,16 @@ if __name__ == '__main__':
             raw = f'{O}/R{k:02d}.mp4'; concat(vids, raw)
             ao = f'{O}/A{k:02d}.wav'; concat(auds, ao)
         else:
-            p0, p1 = PST[k], PEND[k]; D = p1 - p0
+            p0, p1 = PST[k], PEND[k]; D = p1 - p0 + (ENDHOLD if k == 19 else 0)
             for s in [i for i, (p, _) in enumerate(S) if p == k]: MAP.append([ST[s], t + ST[s] - p0])
             raw = f'{O}/R{k:02d}.mp4'
             run(['ffmpeg', '-v', 'error', '-y', '-i', THREE[k], '-vf', 'scale=1920:1080,fps=30,tpad=stop_mode=clone:stop_duration=3,format=yuv420p', '-t', f'{D:.3f}', '-an',
                  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', raw])
             ao = f'{O}/A{k:02d}.wav'
-            run(['ffmpeg', '-v', 'error', '-y', '-i', WAV, '-ss', f'{p0:.3f}', '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', ao]); t1 = t + D
+            run(['ffmpeg', '-v', 'error', '-y', '-i', WAV, '-af', f'atrim=start={p0:.3f}:duration={p1 - p0:.3f},asetpts=PTS-STARTPTS,apad', '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', ao]); t1 = t + D
         vo = f'{O}/V{k:02d}.mp4'
-        if k in HEAD: overlay_heading(k, raw, vo)
+        if k == 19: cta_overlay(raw, vo, PST[19])
+        elif k in HEAD: overlay_heading(k, raw, vo)
         else: subprocess.run(['cp', raw, vo])
         V.append(vo); A.append(ao); print(k, round(t, 2), '->', round(t1, 2), flush=True); t = t1
     MAP.append([END, t]); NB.append(round(t, 3))
