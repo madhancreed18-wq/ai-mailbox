@@ -91,7 +91,7 @@ def para_beats(k, t0, MAP):
         win = win or FULL
         vo = f'{O}/b{k:02d}_{i:02d}.mp4'; beat_video(vo, clip, sa, sb, sp, prev, win, D); vids.append(vo); prev = win
         ao = f'{O}/b{k:02d}_{i:02d}.wav'
-        run(['ffmpeg', '-v', 'error', '-y', '-i', WAV, '-ss', f'{a0:.3f}', '-t', f'{alen:.3f}', '-af', f'adelay={int(LEAD * 1000)},apad', '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', ao])
+        run(['ffmpeg', '-v', 'error', '-y', '-i', WAV, '-af', f'atrim=start={a0:.3f}:duration={alen:.3f},asetpts=PTS-STARTPTS,adelay={int(LEAD * 1000)},apad', '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', ao])
         auds.append(ao); t += D
     return vids, auds, t
 
@@ -113,6 +113,25 @@ def reheading():
         V.append(vo)
     concat(V, f'{O}/video.mp4')
 
+def audio_only():
+    A = []
+    for k in range(20):
+        ao = f'{O}/A{k:02d}.wav'
+        if k in BEATS:
+            auds = []
+            for i, (sids, clip, sa, sb, sp, win) in enumerate(BEATS[k]):
+                a0, a1 = ST[sids[0]], ST[sids[-1] + 1]; alen = a1 - a0
+                vlen = (sb - sa) / sp if sb - sa > 0.05 else 0
+                D = max(LEAD + alen + TAIL, vlen + 0.6)
+                bo = f'{O}/b{k:02d}_{i:02d}.wav'
+                run(['ffmpeg', '-v', 'error', '-y', '-i', WAV, '-af', f'atrim=start={a0:.3f}:duration={alen:.3f},asetpts=PTS-STARTPTS,adelay={int(LEAD * 1000)},apad', '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', bo])
+                auds.append(bo)
+            concat(auds, ao)
+        A.append(ao)
+    concat(A, f'{O}/narr.wav')
+
+if __name__ == '__main__' and sys.argv[1:] == ['audio']:
+    audio_only(); raise SystemExit
 if __name__ == '__main__' and sys.argv[1:] == ['heading']:
     reheading(); raise SystemExit
 if __name__ == '__main__':
