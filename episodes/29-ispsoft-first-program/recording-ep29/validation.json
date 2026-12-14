@@ -1,0 +1,31 @@
+{
+  "audio": "d1.wav (repository ep29.wav)",
+  "sha256": "fc8a5c5ed5178688469a75e25edbabb2f3b1818ea3d4a26c3a4f288a0a021450",
+  "duration_seconds": 353.71,
+  "sample_rate_hz": 24000,
+  "script_blob_sha": "731e4c63b757659fb75f575fda23b6e904108bfd",
+  "tts_script_blob_sha": "40bcba4be94eaa262844f7de25b8bd139933997c",
+  "tts_script_matches_final_script_after_stripping_tags": true,
+  "paragraphs": 20,
+  "sentences": 150,
+  "words": 868,
+  "key_events": 182,
+  "cue_names_unique": true,
+  "interpolated_key_events": 135,
+  "zero_duration_word_rows": 0,
+  "sentence_overlaps": 0,
+  "word_overlaps": 0,
+  "timing_method": "Local Tamil ASR word timestamps aligned to the final numbered order of script tokens. Where a token lacks a confident match, its timestamps are interpolated. Sentence ends and starts follow the first and last aligned words, preserving gaps between speech.",
+  "files": {
+    "timing-long.txt": "word_id|paragraph_id|sentence_id|start_s|end_s|script_word",
+    "sentences-long.txt": "sentence_id|paragraph_id|start_s|end_s|script_sentence",
+    "key-events-long.csv": "start,end,event,note"
+  },
+  "tts_word_changes_status": "ASR disagreements alone cannot distinguish pronunciation changes from recognition errors. Confirmed changes are listed separately.",
+  "confirmed_tts_word_changes": [],
+  "aligned_words": 214,
+  "interpolated_words": 654,
+  "missing_cue_terms": [],
+  "first_speech_s": 0.0,
+  "last_speech_s": 353.71
+}
