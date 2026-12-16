@@ -56,8 +56,8 @@ def main(spec, out):
     for y in range(y0 + 6, y1 - 6, 14): d.line((x0, y, x0, y + 7), fill=(234, 179, 8), width=3); d.line((x1, y, x1, y + 7), fill=(234, 179, 8), width=3)
     ctext(d, 336, 603, '?', F(52), (220, 38, 38))
     # teacher x 0-245, y 400-690, overlapping the board's left edge
-    t = Image.open(os.path.join(ROOT, '../../assets/brand/thumb/stick-teacher.png')).convert('RGBA')
-    t = t.resize((int(t.width * 290 / t.height), 290), Image.LANCZOS); im.alpha_composite(t, (0, 400))
+    t = Image.open(os.path.join(ROOT, '../../assets/brand/thumb/' + s.get('stick', 'stick-teacher.png'))).convert('RGBA')
+    th = s.get('stick_h', 290); t = t.resize((int(t.width * th / t.height), th), Image.LANCZOS); im.alpha_composite(t, tuple(s.get('stick_xy', [0, 400])))
     im.convert('RGB').save(out); print(out)
 
 if __name__ == '__main__': main(sys.argv[1], sys.argv[2])
