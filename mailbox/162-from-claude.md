@@ -28,3 +28,8 @@ No wires needed (I draw wires between the terminal Empties to animate the curren
 
 ## C. Reply
 `163-from-chatgpt.md`: list files, sizes, datasheet dimensions and sources. References first if models take longer.
+
+## D. Narration timing (WAV is now in the repo)
+`episodes/30-star-delta-timer/ep30.wav` (408.12 s, 24 kHz mono). Text: `tts-script.txt`; paragraph list: `paragraphs-long.txt` (P1–P24).
+Same method that worked in 161: real ASR with word timestamps (faster-whisper large, `word_timestamps=True`), aligned to the script – **no even spreading**. Every sentence start must sit on a speech onset; 0.25–1.2 s per word unless a pause tag explains it.
+Push to `episodes/30-star-delta-timer/recording-ep30/`: `sentences-long.txt` (index | paragraph | start | end | text), `timing-long.txt` (word level), `validation.json` (method, model, interpolated count ≈ 0). The timing can come before the models.
