@@ -55,131 +55,131 @@ start,end,event,note
 113.83,114.13,STOP_5,Acoustic forced alignment
 114.81,115.99,X one_2,Acoustic forced alignment
 116.83,117.48,X two_2,Acoustic forced alignment
-119.20,120.34,KM one main,"Acoustic forced alignment, low model confidence"
-120.34,121.08,Y zero_2,"Review spoken KM/Y wording against script"
-121.08,122.42,KM two star,"Review spoken KM/Y wording against script"
-122.42,123.42,Y one_2,"Review spoken KM/Y wording against script"
-125.53,127.16,KM three delta,"Review spoken KM/Y wording against script"
-127.16,127.84,Y two_2,"Acoustic forced alignment, low model confidence"
-130.15,131.79,Change underscore gap,Acoustic forced alignment
-133.63,135.08,Delay underscore time,Acoustic forced alignment
-153.38,154.24,Network one,Acoustic forced alignment
-154.24,155.06,main contactor_4,Acoustic forced alignment
-155.74,156.02,START_7,Acoustic forced alignment
-156.26,156.56,NO_2,"Acoustic forced alignment, low model confidence"
-158.26,159.02,KM one main_2,Acoustic forced alignment
-161.27,161.45,STOP_6,"Acoustic forced alignment, low model confidence"
-163.01,163.21,NO_3,Acoustic forced alignment
-164.29,164.71,NC_2,"Acoustic forced alignment, low model confidence"
-167.11,167.89,KM one main_3,Acoustic forced alignment
-171.09,171.43,five,"Acoustic forced alignment, low model confidence"
-171.88,172.70,Network two,Acoustic forced alignment
-174.00,175.54,KM one main_4,Acoustic forced alignment
-175.54,175.94,NO_4,Acoustic forced alignment
-178.14,178.78,TMR,Acoustic forced alignment
-182.48,183.57,Delay underscore time_2,Acoustic forced alignment
-188.20,188.66,fifty,"Acoustic forced alignment, low model confidence"
-189.12,190.19,anju second_3,Acoustic forced alignment
-191.50,192.38,Network three,Acoustic forced alignment
-192.38,193.44,star contactor_5,Acoustic forced alignment
-193.89,194.88,KM one main_5,Acoustic forced alignment
-194.88,195.22,NO_5,Acoustic forced alignment
-196.30,197.34,Delay underscore time_3,Acoustic forced alignment
-197.34,197.70,NC_3,Acoustic forced alignment
-201.64,202.74,KM three delta_2,Acoustic forced alignment
-202.74,203.12,NC_4,Acoustic forced alignment
-206.04,206.86,interlock,Acoustic forced alignment
-207.46,208.32,KM two star_2,Acoustic forced alignment
-210.47,211.42,Network four,Acoustic forced alignment
-212.62,213.61,Delay underscore time_4,Acoustic forced alignment
-213.61,213.93,NO_6,"Acoustic forced alignment, low model confidence"
-216.15,216.37,START_8,Acoustic forced alignment
-217.03,217.85,TMR_2,Acoustic forced alignment
-218.25,219.85,Change underscore gap_2,Acoustic forced alignment
-220.27,220.77,five_2,Acoustic forced alignment
-221.03,221.53,five_3,Acoustic forced alignment
-221.53,222.46,arai second_3,Acoustic forced alignment
-223.62,224.62,Network five,Acoustic forced alignment
-223.90,224.62,five_4,Acoustic forced alignment
-224.62,225.43,delta contactor_5,Acoustic forced alignment
-225.91,227.00,Change underscore gap_3,Acoustic forced alignment
-227.00,227.30,NO_7,"Acoustic forced alignment, low model confidence"
-228.38,229.20,KM two star_3,Acoustic forced alignment
-229.20,229.54,NC_5,Acoustic forced alignment
-230.80,231.30,interlock_2,Acoustic forced alignment
-234.24,235.06,KM three delta_3,Acoustic forced alignment
-236.97,237.33,Compile,Acoustic forced alignment
-238.13,238.54,Compile_2,Acoustic forced alignment
-241.59,242.47,two forty,"Acoustic forced alignment, low model confidence"
-242.47,244.35,variable k fifty not found,Acoustic forced alignment
-243.03,243.35,fifty_2,"Acoustic forced alignment, low model confidence"
-245.89,246.77,WPLSoft,Acoustic forced alignment
-247.57,248.01,fifty_3,"Acoustic forced alignment, low model confidence"
-248.95,249.47,ISPSoft_2,Acoustic forced alignment
-249.91,250.47,fifty_4,Acoustic forced alignment
-258.64,259.52,fifty_5,Acoustic forced alignment
-259.68,260.05,five_5,Acoustic forced alignment
-260.86,261.10,Compile_3,Acoustic forced alignment
-261.93,263.29,Zero errors,Acoustic forced alignment
-265.01,266.41,Simulator_2,Acoustic forced alignment
-266.48,267.26,COMMGR,"Acoustic forced alignment, low model confidence"
-269.88,270.58,Simulator_3,Acoustic forced alignment
-270.91,271.36,Simulator_4,Acoustic forced alignment
-271.62,272.39,DVP_2,Acoustic forced alignment
-273.46,274.10,SS two_2,Acoustic forced alignment
-276.68,277.69,START_9,Acoustic forced alignment
-278.00,278.88,ISPSoft_3,Acoustic forced alignment
-281.56,282.36,PC to PLC,Acoustic forced alignment
-282.76,283.26,Transfer,"Acoustic forced alignment, low model confidence"
-285.00,285.18,RUN,Acoustic forced alignment
-288.51,288.77,STOP_7,"Acoustic forced alignment, low model confidence"
-290.11,290.67,Set On,"Acoustic forced alignment, low model confidence"
-292.27,292.49,NC_6,Acoustic forced alignment
-296.19,296.45,START_10,Acoustic forced alignment
-296.89,297.67,Set On_2,Acoustic forced alignment
-297.83,298.41,Set Off,Acoustic forced alignment
-301.08,301.78,KM one main_6,Acoustic forced alignment
-302.50,303.24,KM two star_4,Acoustic forced alignment
-305.68,306.00,fifty_6,Acoustic forced alignment
-307.67,308.10,arai second_4,Acoustic forced alignment
-309.13,310.01,KM three delta_4,Acoustic forced alignment
-312.85,313.13,STOP_8,"Acoustic forced alignment, low model confidence"
-313.63,314.13,Set Off_2,"Acoustic forced alignment, low model confidence"
-314.87,315.13,STOP_9,"Acoustic forced alignment, low model confidence"
-318.57,318.77,START_11,Acoustic forced alignment
-320.43,320.75,Set Off_3,"Acoustic forced alignment, low model confidence"
-321.63,322.01,overload_4,Acoustic forced alignment
-328.07,329.11,Network five_2,Acoustic forced alignment
-328.45,329.11,five_6,"Acoustic forced alignment, low model confidence"
-330.61,331.59,KM two star_5,Acoustic forced alignment
-331.59,331.87,NC_7,Acoustic forced alignment
-337.75,338.25,interlock_3,Acoustic forced alignment
-339.73,339.88,RUN_2,Acoustic forced alignment
-340.81,341.24,START_12,Acoustic forced alignment
-342.98,343.37,anju second_4,"Acoustic forced alignment, low model confidence"
-346.23,346.76,Simulator_5,Acoustic forced alignment
-358.20,358.70,arc,"Acoustic forced alignment, low model confidence"
-360.10,360.92,delta contactor_6,Acoustic forced alignment
-361.78,362.16,phase_3,Acoustic forced alignment
-362.16,362.48,phase_4,Acoustic forced alignment
-363.53,364.08,Breaker trip,Acoustic forced alignment
-367.74,368.22,interlock_4,Acoustic forced alignment
-368.82,369.62,star contactor_6,Acoustic forced alignment
-373.44,374.30,short circuit_2,Acoustic forced alignment
-374.98,375.62,arai second_5,Acoustic forced alignment
-377.18,377.60,NC_8,Acoustic forced alignment
-377.60,378.00,interlock_5,Acoustic forced alignment
-379.84,380.14,NC_9,Acoustic forced alignment
-380.46,381.46,hardware interlock,Acoustic forced alignment
-380.88,381.46,interlock_6,Acoustic forced alignment
-388.09,388.60,TMR_3,Acoustic forced alignment
-391.30,391.70,fifty_7,Acoustic forced alignment
-391.70,392.56,anju second_5,Acoustic forced alignment
-392.56,392.96,five_7,Acoustic forced alignment
-392.96,393.54,arai second_6,Acoustic forced alignment
-393.64,394.76,star delta_4,Acoustic forced alignment
-397.66,398.30,interlock_7,Acoustic forced alignment
-401.06,401.16,like,Acoustic forced alignment
-403.74,403.88,share,Acoustic forced alignment
-406.38,406.62,subscribe,Acoustic forced alignment
-407.14,407.64,bell icon,Acoustic forced alignment
+119.20,120.06,KM one main,"Acoustic forced alignment, low model confidence"
+120.06,120.61,Y zero_2,Review spoken KM/Y wording against script
+120.61,121.62,KM two star,Review spoken KM/Y wording against script
+121.62,122.38,Y one_2,Review spoken KM/Y wording against script
+123.96,125.19,KM three delta,Review spoken KM/Y wording against script
+125.19,125.65,Y two_2,"Acoustic forced alignment, low model confidence"
+127.96,129.60,Change underscore gap,Acoustic forced alignment
+131.44,132.89,Delay underscore time,Acoustic forced alignment
+151.19,152.05,Network one,Acoustic forced alignment
+152.05,152.87,main contactor_4,Acoustic forced alignment
+153.55,153.83,START_7,Acoustic forced alignment
+154.07,154.37,NO_2,"Acoustic forced alignment, low model confidence"
+156.07,156.83,KM one main_2,Acoustic forced alignment
+159.08,159.26,STOP_6,"Acoustic forced alignment, low model confidence"
+160.82,161.02,NO_3,Acoustic forced alignment
+162.10,162.52,NC_2,"Acoustic forced alignment, low model confidence"
+164.92,165.70,KM one main_3,Acoustic forced alignment
+168.90,169.24,five,"Acoustic forced alignment, low model confidence"
+169.69,170.51,Network two,Acoustic forced alignment
+171.81,173.35,KM one main_4,Acoustic forced alignment
+173.35,173.75,NO_4,Acoustic forced alignment
+175.95,176.59,TMR,Acoustic forced alignment
+180.29,181.38,Delay underscore time_2,Acoustic forced alignment
+186.01,186.47,fifty,"Acoustic forced alignment, low model confidence"
+186.93,188.00,anju second_3,Acoustic forced alignment
+189.31,190.19,Network three,Acoustic forced alignment
+190.19,191.25,star contactor_5,Acoustic forced alignment
+191.70,192.69,KM one main_5,Acoustic forced alignment
+192.69,193.03,NO_5,Acoustic forced alignment
+194.11,195.15,Delay underscore time_3,Acoustic forced alignment
+195.15,195.51,NC_3,Acoustic forced alignment
+199.45,200.55,KM three delta_2,Acoustic forced alignment
+200.55,200.93,NC_4,Acoustic forced alignment
+203.85,204.67,interlock,Acoustic forced alignment
+205.27,206.13,KM two star_2,Acoustic forced alignment
+208.28,209.23,Network four,Acoustic forced alignment
+210.43,211.42,Delay underscore time_4,Acoustic forced alignment
+211.42,211.74,NO_6,"Acoustic forced alignment, low model confidence"
+213.96,214.18,START_8,Acoustic forced alignment
+214.84,215.66,TMR_2,Acoustic forced alignment
+216.06,217.66,Change underscore gap_2,Acoustic forced alignment
+218.08,218.58,five_2,Acoustic forced alignment
+218.84,219.34,five_3,Acoustic forced alignment
+219.34,220.27,arai second_3,Acoustic forced alignment
+221.43,222.43,Network five,Acoustic forced alignment
+221.71,222.43,five_4,Acoustic forced alignment
+222.43,223.24,delta contactor_5,Acoustic forced alignment
+223.72,224.81,Change underscore gap_3,Acoustic forced alignment
+224.81,225.11,NO_7,"Acoustic forced alignment, low model confidence"
+226.19,227.01,KM two star_3,Acoustic forced alignment
+227.01,227.35,NC_5,Acoustic forced alignment
+228.61,229.11,interlock_2,Acoustic forced alignment
+232.05,232.87,KM three delta_3,Acoustic forced alignment
+234.78,235.14,Compile,Acoustic forced alignment
+235.94,236.35,Compile_2,Acoustic forced alignment
+239.40,240.28,two forty,"Acoustic forced alignment, low model confidence"
+240.28,242.16,variable k fifty not found,Acoustic forced alignment
+240.84,241.16,fifty_2,"Acoustic forced alignment, low model confidence"
+243.70,244.58,WPLSoft,Acoustic forced alignment
+245.38,245.82,fifty_3,"Acoustic forced alignment, low model confidence"
+246.76,247.28,ISPSoft_2,Acoustic forced alignment
+247.72,248.28,fifty_4,Acoustic forced alignment
+256.45,257.33,fifty_5,Acoustic forced alignment
+257.49,257.86,five_5,Acoustic forced alignment
+258.67,258.91,Compile_3,Acoustic forced alignment
+259.74,261.10,Zero errors,Acoustic forced alignment
+262.82,264.22,Simulator_2,Acoustic forced alignment
+264.29,265.07,COMMGR,"Acoustic forced alignment, low model confidence"
+267.69,268.39,Simulator_3,Acoustic forced alignment
+268.72,269.17,Simulator_4,Acoustic forced alignment
+269.43,270.20,DVP_2,Acoustic forced alignment
+271.27,271.91,SS two_2,Acoustic forced alignment
+274.49,275.50,START_9,Acoustic forced alignment
+275.81,276.69,ISPSoft_3,Acoustic forced alignment
+279.37,280.17,PC to PLC,Acoustic forced alignment
+280.57,281.07,Transfer,"Acoustic forced alignment, low model confidence"
+282.81,282.99,RUN,Acoustic forced alignment
+286.32,286.58,STOP_7,"Acoustic forced alignment, low model confidence"
+287.92,288.48,Set On,"Acoustic forced alignment, low model confidence"
+290.08,290.30,NC_6,Acoustic forced alignment
+294.00,294.26,START_10,Acoustic forced alignment
+294.70,295.48,Set On_2,Acoustic forced alignment
+295.64,296.22,Set Off,Acoustic forced alignment
+298.89,299.59,KM one main_6,Acoustic forced alignment
+300.31,301.05,KM two star_4,Acoustic forced alignment
+303.49,303.81,fifty_6,Acoustic forced alignment
+305.48,305.91,arai second_4,Acoustic forced alignment
+306.94,307.82,KM three delta_4,Acoustic forced alignment
+310.66,310.94,STOP_8,"Acoustic forced alignment, low model confidence"
+311.44,311.94,Set Off_2,"Acoustic forced alignment, low model confidence"
+312.68,312.94,STOP_9,"Acoustic forced alignment, low model confidence"
+316.38,316.58,START_11,Acoustic forced alignment
+318.24,318.56,Set Off_3,"Acoustic forced alignment, low model confidence"
+319.44,319.82,overload_4,Acoustic forced alignment
+325.88,326.92,Network five_2,Acoustic forced alignment
+326.26,326.92,five_6,"Acoustic forced alignment, low model confidence"
+328.42,329.40,KM two star_5,Acoustic forced alignment
+329.40,329.68,NC_7,Acoustic forced alignment
+335.56,336.06,interlock_3,Acoustic forced alignment
+337.54,337.69,RUN_2,Acoustic forced alignment
+338.62,339.05,START_12,Acoustic forced alignment
+340.79,341.18,anju second_4,"Acoustic forced alignment, low model confidence"
+344.04,344.57,Simulator_5,Acoustic forced alignment
+356.01,356.51,arc,"Acoustic forced alignment, low model confidence"
+357.91,358.73,delta contactor_6,Acoustic forced alignment
+359.59,359.97,phase_3,Acoustic forced alignment
+359.97,360.29,phase_4,Acoustic forced alignment
+361.34,361.89,Breaker trip,Acoustic forced alignment
+365.55,366.03,interlock_4,Acoustic forced alignment
+366.63,367.43,star contactor_6,Acoustic forced alignment
+371.25,372.11,short circuit_2,Acoustic forced alignment
+372.79,373.43,arai second_5,Acoustic forced alignment
+374.99,375.41,NC_8,Acoustic forced alignment
+375.41,375.81,interlock_5,Acoustic forced alignment
+377.65,377.95,NC_9,Acoustic forced alignment
+378.27,379.27,hardware interlock,Acoustic forced alignment
+378.69,379.27,interlock_6,Acoustic forced alignment
+385.90,386.41,TMR_3,Acoustic forced alignment
+389.11,389.51,fifty_7,Acoustic forced alignment
+389.51,390.37,anju second_5,Acoustic forced alignment
+390.37,390.77,five_7,Acoustic forced alignment
+390.77,391.35,arai second_6,Acoustic forced alignment
+391.45,392.57,star delta_4,Acoustic forced alignment
+395.47,396.11,interlock_7,Acoustic forced alignment
+398.87,398.97,like,Acoustic forced alignment
+401.55,401.69,share,Acoustic forced alignment
+404.19,404.43,subscribe,Acoustic forced alignment
+404.95,405.45,bell icon,Acoustic forced alignment
