@@ -2,7 +2,7 @@
    Devices: plc29.glb, contactor-ol.glb (KM1 with overload; KM2/KM3 with the overload hidden), pb-start/pb-stop/lamp-run, motor29.
    Wires are drawn here between the GLB terminal anchors so the current path can glow. */
 (function(){
-const T=THREE;let R,S,cam,W=1920,H=1080,motor,shaftG,D={},WG={},FX={};
+const T=THREE;let R,S,cam,W=1920,H=1080,motor,shaftG,D={},WG={},FX={},P,door;
 const ease=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
 function env(r){const pm=new T.PMREMGenerator(r),es=new T.Scene();const sky=new T.Mesh(new T.SphereGeometry(20,32,16),new T.MeshBasicMaterial({side:T.BackSide,color:'#b9c3cf'}));es.add(sky);
  [[0,8,0,10,4],[6,3,4,3,3],[-6,4,2,3,3]].forEach(([x,y,z,w,h])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:'#ffffff',side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)});return pm.fromScene(es,.03).texture}
@@ -26,61 +26,45 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
  const rim=new T.DirectionalLight('#cfe0ff',.7);rim.position.set(-2,2,-1.5);S.add(rim);
  const wall=new T.Mesh(new T.PlaneGeometry(12,6),SM('#2a3447',0,.9));wall.position.set(0,3,-.13);wall.receiveShadow=true;S.add(wall);
  const fl=new T.Mesh(new T.PlaneGeometry(12,8),SM('#3a4352',.1,.6));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
- // enclosure (open front) + mounting plate
- const enc=SM('#c9ccd0',.3,.55);const ex=0,ey=1.0,ew=.46,eh=.54,ed=.2;
- boxM(S,ew,eh,.006,enc,ex,ey,-.12);boxM(S,.006,eh,ed,enc,ex-ew/2,ey,-.12+ed/2);boxM(S,.006,eh,ed,enc,ex+ew/2,ey,-.12+ed/2);boxM(S,ew,.006,ed,enc,ex,ey+eh/2,-.12+ed/2);boxM(S,ew,.006,ed,enc,ex,ey-eh/2,-.12+ed/2);
- const plate=SM('#b8bcc0',.85,.35);boxM(S,.42,.49,.003,plate,0,1.0,-.112);const PZ=-.1105;
- const rail=SM('#d9dde0',.95,.3),duct=SM('#8e9399',0,.7);
- [1.13,.92].forEach(y=>boxM(S,.40,.035,.0075,rail,0,y,PZ+.004));
- [1.215,1.045,.785].forEach(y=>boxM(S,.40,.035,.04,duct,0,y,PZ+.02));
- // devices
- const G=EP28G;const put=(src,name,x,y,z)=>{const o=src.clone(true);o.name=name;o.position.set(x,y,z);o.traverse(q=>{if(q.isMesh){q.castShadow=q.receiveShadow=true;if(q.material&&!Array.isArray(q.material))q.material=q.material.clone()}});S.add(o);D[name]=o;return o};
- put(G.plc29,'plc',-.15,1.085,PZ+.008);
- put(G.contactor29,'KM1',-.05,.81,PZ+.008);
- ['KM2','KM3'].forEach((n,i)=>{const o=put(G.contactor29,n,.035+i*.07,.81,PZ+.008);['overload','ol_reset','ol_dial'].forEach(k=>{const q=o.getObjectByName(k);if(q)q.visible=false});
-  o.traverse(q=>{if(/^t_(95|96|97|98|U|V|W)$/.test(q.name))q.userData.hidden=1})});
- // star bridge on KM2 outputs
- S.updateMatrixWorld(true);
+ // EP29 motor-control panel (ChatGPT enclosure + isolator + MCB + SMPS + PLC + KM1/OL + terminal strip + door buttons)
+ const G=EP28G;P=G.panel29.clone(true);P.position.set(0,.6,0);S.add(P);P.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+ EP29DETAIL.REG.push(P);door=P.getObjectByName('door');
+ ['relay'].forEach(n=>{const o=P.getObjectByName(n);if(o)o.visible=false});P.traverse(o=>{if(/^w29_t_(13|14)$/.test(o.name))o.visible=false});
+ P.traverse(o=>{if(/^w29_/.test(o.name)){const ms=[];o.traverse(q=>{if(q.isMesh&&!Array.isArray(q.material)){q.material=q.material.clone();ms.push(q.material)}});WG[o.name]={mats:ms,objs:[o]}}});
+ D.KM1=P.getObjectByName('contol29m');D.pbS=P.getObjectByName('door_pb_start');D.pbT=P.getObjectByName('door_pb_stop');D.lamp=P.getObjectByName('door_lamp_run');D.plc=P.getObjectByName('plc29m');
+ const put=(src,name,x,y,z)=>{const o=src.clone(true);o.name=name;o.position.set(x,y,z);o.traverse(q=>{if(q.isMesh){q.castShadow=q.receiveShadow=true;if(q.material&&!Array.isArray(q.material))q.material=q.material.clone()}});P.add(o);D[name]=o;return o};
+ ['KM2','KM3'].forEach((n,i)=>{const o=put(G.contactor29,n,-.075+i*.07,.2355,-.049);['overload','ol_reset','ol_dial'].forEach(k=>{const q=o.getObjectByName(k);if(q)q.visible=false})});
+ // second terminal group (W2 U2 V2): copy of the strip's U V W blocks, placed right of the strip
+ {const tb=P.getObjectByName('tb29');const c=tb.clone(true);c.name='tb30';const pw=.0062,x0=-(12*pw)/2,xu=x0+pw*9;c.children.forEach((o,i)=>{if(o.position.x<xu-.0005||i==0)o.visible=false;if(o.position.x<0&&o.geometry&&o.geometry.parameters&&o.geometry.parameters.width==.003)o.visible=false});
+  c.position.x=tb.position.x+(3*pw+.004);P.add(c);D.tb2=c;D.tb1=tb}
+ const PL=new T.Vector3();S.updateMatrixWorld(true);
+ // star bridge on KM2 top terminals
  {const a=anc('KM2','t_1L1'),c=anc('KM2','t_5L3');const b=boxM(S,c.x-a.x+.008,.004,.003,SM('#b87333',.9,.3),(a.x+c.x)/2,a.y+.004,a.z+.002);b.name='starBridge';WG.star={mats:[b.material],objs:[b]}}
- // labels under devices
- [['KM1','KM1 MAIN'],['KM2','KM2 STAR'],['KM3','KM3 DELTA']].forEach(([n,t])=>{const p=wpos(D[n]);const l=label(t.split(' ')[0]);l.position.set(p.x,p.y-.012,PZ+.012);S.add(l)});
- // push-button station on the wall right of the enclosure
- const st=new T.Group();st.position.set(.36,1.0,-.1);S.add(st);const yb=SM('#e2b714',.1,.45);boxM(st,.09,.26,.07,yb,0,0,.0);
- D.pbS=G.pbStart29.clone(true);D.pbS.position.set(0,.06,.035);D.pbS.name='pbS';st.add(D.pbS);
- D.pbT=G.pbStop29.clone(true);D.pbT.position.set(0,-.015,.035);D.pbT.name='pbT';st.add(D.pbT);
- D.lamp=G.lamp29.clone(true);D.lamp.position.set(0,-.09,.035);D.lamp.name='lamp';st.add(D.lamp);
- [D.pbS,D.pbT,D.lamp].forEach(o=>o.traverse(q=>{if(q.isMesh&&q.material&&!Array.isArray(q.material))q.material=q.material.clone()}));
- // motor on stand
- const sd=new T.Group();sd.position.set(.78,0,.2);S.add(sd);const sm=SM('#566173',.7,.35);boxM(sd,.42,.03,.3,sm,0,.58,0);[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>boxM(sd,.03,.58,.03,sm,a*.18,.29,b*.12));
- motor=G.motor29.clone(true);motor.scale.setScalar(1.7);motor.position.set(.78,.595,.2);motor.rotation.y=-.5;S.add(motor);motor.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true}});shaftG=motor.getObjectByName('shaft');
+ // ---- power wiring for KM2/KM3 (KM1 is wired by the EP29 panel) ----
+ const ph=['L1','L2','L3'],top=['t_1L1','t_3L2','t_5L3'],bot=['t_2T1','t_4T2','t_6T3'];const yTop=.6+.389,yBot=.6+.221;
+ ph.forEach((p,i)=>{const dz=i*.003;
+  {const a=anc('KM3',top[i]);wire('line',[V(a.x,yTop,a.z+.012+dz),V(a.x,a.y,a.z+.012+dz),a],p)}
+  {const a=anc('KM3',bot[i]);wire('u2',[a,V(a.x,a.y,a.z+.01),V(a.x,yBot,a.z+.01)],p);
+   const b=anc('KM2',bot[i]);const y=a.y-.012-dz*2;wire('u2',[V(a.x,y,a.z+.01),V(b.x,y,a.z+.01),V(b.x,b.y,b.z+.01),b],p)}});
+ // coils KM2/KM3 A1/A2 to the duct above
+ ['KM2','KM3'].forEach((k,i)=>{const a=anc(k,'t_A1'),b=anc(k,'t_A2');wire('y'+(i+1),[a,V(a.x,a.y,a.z+.008),V(a.x-.008,a.y,a.z+.008),V(a.x-.008,yTop,a.z+.008)],'ctl',.0011);wire('a2'+k,[b,V(b.x,b.y,b.z+.008),V(b.x+.008,b.y,b.z+.008),V(b.x+.008,yTop,b.z+.008)],'blue',.0011)});
+ // interlock NC 21-22 and lamp NO 13-14 (KM3)
+ [['KM3','KM2'],['KM2','KM3']].forEach(([a,b])=>{const p=anc(a,'t_21'),q=anc(a,'t_22');wire('nc'+b,[V(p.x,yTop,p.z+.006),V(p.x,p.y,p.z+.006),p],'red',.0011);wire('nc'+b,[q,V(q.x,q.y,q.z+.009),V(q.x+.0035,q.y,q.z+.009),V(q.x+.0035,yTop,q.z+.009)],'red',.0011)});
+ {const p=anc('KM3','t_13'),q=anc('KM3','t_14');wire('aux',[V(p.x,yTop,p.z+.006),V(p.x,p.y,p.z+.006),p],'blue',.0011);wire('aux',[q,V(q.x,q.y,q.z+.009),V(q.x-.0035,q.y,q.z+.009),V(q.x-.0035,yTop,q.z+.009)],'blue',.0011)}
+ // motor on a stand + cable from the gland
+ const sd=new T.Group();sd.position.set(.72,0,.18);S.add(sd);const sm=SM('#566173',.7,.35);boxM(sd,.42,.03,.3,sm,0,.58,0);[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>boxM(sd,.03,.58,.03,sm,a*.18,.29,b*.12));
+ motor=G.motor29.clone(true);motor.scale.setScalar(1.7);motor.position.set(.72,.595,.18);motor.rotation.y=-.5;S.add(motor);motor.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true}});shaftG=motor.getObjectByName('shaft');
  {const a=motor.getObjectByName('anchor_shaft');const cpl=new T.Group();const stl=SM('#c9ced3',.9,.28);const hub=new T.Mesh(new T.CylinderGeometry(.015,.015,.012,40),stl);hub.rotation.x=Math.PI/2;cpl.add(hub);
   const sp=new T.Mesh(new T.BoxGeometry(.004,.03,.0125),SM('#f2b705',0,.45));cpl.add(sp);
   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const gr=x.createRadialGradient(128,128,20,128,128,124);gr.addColorStop(0,'rgba(200,206,212,0)');gr.addColorStop(.35,'rgba(200,206,212,.55)');gr.addColorStop(.8,'rgba(242,183,5,.45)');gr.addColorStop(1,'rgba(242,183,5,0)');x.fillStyle=gr;x.beginPath();x.arc(128,128,124,0,7);x.fill();
   const bt=new T.CanvasTexture(c);bt.colorSpace=T.SRGBColorSpace;const bd=new T.Mesh(new T.CircleGeometry(.0165,48),new T.MeshBasicMaterial({map:bt,transparent:true,opacity:0,depthWrite:false}));bd.position.z=.0072;cpl.add(bd);
   cpl.position.set(0,0,a.position.z);shaftG.add(cpl);FX.cpl={sp,bd}}
- S.updateMatrixWorld(true);
- // ---- power wiring ----
- const ph=['L1','L2','L3'],top=['t_1L1','t_3L2','t_5L3'],bot=['t_2T1','t_4T2','t_6T3'];
- const yIn=1.045;
- ph.forEach((p,i)=>{const dz=i*.004;
-  // supply from duct to KM1 and KM3 tops
-  ['KM1','KM3'].forEach(k=>{const a=anc(k,top[i]);wire('line',[V(a.x,yIn,a.z+.012+dz),V(a.x,a.y,a.z+.012+dz),a],p)});
-  // KM1 overload outputs U,V,W -> down to bottom duct (U1 V1 W1)
-  {const a=anc('KM1',['t_U','t_V','t_W'][i]);wire('u1',[a,V(a.x,a.y,a.z+.01),V(a.x,.785,a.z+.01)],p)}
-  // KM3 outputs (W2 U2 V2) -> down to duct, and branch to KM2 inputs
-  {const a=anc('KM3',bot[i]);wire('u2',[a,V(a.x,a.y,a.z+.01),V(a.x,.785,a.z+.01)],p);
-   const b=anc('KM2',bot[i]);const y=a.y-.012-dz*2;wire('u2',[V(a.x,y,a.z+.01),V(b.x,y,a.z+.01),V(b.x,b.y,b.z+.01),b],p)}});
- // cable panel bottom -> motor terminal box
- {const m=motor.getObjectByName('anchor_tbox');const p3=wpos(m);const p0=V(.03,.785,-.07),p1=V(.03,.69,-.05);
-  const c=new T.CatmullRomCurve3([p0,p1,V(.25,.62,.06),V(.5,.62,.18),V(p3.x-.06,p3.y+.03,p3.z),p3]);const cm=SM('#1d1f22',0,.6);const cab=new T.Mesh(new T.TubeGeometry(c,80,.011,12),cm);cab.castShadow=true;S.add(cab);WG.cable={mats:[cm],objs:[cab]}}
- // ---- control wiring PLC -> coils ----
- const plcY=['t_Y0','t_Y1','t_Y2'],km=['KM1','KM2','KM3'];
- km.forEach((k,i)=>{const a=anc('plc',plcY[i]),b=anc(k,'t_A1');wire('y'+i,route(a,b,1.045-.03-i*.006,.01+i*.002),'ctl',.0011)});
- ['t_X0','t_X1','t_X2'].forEach((n,i)=>{const a=anc('plc',n);wire('x'+i,[a,V(a.x,a.y,a.z+.012),V(a.x,1.215,a.z+.012)],'ctl',.0011)});
- // interlock: KM3 aux NC 21-22 in KM2 coil path, KM2 aux NC 21-22 in KM3 coil path
- [['KM3','KM2'],['KM2','KM3']].forEach(([a,b],i)=>{const p=anc(a,'t_21'),q=anc(a,'t_22');wire('nc'+b,[V(p.x,1.045,p.z+.006),V(p.x,p.y,p.z+.006),p],'red',.0011);wire('nc'+b,[q,V(q.x,q.y,q.z+.009),V(q.x+.0035,q.y,q.z+.009),V(q.x+.0035,1.045,q.z+.009)],'red',.0011)});
- // lamp via KM3 aux NO 13-14
- {const p=anc('KM3','t_13'),q=anc('KM3','t_14');wire('aux',[V(p.x,1.045,p.z+.006),V(p.x,p.y,p.z+.006),p],'blue',.0011);wire('aux',[q,V(q.x,q.y,q.z+.009),V(q.x-.0035,q.y,q.z+.009),V(q.x-.0035,1.045,q.z+.009)],'blue',.0011)}
+ {const p0=V(.12,.6,-.03),p1=V(.12,.45,.02),m=motor.getObjectByName('anchor_tbox');const p3=wpos(m);
+  const c=new T.CatmullRomCurve3([p0,p1,V(.4,.5,.12),V(p3.x-.05,p3.y+.04,p3.z),p3]);const cm=SM('#1d1f22',0,.6);const cab=new T.Mesh(new T.TubeGeometry(c,60,.011,12),cm);cab.castShadow=true;S.add(cab);WG.cable={mats:[cm],objs:[cab]}}
+ // merged glow groups (EP29 panel wires + ours)
+ const add=(n,list)=>{WG[n]=WG[n]||{mats:[],objs:[]};list.forEach(k=>{if(WG[k])WG[n].mats.push(...WG[k].mats)})};
+ add('line',['w29_t_1L1','w29_t_3L2','w29_t_5L3']);add('u1',['w29_t_U','w29_t_V','w29_t_W']);add('y0',['w29_t_Y0','w29_t_A1']);add('y1',['w29_t_Y1']);
+ add('x0',['w29_t_X0']);add('x1',['w29_t_X1','w29_door_pb_stop_t_11','w29_door_pb_stop_t_12']);add('x2',['w29_t_X2','w29_t_95','w29_t_96']);
  // FX: arc spark + short flash
  {const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,2,64,64,62);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.25,'rgba(160,210,255,.9)');g.addColorStop(1,'rgba(80,140,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);
   const t=new T.CanvasTexture(c);FX.arcMat=new T.SpriteMaterial({map:t,transparent:true,depthWrite:false,blending:T.AdditiveBlending});
@@ -89,7 +73,7 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
   FX.boom=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(sc),transparent:true,depthWrite:false,blending:T.AdditiveBlending}));FX.boom.position.copy(anc('KM3','t_4T2')).add(V(-.035,-.01,.03));FX.boom.scale.setScalar(.0001);S.add(FX.boom);
   FX.light=new T.PointLight('#ff6a2a',0,1.2);FX.light.position.copy(FX.boom.position).add(V(0,0,.08));S.add(FX.light)}
  cam=new T.PerspectiveCamera(30,W/H,.01,30);return Object.keys(WG)}
-function wp(name,an){if(name==='motor')return wpos(motor).add(V(0,.09,0)).toArray();const o=D[name]||S.getObjectByName(name);if(!o)return[0,1,0];const t=an?o.getObjectByName(an):o;if(!an){const b=new T.Box3().setFromObject(o);return b.getCenter(new T.Vector3()).toArray()}return wpos(t).toArray()}
+function wp(name,an){if(name==='motor')return wpos(motor).add(V(0,.09,0)).toArray();const o=D[name]||(P&&P.getObjectByName(name))||S.getObjectByName(name);if(!o)return[0,1,0];const t=an?o.getObjectByName(an):o;if(!an){const b=new T.Box3().setFromObject(o);return b.getCenter(new T.Vector3()).toArray()}return wpos(t).toArray()}
 function makeCallout(txt,col){const c=document.createElement('canvas');c.width=1024;c.height=160;const x=c.getContext('2d');x.font='bold 76px Arial';const w=Math.min(1000,x.measureText(txt).width+80);
  x.fillStyle='rgba(15,23,42,.92)';x.beginPath();x.roundRect(0,10,w,140,26);x.fill();x.fillStyle=col||'#facc15';x.fillRect(0,10,14,140);x.fillStyle='#fff';x.textBaseline='middle';x.fillText(txt,40,82);
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const sp=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true,depthTest:false}));sp.renderOrder=999;sp.center.set(0,.5);sp.userData.ar=1024/160;
@@ -99,17 +83,15 @@ function camAt(keys,t){let i=0;while(i<keys.length-1&&keys[i+1][0]<=t)i++;const 
  if(!b||t<=a[0])return a;const dur=Math.min(b[0]-a[0],b[8]||1.6),st=b[0]-dur;if(t<st)return a;const k=ease((t-st)/dur);return a.map((v,j)=>j==0?t:v+(b[j]-v)*k)}
 let SEG=null,COS=[];
 function setSeg(seg){SEG=seg;COS.forEach(c=>S.remove(c.sp,c.ln,c.dot));COS=(seg.callouts||[]).map(c=>Object.assign(makeCallout(c[3],c[6]),{c}));cam.aspect=W/H;cam.updateProjectionMatrix()}
+function ramp(tl,t){if(!tl||!tl.length)return 0;let i=0;while(i<tl.length-1&&tl[i+1][0]<=t)i++;const a=tl[i],b=tl[i+1];if(t<=a[0]||!b)return t<a[0]?tl[0][1]:a[1];return a[1]+(b[1]-a[1])*ease((t-a[0])/(b[0]-a[0]))}
 function val(tl,t,d){let v=d;(tl||[]).forEach(([a,x])=>{if(t>=a)v=x});return v}
 function emis(m,col,k){if(!m.userData.c0)m.userData.c0=1;m.emissive=new T.Color(col);m.emissiveIntensity=k}
 function devState(s){
- [['KM1','k1'],['KM2','k2'],['KM3','k3']].forEach(([n,k])=>{const f=D[n].getObjectByName('plunger_flag');if(f)f.position.z=s[k]?.0608:.0626;f&&f.traverse(q=>{if(q.isMesh)emis(q.material,'#22c55e',s[k]?.9:0)})});
- D.KM1.traverse(o=>{if(o.name==='ol_reset'){if(o.userData.z0===undefined)o.userData.z0=o.position.z;o.position.z=o.userData.z0+(s.trip?.002:0)}});
- const ledOn={x0:s.x0,x1:s.x1,x2:s.x2,y0:s.k1&&!s.nolink,y1:s.y1!=null?s.y1:s.k2,y2:s.y2!=null?s.y2:s.k3,power:1,run:1};
- D.plc.traverse(o=>{const m=/^led_(power|run|error|x\d|y\d)$/.exec(o.name);if(!m)return;const on=!!ledOn[m[1]];o.traverse(q=>{if(q.isMesh)emis(q.material,m[1]=='power'||m[1]=='run'?'#2bff6a':'#ffb020',on?3:0)})});
- D.lamp.traverse(o=>{if(o.name==='led_lamp')o.traverse(q=>{if(q.isMesh){if(!q.userData.cc)q.userData.cc=q.material.color.clone();emis(q.material,'#12b83c',s.k3?1.8:0);q.material.color.copy(s.k3?new T.Color('#2fd45a'):q.userData.cc)}})});
- [[D.pbS,'pS'],[D.pbT,'pT']].forEach(([d,k])=>d.traverse(o=>{if(o.name==='cap'){if(o.userData.z0===undefined)o.userData.z0=o.position.z;o.position.z=o.userData.z0-(s[k]?.0015:0)}}))}
+ EP29DETAIL.state({x0:s.x0,x1:s.x1,x2:s.x2,y0:s.k1,y1:s.y1!=null?s.y1:s.k2,y2:s.y2!=null?s.y2:s.k3,lamp:s.k3,cont:s.k1,trip:s.trip,pressStart:s.pS,pressStop:s.pT});
+ [['KM2','k2'],['KM3','k3']].forEach(([n,k])=>{const f=D[n].getObjectByName('plunger_flag');if(f)f.position.z=s[k]?.0608:.0626});
+ [['KM1','k1'],['KM2','k2'],['KM3','k3']].forEach(([n,k])=>{const f=D[n].getObjectByName('plunger_flag');f&&f.traverse(q=>{if(q.isMesh){if(!q.userData.mm){q.material=q.material.clone();q.userData.mm=1}emis(q.material,'#22c55e',s[k]?.9:0)}})})}
 let spinA=0,lastT=null,spinV=0;
-function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));devState(st);
+function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));devState(st);door.rotation.y=-1.95*ramp(s.door||[[0,1]],t);
  // motor: target speed 0 / .6 (star) / 1 (delta)
  const tgt=st.k1?(st.k3?1:st.k2?.62:0):0;const dt=lastT==null?0:Math.max(0,Math.min(.1,t-lastT));if(lastT==null||t<lastT-.001)spinV=tgt;lastT=t;
  spinV+=(tgt-spinV)*Math.min(1,dt/(tgt>spinV?.7:1.2));spinA+=dt*spinV*7.5;shaftG.rotation.z=-spinA;motor.position.y=.595+(spinV>.5?Math.sin(t*95)*.00035:0);

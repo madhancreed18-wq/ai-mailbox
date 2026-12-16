@@ -16,5 +16,5 @@ run(['python3', S + '/sfx30.py', '/tmp/e30b/video.mp4', '/tmp/e30b/narr.wav', f'
 run(['python3', REPO + '/tools/musicmix.py', f'{O}/a30.mp4', REPO + '/assets/brand/music/bg-technology-atlasaudio-631954.mp3', f'{O}/m30.mp4', '-22', '3'])
 b1 = json.load(open('/tmp/e30b/map.json'))['bounds'][1]
 run(['python3', REPO + '/tools/add_intro.py', f'{O}/m30.mp4', f'{O}/i30.mp4', '--at', str(b1)])
-run(['python3', REPO + '/tools/loudnorm.py', f'{O}/i30.mp4', f'{O}/EP30-star-delta-timer-v1.mp4'])
-print('done', dur(f'{O}/EP30-star-delta-timer-v1.mp4'))
+run(['python3', REPO + '/tools/loudnorm.py', f'{O}/i30.mp4', f'{O}/EP30-star-delta-timer-v2.mp4'])
+print('done', dur(f'{O}/EP30-star-delta-timer-v2.mp4'))
