@@ -161,6 +161,9 @@ if __name__ == '__main__':
                      '-t', f'{D:.3f}', '-ar', '24000', '-ac', '1', ao])
         if not only or k in only:
             if k in HEAD: overlay_heading(k, raw, vo)
+            elif k == NP - 1 and os.path.exists(f'{O}/cta.mov'):
+                run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', f'{O}/cta.mov', '-filter_complex', '[0:v][1:v]overlay=0:0:eof_action=pass,format=yuv420p',
+                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', vo])
             else: subprocess.run(['cp', raw, vo])
         V.append(vo); A.append(ao); print(k, round(t, 2), '->', round(t1, 2), flush=True); t = t1
     MAP.append([END, t]); NB.append(round(t, 3)); MAP.sort()
