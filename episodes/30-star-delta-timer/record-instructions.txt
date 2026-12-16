@@ -1,0 +1,159 @@
+EP30 – STAR-DELTA STARTER WITH TIMER – RECORDING INSTRUCTIONS
+================================================================
+Folder : E:\electricity\EP30 clips\
+OBS    : 1920x1080, 30 fps, MP4, audio OFF (same as EP29)
+Before : Overlay (FPS/GPU) OFF, notifications OFF, taskbar-la personal edhuvum illaama.
+ISPSoft: Ladder zoom periyadhaa vechukkonga (View > Zoom 150%).
+Mouse  : Mella move pannunga. Ovvoru click-kum appuram 1-2 sec wait pannunga.
+Mistake: Thappu aanaa nirutthaadheenga, appadiye continue pannunga. Naan cut panniduven.
+Clip ovvonnaiyum thani file-aa save pannunga, keezha irukkura peyar-la rename pannunga.
+
+----------------------------------------------------------------
+I/O LIST (idhu dhaan program)
+----------------------------------------------------------------
+X0  Start_PB    START button (NO)                 Motor Start
+X1  Stop_PB     STOP button (NC wiring)           Motor Stop
+X2  OL_Trip     Overload 95-96 (NC)               Overload Trip
+Y0  KM1_Main    Main contactor                    Main Contactor
+Y1  KM3_Star    Star contactor                    Star Contactor
+Y2  KM2_Delta   Delta contactor                   Delta Contactor
+Y3  Run_Lamp    Running lamp                      Motor Run Lamp
+T0  Star_Time   Star timer  (TMR T0 K50 = 5 sec)  Star Time
+T1  Change_Gap  Gap timer   (TMR T1 K5 = 0.5 sec) Changeover Gap
+
+Delta timer: K value 100 ms unit-la irukkum. K50 = 5 sec, K5 = 0.5 sec.
+
+----------------------------------------------------------------
+LADDER (5 networks)
+----------------------------------------------------------------
+Network 1:  Start_PB (NO) --+-- Stop_PB (NO) -- OL_Trip (NO) ----------( KM1_Main )
+            KM1_Main (NO) --+   (seal-in, Start_PB-ku keezha parallel)
+
+Network 2:  KM1_Main (NO) ----------------------------------------------[ TMR T0 K50 ]
+
+Network 3:  KM1_Main (NO) -- T0 (NC) -- KM2_Delta (NC) ----------------( KM3_Star )
+
+Network 4:  T0 (NO) ----------------------------------------------------[ TMR T1 K5 ]
+
+Network 5:  T1 (NO) -- KM3_Star (NC) --------------------------------+--( KM2_Delta )
+                                                                      +--( Run_Lamp )
+
+Note: Stop_PB-um OL_Trip-um NO contact dhaan (EP29 twist maadhiri, wiring NC).
+
+================================================================
+CLIP 01 – clip01_project.mp4  (~40 sec)
+================================================================
+1. ISPSoft open pannunga (Start menu-la irundhu illaama desktop icon-la irundhu open
+   pannunga, Start menu-la personal apps theriyum).
+2. File > New.
+3. Project name: star delta
+4. Controller Type: DVP  ->  PLC Type: SS2
+5. Program language: Ladder -> OK.
+6. Project tree open aanadhum 2 sec wait pannunga.
+
+================================================================
+CLIP 02 – clip02_symbols.mp4  (~2 min, mella pannunga)
+================================================================
+1. Left tree: Global Symbols > Main Table double-click.
+2. Right-click > Add Symbol. Ovvonnaa add pannunga (I/O list order-la):
+   Start_PB   X0  BOOL  Motor Start
+   Stop_PB    X1  BOOL  Motor Stop
+   OL_Trip    X2  BOOL  Overload Trip
+   KM1_Main   Y0  BOOL  Main Contactor
+   KM3_Star   Y1  BOOL  Star Contactor
+   KM2_Delta  Y2  BOOL  Delta Contactor
+   Run_Lamp   Y3  BOOL  Motor Run Lamp
+3. Timer-kum symbol add pannunga (Type list-la TIMER varum, varalanaa skip):
+   Star_Time  T0  TIMER  Star Time
+   Change_Gap T1  TIMER  Changeover Gap
+4. Kadaisiyaa full table-ai 3 sec appadiye kaattunga (mouse move pannaadheenga).
+
+================================================================
+CLIP 03 – clip03_rung1.mp4  (~1 min)
+================================================================
+1. Programs > right-click > Create program (POU) > Ladder Diagram > OK.
+2. Network 1: Start_PB (NO) -> Stop_PB (NO) -> OL_Trip (NO) -> KM1_Main coil.
+3. Start_PB-ku keezha parallel branch: KM1_Main (NO) (seal-in).
+4. 2 sec wait.
+
+================================================================
+CLIP 04 – clip04_timer.mp4  (~1 min)  *** MUKKIYAM ***
+================================================================
+1. Network 2 add pannunga (right-click > Insert Network, illa adutha empty network).
+2. KM1_Main (NO) contact podunga.
+3. Timer: Left tree-la "APIs" open pannunga > Timer > TMR. Illanaa toolbar-la API icon.
+   TMR-ai contact-ku right pakkam vechunga.
+4. TMR operands: S1 = T0, S2 = K50.
+5. TMR-mela right-click > Help irundhaa open panni 3 sec kaattunga (K = 100 ms unit).
+   Illanaa skip.
+6. 2 sec wait.
+
+================================================================
+CLIP 05 – clip05_star.mp4  (~1 min)
+================================================================
+1. Network 3: KM1_Main (NO) -> T0 (NC contact) -> KM2_Delta (NC contact) -> KM3_Star coil.
+2. NC contact: contact-ai pottu, properties-la NC (normally closed) select pannunga.
+3. Mouse-ai T0 NC contact mela 2 sec vechunga (tooltip theriyum).
+
+================================================================
+CLIP 06 – clip06_gap.mp4  (~40 sec)
+================================================================
+1. Network 4: T0 (NO) -> TMR, S1 = T1, S2 = K5.
+2. 2 sec wait.
+
+================================================================
+CLIP 07 – clip07_delta.mp4  (~1 min)
+================================================================
+1. Network 5: T1 (NO) -> KM3_Star (NC) -> KM2_Delta coil.
+2. KM2_Delta coil-ku keezha parallel output: Run_Lamp coil.
+3. Full ladder-ai (5 networks) scroll panni 3 sec kaattunga.
+
+================================================================
+CLIP 08 – clip08_compile.mp4  (~20 sec)
+================================================================
+1. Compile pannunga.
+2. Keezha Compile Message-la "0 Errors 0 Warning" 3 sec kaattunga.
+
+================================================================
+CLIP 09 – clip09_sim.mp4  (~3 min)  *** MUKKIYAM, porumaiyaa ***
+================================================================
+1. COMMGR-la DVP simulator driver (EP29-la add pannadhu) Start-la irukkaa-nu check
+   pannunga. (Idhai record panna vendaam, munnaadiye check pannunga.)
+2. ISPSoft: Download (PC => PLC) -> RUN.
+3. Online Monitor ON.
+4. Toolbar: "Set MPU X On/Off" button ON (tooltip 2 sec kaattunga).
+5. Stop_PB right-click > Set On.   (NC wiring maadhiri)
+6. OL_Trip right-click > Set On.
+7. Start_PB > Set On, 1 sec kazhichu Set Off.
+8. IPPO MOUSE-AI THODAADHEENGA, 8 SECOND APPADIYE VIDUNGA:
+   - KM1_Main ON, KM3_Star ON (star).
+   - T0 present value 0 -> 50 count aagum.
+   - 5 sec-la Star OFF, 0.5 sec gap, Delta ON + Run_Lamp ON.
+9. Timer value theriyalanaa: Device Monitor Table-la T0, T1, Y0-Y3 add panni
+   indha step-ai thirumba pannunga.
+10. 3 sec appadiye kaattunga (Delta running).
+
+================================================================
+CLIP 10 – clip10_mistake.mp4  (~1.5 min)  TWIST
+================================================================
+1. Monitor OFF (offline / edit mode).
+2. Network 5-la KM3_Star NC contact-ai delete pannunga. Network 4-la T1 badhilaa
+   T0 contact-ai direct-aa Network 5-ku podunga (gap illaama).
+   (Simple-aa: Network 5 = T0 (NO) -> KM2_Delta.)
+3. Compile, Download, RUN, Monitor.
+4. Stop_PB, OL_Trip Set On, Start_PB Set On/Off.
+5. Timer mudiyura nerathula KM3_Star-um KM2_Delta-um ore nerathula ON aagudhaa-nu
+   paarunga (oru blink-aa irundhaalum paravaayilla). 3 sec appadiye.
+6. Thirumba sari pannunga (Network 4, 5 original-aa), Compile, Download.
+
+================================================================
+CLIP 11 – clip11_stop_ol.mp4  (~1 min)
+================================================================
+1. Delta running state-la irundhu start pannunga (clip 09 step 5-8 thirumba).
+2. Stop_PB > Set Off -> ellaam OFF. 2 sec. Stop_PB > Set On -> OFF-laye irukkanum.
+3. Start pannunga, Delta vara varaikkum wait pannunga.
+4. OL_Trip > Set Off -> ellaam OFF. 2 sec. OL_Trip > Set On -> OFF-laye irukkanum.
+5. Mouse-ai T0 / KM2_Delta mela vechu tooltip 2 sec kaattunga.
+
+----------------------------------------------------------------
+Ellaa clips-um mudinjadhum anuppunga. Naan paathuttu script ezhudhuren.
