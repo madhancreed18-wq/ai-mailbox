@@ -11,7 +11,7 @@ Twist: star and delta contactors must never be ON together. If you jump straight
 | Y0 | KM1_Main | Main contactor | |
 | Y1 | KM3_Star | Star contactor | |
 | Y2 | KM2_Delta | Delta contactor | |
-| Y3 | Run_Lamp | Running lamp (lit in delta) | |
+| – | Run lamp | via KM2 aux NO 13-14 (hardware, no PLC output) | |
 | T0 | Star_Time | TMR T0 K50 = 5 s star time | |
 | T1 | Change_Gap | TMR T1 K5 = 0.5 s gap | |
 
@@ -20,7 +20,7 @@ Twist: star and delta contactors must never be ON together. If you jump straight
 2. KM1_Main → TMR T0 K50.
 3. KM1_Main → NOT T0 → NOT KM2_Delta → KM3_Star.
 4. T0 → TMR T1 K5.
-5. T1 → NOT KM3_Star → KM2_Delta (also Run_Lamp in parallel).
+5. T1 → NOT KM3_Star → KM2_Delta.
 
 ## Screen clips (owner records, same settings as EP29: 1080p 30 fps, guest/incognito, 150 % zoom)
 - clip01_project: open ISPSoft → File New → DVP / SS2 → name "star delta".

@@ -17,7 +17,6 @@ X2  OL_Trip     Overload 95-96 (NC)               Overload Trip
 Y0  KM1_Main    Main contactor                    Main Contactor
 Y1  KM3_Star    Star contactor                    Star Contactor
 Y2  KM2_Delta   Delta contactor                   Delta Contactor
-Y3  Run_Lamp    Running lamp                      Motor Run Lamp
 T0  Star_Time   Star timer  (TMR T0 K50 = 5 sec)  Star Time
 T1  Change_Gap  Gap timer   (TMR T1 K5 = 0.5 sec) Changeover Gap
 
@@ -35,10 +34,11 @@ Network 3:  KM1_Main (NO) -- T0 (NC) -- KM2_Delta (NC) ----------------( KM3_Sta
 
 Network 4:  T0 (NO) ----------------------------------------------------[ TMR T1 K5 ]
 
-Network 5:  T1 (NO) -- KM3_Star (NC) --------------------------------+--( KM2_Delta )
-                                                                      +--( Run_Lamp )
+Network 5:  T1 (NO) -- KM3_Star (NC) -----------------------------------( KM2_Delta )
 
 Note: Stop_PB-um OL_Trip-um NO contact dhaan (EP29 twist maadhiri, wiring NC).
+Run lamp PLC output illa: KM2_Delta contactor-oda aux NO contact (13-14) vazhiyaa
+hardware-la eriyum. Adhanaala Y3 / Run_Lamp program-la vendaam.
 
 ================================================================
 CLIP 01 – clip01_project.mp4  (~40 sec)
@@ -62,7 +62,6 @@ CLIP 02 – clip02_symbols.mp4  (~2 min, mella pannunga)
    KM1_Main   Y0  BOOL  Main Contactor
    KM3_Star   Y1  BOOL  Star Contactor
    KM2_Delta  Y2  BOOL  Delta Contactor
-   Run_Lamp   Y3  BOOL  Motor Run Lamp
 3. Timer-kum symbol add pannunga (Type list-la TIMER varum, varalanaa skip):
    Star_Time  T0  TIMER  Star Time
    Change_Gap T1  TIMER  Changeover Gap
@@ -105,8 +104,7 @@ CLIP 06 – clip06_gap.mp4  (~40 sec)
 CLIP 07 – clip07_delta.mp4  (~1 min)
 ================================================================
 1. Network 5: T1 (NO) -> KM3_Star (NC) -> KM2_Delta coil.
-2. KM2_Delta coil-ku keezha parallel output: Run_Lamp coil.
-3. Full ladder-ai (5 networks) scroll panni 3 sec kaattunga.
+2. Full ladder-ai (5 networks) scroll panni 3 sec kaattunga.
 
 ================================================================
 CLIP 08 – clip08_compile.mp4  (~20 sec)
@@ -128,8 +126,8 @@ CLIP 09 – clip09_sim.mp4  (~3 min)  *** MUKKIYAM, porumaiyaa ***
 8. IPPO MOUSE-AI THODAADHEENGA, 8 SECOND APPADIYE VIDUNGA:
    - KM1_Main ON, KM3_Star ON (star).
    - T0 present value 0 -> 50 count aagum.
-   - 5 sec-la Star OFF, 0.5 sec gap, Delta ON + Run_Lamp ON.
-9. Timer value theriyalanaa: Device Monitor Table-la T0, T1, Y0-Y3 add panni
+   - 5 sec-la Star OFF, 0.5 sec gap, Delta ON.
+9. Timer value theriyalanaa: Device Monitor Table-la T0, T1, Y0-Y2 add panni
    indha step-ai thirumba pannunga.
 10. 3 sec appadiye kaattunga (Delta running).
 
