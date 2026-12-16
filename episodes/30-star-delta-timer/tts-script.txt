@@ -1,0 +1,41 @@
+Pona video-la motor start, stop program ezhudhinom. Indha video-la adhe Delta PLC-la oru star delta starter program ezhudhuvom, timer vechu. <short pause> Kadaisiyaa, star delta-la neraya per pannura oru aabathaana mistake-um kaattuven. Adhu simulator-la theriyaadhu, aanaa panel-la short circuit aagum.
+
+Muthalla star delta edhukku-nu paappom. Periya motor-ai neradiyaa full voltage-la start pannaa, starting current romba adhigamaa izhukkum. Adhanaala muthalla motor-ai star connection-la start pannuvom, current kammiyaa irukkum. Konja neram kazhichu, motor speed eduththa apram, delta-kku maaththuvom. Adhukku moonu contactor venum. Main contactor, star contactor, delta contactor.
+
+Requirement idhu dhaan. START amukkuna main contactor-um star contactor-um ON aaganum. Anju second kazhichu star OFF aaganum. Arai second gap. Apram delta ON aaganum. STOP amukkunaalum, overload trip aanaalum, ellaame OFF aaganum. Running lamp-kku PLC output vendaam, delta contactor-oda aux NO contact vazhiyaa wire pannuvom.
+
+Ippo I O list. START button X zero. STOP button X one. Overload contact X two. Output Y zero, main contactor. Y one, star contactor. Y two, delta contactor. Pona video maadhiriye STOP-um overload-um NC-aa wire pannuvom. <short pause> Rendu timer venum. Onnu star time, anju second. Innonnu changeover gap, arai second.
+
+Oru mukkiyamaana rule. Star contactor-um delta contactor-um orey neram ON aagave koodaadhu. Rendum ON aanaa supply phase-um phase-um neradiyaa short aagum. <short pause> Indha video muzhukka indha rule-ai manasula vechukkonga.
+
+Step one. Pudhu project. <short pause> ISPSoft open pannunga. File, New. Controller type DVP. PLC type SS two. OK.
+
+Step two. Symbol table. <short pause> Global Symbols-la Main Table open pannunga. Right click, Add Symbol. Muthalla Start underscore PB, address X zero, type BOOL. Comment-um kudunga. Adhe maadhiri Stop underscore PB X one, OL underscore trip X two. Apram outputs. KM one main Y zero. KM two star Y one. KM three delta Y two. <short pause> Ippo timers. Change underscore gap, address T zero. Delay underscore time, address T one. Rendukkum type TIMER select pannunga. Peyar vechu ezhudhuna program padikka easy-aa irukkum.
+
+Step three. Program create pannunga. <short pause> Programs-la right click, POU create. Peyar Starpgm. Language Ladder Diagram. OK.
+
+Step four. Network one, main contactor. <short pause> Start PB NO contact. Adhukku keezha parallel-aa KM one main contact, idhu seal in. Apram Stop PB, OL trip, rendum NO contact dhaan. Wiring NC-aa irukkuradhaala normal-aa ON-aa irukkum. Kadaisiyaa KM one main coil. Pona video-la paarththa adhe rung.
+
+Step five. Network two, star timer. <short pause> KM one main NO contact podunga. Apram API list-la TMR instruction thedi insert pannunga. S one-la timer number, Delay underscore time. S two-la set value. Delta timer-la ovvoru count-um nooru millisecond. Adhanaala fifty kudutha anju second.
+
+Step six. Network three, star contactor. <short pause> KM one main NO contact. Apram Delay underscore time NC contact. Timer mudinjadhum idhu open aagi star OFF aagum. Apram KM three delta NC contact. Delta ON-aa irundhaa star varave koodaadhu, idhu dhaan interlock. Kadaisiyaa KM two star coil.
+
+Step seven. Network four, gap timer. <short pause> Delay underscore time NO contact. Star time mudinjadhum indha timer start aagum. TMR, S one Change underscore gap, S two five. Five-na arai second.
+
+Step eight. Network five, delta contactor. <short pause> Change underscore gap NO contact. Apram KM two star NC contact, idhu innonnu interlock. Star ON-aa irundhaa delta varaadhu. Kadaisiyaa KM three delta coil.
+
+Step nine. Compile. <long pause> Compile pannunga. Paarunga, rendu error vandhirukku. Error code two forty, variable k fifty not found. <short pause> Idhu en mistake dhaan. Pazhaiya WPLSoft-la set value-ai K fifty-nu ezhudhuvom. Aanaa ISPSoft indha k fifty-ai oru variable peyar-aa eduththukkuchu. Andha peyar-la symbol illa, adhanaala error. <short pause> Fix romba simple. K illaama verum number mattum podunga. Fifty, apram five. Thirumba compile pannunga. Zero errors.
+
+Step ten. Simulator. <short pause> COMMGR open pannunga. Pudhu driver add pannunga. Type Simulator. Simulator type DVP. Device type SS two series. Save pannittu, right click, Start. Ippo ISPSoft-la online mode ON pannunga, apram download. PC to PLC window-la Transfer kudunga. Mudinjadhum PLC-ai RUN pannunga.
+
+Step eleven. Test. <long pause> Muthalla Stop PB-um OL trip-um Set On pannunga. Real panel-la NC wiring-naala avai normal-aa ON-aa irukkum, adhai simulate panrom. <short pause> Ippo Start PB-ai Set On, apram Set Off. Button amukki vittadhu maadhiri. Paarunga, KM one main ON, KM two star ON. Delay time count aagudhu. <long pause> Fifty vandhadhum star OFF aagudhu. Arai second gap. <short pause> Apram KM three delta ON. Correct-aa vela seiyudhu.
+
+Ippo Stop PB-ai Set Off pannunga. STOP amukkunadhu maadhiri. Ellaa output-um OFF. Thirumba start pannittu, indha murai OL trip-ai Set Off pannunga. Overload trip aanadhum ellaame nikkudhu. Timer-um reset aagudhu.
+
+Ippo andha aabathaana mistake. <long pause> Network five-la Change gap contact-aiyum KM two star NC contact-aiyum eduththuttu, Delay time contact-ai neradiyaa delta coil-kku kudukkuren. Gap-um illa, interlock-um illa. Download pannittu RUN pannuvom. <short pause> Start. Star ON. Anju second kazhichu star OFF, adhe nodiyila delta ON. Simulator-la paakka ellaam sariyaa dhaan theriyudhu. Rendum orey neram ON aagala.
+
+Aanaa real panel-la nadakkuradhu vera. PLC output OFF aanaalum, contactor contact open aaga konjam millisecond aagum. Open aagum bodhu arc-um varum. Andha neraththula delta contactor close aanaa, phase-um phase-um short aagum. Breaker trip aagum, contactor contact weld aagum. <short pause> Innonnu. Interlock illanaa, star contactor contact ottikkittaa kooda PLC delta-vai ON pannidum. Neradi short circuit. <short pause> Adhanaala arai second gap venum, rendu side-um NC interlock venum. Panel-la contactor aux NC vechu hardware interlock-um podunga. Program-ai mattum nambi irukka koodaadhu.
+
+Summary. <short pause> Moonu contactor, rendu timer, anju network. TMR set value-la K podaama number mattum. Fifty-na anju second, five-na arai second. Star-um delta-vum orey neram ON aagave koodaadhu. Adhukku gap timer-um interlock-um kandippaa venum.
+
+Indha video useful-aa irundhaa like pannunga. Electrical, PLC kaththukkura ungal nanbargalukku share pannunga. Innum idhu maadhiri practical video-kku channel-ai subscribe pannunga, bell icon-um click pannunga. Nandri.
