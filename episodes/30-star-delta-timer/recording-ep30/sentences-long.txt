@@ -1,0 +1,169 @@
+0|0|0.00|2.38|Pona video-la motor start, stop program ezhudhinom.
+1|0|2.57|7.90|Indha video-la adhe Delta PLC-la oru star delta starter program ezhudhuvom, timer vechu.
+2|0|8.05|12.40|Kadaisiyaa, star delta-la neraya per pannura oru aabathaana mistake-um kaattuven.
+3|0|12.47|15.90|Adhu simulator-la theriyaadhu, aanaa panel-la short circuit aagum.
+4|1|16.56|18.44|Muthalla star delta edhukku-nu paappom.
+5|1|18.99|24.15|Periya motor-ai neradiyaa full voltage-la start pannaa, starting current romba adhigamaa izhukkum.
+6|1|24.15|28.37|Adhanaala muthalla motor-ai star connection-la start pannuvom, current kammiyaa irukkum.
+7|1|28.53|32.00|Konja neram kazhichu, motor speed eduththa apram, delta-kku maaththuvom.
+8|1|32.08|33.88|Adhukku moonu contactor venum.
+9|1|34.20|37.49|Main contactor, star contactor, delta contactor.
+10|2|37.49|39.07|Requirement idhu dhaan.
+11|2|39.31|42.65|START amukkuna main contactor-um star contactor-um ON aaganum.
+12|2|43.02|45.25|Anju second kazhichu star OFF aaganum.
+13|2|45.37|46.18|Arai second gap.
+14|2|46.46|47.59|Apram delta ON aaganum.
+15|2|47.97|51.67|STOP amukkunaalum, overload trip aanaalum, ellaame OFF aaganum.
+16|2|52.16|56.93|Running lamp-kku PLC output vendaam, delta contactor-oda aux NO contact vazhiyaa wire pannuvom.
+17|3|57.84|58.87|Ippo I O list.
+18|3|59.26|60.73|START button X zero.
+19|3|60.95|62.31|STOP button X one.
+20|3|62.53|63.98|Overload contact X two.
+21|3|64.54|66.94|Output Y zero, main contactor.
+22|3|67.18|68.64|Y one, star contactor.
+23|3|68.89|70.85|Y two, delta contactor.
+24|3|71.08|74.35|Pona video maadhiriye STOP-um overload-um NC-aa wire pannuvom.
+25|3|74.99|75.90|Rendu timer venum.
+26|3|76.19|78.16|Onnu star time, anju second.
+27|3|78.26|80.05|Innonnu changeover gap, arai second.
+28|4|80.77|81.81|Oru mukkiyamaana rule.
+29|4|82.22|86.25|Star contactor-um delta contactor-um orey neram ON aagave koodaadhu.
+30|4|86.35|90.03|Rendum ON aanaa supply phase-um phase-um neradiyaa short aagum.
+31|4|90.10|92.14|Indha video muzhukka indha rule-ai manasula vechukkonga.
+32|5|92.80|93.44|Step one.
+33|5|93.57|94.20|Pudhu project.
+34|5|94.83|96.06|ISPSoft open pannunga.
+35|5|96.26|97.20|File, New.
+36|5|97.75|98.89|Controller type DVP.
+37|5|99.00|100.21|PLC type SS two.
+38|5|100.60|100.81|OK.
+39|6|101.71|102.22|Step two.
+40|6|102.44|103.13|Symbol table.
+41|6|103.67|105.86|Global Symbols-la Main Table open pannunga.
+42|6|106.23|107.61|Right click, Add Symbol.
+43|6|108.23|111.90|Muthalla Start underscore PB, address X zero, type BOOL.
+44|6|112.19|112.89|Comment-um kudunga.
+45|6|113.35|117.48|Adhe maadhiri Stop underscore PB X one, OL underscore trip X two.
+46|6|118.17|119.00|Apram outputs.
+47|6|119.20|121.08|KM one main Y zero.
+48|6|121.08|123.42|KM two star Y one.
+49|6|125.53|127.84|KM three delta Y two.
+50|6|128.40|129.52|Ippo timers.
+51|6|130.15|133.11|Change underscore gap, address T zero.
+52|6|133.63|136.10|Delay underscore time, address T one.
+53|6|137.00|139.02|Rendukkum type TIMER select pannunga.
+54|6|139.02|140.94|Peyar vechu ezhudhuna program padikka easy-aa irukkum.
+55|7|141.23|142.45|Step three.
+56|7|142.96|144.25|Program create pannunga.
+57|7|144.25|147.20|Programs-la right click, POU create.
+58|7|147.50|149.25|Peyar Starpgm.
+59|7|149.40|150.69|Language Ladder Diagram.
+60|7|151.14|151.91|OK.
+61|8|152.35|152.94|Step four.
+62|8|153.38|155.06|Network one, main contactor.
+63|8|155.74|157.11|Start PB NO contact.
+64|8|157.28|160.93|Adhukku keezha parallel-aa KM one main contact, idhu seal in.
+65|8|161.04|163.75|Apram Stop PB, OL trip, rendum NO contact dhaan.
+66|8|163.88|166.42|Wiring NC-aa irukkuradhaala normal-aa ON-aa irukkum.
+67|8|166.57|168.29|Kadaisiyaa KM one main coil.
+68|8|168.83|170.44|Pona video-la paarththa adhe rung.
+69|9|170.67|171.43|Step five.
+70|9|171.88|173.47|Network two, star timer.
+71|9|174.00|177.06|KM one main NO contact podunga.
+72|9|177.06|180.39|Apram API list-la TMR instruction thedi insert pannunga.
+73|9|180.96|183.57|S one-la timer number, Delay underscore time.
+74|9|183.75|184.73|S two-la set value.
+75|9|185.12|187.71|Delta timer-la ovvoru count-um nooru millisecond.
+76|9|187.78|190.19|Adhanaala fifty kudutha anju second.
+77|10|190.53|191.14|Step six.
+78|10|191.50|193.44|Network three, star contactor.
+79|10|193.89|196.02|KM one main NO contact.
+80|10|196.02|198.21|Apram Delay underscore time NC contact.
+81|10|198.47|201.30|Timer mudinjadhum idhu open aagi star OFF aagum.
+82|10|201.41|203.64|Apram KM three delta NC contact.
+83|10|203.91|206.86|Delta ON-aa irundhaa star varave koodaadhu, idhu dhaan interlock.
+84|10|206.97|208.65|Kadaisiyaa KM two star coil.
+85|11|209.36|210.40|Step seven.
+86|11|210.47|212.22|Network four, gap timer.
+87|11|212.62|214.43|Delay underscore time NO contact.
+88|11|214.73|217.03|Star time mudinjadhum indha timer start aagum.
+89|11|217.03|220.77|TMR, S one Change underscore gap, S two five.
+90|11|221.03|222.46|Five-na arai second.
+91|12|222.81|223.29|Step eight.
+92|12|223.62|225.43|Network five, delta contactor.
+93|12|225.91|228.12|Change underscore gap NO contact.
+94|12|228.12|231.30|Apram KM two star NC contact, idhu innonnu interlock.
+95|12|231.58|233.48|Star ON-aa irundhaa delta varaadhu.
+96|12|233.62|235.52|Kadaisiyaa KM three delta coil.
+97|13|236.03|236.53|Step nine.
+98|13|236.97|237.33|Compile.
+99|13|238.13|238.85|Compile pannunga.
+100|13|239.40|241.09|Paarunga, rendu error vandhirukku.
+101|13|241.17|244.35|Error code two forty, variable k fifty not found.
+102|13|244.49|245.31|Idhu en mistake dhaan.
+103|13|245.62|248.63|Pazhaiya WPLSoft-la set value-ai K fifty-nu ezhudhuvom.
+104|13|248.65|251.88|Aanaa ISPSoft indha k fifty-ai oru variable peyar-aa eduththukkuchu.
+105|13|252.30|254.26|Andha peyar-la symbol illa, adhanaala error.
+106|13|254.76|256.09|Fix romba simple.
+107|13|256.19|258.36|K illaama verum number mattum podunga.
+108|13|258.64|260.05|Fifty, apram five.
+109|13|260.62|261.56|Thirumba compile pannunga.
+110|13|261.93|263.29|Zero errors.
+111|14|263.85|264.50|Step ten.
+112|14|265.01|266.41|Simulator.
+113|14|266.48|267.93|COMMGR open pannunga.
+114|14|268.28|269.33|Pudhu driver add pannunga.
+115|14|269.76|270.58|Type Simulator.
+116|14|270.91|272.39|Simulator type DVP.
+117|14|272.81|274.99|Device type SS two series.
+118|14|275.10|277.69|Save pannittu, right click, Start.
+119|14|277.83|281.01|Ippo ISPSoft-la online mode ON pannunga, apram download.
+120|14|281.56|283.72|PC to PLC window-la Transfer kudunga.
+121|14|284.11|285.55|Mudinjadhum PLC-ai RUN pannunga.
+122|15|286.15|286.75|Step eleven.
+123|15|287.12|288.20|Test.
+124|15|288.27|291.07|Muthalla Stop PB-um OL trip-um Set On pannunga.
+125|15|291.55|295.52|Real panel-la NC wiring-naala avai normal-aa ON-aa irukkum, adhai simulate panrom.
+126|15|295.79|298.41|Ippo Start PB-ai Set On, apram Set Off.
+127|15|298.67|299.80|Button amukki vittadhu maadhiri.
+128|15|300.43|303.71|Paarunga, KM one main ON, KM two star ON.
+129|15|304.12|305.46|Delay time count aagudhu.
+130|15|305.68|307.40|Fifty vandhadhum star OFF aagudhu.
+131|15|307.67|308.52|Arai second gap.
+132|15|308.85|310.48|Apram KM three delta ON.
+133|15|310.93|312.65|Correct-aa vela seiyudhu.
+134|16|312.65|314.50|Ippo Stop PB-ai Set Off pannunga.
+135|16|314.87|315.99|STOP amukkunadhu maadhiri.
+136|16|316.50|317.83|Ellaa output-um OFF.
+137|16|318.35|321.14|Thirumba start pannittu, indha murai OL trip-ai Set Off pannunga.
+138|16|321.63|323.76|Overload trip aanadhum ellaame nikkudhu.
+139|16|324.03|325.21|Timer-um reset aagudhu.
+140|17|325.72|328.05|Ippo andha aabathaana mistake.
+141|17|328.07|336.25|Network five-la Change gap contact-aiyum KM two star NC contact-aiyum eduththuttu, Delay time contact-ai neradiyaa delta coil-kku kudukkuren.
+142|17|336.64|338.93|Gap-um illa, interlock-um illa.
+143|17|339.08|340.26|Download pannittu RUN pannuvom.
+144|17|340.81|341.24|Start.
+145|17|341.86|342.53|Star ON.
+146|17|342.98|346.16|Anju second kazhichu star OFF, adhe nodiyila delta ON.
+147|17|346.23|348.12|Simulator-la paakka ellaam sariyaa dhaan theriyudhu.
+148|17|348.45|349.77|Rendum orey neram ON aagala.
+149|18|350.46|352.20|Aanaa real panel-la nadakkuradhu vera.
+150|18|352.79|357.11|PLC output OFF aanaalum, contactor contact open aaga konjam millisecond aagum.
+151|18|357.46|359.48|Open aagum bodhu arc-um varum.
+152|18|359.48|363.05|Andha neraththula delta contactor close aanaa, phase-um phase-um short aagum.
+153|18|363.53|366.19|Breaker trip aagum, contactor contact weld aagum.
+154|18|366.87|367.30|Innonnu.
+155|18|367.74|372.56|Interlock illanaa, star contactor contact ottikkittaa kooda PLC delta-vai ON pannidum.
+156|18|372.98|374.30|Neradi short circuit.
+157|18|374.54|378.28|Adhanaala arai second gap venum, rendu side-um NC interlock venum.
+158|18|378.69|381.85|Panel-la contactor aux NC vechu hardware interlock-um podunga.
+159|18|382.06|384.24|Program-ai mattum nambi irukka koodaadhu.
+160|19|384.51|384.81|Summary.
+161|19|385.35|387.89|Moonu contactor, rendu timer, anju network.
+162|19|388.09|391.04|TMR set value-la K podaama number mattum.
+163|19|391.30|393.54|Fifty-na anju second, five-na arai second.
+164|19|393.64|396.41|Star-um delta-vum orey neram ON aagave koodaadhu.
+165|19|396.50|399.23|Adhukku gap timer-um interlock-um kandippaa venum.
+166|20|399.97|401.54|Indha video useful-aa irundhaa like pannunga.
+167|20|401.74|404.27|Electrical, PLC kaththukkura ungal nanbargalukku share pannunga.
+168|20|404.53|408.10|Innum idhu maadhiri practical video-kku channel-ai subscribe pannunga, bell icon-um click pannunga.

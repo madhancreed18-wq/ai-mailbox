@@ -1,0 +1,2305 @@
+{
+  "audio": "d2.wav",
+  "duration_seconds": 408.12,
+  "sha256": "2fee0ebe5aa0c3e47829a6460525263226602729876cab1477501ab8b387df2a",
+  "method": "Offline faster-whisper-small Tamil word timestamps locate search windows. CTranslate2 acoustic forced alignment maps the final script to the audio with overlapping windows. Nearby waveform pauses are checked at sentence boundaries.",
+  "paragraphs": 21,
+  "sentences": 169,
+  "script_sentences": 170,
+  "timed_words": 896,
+  "script_words": 897,
+  "key_events": 184,
+  "interpolated_words": 0,
+  "interpolated_events": 0,
+  "short_or_long_sentences": [
+    [
+      38,
+      0.21
+    ],
+    [
+      74,
+      0.245
+    ],
+    [
+      91,
+      0.24
+    ],
+    [
+      102,
+      0.205
+    ],
+    [
+      112,
+      1.4
+    ]
+  ],
+  "collapsed_words": [],
+  "word_overlaps": [],
+  "small_boundary_trims": [
+    86,
+    173,
+    190,
+    213,
+    233,
+    248,
+    262,
+    285,
+    305,
+    321,
+    339,
+    366,
+    384,
+    408,
+    431,
+    481,
+    578,
+    618,
+    734,
+    782,
+    800,
+    838,
+    857
+  ],
+  "sentence_confidence": [
+    {
+      "sentence_id": 0,
+      "paragraph_id": 0,
+      "start": 0,
+      "end": 2.38,
+      "duration_per_word": 0.34,
+      "model_token_mean": 0.3277,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 1,
+      "paragraph_id": 0,
+      "start": 2.57,
+      "end": 7.9,
+      "duration_per_word": 0.41,
+      "model_token_mean": 0.4746,
+      "measured_pause": [
+        2.38,
+        2.57
+      ]
+    },
+    {
+      "sentence_id": 2,
+      "paragraph_id": 0,
+      "start": 8.05,
+      "end": 12.4,
+      "duration_per_word": 0.435,
+      "model_token_mean": 0.2932,
+      "measured_pause": [
+        7.9,
+        8.05
+      ]
+    },
+    {
+      "sentence_id": 3,
+      "paragraph_id": 0,
+      "start": 12.47,
+      "end": 15.9,
+      "duration_per_word": 0.4288,
+      "model_token_mean": 0.4436,
+      "measured_pause": [
+        12.4,
+        12.47
+      ]
+    },
+    {
+      "sentence_id": 4,
+      "paragraph_id": 1,
+      "start": 16.56,
+      "end": 18.44,
+      "duration_per_word": 0.376,
+      "model_token_mean": 0.4666,
+      "measured_pause": [
+        15.9,
+        16.56
+      ]
+    },
+    {
+      "sentence_id": 5,
+      "paragraph_id": 1,
+      "start": 18.99,
+      "end": 24.15,
+      "duration_per_word": 0.4302,
+      "model_token_mean": 0.6041,
+      "measured_pause": [
+        18.44,
+        18.99
+      ]
+    },
+    {
+      "sentence_id": 6,
+      "paragraph_id": 1,
+      "start": 24.15,
+      "end": 28.37,
+      "duration_per_word": 0.4218,
+      "model_token_mean": 0.639,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 7,
+      "paragraph_id": 1,
+      "start": 28.53,
+      "end": 32,
+      "duration_per_word": 0.3856,
+      "model_token_mean": 0.3413,
+      "measured_pause": [
+        28.37,
+        28.53
+      ]
+    },
+    {
+      "sentence_id": 8,
+      "paragraph_id": 1,
+      "start": 32.08,
+      "end": 33.88,
+      "duration_per_word": 0.45,
+      "model_token_mean": 0.4655,
+      "measured_pause": [
+        32,
+        32.08
+      ]
+    },
+    {
+      "sentence_id": 9,
+      "paragraph_id": 1,
+      "start": 34.2,
+      "end": 37.49,
+      "duration_per_word": 0.5482,
+      "model_token_mean": 0.8515,
+      "measured_pause": [
+        33.88,
+        34.2
+      ]
+    },
+    {
+      "sentence_id": 10,
+      "paragraph_id": 2,
+      "start": 37.49,
+      "end": 39.07,
+      "duration_per_word": 0.527,
+      "model_token_mean": 0.446,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 11,
+      "paragraph_id": 2,
+      "start": 39.31,
+      "end": 42.65,
+      "duration_per_word": 0.4175,
+      "model_token_mean": 0.4415,
+      "measured_pause": [
+        39.07,
+        39.31
+      ]
+    },
+    {
+      "sentence_id": 12,
+      "paragraph_id": 2,
+      "start": 43.02,
+      "end": 45.25,
+      "duration_per_word": 0.3717,
+      "model_token_mean": 0.4546,
+      "measured_pause": [
+        42.65,
+        43.02
+      ]
+    },
+    {
+      "sentence_id": 13,
+      "paragraph_id": 2,
+      "start": 45.37,
+      "end": 46.18,
+      "duration_per_word": 0.27,
+      "model_token_mean": 0.5118,
+      "measured_pause": [
+        45.25,
+        45.37
+      ]
+    },
+    {
+      "sentence_id": 14,
+      "paragraph_id": 2,
+      "start": 46.46,
+      "end": 47.59,
+      "duration_per_word": 0.2825,
+      "model_token_mean": 0.4646,
+      "measured_pause": [
+        46.33,
+        46.46
+      ]
+    },
+    {
+      "sentence_id": 15,
+      "paragraph_id": 2,
+      "start": 47.97,
+      "end": 51.67,
+      "duration_per_word": 0.4625,
+      "model_token_mean": 0.2804,
+      "measured_pause": [
+        47.88,
+        47.97
+      ]
+    },
+    {
+      "sentence_id": 16,
+      "paragraph_id": 2,
+      "start": 52.16,
+      "end": 56.93,
+      "duration_per_word": 0.3669,
+      "model_token_mean": 0.453,
+      "measured_pause": [
+        51.67,
+        52.16
+      ]
+    },
+    {
+      "sentence_id": 17,
+      "paragraph_id": 3,
+      "start": 57.84,
+      "end": 58.87,
+      "duration_per_word": 0.2575,
+      "model_token_mean": 0.2204,
+      "measured_pause": [
+        56.93,
+        57.84
+      ]
+    },
+    {
+      "sentence_id": 18,
+      "paragraph_id": 3,
+      "start": 59.26,
+      "end": 60.73,
+      "duration_per_word": 0.3675,
+      "model_token_mean": 0.3334,
+      "measured_pause": [
+        58.87,
+        59.26
+      ]
+    },
+    {
+      "sentence_id": 19,
+      "paragraph_id": 3,
+      "start": 60.95,
+      "end": 62.31,
+      "duration_per_word": 0.34,
+      "model_token_mean": 0.8171,
+      "measured_pause": [
+        60.73,
+        60.95
+      ]
+    },
+    {
+      "sentence_id": 20,
+      "paragraph_id": 3,
+      "start": 62.53,
+      "end": 63.98,
+      "duration_per_word": 0.3625,
+      "model_token_mean": 0.6699,
+      "measured_pause": [
+        62.31,
+        62.53
+      ]
+    },
+    {
+      "sentence_id": 21,
+      "paragraph_id": 3,
+      "start": 64.54,
+      "end": 66.94,
+      "duration_per_word": 0.48,
+      "model_token_mean": 0.4776,
+      "measured_pause": [
+        64.38,
+        64.54
+      ]
+    },
+    {
+      "sentence_id": 22,
+      "paragraph_id": 3,
+      "start": 67.18,
+      "end": 68.64,
+      "duration_per_word": 0.365,
+      "model_token_mean": 0.8495,
+      "measured_pause": [
+        67.07,
+        67.18
+      ]
+    },
+    {
+      "sentence_id": 23,
+      "paragraph_id": 3,
+      "start": 68.89,
+      "end": 70.85,
+      "duration_per_word": 0.49,
+      "model_token_mean": 0.7938,
+      "measured_pause": [
+        68.77,
+        68.89
+      ]
+    },
+    {
+      "sentence_id": 24,
+      "paragraph_id": 3,
+      "start": 71.08,
+      "end": 74.35,
+      "duration_per_word": 0.4087,
+      "model_token_mean": 0.3222,
+      "measured_pause": [
+        70.85,
+        71.08
+      ]
+    },
+    {
+      "sentence_id": 25,
+      "paragraph_id": 3,
+      "start": 74.99,
+      "end": 75.9,
+      "duration_per_word": 0.3033,
+      "model_token_mean": 0.0909,
+      "measured_pause": [
+        74.35,
+        74.99
+      ]
+    },
+    {
+      "sentence_id": 26,
+      "paragraph_id": 3,
+      "start": 76.19,
+      "end": 78.16,
+      "duration_per_word": 0.394,
+      "model_token_mean": 0.2606,
+      "measured_pause": [
+        76.11,
+        76.19
+      ]
+    },
+    {
+      "sentence_id": 27,
+      "paragraph_id": 3,
+      "start": 78.26,
+      "end": 80.05,
+      "duration_per_word": 0.358,
+      "model_token_mean": 0.5687,
+      "measured_pause": [
+        78.16,
+        78.26
+      ]
+    },
+    {
+      "sentence_id": 28,
+      "paragraph_id": 4,
+      "start": 80.77,
+      "end": 81.81,
+      "duration_per_word": 0.3467,
+      "model_token_mean": 0.4366,
+      "measured_pause": [
+        80.05,
+        80.77
+      ]
+    },
+    {
+      "sentence_id": 29,
+      "paragraph_id": 4,
+      "start": 82.22,
+      "end": 86.25,
+      "duration_per_word": 0.4478,
+      "model_token_mean": 0.3816,
+      "measured_pause": [
+        82.08,
+        82.22
+      ]
+    },
+    {
+      "sentence_id": 30,
+      "paragraph_id": 4,
+      "start": 86.35,
+      "end": 90.03,
+      "duration_per_word": 0.4089,
+      "model_token_mean": 0.3943,
+      "measured_pause": [
+        86.25,
+        86.35
+      ]
+    },
+    {
+      "sentence_id": 31,
+      "paragraph_id": 4,
+      "start": 90.1,
+      "end": 92.14,
+      "duration_per_word": 0.2914,
+      "model_token_mean": 0.4485,
+      "measured_pause": [
+        90.03,
+        90.1
+      ]
+    },
+    {
+      "sentence_id": 32,
+      "paragraph_id": 5,
+      "start": 92.8,
+      "end": 93.44,
+      "duration_per_word": 0.32,
+      "model_token_mean": 0.591,
+      "measured_pause": [
+        92.14,
+        92.8
+      ]
+    },
+    {
+      "sentence_id": 33,
+      "paragraph_id": 5,
+      "start": 93.57,
+      "end": 94.2,
+      "duration_per_word": 0.315,
+      "model_token_mean": 0.8089,
+      "measured_pause": [
+        93.44,
+        93.57
+      ]
+    },
+    {
+      "sentence_id": 34,
+      "paragraph_id": 5,
+      "start": 94.83,
+      "end": 96.06,
+      "duration_per_word": 0.41,
+      "model_token_mean": 0.4805,
+      "measured_pause": [
+        94.2,
+        94.83
+      ]
+    },
+    {
+      "sentence_id": 35,
+      "paragraph_id": 5,
+      "start": 96.26,
+      "end": 97.2,
+      "duration_per_word": 0.47,
+      "model_token_mean": 0.5558,
+      "measured_pause": [
+        96.06,
+        96.26
+      ]
+    },
+    {
+      "sentence_id": 36,
+      "paragraph_id": 5,
+      "start": 97.75,
+      "end": 98.89,
+      "duration_per_word": 0.38,
+      "model_token_mean": 0.3758,
+      "measured_pause": [
+        97.2,
+        97.75
+      ]
+    },
+    {
+      "sentence_id": 37,
+      "paragraph_id": 5,
+      "start": 99,
+      "end": 100.21,
+      "duration_per_word": 0.3025,
+      "model_token_mean": 0.6288,
+      "measured_pause": [
+        98.89,
+        99
+      ]
+    },
+    {
+      "sentence_id": 38,
+      "paragraph_id": 5,
+      "start": 100.6,
+      "end": 100.81,
+      "duration_per_word": 0.21,
+      "model_token_mean": 0.3364,
+      "measured_pause": [
+        100.21,
+        100.6
+      ]
+    },
+    {
+      "sentence_id": 39,
+      "paragraph_id": 6,
+      "start": 101.71,
+      "end": 102.22,
+      "duration_per_word": 0.255,
+      "model_token_mean": 0.1468,
+      "measured_pause": [
+        100.81,
+        101.71
+      ]
+    },
+    {
+      "sentence_id": 40,
+      "paragraph_id": 6,
+      "start": 102.44,
+      "end": 103.13,
+      "duration_per_word": 0.345,
+      "model_token_mean": 0.6372,
+      "measured_pause": [
+        102.22,
+        102.44
+      ]
+    },
+    {
+      "sentence_id": 41,
+      "paragraph_id": 6,
+      "start": 103.67,
+      "end": 105.86,
+      "duration_per_word": 0.365,
+      "model_token_mean": 0.7229,
+      "measured_pause": [
+        103.13,
+        103.67
+      ]
+    },
+    {
+      "sentence_id": 42,
+      "paragraph_id": 6,
+      "start": 106.23,
+      "end": 107.61,
+      "duration_per_word": 0.345,
+      "model_token_mean": 0.6628,
+      "measured_pause": [
+        105.86,
+        106.23
+      ]
+    },
+    {
+      "sentence_id": 43,
+      "paragraph_id": 6,
+      "start": 108.23,
+      "end": 111.9,
+      "duration_per_word": 0.4078,
+      "model_token_mean": 0.3099,
+      "measured_pause": [
+        107.61,
+        108.23
+      ]
+    },
+    {
+      "sentence_id": 44,
+      "paragraph_id": 6,
+      "start": 112.19,
+      "end": 112.89,
+      "duration_per_word": 0.35,
+      "model_token_mean": 0.381,
+      "measured_pause": [
+        112.08,
+        112.19
+      ]
+    },
+    {
+      "sentence_id": 45,
+      "paragraph_id": 6,
+      "start": 113.35,
+      "end": 117.48,
+      "duration_per_word": 0.3442,
+      "model_token_mean": 0.5406,
+      "measured_pause": [
+        113.27,
+        113.35
+      ]
+    },
+    {
+      "sentence_id": 46,
+      "paragraph_id": 6,
+      "start": 118.17,
+      "end": 119,
+      "duration_per_word": 0.415,
+      "model_token_mean": 0.258,
+      "measured_pause": [
+        117.48,
+        118.17
+      ]
+    },
+    {
+      "sentence_id": 47,
+      "paragraph_id": 6,
+      "start": 119.2,
+      "end": 121.08,
+      "duration_per_word": 0.376,
+      "model_token_mean": 0.2519,
+      "measured_pause": [
+        119,
+        119.2
+      ],
+      "review": "Verify spoken KM/Y labels against the screen recording before edit lock."
+    },
+    {
+      "sentence_id": 48,
+      "paragraph_id": 6,
+      "start": 121.08,
+      "end": 123.42,
+      "duration_per_word": 0.468,
+      "model_token_mean": 0.4072,
+      "measured_pause": null,
+      "review": "Verify spoken KM/Y labels against the screen recording before edit lock."
+    },
+    {
+      "sentence_id": 49,
+      "paragraph_id": 6,
+      "start": 125.53,
+      "end": 127.84,
+      "duration_per_word": 0.462,
+      "model_token_mean": 0.2038,
+      "measured_pause": [
+        125.46,
+        125.53
+      ],
+      "review": "Verify spoken KM/Y labels against the screen recording before edit lock."
+    },
+    {
+      "sentence_id": 50,
+      "paragraph_id": 6,
+      "start": 128.4,
+      "end": 129.52,
+      "duration_per_word": 0.5625,
+      "model_token_mean": 0.1584,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 51,
+      "paragraph_id": 6,
+      "start": 130.15,
+      "end": 133.11,
+      "duration_per_word": 0.4933,
+      "model_token_mean": 0.6831,
+      "measured_pause": [
+        129.52,
+        130.15
+      ]
+    },
+    {
+      "sentence_id": 52,
+      "paragraph_id": 6,
+      "start": 133.63,
+      "end": 136.1,
+      "duration_per_word": 0.4117,
+      "model_token_mean": 0.7532,
+      "measured_pause": [
+        133.11,
+        133.63
+      ]
+    },
+    {
+      "sentence_id": 53,
+      "paragraph_id": 6,
+      "start": 137,
+      "end": 139.02,
+      "duration_per_word": 0.4048,
+      "model_token_mean": 0.1563,
+      "measured_pause": [
+        136.94,
+        137
+      ]
+    },
+    {
+      "sentence_id": 54,
+      "paragraph_id": 6,
+      "start": 139.02,
+      "end": 140.94,
+      "duration_per_word": 0.2737,
+      "model_token_mean": 0.1622,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 55,
+      "paragraph_id": 7,
+      "start": 141.23,
+      "end": 142.45,
+      "duration_per_word": 0.61,
+      "model_token_mean": 0.5177,
+      "measured_pause": [
+        140.94,
+        141.23
+      ]
+    },
+    {
+      "sentence_id": 56,
+      "paragraph_id": 7,
+      "start": 142.96,
+      "end": 144.25,
+      "duration_per_word": 0.4297,
+      "model_token_mean": 0.5266,
+      "measured_pause": [
+        142.45,
+        142.96
+      ]
+    },
+    {
+      "sentence_id": 57,
+      "paragraph_id": 7,
+      "start": 144.25,
+      "end": 147.2,
+      "duration_per_word": 0.5902,
+      "model_token_mean": 0.4203,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 58,
+      "paragraph_id": 7,
+      "start": 147.5,
+      "end": 149.25,
+      "duration_per_word": 0.875,
+      "model_token_mean": 0.4926,
+      "measured_pause": [
+        147.2,
+        147.5
+      ]
+    },
+    {
+      "sentence_id": 59,
+      "paragraph_id": 7,
+      "start": 149.4,
+      "end": 150.69,
+      "duration_per_word": 0.43,
+      "model_token_mean": 0.8099,
+      "measured_pause": [
+        149.25,
+        149.4
+      ]
+    },
+    {
+      "sentence_id": 60,
+      "paragraph_id": 7,
+      "start": 151.14,
+      "end": 151.91,
+      "duration_per_word": 0.77,
+      "model_token_mean": 0.2672,
+      "measured_pause": [
+        150.69,
+        151.14
+      ]
+    },
+    {
+      "sentence_id": 61,
+      "paragraph_id": 8,
+      "start": 152.35,
+      "end": 152.94,
+      "duration_per_word": 0.295,
+      "model_token_mean": 0.8018,
+      "measured_pause": [
+        151.91,
+        152.35
+      ]
+    },
+    {
+      "sentence_id": 62,
+      "paragraph_id": 8,
+      "start": 153.38,
+      "end": 155.06,
+      "duration_per_word": 0.42,
+      "model_token_mean": 0.6269,
+      "measured_pause": [
+        152.94,
+        153.38
+      ]
+    },
+    {
+      "sentence_id": 63,
+      "paragraph_id": 8,
+      "start": 155.74,
+      "end": 157.11,
+      "duration_per_word": 0.3425,
+      "model_token_mean": 0.611,
+      "measured_pause": [
+        155.06,
+        155.74
+      ]
+    },
+    {
+      "sentence_id": 64,
+      "paragraph_id": 8,
+      "start": 157.28,
+      "end": 160.93,
+      "duration_per_word": 0.365,
+      "model_token_mean": 0.3354,
+      "measured_pause": [
+        157.11,
+        157.28
+      ]
+    },
+    {
+      "sentence_id": 65,
+      "paragraph_id": 8,
+      "start": 161.04,
+      "end": 163.75,
+      "duration_per_word": 0.3011,
+      "model_token_mean": 0.4427,
+      "measured_pause": [
+        160.93,
+        161.04
+      ]
+    },
+    {
+      "sentence_id": 66,
+      "paragraph_id": 8,
+      "start": 163.88,
+      "end": 166.42,
+      "duration_per_word": 0.4233,
+      "model_token_mean": 0.3269,
+      "measured_pause": [
+        163.75,
+        163.88
+      ]
+    },
+    {
+      "sentence_id": 67,
+      "paragraph_id": 8,
+      "start": 166.57,
+      "end": 168.29,
+      "duration_per_word": 0.344,
+      "model_token_mean": 0.7247,
+      "measured_pause": [
+        166.42,
+        166.57
+      ]
+    },
+    {
+      "sentence_id": 68,
+      "paragraph_id": 8,
+      "start": 168.83,
+      "end": 170.44,
+      "duration_per_word": 0.322,
+      "model_token_mean": 0.307,
+      "measured_pause": [
+        168.29,
+        168.83
+      ]
+    },
+    {
+      "sentence_id": 69,
+      "paragraph_id": 9,
+      "start": 170.67,
+      "end": 171.43,
+      "duration_per_word": 0.3805,
+      "model_token_mean": 0.5475,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 70,
+      "paragraph_id": 9,
+      "start": 171.88,
+      "end": 173.47,
+      "duration_per_word": 0.3975,
+      "model_token_mean": 0.3594,
+      "measured_pause": [
+        171.43,
+        171.88
+      ]
+    },
+    {
+      "sentence_id": 71,
+      "paragraph_id": 9,
+      "start": 174,
+      "end": 177.06,
+      "duration_per_word": 0.51,
+      "model_token_mean": 0.4547,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 72,
+      "paragraph_id": 9,
+      "start": 177.06,
+      "end": 180.39,
+      "duration_per_word": 0.4165,
+      "model_token_mean": 0.3505,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 73,
+      "paragraph_id": 9,
+      "start": 180.96,
+      "end": 183.57,
+      "duration_per_word": 0.3729,
+      "model_token_mean": 0.3799,
+      "measured_pause": [
+        180.85,
+        180.96
+      ]
+    },
+    {
+      "sentence_id": 74,
+      "paragraph_id": 9,
+      "start": 183.75,
+      "end": 184.73,
+      "duration_per_word": 0.245,
+      "model_token_mean": 0.7927,
+      "measured_pause": [
+        183.57,
+        183.75
+      ]
+    },
+    {
+      "sentence_id": 75,
+      "paragraph_id": 9,
+      "start": 185.12,
+      "end": 187.71,
+      "duration_per_word": 0.4317,
+      "model_token_mean": 0.421,
+      "measured_pause": [
+        184.73,
+        185.12
+      ]
+    },
+    {
+      "sentence_id": 76,
+      "paragraph_id": 9,
+      "start": 187.78,
+      "end": 190.19,
+      "duration_per_word": 0.482,
+      "model_token_mean": 0.2716,
+      "measured_pause": [
+        187.71,
+        187.78
+      ]
+    },
+    {
+      "sentence_id": 77,
+      "paragraph_id": 10,
+      "start": 190.53,
+      "end": 191.14,
+      "duration_per_word": 0.305,
+      "model_token_mean": 0.6658,
+      "measured_pause": [
+        190.19,
+        190.53
+      ]
+    },
+    {
+      "sentence_id": 78,
+      "paragraph_id": 10,
+      "start": 191.5,
+      "end": 193.44,
+      "duration_per_word": 0.485,
+      "model_token_mean": 0.4788,
+      "measured_pause": [
+        191.14,
+        191.5
+      ]
+    },
+    {
+      "sentence_id": 79,
+      "paragraph_id": 10,
+      "start": 193.89,
+      "end": 196.02,
+      "duration_per_word": 0.4264,
+      "model_token_mean": 0.5031,
+      "measured_pause": [
+        193.44,
+        193.89
+      ]
+    },
+    {
+      "sentence_id": 80,
+      "paragraph_id": 10,
+      "start": 196.02,
+      "end": 198.21,
+      "duration_per_word": 0.3647,
+      "model_token_mean": 0.5097,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 81,
+      "paragraph_id": 10,
+      "start": 198.47,
+      "end": 201.3,
+      "duration_per_word": 0.3538,
+      "model_token_mean": 0.4179,
+      "measured_pause": [
+        198.21,
+        198.47
+      ]
+    },
+    {
+      "sentence_id": 82,
+      "paragraph_id": 10,
+      "start": 201.41,
+      "end": 203.64,
+      "duration_per_word": 0.3717,
+      "model_token_mean": 0.6051,
+      "measured_pause": [
+        201.3,
+        201.41
+      ]
+    },
+    {
+      "sentence_id": 83,
+      "paragraph_id": 10,
+      "start": 203.91,
+      "end": 206.86,
+      "duration_per_word": 0.3278,
+      "model_token_mean": 0.459,
+      "measured_pause": [
+        203.84,
+        203.91
+      ]
+    },
+    {
+      "sentence_id": 84,
+      "paragraph_id": 10,
+      "start": 206.97,
+      "end": 208.65,
+      "duration_per_word": 0.336,
+      "model_token_mean": 0.5195,
+      "measured_pause": [
+        206.86,
+        206.97
+      ]
+    },
+    {
+      "sentence_id": 85,
+      "paragraph_id": 11,
+      "start": 209.36,
+      "end": 210.4,
+      "duration_per_word": 0.52,
+      "model_token_mean": 0.5184,
+      "measured_pause": [
+        208.65,
+        209.36
+      ]
+    },
+    {
+      "sentence_id": 86,
+      "paragraph_id": 11,
+      "start": 210.47,
+      "end": 212.22,
+      "duration_per_word": 0.4375,
+      "model_token_mean": 0.4387,
+      "measured_pause": [
+        210.4,
+        210.47
+      ]
+    },
+    {
+      "sentence_id": 87,
+      "paragraph_id": 11,
+      "start": 212.62,
+      "end": 214.43,
+      "duration_per_word": 0.362,
+      "model_token_mean": 0.5152,
+      "measured_pause": [
+        212.22,
+        212.62
+      ]
+    },
+    {
+      "sentence_id": 88,
+      "paragraph_id": 11,
+      "start": 214.73,
+      "end": 217.03,
+      "duration_per_word": 0.3286,
+      "model_token_mean": 0.2451,
+      "measured_pause": [
+        214.43,
+        214.73
+      ]
+    },
+    {
+      "sentence_id": 89,
+      "paragraph_id": 11,
+      "start": 217.03,
+      "end": 220.77,
+      "duration_per_word": 0.4159,
+      "model_token_mean": 0.5026,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 90,
+      "paragraph_id": 11,
+      "start": 221.03,
+      "end": 222.46,
+      "duration_per_word": 0.4767,
+      "model_token_mean": 0.3598,
+      "measured_pause": [
+        220.77,
+        221.03
+      ]
+    },
+    {
+      "sentence_id": 91,
+      "paragraph_id": 12,
+      "start": 222.81,
+      "end": 223.29,
+      "duration_per_word": 0.24,
+      "model_token_mean": 0.6571,
+      "measured_pause": [
+        222.46,
+        222.81
+      ]
+    },
+    {
+      "sentence_id": 92,
+      "paragraph_id": 12,
+      "start": 223.62,
+      "end": 225.43,
+      "duration_per_word": 0.4525,
+      "model_token_mean": 0.6121,
+      "measured_pause": [
+        223.29,
+        223.62
+      ]
+    },
+    {
+      "sentence_id": 93,
+      "paragraph_id": 12,
+      "start": 225.91,
+      "end": 228.12,
+      "duration_per_word": 0.4424,
+      "model_token_mean": 0.7467,
+      "measured_pause": [
+        225.43,
+        225.91
+      ]
+    },
+    {
+      "sentence_id": 94,
+      "paragraph_id": 12,
+      "start": 228.12,
+      "end": 231.3,
+      "duration_per_word": 0.3531,
+      "model_token_mean": 0.391,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 95,
+      "paragraph_id": 12,
+      "start": 231.58,
+      "end": 233.48,
+      "duration_per_word": 0.38,
+      "model_token_mean": 0.3826,
+      "measured_pause": [
+        231.3,
+        231.58
+      ]
+    },
+    {
+      "sentence_id": 96,
+      "paragraph_id": 12,
+      "start": 233.62,
+      "end": 235.52,
+      "duration_per_word": 0.38,
+      "model_token_mean": 0.5409,
+      "measured_pause": [
+        233.48,
+        233.62
+      ]
+    },
+    {
+      "sentence_id": 97,
+      "paragraph_id": 13,
+      "start": 236.03,
+      "end": 236.53,
+      "duration_per_word": 0.25,
+      "model_token_mean": 0.4077,
+      "measured_pause": [
+        235.52,
+        236.03
+      ]
+    },
+    {
+      "sentence_id": 98,
+      "paragraph_id": 13,
+      "start": 236.97,
+      "end": 237.33,
+      "duration_per_word": 0.36,
+      "model_token_mean": 0.8515,
+      "measured_pause": [
+        236.53,
+        236.97
+      ]
+    },
+    {
+      "sentence_id": 99,
+      "paragraph_id": 13,
+      "start": 238.13,
+      "end": 238.85,
+      "duration_per_word": 0.36,
+      "model_token_mean": 0.7135,
+      "measured_pause": [
+        237.33,
+        238.13
+      ]
+    },
+    {
+      "sentence_id": 100,
+      "paragraph_id": 13,
+      "start": 239.4,
+      "end": 241.09,
+      "duration_per_word": 0.4225,
+      "model_token_mean": 0.5522,
+      "measured_pause": [
+        238.85,
+        239.4
+      ]
+    },
+    {
+      "sentence_id": 101,
+      "paragraph_id": 13,
+      "start": 241.17,
+      "end": 244.35,
+      "duration_per_word": 0.3533,
+      "model_token_mean": 0.6062,
+      "measured_pause": [
+        241.09,
+        241.17
+      ]
+    },
+    {
+      "sentence_id": 102,
+      "paragraph_id": 13,
+      "start": 244.49,
+      "end": 245.31,
+      "duration_per_word": 0.205,
+      "model_token_mean": 0.2283,
+      "measured_pause": [
+        244.35,
+        244.49
+      ]
+    },
+    {
+      "sentence_id": 103,
+      "paragraph_id": 13,
+      "start": 245.62,
+      "end": 248.63,
+      "duration_per_word": 0.4306,
+      "model_token_mean": 0.2718,
+      "measured_pause": [
+        245.31,
+        245.62
+      ]
+    },
+    {
+      "sentence_id": 104,
+      "paragraph_id": 13,
+      "start": 248.65,
+      "end": 251.88,
+      "duration_per_word": 0.3593,
+      "model_token_mean": 0.308,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 105,
+      "paragraph_id": 13,
+      "start": 252.3,
+      "end": 254.26,
+      "duration_per_word": 0.3267,
+      "model_token_mean": 0.4047,
+      "measured_pause": [
+        251.88,
+        252.3
+      ]
+    },
+    {
+      "sentence_id": 106,
+      "paragraph_id": 13,
+      "start": 254.76,
+      "end": 256.09,
+      "duration_per_word": 0.4433,
+      "model_token_mean": 0.6871,
+      "measured_pause": [
+        254.26,
+        254.76
+      ]
+    },
+    {
+      "sentence_id": 107,
+      "paragraph_id": 13,
+      "start": 256.19,
+      "end": 258.36,
+      "duration_per_word": 0.3617,
+      "model_token_mean": 0.3986,
+      "measured_pause": [
+        256.09,
+        256.19
+      ]
+    },
+    {
+      "sentence_id": 108,
+      "paragraph_id": 13,
+      "start": 258.64,
+      "end": 260.05,
+      "duration_per_word": 0.47,
+      "model_token_mean": 0.3983,
+      "measured_pause": [
+        258.36,
+        258.64
+      ]
+    },
+    {
+      "sentence_id": 109,
+      "paragraph_id": 13,
+      "start": 260.62,
+      "end": 261.56,
+      "duration_per_word": 0.3133,
+      "model_token_mean": 0.4981,
+      "measured_pause": [
+        260.53,
+        260.62
+      ]
+    },
+    {
+      "sentence_id": 110,
+      "paragraph_id": 13,
+      "start": 261.93,
+      "end": 263.29,
+      "duration_per_word": 0.68,
+      "model_token_mean": 0.8202,
+      "measured_pause": [
+        261.56,
+        261.93
+      ]
+    },
+    {
+      "sentence_id": 111,
+      "paragraph_id": 14,
+      "start": 263.85,
+      "end": 264.5,
+      "duration_per_word": 0.325,
+      "model_token_mean": 0.5412,
+      "measured_pause": [
+        263.72,
+        263.85
+      ]
+    },
+    {
+      "sentence_id": 112,
+      "paragraph_id": 14,
+      "start": 265.01,
+      "end": 266.41,
+      "duration_per_word": 1.4,
+      "model_token_mean": 0.9401,
+      "measured_pause": [
+        264.95,
+        265.01
+      ]
+    },
+    {
+      "sentence_id": 113,
+      "paragraph_id": 14,
+      "start": 266.48,
+      "end": 267.93,
+      "duration_per_word": 0.4833,
+      "model_token_mean": 0.4114,
+      "measured_pause": [
+        266.41,
+        266.48
+      ]
+    },
+    {
+      "sentence_id": 114,
+      "paragraph_id": 14,
+      "start": 268.28,
+      "end": 269.33,
+      "duration_per_word": 0.2625,
+      "model_token_mean": 0.6877,
+      "measured_pause": [
+        267.93,
+        268.28
+      ]
+    },
+    {
+      "sentence_id": 115,
+      "paragraph_id": 14,
+      "start": 269.76,
+      "end": 270.58,
+      "duration_per_word": 0.41,
+      "model_token_mean": 0.747,
+      "measured_pause": [
+        269.33,
+        269.76
+      ]
+    },
+    {
+      "sentence_id": 116,
+      "paragraph_id": 14,
+      "start": 270.91,
+      "end": 272.39,
+      "duration_per_word": 0.4933,
+      "model_token_mean": 0.5881,
+      "measured_pause": [
+        270.58,
+        270.91
+      ]
+    },
+    {
+      "sentence_id": 117,
+      "paragraph_id": 14,
+      "start": 272.81,
+      "end": 274.99,
+      "duration_per_word": 0.436,
+      "model_token_mean": 0.5366,
+      "measured_pause": [
+        272.39,
+        272.81
+      ]
+    },
+    {
+      "sentence_id": 118,
+      "paragraph_id": 14,
+      "start": 275.1,
+      "end": 277.69,
+      "duration_per_word": 0.518,
+      "model_token_mean": 0.621,
+      "measured_pause": [
+        274.99,
+        275.1
+      ]
+    },
+    {
+      "sentence_id": 119,
+      "paragraph_id": 14,
+      "start": 277.83,
+      "end": 281.01,
+      "duration_per_word": 0.3975,
+      "model_token_mean": 0.3648,
+      "measured_pause": [
+        277.69,
+        277.83
+      ]
+    },
+    {
+      "sentence_id": 120,
+      "paragraph_id": 14,
+      "start": 281.56,
+      "end": 283.72,
+      "duration_per_word": 0.36,
+      "model_token_mean": 0.519,
+      "measured_pause": [
+        281.01,
+        281.56
+      ]
+    },
+    {
+      "sentence_id": 121,
+      "paragraph_id": 14,
+      "start": 284.11,
+      "end": 285.55,
+      "duration_per_word": 0.36,
+      "model_token_mean": 0.5838,
+      "measured_pause": [
+        283.72,
+        284.11
+      ]
+    },
+    {
+      "sentence_id": 122,
+      "paragraph_id": 15,
+      "start": 286.15,
+      "end": 286.75,
+      "duration_per_word": 0.3,
+      "model_token_mean": 0.5248,
+      "measured_pause": [
+        285.55,
+        286.15
+      ]
+    },
+    {
+      "sentence_id": 123,
+      "paragraph_id": 15,
+      "start": 287.12,
+      "end": 288.2,
+      "duration_per_word": 1.08,
+      "model_token_mean": 0.9219,
+      "measured_pause": [
+        286.75,
+        287.12
+      ]
+    },
+    {
+      "sentence_id": 124,
+      "paragraph_id": 15,
+      "start": 288.27,
+      "end": 291.07,
+      "duration_per_word": 0.35,
+      "model_token_mean": 0.1903,
+      "measured_pause": [
+        288.2,
+        288.27
+      ]
+    },
+    {
+      "sentence_id": 125,
+      "paragraph_id": 15,
+      "start": 291.55,
+      "end": 295.52,
+      "duration_per_word": 0.3609,
+      "model_token_mean": 0.2727,
+      "measured_pause": [
+        291.07,
+        291.55
+      ]
+    },
+    {
+      "sentence_id": 126,
+      "paragraph_id": 15,
+      "start": 295.79,
+      "end": 298.41,
+      "duration_per_word": 0.3275,
+      "model_token_mean": 0.5387,
+      "measured_pause": [
+        295.52,
+        295.79
+      ]
+    },
+    {
+      "sentence_id": 127,
+      "paragraph_id": 15,
+      "start": 298.67,
+      "end": 299.8,
+      "duration_per_word": 0.2825,
+      "model_token_mean": 0.2407,
+      "measured_pause": [
+        298.41,
+        298.67
+      ]
+    },
+    {
+      "sentence_id": 128,
+      "paragraph_id": 15,
+      "start": 300.43,
+      "end": 303.71,
+      "duration_per_word": 0.3644,
+      "model_token_mean": 0.4818,
+      "measured_pause": [
+        299.8,
+        300.43
+      ]
+    },
+    {
+      "sentence_id": 129,
+      "paragraph_id": 15,
+      "start": 304.12,
+      "end": 305.46,
+      "duration_per_word": 0.335,
+      "model_token_mean": 0.479,
+      "measured_pause": [
+        303.71,
+        304.12
+      ]
+    },
+    {
+      "sentence_id": 130,
+      "paragraph_id": 15,
+      "start": 305.68,
+      "end": 307.4,
+      "duration_per_word": 0.344,
+      "model_token_mean": 0.4838,
+      "measured_pause": [
+        305.46,
+        305.68
+      ]
+    },
+    {
+      "sentence_id": 131,
+      "paragraph_id": 15,
+      "start": 307.67,
+      "end": 308.52,
+      "duration_per_word": 0.2833,
+      "model_token_mean": 0.5644,
+      "measured_pause": [
+        307.4,
+        307.67
+      ]
+    },
+    {
+      "sentence_id": 132,
+      "paragraph_id": 15,
+      "start": 308.85,
+      "end": 310.48,
+      "duration_per_word": 0.326,
+      "model_token_mean": 0.3769,
+      "measured_pause": [
+        308.52,
+        308.85
+      ]
+    },
+    {
+      "sentence_id": 133,
+      "paragraph_id": 15,
+      "start": 310.93,
+      "end": 312.65,
+      "duration_per_word": 0.5733,
+      "model_token_mean": 0.1705,
+      "measured_pause": [
+        310.48,
+        310.93
+      ]
+    },
+    {
+      "sentence_id": 134,
+      "paragraph_id": 16,
+      "start": 312.65,
+      "end": 314.5,
+      "duration_per_word": 0.3083,
+      "model_token_mean": 0.1588,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 135,
+      "paragraph_id": 16,
+      "start": 314.87,
+      "end": 315.99,
+      "duration_per_word": 0.3733,
+      "model_token_mean": 0.2621,
+      "measured_pause": [
+        314.5,
+        314.87
+      ]
+    },
+    {
+      "sentence_id": 136,
+      "paragraph_id": 16,
+      "start": 316.5,
+      "end": 317.83,
+      "duration_per_word": 0.4433,
+      "model_token_mean": 0.3409,
+      "measured_pause": [
+        315.99,
+        316.5
+      ]
+    },
+    {
+      "sentence_id": 137,
+      "paragraph_id": 16,
+      "start": 318.35,
+      "end": 321.14,
+      "duration_per_word": 0.279,
+      "model_token_mean": 0.3293,
+      "measured_pause": [
+        318.29,
+        318.35
+      ]
+    },
+    {
+      "sentence_id": 138,
+      "paragraph_id": 16,
+      "start": 321.63,
+      "end": 323.76,
+      "duration_per_word": 0.426,
+      "model_token_mean": 0.331,
+      "measured_pause": [
+        321.54,
+        321.63
+      ]
+    },
+    {
+      "sentence_id": 139,
+      "paragraph_id": 16,
+      "start": 324.03,
+      "end": 325.21,
+      "duration_per_word": 0.3933,
+      "model_token_mean": 0.4453,
+      "measured_pause": [
+        323.76,
+        324.03
+      ]
+    },
+    {
+      "sentence_id": 140,
+      "paragraph_id": 17,
+      "start": 325.72,
+      "end": 328.05,
+      "duration_per_word": 0.5825,
+      "model_token_mean": 0.3768,
+      "measured_pause": [
+        325.21,
+        325.72
+      ]
+    },
+    {
+      "sentence_id": 141,
+      "paragraph_id": 17,
+      "start": 328.07,
+      "end": 336.25,
+      "duration_per_word": 0.4546,
+      "model_token_mean": 0.4071,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 142,
+      "paragraph_id": 17,
+      "start": 336.64,
+      "end": 338.93,
+      "duration_per_word": 0.5725,
+      "model_token_mean": 0.7285,
+      "measured_pause": [
+        336.25,
+        336.64
+      ]
+    },
+    {
+      "sentence_id": 143,
+      "paragraph_id": 17,
+      "start": 339.08,
+      "end": 340.26,
+      "duration_per_word": 0.295,
+      "model_token_mean": 0.4177,
+      "measured_pause": [
+        338.93,
+        339.08
+      ]
+    },
+    {
+      "sentence_id": 144,
+      "paragraph_id": 17,
+      "start": 340.81,
+      "end": 341.24,
+      "duration_per_word": 0.43,
+      "model_token_mean": 0.5613,
+      "measured_pause": [
+        340.26,
+        340.81
+      ]
+    },
+    {
+      "sentence_id": 145,
+      "paragraph_id": 17,
+      "start": 341.86,
+      "end": 342.53,
+      "duration_per_word": 0.335,
+      "model_token_mean": 0.564,
+      "measured_pause": [
+        341.24,
+        341.86
+      ]
+    },
+    {
+      "sentence_id": 146,
+      "paragraph_id": 17,
+      "start": 342.98,
+      "end": 346.16,
+      "duration_per_word": 0.3533,
+      "model_token_mean": 0.3588,
+      "measured_pause": [
+        342.89,
+        342.98
+      ]
+    },
+    {
+      "sentence_id": 147,
+      "paragraph_id": 17,
+      "start": 346.23,
+      "end": 348.12,
+      "duration_per_word": 0.315,
+      "model_token_mean": 0.3711,
+      "measured_pause": [
+        346.16,
+        346.23
+      ]
+    },
+    {
+      "sentence_id": 148,
+      "paragraph_id": 17,
+      "start": 348.45,
+      "end": 349.77,
+      "duration_per_word": 0.264,
+      "model_token_mean": 0.0935,
+      "measured_pause": [
+        348.12,
+        348.45
+      ]
+    },
+    {
+      "sentence_id": 149,
+      "paragraph_id": 18,
+      "start": 350.46,
+      "end": 352.2,
+      "duration_per_word": 0.348,
+      "model_token_mean": 0.4078,
+      "measured_pause": [
+        349.77,
+        350.46
+      ]
+    },
+    {
+      "sentence_id": 150,
+      "paragraph_id": 18,
+      "start": 352.79,
+      "end": 357.11,
+      "duration_per_word": 0.3927,
+      "model_token_mean": 0.5779,
+      "measured_pause": [
+        352.71,
+        352.79
+      ]
+    },
+    {
+      "sentence_id": 151,
+      "paragraph_id": 18,
+      "start": 357.46,
+      "end": 359.48,
+      "duration_per_word": 0.4046,
+      "model_token_mean": 0.5903,
+      "measured_pause": [
+        357.11,
+        357.46
+      ]
+    },
+    {
+      "sentence_id": 152,
+      "paragraph_id": 18,
+      "start": 359.48,
+      "end": 363.05,
+      "duration_per_word": 0.3567,
+      "model_token_mean": 0.5231,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 153,
+      "paragraph_id": 18,
+      "start": 363.53,
+      "end": 366.19,
+      "duration_per_word": 0.38,
+      "model_token_mean": 0.8539,
+      "measured_pause": [
+        363.05,
+        363.53
+      ]
+    },
+    {
+      "sentence_id": 154,
+      "paragraph_id": 18,
+      "start": 366.87,
+      "end": 367.3,
+      "duration_per_word": 0.43,
+      "model_token_mean": 0.1262,
+      "measured_pause": [
+        366.19,
+        366.87
+      ]
+    },
+    {
+      "sentence_id": 155,
+      "paragraph_id": 18,
+      "start": 367.74,
+      "end": 372.56,
+      "duration_per_word": 0.4382,
+      "model_token_mean": 0.4471,
+      "measured_pause": null
+    },
+    {
+      "sentence_id": 156,
+      "paragraph_id": 18,
+      "start": 372.98,
+      "end": 374.3,
+      "duration_per_word": 0.44,
+      "model_token_mean": 0.3905,
+      "measured_pause": [
+        372.56,
+        372.98
+      ]
+    },
+    {
+      "sentence_id": 157,
+      "paragraph_id": 18,
+      "start": 374.54,
+      "end": 378.28,
+      "duration_per_word": 0.374,
+      "model_token_mean": 0.5435,
+      "measured_pause": [
+        374.3,
+        374.54
+      ]
+    },
+    {
+      "sentence_id": 158,
+      "paragraph_id": 18,
+      "start": 378.69,
+      "end": 381.85,
+      "duration_per_word": 0.395,
+      "model_token_mean": 0.5592,
+      "measured_pause": [
+        378.62,
+        378.69
+      ]
+    },
+    {
+      "sentence_id": 159,
+      "paragraph_id": 18,
+      "start": 382.06,
+      "end": 384.24,
+      "duration_per_word": 0.436,
+      "model_token_mean": 0.342,
+      "measured_pause": [
+        381.85,
+        382.06
+      ]
+    },
+    {
+      "sentence_id": 160,
+      "paragraph_id": 19,
+      "start": 384.51,
+      "end": 384.81,
+      "duration_per_word": 0.3,
+      "model_token_mean": 0.727,
+      "measured_pause": [
+        384.24,
+        384.51
+      ]
+    },
+    {
+      "sentence_id": 161,
+      "paragraph_id": 19,
+      "start": 385.35,
+      "end": 387.89,
+      "duration_per_word": 0.4233,
+      "model_token_mean": 0.2596,
+      "measured_pause": [
+        385.26,
+        385.35
+      ]
+    },
+    {
+      "sentence_id": 162,
+      "paragraph_id": 19,
+      "start": 388.09,
+      "end": 391.04,
+      "duration_per_word": 0.4214,
+      "model_token_mean": 0.5525,
+      "measured_pause": [
+        387.89,
+        388.09
+      ]
+    },
+    {
+      "sentence_id": 163,
+      "paragraph_id": 19,
+      "start": 391.3,
+      "end": 393.54,
+      "duration_per_word": 0.3733,
+      "model_token_mean": 0.561,
+      "measured_pause": [
+        391.21,
+        391.3
+      ]
+    },
+    {
+      "sentence_id": 164,
+      "paragraph_id": 19,
+      "start": 393.64,
+      "end": 396.41,
+      "duration_per_word": 0.3957,
+      "model_token_mean": 0.2085,
+      "measured_pause": [
+        393.54,
+        393.64
+      ]
+    },
+    {
+      "sentence_id": 165,
+      "paragraph_id": 19,
+      "start": 396.5,
+      "end": 399.23,
+      "duration_per_word": 0.455,
+      "model_token_mean": 0.4975,
+      "measured_pause": [
+        396.41,
+        396.5
+      ]
+    },
+    {
+      "sentence_id": 166,
+      "paragraph_id": 20,
+      "start": 399.97,
+      "end": 401.54,
+      "duration_per_word": 0.2617,
+      "model_token_mean": 0.4369,
+      "measured_pause": [
+        399.23,
+        399.97
+      ]
+    },
+    {
+      "sentence_id": 167,
+      "paragraph_id": 20,
+      "start": 401.74,
+      "end": 404.27,
+      "duration_per_word": 0.3614,
+      "model_token_mean": 0.5194,
+      "measured_pause": [
+        401.54,
+        401.74
+      ]
+    },
+    {
+      "sentence_id": 168,
+      "paragraph_id": 20,
+      "start": 404.53,
+      "end": 408.1,
+      "duration_per_word": 0.2973,
+      "model_token_mean": 0.4594,
+      "measured_pause": [
+        404.27,
+        404.53
+      ]
+    }
+  ],
+  "unmatched_cue_terms": [],
+  "wording_changes": [
+    {
+      "script_sentence_id": 169,
+      "script_word_id": 896,
+      "text": "Nandri.",
+      "status": "No audible interval identified after the preceding CTA; omitted from timing exports."
+    },
+    {
+      "from_s": 118.8,
+      "to_s": 127.87,
+      "status": "English and Tamil ASR agree on a likely narration/script mismatch. Treat the script labels in this span as indexing text pending listening review.",
+      "heard": [
+        "KM0 main Y0",
+        "KM1 star Y0",
+        "KM2 delta Y1",
+        "KM3 delta Y2"
+      ],
+      "script_sentence_ids": [
+        47,
+        48,
+        49
+      ]
+    }
+  ],
+  "script_blob_sha": "e29410b71f419dc9c9e2bcd0e47d664c075a97e6",
+  "tts_script_blob_sha": "802f2d7cde41f7a2c006144ab598ed919d672e66",
+  "sentence_overlaps": 0,
+  "tagged_pause_checks": [
+    {
+      "sentence_id": 2,
+      "tag": "short pause",
+      "speech_start_s": 8.05,
+      "measured_silence": [
+        7.9,
+        8.05
+      ]
+    },
+    {
+      "sentence_id": 25,
+      "tag": "short pause",
+      "speech_start_s": 74.99,
+      "measured_silence": [
+        74.35,
+        74.99
+      ]
+    },
+    {
+      "sentence_id": 31,
+      "tag": "short pause",
+      "speech_start_s": 90.1,
+      "measured_silence": [
+        90.03,
+        90.1
+      ]
+    },
+    {
+      "sentence_id": 34,
+      "tag": "short pause",
+      "speech_start_s": 94.83,
+      "measured_silence": [
+        94.2,
+        94.83
+      ]
+    },
+    {
+      "sentence_id": 41,
+      "tag": "short pause",
+      "speech_start_s": 103.67,
+      "measured_silence": [
+        103.13,
+        103.67
+      ]
+    },
+    {
+      "sentence_id": 50,
+      "tag": "short pause",
+      "speech_start_s": 128.4,
+      "measured_silence": null
+    },
+    {
+      "sentence_id": 57,
+      "tag": "short pause",
+      "speech_start_s": 144.25,
+      "measured_silence": null
+    },
+    {
+      "sentence_id": 63,
+      "tag": "short pause",
+      "speech_start_s": 155.74,
+      "measured_silence": [
+        155.06,
+        155.74
+      ]
+    },
+    {
+      "sentence_id": 71,
+      "tag": "short pause",
+      "speech_start_s": 174,
+      "measured_silence": null
+    },
+    {
+      "sentence_id": 79,
+      "tag": "short pause",
+      "speech_start_s": 193.89,
+      "measured_silence": [
+        193.44,
+        193.89
+      ]
+    },
+    {
+      "sentence_id": 87,
+      "tag": "short pause",
+      "speech_start_s": 212.62,
+      "measured_silence": [
+        212.22,
+        212.62
+      ]
+    },
+    {
+      "sentence_id": 93,
+      "tag": "short pause",
+      "speech_start_s": 225.91,
+      "measured_silence": [
+        225.43,
+        225.91
+      ]
+    },
+    {
+      "sentence_id": 99,
+      "tag": "long pause",
+      "speech_start_s": 238.13,
+      "measured_silence": [
+        237.33,
+        238.13
+      ]
+    },
+    {
+      "sentence_id": 102,
+      "tag": "short pause",
+      "speech_start_s": 244.49,
+      "measured_silence": [
+        244.35,
+        244.49
+      ]
+    },
+    {
+      "sentence_id": 106,
+      "tag": "short pause",
+      "speech_start_s": 254.76,
+      "measured_silence": [
+        254.26,
+        254.76
+      ]
+    },
+    {
+      "sentence_id": 113,
+      "tag": "short pause",
+      "speech_start_s": 266.48,
+      "measured_silence": [
+        266.41,
+        266.48
+      ]
+    },
+    {
+      "sentence_id": 124,
+      "tag": "long pause",
+      "speech_start_s": 288.27,
+      "measured_silence": [
+        288.2,
+        288.27
+      ]
+    },
+    {
+      "sentence_id": 126,
+      "tag": "short pause",
+      "speech_start_s": 295.79,
+      "measured_silence": [
+        295.52,
+        295.79
+      ]
+    },
+    {
+      "sentence_id": 130,
+      "tag": "long pause",
+      "speech_start_s": 305.68,
+      "measured_silence": [
+        305.46,
+        305.68
+      ]
+    },
+    {
+      "sentence_id": 132,
+      "tag": "short pause",
+      "speech_start_s": 308.85,
+      "measured_silence": [
+        308.52,
+        308.85
+      ]
+    },
+    {
+      "sentence_id": 141,
+      "tag": "long pause",
+      "speech_start_s": 328.07,
+      "measured_silence": null
+    },
+    {
+      "sentence_id": 144,
+      "tag": "short pause",
+      "speech_start_s": 340.81,
+      "measured_silence": [
+        340.26,
+        340.81
+      ]
+    },
+    {
+      "sentence_id": 154,
+      "tag": "short pause",
+      "speech_start_s": 366.87,
+      "measured_silence": [
+        366.19,
+        366.87
+      ]
+    },
+    {
+      "sentence_id": 157,
+      "tag": "short pause",
+      "speech_start_s": 374.54,
+      "measured_silence": [
+        374.3,
+        374.54
+      ]
+    },
+    {
+      "sentence_id": 161,
+      "tag": "short pause",
+      "speech_start_s": 385.35,
+      "measured_silence": [
+        385.26,
+        385.35
+      ]
+    }
+  ],
+  "sentence_starts_without_detected_nearby_pause": [
+    6,
+    10,
+    48,
+    50,
+    54,
+    57,
+    69,
+    71,
+    72,
+    80,
+    89,
+    94,
+    104,
+    134,
+    141,
+    152,
+    155
+  ],
+  "model": "faster-whisper-small (Systran / CTranslate2, local cache)"
+}
