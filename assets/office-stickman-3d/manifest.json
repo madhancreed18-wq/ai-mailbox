@@ -186,5 +186,9 @@
   },
   "props": "phone, clipboard, hardhat start at zero scale. Set scale to (1,1,1) when enabled. Restore zero after use.",
   "hold": "Use LoopOnce and clampWhenFinished on nonlooping actions.",
-  "bytes": 854732
+  "bytes": 998024,
+  "revision": "360 review / 2",
+  "cameraReview": "Blender 4.3.2, cameras Inspection 0 to 7 at 45 degree intervals, 8 overhead, 9 below. See phone-360.mp4.",
+  "face": "Apply narration after mixer.update. Clear mouth weights before lip sync on phone_confused, worry, facepalm, head_scratch, thinking and shrug. These actions now include a default expression.",
+  "phone": "Hand_R attachment via hand_R. Phone local +Z faces the head, camera faces out. Use scale 1 without resetting local rotation or position."
 }
