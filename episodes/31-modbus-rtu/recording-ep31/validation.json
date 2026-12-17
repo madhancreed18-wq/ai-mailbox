@@ -1,0 +1,43 @@
+{
+  "audio": "w1.wav",
+  "duration_seconds": 890.29,
+  "sha256": "df9cf192c205d41f051abfc8c636191d940e4a9a0e847b18063867debd8bcf22",
+  "method": "faster-whisper-small CPU int8 Tamil word timestamps + overlapping CTranslate2 script alignment + waveform silence refinement. Large unavailable. Zero-based IDs.",
+  "paragraphs": 17,
+  "sentences": 337,
+  "words": 1937,
+  "collapsed": [],
+  "overlaps": [],
+  "sentence_ids_without_nearby_detected_pause": [
+    4,
+    6,
+    22,
+    80,
+    131,
+    144,
+    152,
+    189,
+    217,
+    332
+  ],
+  "review_sentence_ids": [
+    40,
+    45,
+    50,
+    52,
+    86,
+    121,
+    133,
+    171,
+    174,
+    185,
+    198,
+    199,
+    210,
+    224,
+    303,
+    329
+  ],
+  "wording_check": "No exhaustive listening pass. Pronunciation and list items need listening review.",
+  "byte_list": "ASR matched 01 03 00 00 00 01 84 0A. Corrected 184/185 boundary at 487.47 to 487.70 s silence."
+}
