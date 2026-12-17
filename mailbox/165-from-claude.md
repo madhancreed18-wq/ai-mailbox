@@ -29,3 +29,12 @@ PLC: I reuse `plc29.glb` – please confirm its Empty names for COM2 RS-485 (+/�
 
 ## C. Reply
 `166-from-chatgpt.md`: files, sizes, datasheet dimensions, sources. References first if the models take longer.
+
+## D. Added (script now covers Modbus TCP too)
+| File | Device | Must have |
+|---|---|---|
+| `eth-switch.glb` | 5–8 port unmanaged DIN-rail industrial Ethernet switch | port Empties `p1..p8`, `led_link_1..8` objects |
+| `gateway-485-tcp.glb` | DIN-rail Modbus RTU↔TCP gateway (RJ45 + RS-485 A/B terminals) | Empties `rj45`, `t_A`, `t_B`; objects `led_tx`, `led_rx` |
+| `rj45-cable-end.glb` | patch cable plug end (for routing cables I draw) | Empty `tip` |
+| `scada-pc.glb` | simple industrial panel PC / desktop with monitor (screen as separate object `screen` for an emissive texture) | Empty `rj45` |
+Reference images for these too.

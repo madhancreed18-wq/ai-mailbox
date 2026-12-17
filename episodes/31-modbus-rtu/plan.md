@@ -12,7 +12,7 @@ Order (one protocol per episode, each stands alone):
 Then back to PLC (new concept).
 
 ## EP31 visuals
-- Hook: classroom attendance -> stickman teacher calls a roll number, one student answers.
+- Hook: PLC shows VFD speed 0 while motor runs (payoff = register offset), then classroom attendance analogy.
 - 3D panel (EP29 panel style, isolator/MCB/terminal strip): Delta DVP14SS2 COM2 RS-485 (+/-), VFD, energy meter, temperature controller on DIN rail, daisy-chained twisted pair, 120 ohm resistors at both ends.
 - Differential signal: A/B waveforms with common-mode noise riding on both, difference clean.
 - Frame packets travelling along the cable: [ID][FC][ADDR][COUNT][CRC]; non-matching slaves ignore (dim), matching slave replies.
@@ -20,3 +20,4 @@ Then back to PLC (new concept).
 - Settings: 9600 / Even / 1 on both sides.
 - Star vs daisy-chain reflection; termination.
 - Mistakes: A/B swapped, duplicate ID, baud mismatch, no termination.
+- Now covers Modbus RTU + TCP (MBAP header, port 502, client/server, switch star, gateway + unit ID), data types, function codes, exception codes, word order.
