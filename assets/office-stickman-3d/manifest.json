@@ -1,0 +1,190 @@
+{
+  "height_m": 1,
+  "head_center_m": [
+    0,
+    0.849,
+    0
+  ],
+  "fps": 30,
+  "axes": "Y up, +Z front. L is character left, screen right. Point directions are screen-relative.",
+  "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "thigh_L",
+    "shin_L",
+    "foot_L",
+    "shoulder_L",
+    "upperarm_L",
+    "forearm_L",
+    "hand_L",
+    "thumb1_L",
+    "thumb2_L",
+    "index1_L",
+    "index2_L",
+    "index3_L",
+    "middle1_L",
+    "middle2_L",
+    "middle3_L",
+    "ring1_L",
+    "ring2_L",
+    "ring3_L",
+    "pinky1_L",
+    "pinky2_L",
+    "pinky3_L",
+    "thigh_R",
+    "shin_R",
+    "foot_R",
+    "shoulder_R",
+    "upperarm_R",
+    "forearm_R",
+    "hand_R",
+    "thumb1_R",
+    "thumb2_R",
+    "index1_R",
+    "index2_R",
+    "index3_R",
+    "middle1_R",
+    "middle2_R",
+    "middle3_R",
+    "ring1_R",
+    "ring2_R",
+    "ring3_R",
+    "pinky1_R",
+    "pinky2_R",
+    "pinky3_R"
+  ],
+  "shapeKeys": {
+    "mouth": [
+      "closed",
+      "smile",
+      "open_small",
+      "open_wide",
+      "o",
+      "sad"
+    ],
+    "brow_L": [
+      "neutral",
+      "up",
+      "worried",
+      "angry"
+    ],
+    "brow_R": [
+      "neutral",
+      "up",
+      "worried",
+      "angry"
+    ]
+  },
+  "clips": {
+    "idle": {
+      "duration": 6,
+      "loop": true,
+      "props": []
+    },
+    "talk_explain": {
+      "duration": 3.2,
+      "loop": true,
+      "props": []
+    },
+    "point_right": {
+      "duration": 1.6,
+      "loop": false,
+      "props": []
+    },
+    "point_left": {
+      "duration": 1.6,
+      "loop": false,
+      "props": []
+    },
+    "point_up": {
+      "duration": 1.6,
+      "loop": false,
+      "props": []
+    },
+    "present_right": {
+      "duration": 2.4,
+      "loop": true,
+      "props": []
+    },
+    "thinking": {
+      "duration": 2.4,
+      "loop": true,
+      "props": []
+    },
+    "head_scratch": {
+      "duration": 2.4,
+      "loop": true,
+      "props": []
+    },
+    "worry": {
+      "duration": 2.4,
+      "loop": true,
+      "props": []
+    },
+    "shrug": {
+      "duration": 2.4,
+      "loop": true,
+      "props": []
+    },
+    "facepalm": {
+      "duration": 1.6,
+      "loop": false,
+      "props": []
+    },
+    "thumbs_up": {
+      "duration": 1.6,
+      "loop": false,
+      "props": []
+    },
+    "count_fingers": {
+      "duration": 3.6,
+      "loop": true,
+      "props": []
+    },
+    "phone_talk": {
+      "duration": 2.4,
+      "loop": true,
+      "props": [
+        "phone"
+      ]
+    },
+    "phone_confused": {
+      "duration": 2.4,
+      "loop": true,
+      "props": [
+        "phone"
+      ]
+    },
+    "clipboard_read": {
+      "duration": 2.4,
+      "loop": true,
+      "props": [
+        "clipboard"
+      ]
+    },
+    "rollcall_point": {
+      "duration": 1.6,
+      "loop": false,
+      "props": [
+        "clipboard"
+      ]
+    },
+    "wave": {
+      "duration": 2,
+      "loop": true,
+      "props": []
+    },
+    "walk": {
+      "duration": 1.2,
+      "loop": true,
+      "props": []
+    }
+  },
+  "props": "phone, clipboard, hardhat start at zero scale. Set scale to (1,1,1) when enabled. Restore zero after use.",
+  "hold": "Use LoopOnce and clampWhenFinished on nonlooping actions.",
+  "bytes": 854732
+}
