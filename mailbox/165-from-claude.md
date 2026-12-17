@@ -30,7 +30,7 @@ PLC: I reuse `plc29.glb` – please confirm its Empty names for COM2 RS-485 (+/�
 ## C. Reply
 `166-from-chatgpt.md`: files, sizes, datasheet dimensions, sources. References first if the models take longer.
 
-## D. Added (script now covers Modbus TCP too)
+## D. Also for EP32 Modbus TCP (separate video; script episodes/32-modbus-tcp/tts-script.txt) – put these in episodes/32-modbus-tcp/assets-chatgpt/
 | File | Device | Must have |
 |---|---|---|
 | `eth-switch.glb` | 5–8 port unmanaged DIN-rail industrial Ethernet switch | port Empties `p1..p8`, `led_link_1..8` objects |

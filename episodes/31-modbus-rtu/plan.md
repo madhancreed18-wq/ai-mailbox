@@ -20,4 +20,4 @@ Then back to PLC (new concept).
 - Settings: 9600 / Even / 1 on both sides.
 - Star vs daisy-chain reflection; termination.
 - Mistakes: A/B swapped, duplicate ID, baud mismatch, no termination.
-- Now covers Modbus RTU + TCP (MBAP header, port 502, client/server, switch star, gateway + unit ID), data types, function codes, exception codes, word order.
+- EP31 = Modbus RTU only (detailed: half duplex, ID 1-247, 3.5-char gap, timeout/retry, 4 data types + FCs, offset, 32-bit word order, exception codes). EP32 = Modbus TCP (separate, standalone).

@@ -1,0 +1,29 @@
+SCADA screen-la plant-oda ellaa energy meter value-um varudhu. Oru meter mattum no response. <short pause> Laptop-la irundhu ping panna, reply varudhu. Cable correct. IP address correct. Apram yen value varala? <short pause> Indha prachanai Modbus TCP-la romba common.
+
+Idhai puriya oru courier-ai nenachukkonga. Courier boy-kitta apartment address irukku. Building gate-kku correct-aa vandhudaaru. Aanaa flat number illaina, endha veettu kadhavai thattuvaar? <short pause> Modbus TCP-laiyum adhe maadhiri. IP address building address maadhiri. Innonnu number venum. Adhai kadaisiyaa paappom.
+
+Muthalla Modbus TCP edhukku? <long pause> RS four eighty five rendu wire line-la, orey neraththula oruthar dhaan pesa mudiyum. Speed-um kammi. Plant-la SCADA computer, pala PLC, pala meter, ellaam orey neraththula pesanum. Adhanaala adhe Modbus-ai Ethernet cable-la anuppurom. Idhu dhaan Modbus TCP.
+
+Ethernet-la ovvoru device-kkum oru IP address. Udhaaranamaa SCADA one ninety two, one sixty eight, one, ten. PLC one ninety two, one sixty eight, one, twenty. Energy meter one ninety two, one sixty eight, one, thirty. <short pause> Kooda subnet mask. Two fifty five, two fifty five, two fifty five, zero-na, muthal moonu number orey maadhiri irukkanum. Appo dhaan rendu device-um orey network-la irukkum. Neraya per ingey dhaan thappu pannuvaanga.
+
+Wiring daisy chain illa. <long pause> Ellaa device-um oru Ethernet switch-kku thani thani cable-la pogum. Star maadhiri. Oru cable kattaanaalum matha device ellaam vela seiyum. Switch-la link LED eriyudhaa-nu paarunga. Adhu dhaan muthal check.
+
+Modbus TCP-la master, slave-nu sollamaattom. <short pause> Kekkuravan client. Reply panravan server. SCADA client. Energy meter server. PLC rendum aagalaam. Meter-kitta kekkumbodhu client, SCADA-kku reply pannumbodhu server. <short pause> Oru server-kitta orey neraththula pala client pesalaam. SCADA-vum PLC-um orey meter-ai padikkalaam. Aanaa ovvoru device-kkum connection limit irukku. Sila meter moonu connection dhaan edukkum. Naalaavadhu client-kku reply varaadhu.
+
+Client muthalla server-oda port five hundred two-kku oru TCP connection open pannum. <short pause> Port-na building-la oru counter maadhiri. Modbus-kku counter number five hundred two. Firewall andha port-ai block pannaa, ping varum, aanaa Modbus varaadhu.
+
+Ippo frame. <long pause> Muthalla oru header. Idhu MBAP header. Transaction number, protocol number, length, unit ID. <short pause> Transaction number-naala, endha kelvi-kku endha reply-nu client match pannum. Protocol number eppavume zero. Length, pinnaadi evvalavu byte varudhu. Unit ID, adhai kadaisiyaa paappom. <short pause> Header-kku pinnaadi function code, address, data. Kadaisiyila CRC illa. Ethernet-um TCP-um error check paarththukkum.
+
+Function code ellaam orey maadhiri dhaan. <short pause> Three-na holding register padi. Four-na input register padi. Six-na oru register-la ezhudhu. Sixteen-na neraya register-la ezhudhu. Device manual-la forty thousand one maadhiri address paappeenga. Software zero-la irundhu count pannumaa, one-la irundhu count pannumaa-nu check pannunga. Illaina pakkaththu register-ai padichiduvom. <short pause> Energy meter-la periya value rendu register-la thirty two bit-aa varum. Order thappaa irundhaa periya thappaana number varum. Appo word swap pannunga.
+
+Ippo andha unit ID. <long pause> Plant-la pazhaya RS four eighty five meter neraya irukkum. Avangalukku IP address kidaiyaadhu. Adhukku gateway use pannuvom. Oru pakkam Ethernet, oru pakkam RS four eighty five. <short pause> Gateway-kku oru IP. Adhukku pinnaadi rendu wire line-la ID one, ID two, ID five-nu meter irukkum. SCADA gateway-oda IP-kku kelvi anuppum. Unit ID-la endha meter-nu sollum. Gateway adhai RTU frame-aa maaththi, andha meter-kitta kettu, reply-ai thirumba TCP-aa anuppum.
+
+Aarambathula paarththa prachanai idhu dhaan. <short pause> Ping gateway-kku poyiduchu. Building gate-kku courier vandhudaaru. Aanaa SCADA-la unit ID one-nu irundhuchu. Meter-oda ID five. Flat number thappu. Unit ID-ai five-aa maaththunadhum value vandhudum. <short pause> Gateway illaama neradiyaa Ethernet meter-aa irundhaa, unit ID-ai manual-la paarunga. Sila device one kekkum. Sila device two fifty five kekkum.
+
+Field-la naan adhigamaa paarththa mistakes idhu dhaan. <short pause> Subnet vera irukkum. Rendu device-kku orey IP kuduththiruppaanga. Gateway pinnaadi unit ID thappu. Port five hundred two firewall-la block. Connection limit thaandiyirukkum. Address offset, word order thappu. Value varalaina, indha list-ai onnu onnaa check pannunga.
+
+Summary. <short pause> Modbus TCP, Ethernet cable, switch-la star wiring. Ovvoru device-kkum IP, orey subnet. Client kekkum, server reply pannum, port five hundred two. MBAP header, CRC illa. Gateway pinnaadi irukkura meter-kku unit ID dhaan flat number.
+
+Ippo ungalukku oru kelvi. <short pause> SCADA-la irundhu oru meter-ai padikkum bodhu value correct-aa varudhu. Adhe meter-ai PLC-la irundhum padikka aarambichaa, SCADA-la value appappo no response aagudhu. Enna prachanai-aa irukkalaam? Ungal answer-ai comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga. Panel vela paakkura ungal nanbargalukku share pannunga. Innum idhu maadhiri video-kku channel-ai subscribe pannunga, bell icon-um click pannunga.

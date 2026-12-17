@@ -1,8 +1,8 @@
-PLC screen-la VFD speed zero-nu kaattudhu. Aanaa motor nalla odikkittu irukku. <short pause> Wiring ellaam correct. Settings ellaam correct. Apram enna prachanai? <short pause> PLC-um VFD-um pesura language-la dhaan oru chinna thappu. Andha language-oda peyar Modbus.
+PLC screen-la VFD speed zero-nu kaattudhu. Aanaa motor nalla odikkittu irukku. <short pause> Wiring ellaam correct. Settings ellaam correct. Apram enna prachanai? <short pause> PLC-um VFD-um pesura language-la dhaan oru chinna thappu. Andha language-oda peyar Modbus RTU.
 
-Idhai puriya oru class room-ai nenachukkonga. Ellaa pasangalum orey neram pesuna yaarukkum edhuvum puriyaadhu. Adhanaala teacher oru roll number koopiduvaanga. Andha paiyan mattum present solluvaan. <short pause> Panel-laiyum adhe maadhiri. Oru PLC, oru VFD, oru energy meter, oru temperature controller. Yaar eppo pesanum-nu sollura rule dhaan Modbus. Idhu rendu vagai. Rendu wire-la odura Modbus RTU. Ethernet cable-la odura Modbus TCP. Muthalla RTU.
+Idhai puriya oru class room-ai nenachukkonga. Ellaa pasangalum orey neram pesuna yaarukkum edhuvum puriyaadhu. Adhanaala teacher oru roll number koopiduvaanga. Andha paiyan mattum present solluvaan. <short pause> Panel-laiyum adhe maadhiri. Oru PLC, oru VFD, oru energy meter, oru temperature controller. Ellaa device-um rendu wire-la connect aagi irukkum. Yaar eppo pesanum-nu sollura rule dhaan Modbus RTU.
 
-RTU-oda rendu wire-kku peyar RS four eighty five. <long pause> Wire-kku peyar A, B. Signal-ai oru wire-la mattum anuppaama, rendu wire-kkum naduvula irukkura voltage difference-aa anuppudhu. Factory-la motor, VFD noise neraya irukkum. Andha noise rendu wire-laiyum orey maadhiri yerum. Difference maaradhu. Adhanaala signal clean-aa poyidum. <short pause> Thooram aayiraththi irunooru meter varaikkum pogum. Orey line-la muppaththi rendu device varaikkum connect pannalaam. Aanaa idhu half duplex. Orey neraththula oruthar dhaan pesa mudiyum. Adhanaala dhaan rule venum.
+Andha rendu wire-kku peyar RS four eighty five. <long pause> Wire-kku peyar A, B. Signal-ai oru wire-la mattum anuppaama, rendu wire-kkum naduvula irukkura voltage difference-aa anuppudhu. Factory-la motor, VFD noise neraya irukkum. Andha noise rendu wire-laiyum orey maadhiri yerum. Difference maaradhu. Adhanaala signal clean-aa poyidum. <short pause> Thooram aayiraththi irunooru meter varaikkum pogum. Orey line-la muppaththi rendu device varaikkum connect pannalaam. Aanaa idhu half duplex. Orey neraththula oruthar dhaan pesa mudiyum. Adhanaala dhaan rule venum.
 
 Indha rule-la PLC dhaan master. VFD, energy meter, temperature controller ellaam slave. Master kekkaama, slave eppavume pesaadhu. Ovvoru slave-kkum oru ID kudukkanum. One-la irundhu two forty seven varaikkum. VFD ID one, energy meter ID two, temperature controller ID three.
 
@@ -20,19 +20,11 @@ Slave-kku kelvi puriyalainaa amaidhiyaa irukkaadhu. Exception reply anuppum. <sh
 
 Rendu side-um settings orey maadhiri irukkanum. <short pause> Baud rate, parity, stop bit. Udhaaranamaa nine thousand six hundred, even parity, one stop bit. PLC-la oru setting, VFD-la vera setting irundhaa, communication varave varaadhu.
 
-RTU wiring. <long pause> Device-ai onnukku apram onnu chain maadhiri connect pannanum. Idhu daisy chain. Star maadhiri oru point-la irundhu ellaa pakkamum wire eduththaa signal reflect aagi error varum. Line-oda rendu kadaisi-laiyum nooththi irupadhu ohm termination resistor podunga. Twisted pair shielded cable use pannunga. Shield-ai oru side mattum earth pannunga.
+Ippo wiring. <long pause> Device-ai onnukku apram onnu chain maadhiri connect pannanum. Idhu daisy chain. Star maadhiri oru point-la irundhu ellaa pakkamum wire eduththaa signal reflect aagi error varum. Line-oda rendu kadaisi-laiyum nooththi irupadhu ohm termination resistor podunga. Twisted pair shielded cable use pannunga. Shield-ai oru side mattum earth pannunga.
 
-Ippo Modbus TCP. <long pause> Plant-la SCADA computer irukku. Adhu orey neraththula pala PLC, pala meter-kitta pesanum. Rendu wire-la, orey speed-la, oruthar mattum pesura line podhaadhu. Adhanaala adhe Modbus-ai Ethernet cable-la anuppurom.
+Field-la naan adhigamaa paarththa mistakes idhu dhaan. <short pause> A, B maaththi pottirupaanga. Rendu device-kku orey ID kuduththiruppaanga. Baud rate match aagaadhu. Termination illama irukkum. Address offset, word order thappaa irukkum. Communication varalaina, indha list-ai muthalla check pannunga.
 
-TCP-la slave ID-kku pathila IP address. Ovvoru device-kkum oru IP. Port number five hundred two. <short pause> Frame-la CRC illa. Error check-ai Ethernet-um TCP-um paarththukkum. Adhukku pathila muthalla oru header varum. Transaction number, length, unit ID. Pinnaadi adhe function code, adhe address, adhe data. RTU-la paarththa adhe register, adhe function code. Maaradhu andha kavar mattum dhaan.
-
-Peyar-um konjam maarum. Master-kku client. Slave-kku server. Oru server-kitta orey neraththula pala client pesalaam. SCADA-vum PLC-um orey energy meter-ai padikkalaam. Wiring daisy chain illa. Ellaa device-um oru Ethernet switch-kku star maadhiri pogum.
-
-Pazhaya RS four eighty five device-ai TCP-la eppadi padikkuradhu? <short pause> Gateway use pannuvom. Oru pakkam Ethernet, oru pakkam RS four eighty five. SCADA gateway-oda IP-kku kelvi anuppum. Unit ID-la endha slave-nu sollum. Gateway adhai RTU frame-aa maaththi, andha slave-kitta kettu, reply-ai thirumba TCP-aa anuppum.
-
-Field-la naan adhigamaa paarththa mistakes idhu dhaan. <short pause> RTU-la A, B maaththi pottirupaanga. Rendu device-kku orey ID. Baud rate match aagaadhu. Termination illa. <short pause> TCP-la IP address vera network-la irukkum. Gateway pinnaadi unit ID thappu. Address offset, word order ellaa idaththulaiyum check pannunga.
-
-Summary. <short pause> RTU, rendu wire, master kekkum, ID match aana slave mattum reply. TCP, Ethernet, IP address, port five hundred two, CRC illa. Rendulaiyum adhe register, adhe function code. Address offset, word order, exception code, indha moonu-um therinjaa Modbus prachanai-ai seekiram kandupidikkalaam.
+Summary. <short pause> Rendu wire, master kekkum, ID match aana slave mattum reply pannum. Frame-la ID, function code, address, data, CRC. Address offset, word order, exception code, indha moonu-um therinjaa Modbus prachanai-ai seekiram kandupidikkalaam.
 
 Ippo ungalukku oru kelvi. <short pause> Oru RS four eighty five line-la PLC-um moonu slave-um irukku. Rendu slave correct-aa reply pannudhu. Moonaavadhu slave mattum timeout. Andha slave-oda baud rate, parity ellaam correct. Wiring-um correct. Apram enna prachanai-aa irukkalaam? Ungal answer-ai comment-la sollunga.
 
