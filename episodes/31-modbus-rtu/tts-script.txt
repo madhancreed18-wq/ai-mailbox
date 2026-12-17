@@ -1,0 +1,25 @@
+School-la teacher attendance edukkum bodhu, ellaa pasangalum orey neram pesuna enna aagum? Yaarum edhuvum puriyaadhu. <short pause> Adhanaala teacher oru roll number koopiduvaanga. Andha number-oda paiyan mattum "present" solluvaan. Matha ellaarum amaidhiyaa iruppaanga.
+
+Factory-la ippo idhe prachanai. Oru panel-la PLC irukku. Pakkathula oru VFD, oru energy meter, oru temperature controller. PLC-kku ellaa device-oda value-um venum. Motor speed, voltage, current, temperature. <short pause> Ovvoru value-kkum thani thani wire pottaa, panel muzhukka wire dhaan irukkum. Adhanaala ellaa device-aiyum rendu wire-la connect pannuvom. Andha rendu wire-la teacher maadhiri pesura rule-oda peyar dhaan Modbus RTU.
+
+Muthalla andha rendu wire. <long pause> Idhu RS four eighty five. Rendu wire-kkum peyar A, B. Signal-ai oru wire-la mattum anuppaama, rendu wire-kkum naduvula irukkura voltage difference-aa anuppudhu. Factory-la motor, VFD noise neraya irukkum. Andha noise rendu wire-laiyum orey maadhiri yerum. Difference maaradhu. Adhanaala signal clean-aa poyidum. <short pause> Thooram aayiraththi irunooru meter varaikkum pogum. Orey line-la muppaththi rendu device varaikkum connect pannalaam.
+
+Ippo andha teacher yaaru? <short pause> PLC dhaan master. VFD, energy meter, temperature controller ellaam slave. Master kekkaama, slave eppavume pesaadhu. Ovvoru slave-kkum oru ID number kudukkanum. Roll number maadhiri. VFD ID one, energy meter ID two, temperature controller ID three.
+
+Master oru question anuppum bodhu adhu oru frame-aa pogum. <long pause> Muthalla slave ID. Yaarukku indha kelvi. Apram function code. Enna velai. Three-na register padi. Six-na oru register-la ezhudhu. Sixteen-na neraya register-la ezhudhu. Apram register address. Endha value venum. Apram evvalavu register. Kadaisiyaa CRC. Idhu oru check number. Vazhiyila noise-naala oru bit maarinaa kooda, slave CRC-ai check panni andha frame-ai thookki pottudum.
+
+Line-la ellaa slave-um indha frame-ai kekkum. Aanaa ID match aana slave mattum dhaan reply pannum. <short pause> Udhaaranamaa PLC energy meter-kitta voltage kekkudhu. ID two, function three, register address, count two. Energy meter adhe ID, adhe function, data, CRC-oda reply pannum. Matha rendu device-um amaidhiyaa irukkum. Attendance maadhiri dhaan.
+
+Register-na enna? <short pause> Device-kulla irukkura chinna storage box. Ovvoru box-um sixteen bit. Device manual-la register map-nu oru table irukkum. Endha address-la voltage, endha address-la current, endha address-la speed command-nu adhula irukkum. Manual-la forty thousand one maadhiri number paappeenga. Adhu holding register. Sila software-la zero-la irundhu count pannum, sila software-la one-la irundhu. Adhanaala oru address vithiyaasam varum. Value thappaa vandhaa muthalla idhai check pannunga.
+
+Rendu side-um settings orey maadhiri irukkanum. <short pause> Baud rate, parity, stop bit. Udhaaranamaa nine thousand six hundred, even parity, one stop bit. PLC-la oru setting, VFD-la vera setting irundhaa, communication varave varaadhu.
+
+Ippo wiring. <long pause> Device-ai onnukku apram onnu chain maadhiri connect pannanum. Idhu daisy chain. Star maadhiri oru point-la irundhu ellaa pakkamum wire eduththaa signal reflect aagi error varum. Line-oda rendu kadaisi-laiyum nooththi irupadhu ohm termination resistor podunga. Twisted pair shielded cable use pannunga. Shield-ai oru side mattum earth pannunga.
+
+Field-la naan adhigamaa paarththa mistakes idhu dhaan. <short pause> A, B maaththi pottirupaanga. Rendu device-kku orey ID kuduththiruppaanga. Baud rate match aagaadhu. Termination illama irukkum. Communication varalaina, indha naalu-ai muthalla check pannunga.
+
+Summary. <short pause> RS four eighty five, rendu wire, noise-kku strong, neenda thooram. Modbus RTU, master kekkum, ID match aana slave mattum reply pannum. Frame-la ID, function code, address, data, CRC. Settings rendu side-um same. Daisy chain wiring, rendu kadaisi-laiyum termination.
+
+Ippo ungalukku oru kelvi. <short pause> Oru line-la PLC-um moonu slave-um irukku. Rendu slave correct-aa reply pannudhu. Moonaavadhu slave mattum timeout. Andha slave-oda baud rate, parity ellaam correct. Wiring-um correct. Apram enna prachanai-aa irukkalaam? Ungal answer-ai comment-la sollunga.
+
+Indha video useful-aa irundhaa like pannunga. Panel vela paakkura ungal nanbargalukku share pannunga. Innum idhu maadhiri video-kku channel-ai subscribe pannunga, bell icon-um click pannunga.

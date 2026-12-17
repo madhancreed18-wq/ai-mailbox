@@ -1,0 +1,22 @@
+# Industrial communication series (explanation style, 3D)
+Order (one protocol per episode, each stands alone):
+1. EP31 Modbus RTU over RS-485 (master/slave, frame, registers, wiring, field mistakes)
+2. Modbus TCP (Ethernet, IP, port 502, unit ID, gateway RTU<->TCP)
+3. Profibus DP
+4. Profinet
+5. EtherNet/IP
+6. CC-Link / CC-Link IE
+7. CANopen
+8. IO-Link
+9. OPC UA / MQTT (PLC to SCADA / cloud)
+Then back to PLC (new concept).
+
+## EP31 visuals
+- Hook: classroom attendance -> stickman teacher calls a roll number, one student answers.
+- 3D panel (EP29 panel style, isolator/MCB/terminal strip): Delta DVP14SS2 COM2 RS-485 (+/-), VFD, energy meter, temperature controller on DIN rail, daisy-chained twisted pair, 120 ohm resistors at both ends.
+- Differential signal: A/B waveforms with common-mode noise riding on both, difference clean.
+- Frame packets travelling along the cable: [ID][FC][ADDR][COUNT][CRC]; non-matching slaves ignore (dim), matching slave replies.
+- Register map table on the energy meter (3D panel-style board, not a heavy 2D card).
+- Settings: 9600 / Even / 1 on both sides.
+- Star vs daisy-chain reflection; termination.
+- Mistakes: A/B swapped, duplicate ID, baud mismatch, no termination.
