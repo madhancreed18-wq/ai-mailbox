@@ -1,0 +1,337 @@
+0|0|0.00|2.41|Oru factory-la neenga electrical engineer-aa vela paakkureenga.
+1|0|2.84|4.03|Ungakitta oru velai kudukkuraanga.
+2|0|4.23|9.71|Production line-la irukkura temperature controller-oda temperature-ai PLC-la kondu vandhu, HMI-la display pannanum.
+3|0|9.86|10.78|Idhu romba simple.
+4|0|10.78|15.47|Controller-oda four to twenty milliampere output-ai PLC-oda analog input module-la connect pannalaam.
+5|0|15.58|19.24|Zero to two hundred degree range-na, four milliampere vandhaa zero degree.
+6|0|19.26|20.86|Twenty milliampere vandhaa two hundred degree.
+7|0|21.14|23.61|PLC-la scaling pannittaa, actual temperature kidaichidum.
+8|0|23.91|25.05|Velai mudinjiduchu.
+9|0|25.23|26.79|Adutha naal unga manager varaaru.
+10|0|27.08|28.47|Temperature mattum podhaadhu.
+11|0|28.57|33.76|Set temperature, heater output percentage, alarm status, idhaiyum HMI-la kaattanum-nu solraaru.
+12|0|34.04|34.85|Ippo enna pannuveenga?
+13|0|35.40|38.73|Namma four to twenty milliampere signal-la temperature mattum dhaan varudhu.
+14|0|38.99|41.83|Matha information-kku controller-la additional outputs venum.
+15|0|41.90|43.27|PLC-la additional inputs venum.
+16|0|43.50|45.04|Separate wiring-um venum.
+17|0|45.15|51.39|Pakkaththula irukkura energy meter-la voltage, current, frequency, power factor, total energy, ellaam irukku.
+18|0|51.69|55.82|VFD-la motor frequency, current, running status, fault code ellaam irukku.
+19|0|56.18|60.74|Oru production line-la paththu VFD, anju temperature controller, moonu energy meter irundhaa?
+20|0|61.39|62.63|Ethana analog module vaanganum?
+21|0|63.02|64.43|Ethana cable podanum?
+22|0|64.45|67.78|Adhuvum ellaa information-kkum andha device-la physical output irukkumaa?
+23|0|68.56|70.09|Inga dhaan oru kelvi varanum.
+24|0|70.37|72.30|Energy meter display-la voltage theriyudhu.
+25|0|72.48|74.90|Appo andha information already meter-kulla irukku.
+26|0|75.33|78.45|VFD-kulla motor current, fault code ellaame irukku.
+27|0|78.62|84.22|Andha number-ai analog signal-aa maaththi, thirumba number-aa maaththuradhukku badhilaa, appadiye PLC-kku anuppa mudiyaadhaa?
+28|1|84.93|85.59|Mudiyum.
+29|1|85.74|88.29|Adhukku peru dhaan Industrial Communication.
+30|1|88.70|91.87|Oru nimisham, indha device ellaaththukkum pesa theriyum-nu imagine pannunga.
+31|1|92.45|93.86|PLC energy meter-kitta kekkudhu.
+32|1|94.19|95.86|Hey energy meter, un voltage evvalavu?
+33|1|96.55|97.63|Two hundred and thirty volts.
+34|1|98.04|99.56|PLC VFD-kitta kekkudhu.
+35|1|100.11|101.25|Motor yen ninnuduchu?
+36|1|102.45|103.30|Overcurrent fault.
+37|1|104.27|105.44|Temperature controller-kitta kekkudhu.
+38|1|105.94|106.81|Set temperature?
+39|1|107.70|108.54|Ninety degrees.
+40|1|109.18|112.53|Ippadi device ellaam pesinaa namma velai evvalavu easy-aa irukkum?
+41|1|113.39|115.96|Unmaiyila industrial communication-la nadakkuradhum idhe dhaan.
+42|1|116.51|117.39|Orey oru viththiyaasam.
+43|1|117.93|119.34|Namma vaarththaigalaala pesurom.
+44|1|119.50|121.58|Device ellaam zero-vum one-um vechu pesum.
+45|2|122.56|125.58|Zero-vum one-um vechu eppadi two hundred and thirty volts-nu solla mudiyum?
+46|2|126.46|127.77|Oru switch OFF-la irundhaa zero.
+47|2|128.07|128.88|ON-la irundhaa one.
+48|2|129.14|131.44|Indha oru zero illa one dhaan bit.
+49|2|132.01|133.39|Rendu switch irundhaa naalu combination.
+50|2|133.84|135.49|Ettu switch irundhaa two hundred and fifty six combination.
+51|2|136.27|138.57|Indha ettu bit serndhadhu dhaan oru byte.
+52|2|139.18|142.64|Oru byte-la zero-lendhu two hundred and fifty five varaikkum number-ai represent pannalaam.
+53|2|143.52|145.66|Ettu bit anuppanumna ettu wire podanuma?
+54|2|146.37|147.48|Thevai illa.
+55|2|147.63|150.97|Orey path-la mudhal bit, adutha bit-nu onnu pinnaadi onnaa anuppalaam.
+56|2|151.47|153.06|Idhukku peru Serial Communication.
+57|2|153.81|157.45|Energy meter vegamaa anuppi, PLC medhuvaa padichaa, sila bit miss aagidum.
+58|2|158.15|160.95|Adhanaala rendu device-um ore speed-la pesanum.
+59|2|161.16|162.93|Indha speed-ai dhaan baud rate-nu solrom.
+60|2|163.63|167.65|Nine thousand six hundred, nineteen thousand two hundred, idhellaam common baud rate.
+61|2|167.83|171.77|Nine thousand six hundred baud-na, oru second-kku nine thousand six hundred bit.
+62|2|172.50|173.22|Wiring correct.
+63|2|173.29|174.20|Speed correct.
+64|2|174.32|176.04|Appo PLC-kku information purinjidumaa?
+65|3|176.87|178.42|Neenga phone-la oruththarukku call pannureenga.
+66|3|178.91|179.97|Neenga Tamil-la pesureenga.
+67|3|180.42|182.17|Andha pakkam irukkuravarukku Hindi mattum dhaan theriyum.
+68|3|182.86|183.81|Signal full-aa irukku.
+69|3|183.90|184.88|Voice clear-aa kekkudhu.
+70|3|185.36|186.06|Aanaa puriyumaa?
+71|3|186.88|187.51|Puriyaadhu.
+72|3|188.10|189.66|Pesuradhukku connection mattum podhaadhu.
+73|3|190.08|192.66|Rendu perukkum puriyura oru mozhi venum.
+74|3|192.93|194.28|Industrial communication-layum adhe dhaan.
+75|3|194.87|196.06|Yaarukku indha message?
+76|3|196.49|197.49|Enna kekkuraanga?
+77|3|197.82|199.96|Message enga aarambikkudhu, enga mudiyudhu?
+78|3|200.35|201.18|Correct-aa vandhirukkaa?
+79|3|201.66|205.54|Indha ellaaththukkum rendu device-um follow pannura common rules venum.
+80|3|205.56|208.72|Indha rules-kku peru dhaan Communication Protocol.
+81|3|209.06|214.01|Profinet, Profibus, EtherNet I P, C C Link, ippadi neraya protocol irukku.
+82|3|214.22|222.50|Aanaa temperature controller, energy meter, VFD, flow meter, ippadi pala brand device-la commonly paakkura oru protocol irukku.
+83|4|222.69|223.79|Adhu dhaan Modbus.
+84|5|223.98|228.29|Modbus-la R T U, ASCII, T C P-nu vagaigal irukku.
+85|5|228.51|234.02|Factory panel-la romba common-aa use pannura Modbus R T U eppadi work aagudhunnu paakkalaam.
+86|5|234.13|239.22|Namma panel-la oru PLC, oru energy meter, oru VFD, oru temperature controller irukku.
+87|5|239.82|241.44|Device terminal-ai gavanichu paarunga.
+88|5|241.89|244.00|A, B-nu rendu terminal irukkum.
+89|5|244.34|246.60|Sila device-la D plus, D minus.
+90|5|246.81|248.89|Sila device-la R S four eighty five-nu ezhudhiyirukkum.
+91|5|249.70|251.69|Neraya perukku inga oru confusion.
+92|5|251.77|253.75|R S four eighty five-um Modbus-um onnaa?
+93|5|254.52|255.33|Illai.
+94|5|255.50|257.51|Phone connection vazhiyaa voice travel aagudhu.
+95|5|257.76|259.49|Adhula Tamil-um pesalaam, Hindi-um pesalaam.
+96|5|260.05|264.15|Electrical signal eppadi travel aaganum-nu define pannuradhu R S four eighty five.
+97|5|264.23|268.17|Andha signal-la anuppura message-kku enna arththam-nu define pannuradhu Modbus.
+98|5|268.65|273.69|Adhanaala R S four eighty five terminal irukkuradhaala mattum Modbus support pannum-nu solla mudiyaadhu.
+99|5|273.86|275.46|Manual-la check pannanum.
+100|5|275.81|279.16|R S four eighty five-la oru line-la multiple device connect pannalaam.
+101|5|279.88|281.22|PLC-lendhu energy meter.
+102|5|281.58|282.87|Energy meter-lendhu VFD.
+103|5|283.15|284.58|VFD-lendhu temperature controller.
+104|5|284.92|287.86|Indha method-kku peru Daisy Chain.
+105|5|287.93|288.99|Ippo oru prachanai.
+106|5|289.41|291.66|PLC voltage evvalavu-nu message anuppudhu.
+107|5|291.95|293.49|Andha message moonu device-kkum pogum.
+108|5|294.18|295.03|Yaaru reply pannanum?
+109|5|295.29|296.96|Moonu perum ore neraththula reply pannaa?
+110|5|297.75|299.16|Oru classroom-ai imagine pannunga.
+111|5|299.67|301.54|Teacher unga peru enna-nu kekkuraanga.
+112|5|301.84|304.44|Muppadhu student-um ore neraththula sonnaa, edhaavadhu puriyumaa?
+113|5|305.13|309.19|Adhanaala teacher roll number one, roll number two-nu ovvoruththaraa koopittu keppaanga.
+114|5|309.45|311.25|Idhe concept dhaan Modbus-layum.
+115|5|311.50|312.40|Energy meter-kku one.
+116|5|312.86|313.98|VFD-kku two.
+117|5|314.20|315.35|Temperature controller-kku three.
+118|5|315.79|317.78|Indha number-kku peru Slave ID.
+119|5|318.20|321.03|One-lendhu two hundred and forty seven varaikkum address kudukkalaam.
+120|5|321.19|323.67|Zero broadcast-kkaaga reserve.
+121|5|323.96|326.36|PLC device number one-kitta voltage kekkum.
+122|5|326.56|328.52|Message ellaa device-kkum pogum.
+123|5|328.75|332.10|Aanaa ID one energy meter mattum reply pannum.
+124|5|332.22|333.80|Kelvi kekkura PLC Master.
+125|5|334.16|335.68|Reply pannura device Slave.
+126|5|335.90|338.98|Pudhu documentation-la Client, Server-nu paakkalaam.
+127|5|339.11|341.11|PLC kekkum, slave reply pannum.
+128|5|341.67|343.10|Idhu Request and Response.
+129|5|343.47|347.33|PLC ippadi ovvoru device-kittayum thirumba thirumba kekkuradhukku peru Polling.
+130|6|347.98|353.42|Seri, energy meter-kulla voltage, current, frequency, power factor ellaam irukku.
+131|6|353.42|355.24|Voltage dhaan venum-nu eppadi solradhu?
+132|6|355.87|360.55|PLC-la D hundred-la temperature, D hundred and one-la pressure store pannuvom.
+133|6|360.71|364.83|Adhe maadhiri Modbus device-layum ovvoru information-kkum oru address irukku.
+134|6|365.02|368.62|Information store pannura idaththukku peru Register.
+135|6|368.72|372.16|Endha address-la enna irukku-ngura list-kku peru Modbus Register Map.
+136|6|372.70|374.82|Idhu device-oda communication manual-la kidaikkum.
+137|6|375.47|378.19|Udhaaranamaa, four zero zero zero one-la voltage.
+138|6|378.45|380.13|Four zero zero zero two-la current.
+139|6|380.32|382.29|Four zero zero zero three-la frequency.
+140|6|382.55|385.09|Four zero zero zero four-la power factor.
+141|6|385.25|387.55|Naalu value-um venumna naalu request anuppanuma?
+142|6|388.28|389.30|Thevai illa.
+143|6|389.36|393.46|Mudhal register-lendhu naalu register read pannu-nu ore request-la kekkalaam.
+144|6|393.46|396.90|Aanaa ella meter-layum voltage adhe address-la irukkum-nu nenachidaadheenga.
+145|6|397.28|399.54|Brand maarinaa, model maarinaa kooda address maaralaam.
+146|6|399.83|401.81|Manual romba mukkiyam.
+147|7|401.99|405.44|Aduthadhu, temperature controller-oda set temperature-ai PLC-la irundhu maaththanum.
+148|7|406.01|406.79|Inga kekkala.
+149|7|407.24|408.71|Pudhu value anuppurom.
+150|7|408.78|411.13|Read-aa, write-aa-nu controller-kku eppadi theriyum?
+151|7|411.37|413.44|Adhukku dhaan Function Code.
+152|7|413.44|416.81|Idhai purinjikka naalu basic data types-ai paakkalaam.
+153|7|416.94|418.46|VFD running-aa illaiyaa?
+154|7|418.87|419.59|Yes illa no.
+155|7|419.89|421.31|Oru bit podhum.
+156|7|421.38|424.30|Read mattum panna mudiyura bit-kku peru Discrete Input.
+157|7|424.71|426.61|Read panna function code zero two.
+158|7|426.86|429.42|PLC-la irundhu maaththa mudiyura bit-kku peru Coil.
+159|7|429.79|430.86|Read panna zero one.
+160|7|431.33|433.06|Oru coil write panna zero five.
+161|7|433.55|436.20|Multiple coil write panna fifteen.
+162|7|436.67|439.40|Eighty five degree-ai oru bit-la store panna mudiyaadhu.
+163|7|439.50|440.65|Adhukku register venum.
+164|7|440.97|442.54|Oru register sixteen bit.
+165|7|443.19|445.79|Read only register-kku peru Input Register.
+166|7|446.04|447.36|Read panna zero four.
+167|7|448.21|451.78|Read, write rendum panna mudiyura register-kku peru Holding Register.
+168|7|452.09|453.28|Read panna zero three.
+169|7|453.58|455.34|Oru register write panna zero six.
+170|7|455.49|458.05|Multiple register write panna sixteen.
+171|7|458.96|461.33|Indha number ellaaththaiyum manappaadam panna thevai illa.
+172|7|461.84|464.58|Manual-la register address, function code paarunga.
+173|7|464.73|466.75|PLC communication instruction-la use pannunga.
+174|8|467.46|469.17|Ippo practical example.
+175|8|470.03|471.91|Energy meter slave ID one.
+176|8|472.48|475.55|Voltage holding register four zero zero zero one.
+177|8|476.08|477.51|Function code zero three.
+178|8|477.65|478.42|Oru register.
+179|8|479.32|481.46|PLC anuppura actual message idhu dhaan.
+180|8|482.32|483.01|Zero one.
+181|8|483.41|484.12|Zero three.
+182|8|484.52|485.26|Zero zero.
+183|8|485.54|486.33|Zero zero.
+184|8|486.66|487.47|Zero zero.
+185|8|487.70|488.50|Zero one.
+186|8|488.91|489.50|Eight four.
+187|8|489.68|490.81|Zero A.
+188|8|491.57|493.59|Periya computer code maadhiri irukku.
+189|8|493.59|495.62|Aanaa ovvonnukkum simple arththam.
+190|8|496.50|498.36|Zero one, slave ID one.
+191|8|498.99|501.57|Zero three, holding register read pannu.
+192|8|502.13|505.36|Zero zero, zero zero, address zero-lendhu.
+193|8|505.93|508.40|Zero zero, zero one, oru register.
+194|8|509.04|511.83|Eight four, zero A, idhu C R C.
+195|8|512.59|513.01|Oru nimisham.
+196|8|513.76|516.74|Manual-la four zero zero zero one-nu sonnom.
+197|8|517.14|519.53|Aanaa PLC address zero-nu anuppudhe?
+198|8|519.70|520.63|Yen?
+199|9|521.29|524.34|Idhu dhaan Modbus setup-la neraya per seiyura mudhal mistake.
+200|9|525.14|529.70|Four zero zero zero one-la mudhalla irukkura four, holding register-nu sollum.
+201|9|530.07|532.68|Adhu already function code zero three-la irukku.
+202|9|533.12|535.85|Actual message-la counting zero-lendhu aarambikkum.
+203|9|536.29|539.03|Four zero zero zero one-kku address zero.
+204|9|539.51|541.99|Four zero zero zero two-kku address one.
+205|9|542.70|544.90|Idhukku peru Address Offset.
+206|9|545.43|548.43|Aanaa ella software-layum one minus pannanum-nu illa.
+207|9|548.63|550.67|Sila software full reference kekkum.
+208|9|550.78|552.82|Sila software zero based address kekkum.
+209|9|553.16|556.76|Manual-um PLC instruction format-um check pannittu address podunga.
+210|10|557.35|560.22|Kadaisila irundha C R C enna?
+211|10|560.79|565.01|Panel-la communication cable pakkaththula motor cable, VFD, contactor irukkum.
+212|10|565.13|570.23|Noise-naala oru bit maariduchunna, two hundred and thirty vera number-aa maaridum.
+213|10|570.48|574.14|Message anuppuradhukku munnadi, data-vai vechu oru calculation pannuvaanga.
+214|10|574.30|576.87|Result-ai message kadaisila serththu anuppuvaanga.
+215|10|577.08|579.14|Receive pannura device-um adhe calculation pannum.
+216|10|579.40|580.50|Match aanaa accept.
+217|10|580.50|582.01|Match aagalainaa reject.
+218|10|582.14|584.22|Idhukku peru Cyclic Redundancy Check.
+219|10|584.59|585.75|Surukkamaa C R C.
+220|10|585.94|587.71|Idhai driver-e handle pannidum.
+221|10|588.12|593.70|Energy meter response-la slave ID, function code, ethana byte, voltage data, C R C irukkum.
+222|10|593.96|597.73|Indha complete structure-kku peru Modbus Frame.
+223|10|598.12|599.17|Oru frame enga mudiyudhu?
+224|10|599.82|603.02|R T U-la rendu frame-kku naduvula oru silent gap irukkum.
+225|10|603.11|605.19|Kuraindhadhu three point five character neram.
+226|10|605.46|608.20|Adhai vechu device rendu message-ai pirichu paakkum.
+227|11|608.62|609.99|Ippo communication success.
+228|11|610.32|613.45|Energy meter display-la two hundred and thirty point five volts.
+229|11|613.76|616.20|Aanaa PLC-la two thousand three hundred and five varudhu.
+230|11|616.82|617.71|Communication thappaa?
+231|11|618.13|619.03|Wiring problem-aa?
+232|11|619.72|620.49|Illai.
+233|11|620.70|624.90|Manual-la voltage register pakkaththula zero point one volt-nu ezhudhiyirukku.
+234|11|625.17|627.56|Two thousand three hundred and five into zero point one.
+235|11|627.88|629.20|Two hundred and thirty point five volts.
+236|11|629.51|631.09|Idhukku peru Scaling.
+237|11|631.51|632.50|Aduthadhu total energy.
+238|11|633.08|635.84|Meter-la one lakh kilowatt hours.
+239|11|635.96|640.11|Sixteen bit register-la maximum sixty five thousand five hundred and thirty five dhaan.
+240|11|640.75|642.63|Adhanaala rendu register use pannuvaanga.
+241|11|643.08|644.46|Rendu serndhaa thirty two bit.
+242|11|645.03|648.23|Decimal value-kku neraya device thirty two bit floating point use pannum.
+243|11|648.52|651.71|Oru register mattum read panninaa paadhi information dhaan kidaikkum.
+244|11|652.20|653.73|Manual-la data type check pannunga.
+245|11|654.27|655.73|Rendu register-um read pannitteenga.
+246|11|655.84|657.09|Aanaa value innum thappu.
+247|11|657.30|659.41|Sila neram romba periya number, sila neram zero.
+248|11|659.98|661.96|Inga check panna vendiyadhu Word Order.
+249|11|662.69|665.99|One two three four-ai twelve, thirty four-nu rendaa pirichu anuppurom.
+250|11|666.56|668.71|Thirty four-ai mudhalla vechaa, number-e maaridum.
+251|11|669.51|672.55|Endha word mudhalla varanum-nguradhu manufacturer-ai poruththu maarum.
+252|11|672.82|675.00|Data type-um word order-um correct-aa set pannunga.
+253|12|675.63|676.97|Ippo ellaa device-um connect pannittom.
+254|12|677.23|677.99|Program-um ezhudhittom.
+255|12|678.29|679.88|Aanaa response varala.
+256|12|680.64|681.57|Enga aarambikkuradhu?
+257|12|682.29|683.08|Mudhalla settings.
+258|12|683.47|684.87|PLC-la nine thousand six hundred.
+259|12|685.09|686.46|Meter-la nineteen thousand two hundred.
+260|12|686.67|688.05|Communication nadakkaadhu.
+261|12|688.35|690.23|Manual-la eight E one-nu paappeenga.
+262|12|690.56|693.11|Ettu data bit, even parity, oru stop bit.
+263|12|693.32|694.26|Rendu side-um match aaganum.
+264|12|695.00|696.02|Aduthadhu Slave ID.
+265|12|696.18|698.96|Rendu device-kku ore ID kuduththaa, rendum reply panna try pannum.
+266|12|699.19|700.21|Response corrupt aagum.
+267|12|700.31|701.76|Communication intermittent-aa varum.
+268|12|702.08|703.19|Aduthadhu wiring.
+269|12|703.29|704.81|A, B polarity check pannunga.
+270|12|705.02|706.95|Brand-kku brand naming maaralaam.
+271|12|707.02|708.21|Twisted pair cable use pannunga.
+272|12|708.59|711.00|Motor power cable-oda serththu route pannaadheenga.
+273|12|711.33|714.64|Bus-oda rendu physical end-la mattum hundred and twenty ohm termination.
+274|12|714.88|716.57|Ovvoru device-layum enable panna koodaadhu.
+275|12|717.16|719.01|PLC-la timeout error varudhu-na?
+276|12|719.61|720.67|Request anuppiduchu.
+277|12|720.88|722.17|Kurippitta neram wait pannudhu.
+278|12|722.34|723.87|Valid response varala.
+279|12|724.04|729.81|Device power off, slave ID thappu, baud rate mismatch, wiring problem, illa timeout setting romba kammi.
+280|12|730.37|731.45|Innoru situation.
+281|12|731.58|732.77|Meter reply pannudhu.
+282|12|732.88|734.21|Aanaa reply-la error code.
+283|12|734.61|737.09|Idhukku peru Exception Response.
+284|12|737.68|739.76|Energy meter, register number five hundred-ai read pannu.
+285|12|740.68|741.65|Enkitta andha address-e illa!
+286|12|742.60|744.30|Zero one-na Illegal Function.
+287|12|744.60|747.03|Zero two-na Illegal Data Address.
+288|12|747.09|749.49|Zero three-na Illegal Data Value.
+289|12|749.78|750.94|Timeout-na reply-e varala.
+290|12|751.02|754.51|Exception-na device kelvi-ai vaangiduchu, aanaa seiya mudiyala-nu solludhu.
+291|12|755.07|758.30|Indha difference therinjaale troubleshooting-la neraya time save aagum.
+292|13|758.83|761.16|Video aarambaththula kuduththa velaikku thirumba varuvom.
+293|13|761.40|764.47|Temperature, set temperature, heater output, alarm.
+294|13|764.88|767.63|Voltage, current, power factor, energy.
+295|13|768.36|771.37|VFD frequency, current, fault code.
+296|13|771.68|775.19|Indha ellaame ore R S four eighty five line vazhiyaa PLC-kku kondu varalaam.
+297|13|775.95|778.16|Appo four to twenty milliampere thevaiye illaiyaa?
+298|14|779.24|780.25|Appadi illai.
+299|14|780.53|786.16|Pressure transmitter-lendhu pressure mattum venumna, four to twenty milliampere simple-aana, reliable-aana solution.
+300|14|787.05|792.99|Pala information, remote parameter change, detailed fault, multiple device-na Modbus useful.
+301|14|793.79|798.52|Aanaa communication line fail aachunna, andha line-la irukkura ellaa device information-um affect aagum.
+302|14|798.97|801.59|Application-kku edhu suitable-nu paarththu select pannunga.
+303|15|802.56|802.91|Summary.
+304|15|803.64|806.57|Device information exchange pannuradhu Industrial Communication.
+305|15|806.96|809.15|Andha rules Communication Protocol.
+306|15|809.56|811.86|R S four eighty five electrical interface.
+307|15|812.11|813.38|Modbus protocol.
+308|15|814.11|815.25|Master request anuppum.
+309|15|815.84|817.57|Address match aagura slave reply pannum.
+310|15|818.14|819.99|Slave ID, endha device.
+311|15|820.30|822.09|Function code, enna velai.
+312|15|822.35|824.34|Register address, endha information.
+313|15|824.77|826.14|C R C, error check.
+314|15|826.81|835.34|Setup pannumbodhu baud rate, parity, stop bits, slave ID, register address, data type, scaling, word order, idhellaam check pannunga.
+315|16|836.19|838.50|Ippo ungalukku oru chinna kelvi.
+316|16|838.62|841.61|Oru R S four eighty five line-la moonu energy meter.
+317|16|842.18|844.43|Mudhal rendu meter correct-aa reply pannudhu.
+318|16|844.79|846.41|Moonaavadhu meter mattum timeout.
+319|16|847.14|848.02|Power supply correct.
+320|16|848.12|849.05|Wiring correct.
+321|16|849.19|851.31|Baud rate, parity, stop bits correct.
+322|16|852.02|854.89|PLC program-la moonaavadhu meter-kku slave ID three.
+323|16|855.02|856.77|Aanaa meter-la slave ID four.
+324|16|857.20|858.04|Enna pannanum?
+325|16|858.97|859.67|Option A.
+326|16|860.09|861.42|Termination resistor-ai maaththanum.
+327|16|862.14|863.00|Option B.
+328|16|863.16|866.74|PLC request address-um meter slave ID-um match aagura maadhiri set pannanum.
+329|16|867.42|868.29|Option C.
+330|16|868.37|870.37|Register value-ai ten-aala divide pannanum.
+331|16|871.20|873.08|Ungal answer-ai comment-la sollunga.
+332|16|873.08|876.12|Unga factory-la endha device-kku Modbus use pannureenga-nu-um sollunga.
+333|16|876.98|878.63|Indha video useful-aa irundhaa like pannunga.
+334|16|879.26|883.51|Electrical, PLC, factory automation kaththukkura unga nanbargalukku share pannunga.
+335|16|883.82|888.68|Innum idhu maadhiri practical industrial automation video-kku Factory Decode Tamil channel-ai subscribe pannunga.
+336|16|889.29|890.26|Bell icon-aiyum click pannunga.
