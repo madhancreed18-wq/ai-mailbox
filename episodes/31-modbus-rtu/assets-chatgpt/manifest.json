@@ -1,0 +1,223 @@
+{
+  "units": "metres",
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "bottom centre",
+  "notes": "Illustrations. Hide disp_pv_digits, disp_sv_digits and display_digits for live textures. UV origin top left. Terminal locations illustrative, not wiring instructions.",
+  "models": {
+    "plc31": {
+      "nominal_WHD_mm": [
+        25.2,
+        90,
+        60.3
+      ],
+      "reference": "EP29 plc29.glb with COM2 overlay",
+      "bytes": 530952,
+      "anchors": [
+        "t_SS",
+        "t_X0",
+        "t_X1",
+        "t_X2",
+        "t_X3",
+        "t_X4",
+        "t_X5",
+        "t_X6",
+        "t_X7",
+        "t_C0",
+        "t_Y0",
+        "t_Y1",
+        "t_Y2",
+        "t_C1",
+        "t_Y3",
+        "t_Y4",
+        "t_Y5",
+        "t_24V",
+        "t_0V",
+        "t_485p",
+        "t_485n"
+      ],
+      "sha256": "b85c0068a64351a63e4427ae75b775bb0820cd04017909ebd5ac3062a3531f95"
+    },
+    "energy-meter": {
+      "nominal_WHD_mm": [
+        72,
+        100,
+        66
+      ],
+      "reference": "Eastron SDM630-Modbus V2 envelope",
+      "bytes": 149640,
+      "anchors": [
+        "t_out0",
+        "t_L1",
+        "t_out1",
+        "t_L2",
+        "t_out2",
+        "t_L3",
+        "t_out3",
+        "t_N",
+        "t_A",
+        "t_B",
+        "t_SH"
+      ],
+      "sha256": "3260f82b8beca12888ec341c71e4a8b1e3ae73f65baea534674728bb5cbb8f86"
+    },
+    "temp-controller": {
+      "nominal_WHD_mm": [
+        48,
+        48,
+        64
+      ],
+      "reference": "Omron E5CC 48 square, 60 behind panel + 4 bezel",
+      "bytes": 112188,
+      "anchors": [
+        "t_rear0",
+        "t_rear1",
+        "t_rear2",
+        "t_rear3",
+        "t_rear4",
+        "t_rear5",
+        "t_rear6",
+        "t_rear7",
+        "t_rear8",
+        "t_rear9",
+        "t_rear10",
+        "t_rear11",
+        "t_A",
+        "t_B",
+        "t_rear14",
+        "t_rear15",
+        "t_rear16",
+        "t_rear17"
+      ],
+      "sha256": "3b9cb68e6e2069dfa50aa2b78f5ee76dc1af45d3992aaafd571729c81f5234d2"
+    },
+    "vfd-small": {
+      "nominal_WHD_mm": [
+        72,
+        143,
+        121
+      ],
+      "reference": "0.75 kW compact drive, ATV12 frame-inspired, illustrative 3-phase terminal layout",
+      "bytes": 289512,
+      "anchors": [
+        "t_485p",
+        "t_485n",
+        "t_SG",
+        "t_DI1",
+        "t_DI2",
+        "t_DI3",
+        "t_AI",
+        "t_COM",
+        "t_R",
+        "t_S",
+        "t_T",
+        "t_U",
+        "t_V",
+        "t_W"
+      ],
+      "sha256": "bca5aafb720c3ce224e16dff08b36be23ffe4b5713d3b698207359dcfdd21fa6"
+    },
+    "analog-card": {
+      "nominal_WHD_mm": [
+        25.2,
+        90,
+        60
+      ],
+      "reference": "Delta DVP04AD-S envelope",
+      "bytes": 189120,
+      "anchors": [
+        "t_ch1p",
+        "t_ch1n",
+        "t_ch1i",
+        "t_ch1g",
+        "t_ch2p",
+        "t_ch2n",
+        "t_ch2i",
+        "t_ch2g",
+        "t_ch3p",
+        "t_ch3n",
+        "t_ch3i",
+        "t_ch3g",
+        "t_ch4p",
+        "t_ch4n",
+        "t_ch4i",
+        "t_ch4g"
+      ],
+      "sha256": "839d6515f24c0ab9272aee1ec17a9c6f340325273d685bd1af8885408a766561"
+    },
+    "hmi-7in": {
+      "nominal_WHD_mm": [
+        215,
+        161,
+        50
+      ],
+      "reference": "7 inch generic DOP-107BV style, depth approximate",
+      "bytes": 10676,
+      "anchors": [],
+      "sha256": "b467d5e77e4f0b4c64cd3ce11e140d199879ccf91a598b7000f616b3654a46ce"
+    },
+    "pressure-tx": {
+      "nominal_WHD_mm": [
+        27,
+        103,
+        27
+      ],
+      "reference": "generic G1/4 style, illustration",
+      "bytes": 54044,
+      "anchors": [
+        "t_cable"
+      ],
+      "sha256": "278b2a4a99016aa0f4edfbf150581acfc548f781cce3b7df7f4c064535190d87"
+    },
+    "resistor-120": {
+      "nominal_WHD_mm": [
+        5.98,
+        9.22,
+        2.4
+      ],
+      "reference": "illustrative axial 120 ohm 5%, pitch 5.5 mm",
+      "bytes": 29228,
+      "anchors": [
+        "lead_a",
+        "lead_b"
+      ],
+      "sha256": "10ff8da29f1f56c714a262ebd943144fac4103123dec0f9d2f54acebe1d54dd3"
+    },
+    "rs485-cable-end": {
+      "nominal_WHD_mm": [
+        12,
+        60,
+        7
+      ],
+      "reference": "illustrative 60 mm shielded pair",
+      "bytes": 91608,
+      "anchors": [
+        "core_a",
+        "core_b",
+        "drain"
+      ],
+      "sha256": "ad6aab204f9d311fe0b3831c9fdec5af4253c0d511ea49ce9821f5eb6abf85c5"
+    },
+    "toggle-switch": {
+      "nominal_WHD_mm": [
+        24,
+        31,
+        18
+      ],
+      "reference": "generic lever pivot at y=11 mm",
+      "bytes": 22508,
+      "anchors": [],
+      "sha256": "f2e1d673fcf1658fdb44ab7331b317d9e30b7f7d311c886b29e048ecf3fdf11e",
+      "lever": {
+        "axis": "local Z",
+        "ON_deg": -26,
+        "OFF_deg": 26,
+        "pivot_m": [
+          0,
+          0.011,
+          0
+        ]
+      }
+    }
+  }
+}
