@@ -1,0 +1,1247 @@
+Oru factory-la neenga electrical engineer-aa vela paakkureenga.
+
+Ungakitta oru velai kudukkuraanga.
+
+Production line-la irukkura temperature controller-oda temperature-ai PLC-la kondu vandhu, HMI-la display pannanum.
+
+Idhu romba simple.
+
+Temperature controller-la four to twenty milliampere output irundhaa, adhai PLC-oda analog input module-la connect pannalaam.
+
+Controller-la zero to two hundred degree Celsius range set pannirukkom-nu vechuppom.
+
+Four milliampere vandhaa zero degree.
+
+Twelve milliampere vandhaa hundred degree.
+
+Twenty milliampere vandhaa two hundred degree.
+
+PLC-la scaling pannittaa, actual temperature namakku kidaichidum.
+
+Velai mudinjiduchu.
+
+<short pause>
+
+Adutha naal unga manager varaaru.
+
+Temperature mattum podhaadhu. Andha controller-la operator evvalavu temperature set pannirukkaaru, heater output ethana percentage-la irukku, alarm edhaavadhu vandhirukkaa, idhaiyum HMI-la kaattanum-nu solraaru.
+
+Ippo enna pannuveenga?
+
+<short pause>
+
+Namma connect panna four to twenty milliampere signal-la already temperature vandhuttu irukku.
+
+Adhe signal-la set temperature-aiyum, heater output percentage-aiyum, alarm status-aiyum ore neraththula eppadi kondu varradhu?
+
+Adhukku andha controller-la additional outputs irukkanum.
+
+PLC-la additional inputs irukkanum.
+
+Adhukku separate wiring-um pannanum.
+
+<short pause>
+
+Seri, idhu oru temperature controller mattum dhaan.
+
+Ippo pakkaththula irukkura energy meter-ai paarunga.
+
+Adhula enna enna information irukku?
+
+Voltage.
+
+Current.
+
+Frequency.
+
+Power factor.
+
+Active power.
+
+Total energy consumption.
+
+Idhuvum three phase energy meter-na, ovvoru phase-ukkum thaniththaniyaa voltage-um current-um irukkum.
+
+Indha information ellaaththaiyum PLC-kku kondu varanum.
+
+<short pause>
+
+Aduthadhu oru VFD.
+
+PLC-la irundhu motor speed-ai control pannanum.
+
+Motor evvalavu frequency-la odudhu, evvalavu current edukkudhu, drive running-la irukkaa, fault-la irukkaa, fault vandhaa enna fault vandhirukku, idhellaam theriyanum.
+
+Ippadi oru production line-la paththu VFD, anju temperature controller, moonu energy meter irundhaa?
+
+<breath>
+
+Ethana analog input module vaanganum?
+
+Ethana analog output module vaanganum?
+
+Ethana digital input, digital output venum?
+
+Ethana cable podanum?
+
+Adhuvum namakku thevaiyaana ella information-ukkum andha device-la physical output irukkumaa?
+
+<short pause>
+
+Inga dhaan namakku oru kelvi varanum.
+
+Indha energy meter-oda display-la voltage theriyudhu.
+
+Current theriyudhu.
+
+Power factor theriyudhu.
+
+Appo indha information ellaame already andha energy meter-kulla irukku.
+
+Adhe maadhiri VFD-kulla motor current, frequency, fault code ellaame irukku.
+
+Indha information-ai thirumba analog signal-aa maaththi, wire vazhiyaa anuppi, PLC-la thirumba number-aa maaththuradhukku badhilaa...
+
+Andha number-ai appadiye PLC-kku anuppa mudiyaadhaa?
+
+<long pause>
+
+Mudiyum.
+
+Adhukku peru dhaan Industrial Communication.
+
+<short pause>
+
+Ippo oru nimisham, indha electrical device ellaaththukkum pesa theriyum-nu imagine pannunga.
+
+PLC energy meter-kitta kekkudhu.
+
+Hey energy meter, un voltage evvalavu?
+
+<short pause>
+
+Two hundred and thirty volts.
+
+<short pause>
+
+Current evvalavu?
+
+<short pause>
+
+Fifteen amperes.
+
+<short pause>
+
+Innaikku varaikkum evvalavu energy consume pannirukka?
+
+<short pause>
+
+Twelve thousand, five hundred kilowatt hours.
+
+<short pause>
+
+Aduthadhu PLC, VFD-kitta kekkudhu.
+
+Motor yen ninnuduchu?
+
+<short pause>
+
+Overcurrent fault.
+
+<short pause>
+
+Temperature controller-kitta kekkudhu.
+
+Actual temperature evvalavu?
+
+<short pause>
+
+Eighty five degrees.
+
+<short pause>
+
+Set temperature?
+
+<short pause>
+
+Ninety degrees.
+
+<chuckle>
+
+Ippadi device ellaam pesinaa namma velai evvalavu easy-aa irukkum?
+
+Unmaiyila industrial communication-la nadakkuradhum kittaththatta idhe dhaan.
+
+Orey oru viththiyaasam.
+
+Namma vaarththaigalaala pesurom.
+
+Indha device ellaam zero-vum one-um vechu pesum.
+
+<long pause>
+
+Seri, zero-vum one-um vechu eppadi two hundred and thirty volts-nu solla mudiyum?
+
+Adhukku munnadi oru chinna concept-ai purinjikkalaam.
+
+Oru switch irukku.
+
+Andha switch OFF-la irundhaa zero.
+
+ON-la irundhaa one.
+
+Indha oru zero illa one-ai dhaan bit-nu solrom.
+
+Ippo rendu switch irundhaa?
+
+Zero zero.
+
+Zero one.
+
+One zero.
+
+One one.
+
+Naalu combination kidaikkum.
+
+Moonu switch irundhaa ettu combination.
+
+Ettu switch irundhaa two hundred and fifty six combination.
+
+Indha ettu bit serndhadhu dhaan oru byte.
+
+Oru byte-la zero-lendhu two hundred and fifty five varaikkum oru whole number-ai represent panna mudiyum.
+
+Appo namma energy meter-oda two hundred and thirty volts-aiyum binary number-aa maaththi anuppalaam.
+
+<short pause>
+
+Seri, ettu bit anuppanumna ettu wire podanuma?
+
+Thevai illa.
+
+Orey communication path-la, mudhal bit, adutha bit, adhukku adutha bit-nu onnu pinnaadi onnaa anuppalaam.
+
+Idhukku peru dhaan Serial Communication.
+
+<short pause>
+
+Ippo inga innoru prachanai.
+
+Energy meter romba vegamaa bit-ai anuppudhu.
+
+PLC romba medhuvaa padikkudhu.
+
+Enna aagum?
+
+Sila bit-ai PLC miss pannidum.
+
+Anuppuna information vera, receive panna information vera aayidum.
+
+Adhanaala anuppura device-um receive pannura device-um ore speed-la communicate pannanum.
+
+Indha speed setting-ai dhaan baud rate-nu solrom.
+
+Neenga VFD parameter-la paaththiruppeenga.
+
+Nine thousand six hundred.
+
+Nineteen thousand two hundred.
+
+Thirty eight thousand four hundred.
+
+Idhellaam common baud rate settings.
+
+Namma inga use pannura serial communication-la nine thousand six hundred baud-na, oru second-kku nine thousand six hundred bit transmit pannalaam.
+
+<short pause>
+
+Ippo wiring correct.
+
+Communication speed-um correct.
+
+Appo PLC-kku energy meter anuppura information purinjidumaa?
+
+<long pause>
+
+Oru example solren.
+
+Neenga phone-la oruththarukku call pannureenga.
+
+Neenga Tamil-la pesureenga.
+
+Andha pakkam irukkuravarukku Hindi mattum dhaan theriyum.
+
+Phone connection perfect-aa irukku.
+
+Signal full-aa irukku.
+
+Rendu perukkum voice clear-aa kekkudhu.
+
+Aanaa pesuradhu puriyumaa?
+
+<short pause>
+
+Puriyaadhu.
+
+Pesuradhukku connection mattum podhaadhu.
+
+Rendu perukkum puriyura oru mozhi venum.
+
+Adhe maadhiri dhaan industrial communication-layum.
+
+PLC oru number-ai anuppudhu.
+
+Andha number enna arththam?
+
+Voltage kekkudhaa?
+
+Current kekkudhaa?
+
+Illai motor speed-ai maaththa solludhaa?
+
+Yaarukku indha message anuppappattirukku?
+
+Message enga aarambikkudhu?
+
+Enga mudiyudhu?
+
+Anuppuna information correct-aa vandhirukka?
+
+Indha ellaaththukkum rendu device-um follow pannura common rules venum.
+
+Indha rules-kku peru dhaan Communication Protocol.
+
+<short pause>
+
+Factory automation-la indha maadhiri neraya communication protocols irukku.
+
+Profinet.
+
+Profibus.
+
+EtherNet I P.
+
+C C Link.
+
+Innum neraya irukku.
+
+Aanaa namma temperature controller, energy meter, VFD, weighing indicator, flow meter, ippadi pala different manufacturer device-la commonly paakkura oru protocol irukku.
+
+Romba simple-aa oru device innoru device-kitta information kekkalaam.
+
+Information-ai maaththavum mudiyum.
+
+<long pause>
+
+Adhu dhaan Modbus.
+
+<long pause>
+
+Modbus-la different communication methods irukku.
+
+Modbus R T U.
+
+Modbus ASCII.
+
+Modbus T C P.
+
+Indha video-la namma factory panel-la romba commonly use pannura Modbus R T U eppadi work aagudhunnu paakkalaam.
+
+<short pause>
+
+Ippo namma panel-kku thirumba varuvom.
+
+Oru PLC irukku.
+
+Oru energy meter irukku.
+
+Oru VFD irukku.
+
+Oru temperature controller irukku.
+
+Indha naalu device-um Modbus R T U support pannudhu.
+
+Ivangalai eppadi connect pannuradhu?
+
+Device-oda terminal-ai gavanichu paarunga.
+
+A, B-nu rendu terminal irukkum.
+
+Sila device-la D plus, D minus-nu irukkum.
+
+Sila device-la R S four eighty five-nu ezhudhiyirukkum.
+
+Idhu dhaan namma communication-kku use panna pora connection.
+
+<short pause>
+
+Ippo neraya perukku inga oru confusion irukkum.
+
+R S four eighty five-um Modbus-um onnaa?
+
+Illai.
+
+Namma phone example-ai thirumba eduththukkalaam.
+
+Phone connection vazhiyaa namma voice travel aagudhu.
+
+Andha connection-la namma Tamil-la pesalaam.
+
+English-la pesalaam.
+
+Hindi-la pesalaam.
+
+Adhe maadhiri electrical signal eppadi transmit aaganum-nguradhai define pannuradhu R S four eighty five.
+
+Andha signal-la anuppura message-kku enna arththam-nguradhai define pannuradhu Modbus.
+
+Adhanaala oru device-la R S four eighty five terminal irukkuradhaala mattum, adhu Modbus support pannum-nu solla mudiyaadhu.
+
+Manual-la endha protocol support pannudhunnu check pannanum.
+
+<short pause>
+
+R S four eighty five-la innoru advantage irukku.
+
+Oru communication line-la multiple device-ai connect pannalaam.
+
+PLC-lendhu energy meter.
+
+Energy meter-lendhu VFD.
+
+VFD-lendhu temperature controller.
+
+Ippadi ore line-la aduththaduththaa connect pannalaam.
+
+Indha connection method-kku peru Daisy Chain.
+
+<short pause>
+
+Ippo oru interesting-aana prachanai varudhu.
+
+Ellaa device-um ore communication line-la irukku.
+
+PLC voltage evvalavu-nu oru message anuppudhu.
+
+Andha message energy meter-kum pogum.
+
+VFD-kum pogum.
+
+Temperature controller-kum pogum.
+
+Ippo yaaru reply pannanum?
+
+Moonu perum ore neraththula reply pannittaa enna aagum?
+
+<short pause>
+
+Oru classroom-ai imagine pannunga.
+
+Teacher class-kulla vandhu, unga peru enna-nu kekkuraanga.
+
+Class-la irukkura muppadhu student-um ore neraththula avanga pera sonnaa, teacher-kku edhaavadhu puriyumaa?
+
+Puriyaadhu.
+
+Adhanaala teacher enna pannuvaanga?
+
+Roll number one, unga peru enna?
+
+Roll number two, unga peru enna?
+
+Ovvoruththaraa koopittu keppaanga.
+
+Idhe concept dhaan Modbus-layum.
+
+<short pause>
+
+Ovvoru device-kum oru unique number kuduppom.
+
+Energy meter-kku one.
+
+VFD-kku two.
+
+Temperature controller-kku three.
+
+Indha number-kku peru dhaan Slave ID.
+
+Illai Device Address.
+
+Modbus serial communication-la one-lendhu two hundred and forty seven varaikkum individual device address assign pannalaam.
+
+Zero address broadcast-kkaaga reserve pannappattirukku.
+
+<short pause>
+
+Ippo PLC enna pannum?
+
+Device number one, un voltage evvalavu?
+
+Indha message ella device-kum pogum.
+
+Aanaa ID one irukkura energy meter mattum dhaan reply pannum.
+
+Maththa rendu device-um silent-aa irukkum.
+
+Aduthadhu device number two, un output frequency evvalavu?
+
+Ippo VFD mattum reply pannum.
+
+Aduthadhu device number three, un temperature evvalavu?
+
+Temperature controller mattum reply pannum.
+
+<short pause>
+
+Inga kelvi kekkura PLC-kku peru Master.
+
+Reply pannura device-kku peru Slave.
+
+Pudhu documentation-la Client, Server-ngura terms-aiyum paakkalaam.
+
+Namma example-la PLC dhaan communication-ai aarambikkudhu.
+
+Energy meter thannoda ishtaththukku information-ai anuppaadhu.
+
+PLC kekkum.
+
+Energy meter reply pannum.
+
+Idhukku peru Request and Response.
+
+PLC ippadi ovvoru device-kittayum thirumba thirumba information kekkuradhukku peru Polling.
+
+<long pause>
+
+Seri, ippo PLC-kku energy meter-oda ID theriyum.
+
+Aanaa namakku voltage venum-nu energy meter-kitta eppadi solradhu?
+
+Energy meter-kulla voltage irukku.
+
+Current irukku.
+
+Frequency irukku.
+
+Power factor irukku.
+
+Total energy irukku.
+
+Idhula endha information venum-nguradhai eppadi select pannuradhu?
+
+<short pause>
+
+Namma PLC programming-la D hundred-la temperature store pannuvom.
+
+D hundred and one-la pressure store pannuvom.
+
+D hundred and two-la speed store pannuvom.
+
+Adhe maadhiri Modbus support pannura device-layum ovvoru information-ukkum oru address assign panniyiruppaanga.
+
+Indha information store pannura memory location-kku peru dhaan Register.
+
+Endha address-la enna information irukku-ngura list-kku peru Modbus Register Map.
+
+Indha register map enga kidaikkum?
+
+Andha device-oda communication manual-la kidaikkum.
+
+<short pause>
+
+Namma example-kku oru energy meter register map-ai eduththukkalaam.
+
+Register four zero zero zero one-la voltage.
+
+Four zero zero zero two-la current.
+
+Four zero zero zero three-la frequency.
+
+Four zero zero zero four-la power factor.
+
+Ippo PLC-kku voltage venumna mudhal register-ai read pannanum.
+
+Current venumna rendaavadhu register-ai read pannanum.
+
+Naalu information-um venumna?
+
+Ovvoru information-ukkum thaniththaniyaa naalu request anuppanuma?
+
+Thevai illa.
+
+Indha naalu register-um aduththaduththu irukku.
+
+Adhanaala mudhal register-lendhu naalu register-ai read pannu-nu ore request-la kekkalaam.
+
+Energy meter naalu value-aiyum ore response-la anuppidum.
+
+<short pause>
+
+Inga oru mukkiyamaana vishayam.
+
+Namma example-la voltage four zero zero zero one-la irukku.
+
+Adhanaala ella energy meter-layum voltage adhe address-la irukkum-nu nenachidaadheenga.
+
+Manufacturer maarinaa register address maaralaam.
+
+Adhe manufacturer-la model maarinaa kooda address maaralaam.
+
+Adhanaala manual romba mukkiyam.
+
+<long pause>
+
+Ippo energy meter-lendhu voltage-ai read pannittom.
+
+Aduthadhu temperature controller-oda set temperature-ai PLC-la irundhu maaththanum.
+
+Inga namma information kekkala.
+
+Pudhu information-ai anuppurom.
+
+Appo PLC anuppura message-ai paaththu, idhu read pannuradhukkaa, write pannuradhukkaa-nu controller eppadi purinjikkum?
+
+Adhukku dhaan Function Code.
+
+<short pause>
+
+Function code-nguradhu, andha device enna velai seiyanum-nguradhai sollura oru number.
+
+Idhai purinjikka Modbus-la irukkura naalu basic data types-ai paakkalaam.
+
+Mudhal example.
+
+VFD running-la irukkaa, illaiyaa?
+
+Idhukku rendu answer dhaan.
+
+Yes, illa no.
+
+Adhaavadhu one, illa zero.
+
+Indha maadhiri ON OFF information-kku oru bit podhum.
+
+Device-la irukkura read only bit information-ai Discrete Input-nu solrom.
+
+Idhai read panna function code zero two.
+
+<short pause>
+
+Adhe ON OFF information-ai PLC-la irundhu maaththavum mudiyura maadhiri device support pannuchunna, adhai Coil-nu solrom.
+
+Coil-ai read panna function code zero one.
+
+Oru coil-ai write panna zero five.
+
+Multiple coil-ai write panna fifteen.
+
+<short pause>
+
+Aduthadhu temperature.
+
+Eighty five degree-ngura information-ai oru bit-la store panna mudiyaadhu.
+
+Adhukku register venum.
+
+Modbus-la oru register-nguradhu sixteen bit.
+
+Adhaavadhu rendu byte.
+
+Read only register-kku peru Input Register.
+
+Idhai read panna function code zero four.
+
+Read pannavum, device permission irundhaa write pannavum mudiyura register-kku peru Holding Register.
+
+Idhai read panna function code zero three.
+
+Oru holding register-ai write panna zero six.
+
+Multiple holding register-ai write panna sixteen.
+
+<short pause>
+
+Indha number ellaaththaiyum ippave manappaadam panna thevai illa.
+
+Namma device manual-la endha information venum-nu paarunga.
+
+Adhukku enna register address, enna function code-nu paarunga.
+
+Adhai PLC communication instruction-la use pannunga.
+
+Avvalavu dhaan.
+
+<long pause>
+
+Ippo namma practical example-kku varuvom.
+
+Energy meter-lendhu voltage-ai read pannanum.
+
+Energy meter-oda slave ID one.
+
+Voltage holding register four zero zero zero one-la irukku.
+
+Holding register-ai read panna function code zero three.
+
+Oru register mattum read panninaa podhum.
+
+Ippo PLC anuppura actual Modbus message eppadi irukkum?
+
+<short pause>
+
+Screen-la irukkura indha ettu byte-ai paarunga.
+
+Zero one.
+
+Zero three.
+
+Zero zero.
+
+Zero zero.
+
+Zero zero.
+
+Zero one.
+
+Eight four.
+
+Zero A.
+
+<short pause>
+
+Paakkuradhukku edho periya computer code maadhiri irukku.
+
+Aanaa idhula irukkura ovvoru number-ukkum oru simple-aana arththam irukku.
+
+Mudhal byte zero one.
+
+Yaarukku message?
+
+Slave ID one.
+
+Adutha byte zero three.
+
+Enna velai?
+
+Holding register-ai read pannanum.
+
+Adutha rendu byte zero zero, zero zero.
+
+Endha address-lendhu read pannanum?
+
+Address zero-lendhu.
+
+Adutha rendu byte zero zero, zero one.
+
+Ethana register read pannanum?
+
+Oru register.
+
+Kadaisi rendu byte eight four, zero A.
+
+Idhukku peru C R C.
+
+<short pause>
+
+Oru nimisham.
+
+Manual-la voltage address four zero zero zero one-nu sonnom.
+
+Aanaa inga PLC address zero-nu anuppudhe?
+
+Yen?
+
+<long pause>
+
+Idhu dhaan Modbus communication setup pannura neraya per seiyura mudhal mistake.
+
+Four zero zero zero one-nguradhu oru conventional register reference.
+
+Adhula mudhalla irukkura four, idhu holding register-nguradhai identify pannudhu.
+
+Namma already function code zero three use pannittom.
+
+Adhanaala holding register-ngura information message-la already irukku.
+
+Meedhi irukkura register number one.
+
+Aanaa actual Modbus message-la address counting zero-lendhu aarambikkum.
+
+Adhanaala four zero zero zero one-kku protocol address zero.
+
+Four zero zero zero two-kku address one.
+
+Four zero zero one zero-kku address nine.
+
+Idhai dhaan Address Offset-nu solrom.
+
+<short pause>
+
+Aanaa ella PLC software-layum neenga one minus pannanum-nu arththam illa.
+
+Sila software-la full register reference kekkum.
+
+Sila software-la direct zero based address kekkum.
+
+Sila device manual-la already zero based address kuduththiruppaanga.
+
+Adhanaala manual-um PLC instruction format-um check pannittu address enter pannunga.
+
+<long pause>
+
+Seri, kadaisila irundha andha C R C enna?
+
+Factory panel-la communication cable pakkaththula motor cable irukkalaam.
+
+VFD irukkalaam.
+
+Contactor switching nadakkalaam.
+
+Electrical noise kaaranamaa anuppura data-la oru bit maariduchunna?
+
+Two hundred and thirty-ngura value vera oru number-aa maaralaam.
+
+Indha mistake-ai receive pannura device eppadi kandupidikkum?
+
+<short pause>
+
+Message anuppuradhukku munnadi, andha message-la irukkura data-ai vechu oru mathematical calculation pannuvaanga.
+
+Andha calculation-oda result-ai message-oda kadaisila serththu anuppuvaanga.
+
+Receive pannura device-um vandha data-ai vechu adhe calculation-ai pannum.
+
+Rendu result-um match aachunna message-ai accept pannum.
+
+Match aagalainaa andha message-ai reject pannidum.
+
+Indha error checking method-kku peru Cyclic Redundancy Check.
+
+Surukkamaa C R C.
+
+Idhai neenga ovvoru request-ukkum manual-aa calculate panna thevai illa.
+
+Modbus communication driver-e handle pannidum.
+
+<short pause>
+
+Ippo namma energy meter-kku request poiduchu.
+
+Energy meter voltage-ai check pannudhu.
+
+Two hundred and thirty volts.
+
+Adhukku response anuppudhu.
+
+Andha response-la slave ID irukkum.
+
+Function code irukkum.
+
+Ethana data byte anuppudhu-ngura information irukkum.
+
+Actual voltage data irukkum.
+
+Kadaisila C R C irukkum.
+
+Indha complete message structure-kku peru Modbus Frame.
+
+<short pause>
+
+Ippo innoru kelvi.
+
+Orey communication line-la thodarndhu message vandhutte irukku.
+
+Oru message enga mudiyudhu?
+
+Adutha message enga aarambikkudhu?
+
+Modbus R T U-la rendu frame-kku naduvula oru silent gap irukkum.
+
+Common baud rate-la kuraindhadhu three point five character transmit panna edukkura neram gap irukkanum.
+
+Adhigamaana baud rate-kku fixed timing recommendation-um irukku.
+
+Indha gap-ai vechu device rendu message-ai thaniththaniyaa identify pannum.
+
+<long pause>
+
+Ippo communication success.
+
+Energy meter display-la two hundred and thirty point five volts kaattudhu.
+
+Aanaa PLC register-la two thousand three hundred and five-nu varudhu.
+
+<short pause>
+
+Enna aachu?
+
+Communication thappaa?
+
+Wiring problem-aa?
+
+<short pause>
+
+Illai.
+
+Manual-ai thirumba paarunga.
+
+Voltage register pakkaththula zero point one volt-nu ezhudhiyirukku.
+
+Adhoda arththam, receive pannura value-ai zero point one-aala multiply pannanum.
+
+Two thousand three hundred and five into zero point one.
+
+Two hundred and thirty point five volts.
+
+Ippo correct-aa vandhuduchu.
+
+Idhukku peru Scaling.
+
+<short pause>
+
+Aduthadhu total energy consumption-ai read pannureenga.
+
+Energy meter-la one lakh kilowatt hours kaattudhu.
+
+Oru sixteen bit unsigned register-la maximum sixty five thousand five hundred and thirty five varaikkum dhaan store panna mudiyum.
+
+Appo one lakh-ngura value-ai eppadi anuppuradhu?
+
+Rendu register use pannalaam.
+
+Oru register sixteen bit.
+
+Rendu register serndhaa thirty two bit.
+
+Idhe maadhiri decimal value anuppuradhukku neraya device thirty two bit floating point format use pannum.
+
+Appo PLC-la oru register mattum read panninaa enna aagum?
+
+Paadhi information mattum dhaan kidaikkum.
+
+Adhanaala manual-la data type enna-nu check pannanum.
+
+Sixteen bit integer-aa?
+
+Thirty two bit integer-aa?
+
+Illai floating point-aa?
+
+<short pause>
+
+Seri, rendu register-um read pannitteenga.
+
+Aanaa value innum thappaa varudhu.
+
+Sila neram romba periya number varudhu.
+
+Sila neram zero point zero zero zero-nu varudhu.
+
+Inga check panna vendiyadhu Word Order.
+
+<short pause>
+
+Oru example-kku one two three four-ngura number-ai rendu pagudhiyaa pirichu anuppurom-nu vechuppom.
+
+Mudhal pagudhi twelve.
+
+Rendaavadhu pagudhi thirty four.
+
+Receive pannura device twelve-ai mudhalla vechu, thirty four-ai aduththadhaa vechaa, original number kidaikkum.
+
+Aanaa thirty four-ai mudhalla vechu twelve-ai aduththadhaa vechaa?
+
+Number-e maaridum.
+
+Idhe maadhiri thirty two bit data-la endha sixteen bit word mudhalla varanum-nguradhu manufacturer-ai poruththu maaralaam.
+
+Adhanaala data type-um word order-um correct-aa configure pannanum.
+
+<long pause>
+
+Ippo namma panel-la irukkura ellaa device-aiyum connect pannittom.
+
+PLC-la communication program-um ezhudhittom.
+
+Aanaa response varala.
+
+Enga irundhu troubleshooting aarambikkuradhu?
+
+<short pause>
+
+Mudhal-la communication settings-ai paarunga.
+
+PLC-la baud rate nine thousand six hundred.
+
+Energy meter-la nineteen thousand two hundred.
+
+Communication nadakkumaa?
+
+Nadakkaadhu.
+
+Rendu side-um same baud rate irukkanum.
+
+Aduthadhu data bits.
+
+Parity.
+
+Stop bits.
+
+Neenga communication manual-la eight E one-nu paaththiruppeenga.
+
+Eight-na ettu data bit.
+
+E-na even parity.
+
+One-na oru stop bit.
+
+Parity-nguradhu ovvoru character-layum sila transmission error-ai kandupidikka use pannura additional bit.
+
+Stop bit-nguradhu andha character mudinjiduchu-nguradhai indicate pannum.
+
+Indha settings ellaame communication line-la irukkura device-kku match aaganum.
+
+<short pause>
+
+Aduthadhu Slave ID.
+
+Energy meter-kku one.
+
+VFD-kku two.
+
+Temperature controller-kku three.
+
+Thavarudhalaa energy meter-kum VFD-kum ore ID kuduththutteeங்கannaa, rendu device-um ore request-kku reply panna try pannalaam.
+
+Response corrupt aagalaam.
+
+Communication intermittent-aa work aagalaam.
+
+Adhanaala ovvoru device-kum unique ID irukkanum.
+
+<short pause>
+
+Aduthadhu wiring.
+
+A terminal, B terminal polarity correct-aa irukkaa-nu check pannunga.
+
+Manufacturer-kku manufacturer A, B naming convention maaralaam.
+
+Adhanaala letter-ai mattum paakkaama, manual-la signal polarity-aiyum check pannunga.
+
+Communication-kku suitable-aana twisted pair cable use pannunga.
+
+Motor power cable-oda serththu communication cable-ai route pannuradhai avoid pannunga.
+
+Device manual specify pannura signal common, shielding, grounding instructions-ai follow pannunga.
+
+Bus-oda rendu physical end-layum termination thevaiyaa-nu check pannunga.
+
+Common-aa hundred and twenty ohm termination resistor use pannuvaanga.
+
+Ovvoru device-layum termination enable panna koodaadhu.
+
+<short pause>
+
+Ippo PLC-la timeout error varudhu-nu vechuppom.
+
+Timeout-na enna?
+
+PLC request anuppiduchu.
+
+Oru kurippitta neram varaikkum response-kkaaga wait pannudhu.
+
+Andha neraththukkulla valid response varalainaa timeout.
+
+Device power off-aa irukkalaam.
+
+Slave ID thappaa irukkalaam.
+
+Baud rate mismatch-aa irukkalaam.
+
+Wiring problem-aa irukkalaam.
+
+Illai response vara edukkura neraththai vida timeout setting kammiyaa irukkalaam.
+
+<short pause>
+
+Aanaa innoru situation.
+
+PLC request anuppudhu.
+
+Energy meter reply-um pannudhu.
+
+Aanaa reply-la error code varudhu.
+
+Idhukku peru Modbus Exception Response.
+
+<short pause>
+
+Namma pesura maadhiri sollanumna...
+
+Energy meter, register number five hundred-ai read pannu.
+
+<short pause>
+
+Enkitta andha address-e illa!
+
+<short pause>
+
+Idhu dhaan exception.
+
+Exception code zero one-na Illegal Function.
+
+Neenga kekkura function-ai andha device support pannala.
+
+Zero two-na Illegal Data Address.
+
+Neenga kekkura address illa register range valid-aa illa.
+
+Zero three-na Illegal Data Value.
+
+Neenga anuppuna request-la irukkura value valid-aa illa.
+
+<short pause>
+
+Ippo difference puriyudhaa?
+
+Timeout-na namakku valid reply kidaikkala.
+
+Exception-na device namma request-ai receive panniduchu.
+
+Aanaa andha request-ai execute panna mudiyala-nu thirumba solludhu.
+
+Indha difference therinjaale troubleshooting-la neraya time save pannalaam.
+
+<long pause>
+
+Ippo video aarambaththula namakku kuduththa velaikku thirumba varuvom.
+
+Temperature controller-lendhu actual temperature venum.
+
+Set temperature venum.
+
+Heater output percentage venum.
+
+Alarm status venum.
+
+Energy meter-lendhu voltage, current, power factor, energy consumption venum.
+
+VFD-lendhu frequency, motor current, running status, fault code venum.
+
+Indha ella information-aiyum, device support pannura register map-ai use panni, ore R S four eighty five communication line vazhiyaa PLC-kku kondu vara mudiyum.
+
+<short pause>
+
+Appo inimel four to twenty milliampere signal thevaiye illaiyaa?
+
+<long pause>
+
+Appadi illai.
+
+Oru pressure transmitter-lendhu pressure mattum venum.
+
+Oru level transmitter-lendhu tank level mattum venum.
+
+Indha maadhiri application-kku four to twenty milliampere simple-aana, reliable-aana solution-aa irukkalaam.
+
+Aanaa ore device-lendhu pala information venum.
+
+Device parameters-ai remotely maaththanum.
+
+Detailed fault information venum.
+
+Multiple device-ai ore communication network-la connect pannanum.
+
+Indha maadhiri application-la Modbus romba useful-aa irukkum.
+
+Adhe neraththula communication line fail aachunna, andha line-la irukkura pala device-oda information-um ore neraththula affect aagalaam.
+
+Adhanaala application-kku edhu suitable-nguradhai purinjittu select pannanum.
+
+<long pause>
+
+Summary.
+
+<short pause>
+
+Rendu industrial device information exchange pannuradhukku peru Industrial Communication.
+
+Andha information-ai eppadi exchange pannanum-ngura common rules-kku peru Communication Protocol.
+
+R S four eighty five electrical communication interface.
+
+Modbus oru communication protocol.
+
+Modbus R T U-la master request anuppum.
+
+Address match aagura slave reply pannum.
+
+Slave ID, endha device-nu sollum.
+
+Function code, enna velai seiyanum-nu sollum.
+
+Register address, endha information venum-nu sollum.
+
+C R C, message-la transmission error irukkaa-nu check pannum.
+
+Communication setup pannumbodhu baud rate, parity, stop bits, slave ID, register address, data type, scaling, word order, idhellaam check pannanum.
+
+<long pause>
+
+Ippo ungalukku oru chinna kelvi.
+
+Oru PLC-kku ore R S four eighty five line-la moonu energy meter connect pannirukkom.
+
+Mudhal energy meter correct-aa reply pannudhu.
+
+Rendaavadhu energy meter-um correct-aa reply pannudhu.
+
+Aanaa moonaavadhu energy meter mattum timeout aagudhu.
+
+Andha meter-oda power supply correct.
+
+Wiring correct.
+
+Baud rate, parity, stop bits ellaame correct.
+
+PLC program-la moonaavadhu meter-oda slave ID three-nu configure pannirukkom.
+
+Aanaa actual energy meter-la slave ID four-nu set pannirukku.
+
+Ippo indha problem-ai solve panna enna pannanum?
+
+Option A.
+
+Termination resistor-ai maaththanum.
+
+Option B.
+
+PLC request address-um energy meter slave ID-um match aagura maadhiri configure pannanum.
+
+Option C.
+
+Register value-ai ten-aala divide pannanum.
+
+<short pause>
+
+Ungal answer-ai comment-la sollunga.
+
+Adhe maadhiri unga factory-la neenga endha device-kku Modbus communication use pannureenga-nguradhaiyum comment-la sollunga.
+
+<short pause>
+
+Indha video-la Modbus communication eppadi work aagudhunnu paaththom.
+
+Idhaiye practical-aa oru PLC-um energy meter-um connect panni, communication parameter eppadi set pannuradhu, register map eppadi padikkuradhu, ladder program ezhudhi actual voltage, current, energy consumption-ai PLC-la eppadi read pannuradhunnu adutha practical video-la paakkalaam.
+
+<short pause>
+
+Indha video useful-aa irundhaa like pannunga.
+
+Electrical, PLC, factory automation kaththukkura unga nanbargalukku share pannunga.
+
+Innum idhu maadhiri practical industrial automation video-kku Factory Decode Tamil channel-ai subscribe pannunga.
+
+Bell icon-aiyum click pannunga.
