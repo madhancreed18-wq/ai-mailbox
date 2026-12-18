@@ -1,0 +1,1110 @@
+{
+  "fps": 30,
+  "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "tie",
+    "thigh_L",
+    "shin_L",
+    "foot_L",
+    "shoulder_L",
+    "upperarm_L",
+    "forearm_L",
+    "hand_L",
+    "thumb1_L",
+    "thumb2_L",
+    "index1_L",
+    "index2_L",
+    "index3_L",
+    "middle1_L",
+    "middle2_L",
+    "middle3_L",
+    "ring1_L",
+    "ring2_L",
+    "ring3_L",
+    "pinky1_L",
+    "pinky2_L",
+    "pinky3_L",
+    "thigh_R",
+    "shin_R",
+    "foot_R",
+    "shoulder_R",
+    "upperarm_R",
+    "forearm_R",
+    "hand_R",
+    "thumb1_R",
+    "thumb2_R",
+    "index1_R",
+    "index2_R",
+    "index3_R",
+    "middle1_R",
+    "middle2_R",
+    "middle3_R",
+    "ring1_R",
+    "ring2_R",
+    "ring3_R",
+    "pinky1_R",
+    "pinky2_R",
+    "pinky3_R"
+  ],
+  "shapeKeys": {
+    "mouth": [
+      "rest",
+      "MBP",
+      "AA",
+      "EE",
+      "OO",
+      "FV",
+      "L",
+      "WQ",
+      "smile",
+      "sad",
+      "o",
+      "closed",
+      "open_small",
+      "open_wide"
+    ],
+    "teeth": [
+      "rest",
+      "MBP",
+      "AA",
+      "EE",
+      "OO",
+      "FV",
+      "L",
+      "WQ",
+      "smile",
+      "sad",
+      "o",
+      "closed",
+      "open_small",
+      "open_wide"
+    ],
+    "tongue": [
+      "rest",
+      "MBP",
+      "AA",
+      "EE",
+      "OO",
+      "FV",
+      "L",
+      "WQ",
+      "smile",
+      "sad",
+      "o",
+      "closed",
+      "open_small",
+      "open_wide"
+    ],
+    "brow_L": [
+      "neutral",
+      "up",
+      "worried",
+      "angry"
+    ],
+    "brow_R": [
+      "neutral",
+      "up",
+      "worried",
+      "angry"
+    ]
+  },
+  "clips": {
+    "idle": {
+      "duration": 5,
+      "loop": true,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "talk_explain": {
+      "duration": 4.5,
+      "loop": true,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "point_right": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "point_left": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "point_up": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "present_right": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "thumbs_up": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "wave": {
+      "duration": 2.4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "count_fingers": {
+      "duration": 3.6,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "thinking": {
+      "duration": 3.1,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "head_scratch": {
+      "duration": 3.1,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "worry": {
+      "duration": 3.1,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "facepalm": {
+      "duration": 3.1,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "shrug": {
+      "duration": 3.1,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "phone_confused": {
+      "duration": 4,
+      "loop": true,
+      "props": [
+        "phone"
+      ],
+      "crossfade": 0.3
+    },
+    "phone_talk": {
+      "duration": 4,
+      "loop": true,
+      "props": [
+        "phone"
+      ],
+      "crossfade": 0.3
+    },
+    "clipboard_read": {
+      "duration": 3,
+      "loop": false,
+      "props": [
+        "clipboard"
+      ],
+      "crossfade": 0.3
+    },
+    "rollcall_point": {
+      "duration": 3,
+      "loop": false,
+      "props": [
+        "clipboard"
+      ],
+      "crossfade": 0.3
+    },
+    "walk": {
+      "duration": 2,
+      "loop": true,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "press_button": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "turn_isolator": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "flip_mcb": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "tighten_terminal": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "screwdriver"
+      ],
+      "crossfade": 0.3
+    },
+    "measure": {
+      "duration": 4,
+      "loop": false,
+      "props": [
+        "multimeter",
+        "probe_red",
+        "probe_black"
+      ],
+      "crossfade": 0.3
+    },
+    "plug_rs485": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "rs485"
+      ],
+      "crossfade": 0.3
+    },
+    "tap_hmi": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "open_door": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "point_camera": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "inspect": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "clipboard_write": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "clipboard",
+        "pen"
+      ],
+      "crossfade": 0.3
+    },
+    "type_laptop": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "laptop"
+      ],
+      "crossfade": 0.3
+    },
+    "shocked_jump": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "fx_exclaim"
+      ],
+      "crossfade": 0.3
+    },
+    "celebrate": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "fx_sparkle"
+      ],
+      "crossfade": 0.3
+    },
+    "idea": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "fx_bulb"
+      ],
+      "crossfade": 0.3
+    },
+    "explain_count": {
+      "duration": 4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "sweep_present": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "walk_in_stop_turn": {
+      "duration": 4,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "nod_yes": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "shake_no": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "sigh": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "fx_sweat"
+      ],
+      "crossfade": 0.3
+    },
+    "laugh": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "shush": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hands_on_hips": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "arms_crossed": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "lean_on_panel": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "sit_and_think": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "stool"
+      ],
+      "crossfade": 0.3
+    },
+    "coffee_break": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "coffee_mug"
+      ],
+      "crossfade": 0.3
+    },
+    "safety_first": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "hardhat"
+      ],
+      "crossfade": 0.3
+    },
+    "teach": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [
+        "pointer_stick"
+      ],
+      "crossfade": 0.3
+    },
+    "talk_layer": {
+      "duration": 2.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "pose_01": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_02": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_03": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_04": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_05": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_06": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_07": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_08": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_09": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_10": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_11": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_12": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_13": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_14": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_15": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_16": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_17": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_18": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_19": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_20": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_21": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_22": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_23": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_24": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_25": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_26": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_27": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_28": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_29": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_30": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_31": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "pose_32": {
+      "duration": 0.03333333333333333,
+      "loop": false,
+      "props": [],
+      "crossfade": 0
+    },
+    "fx_question": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_question"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_exclaim": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_exclaim"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_sweat": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_sweat"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_bulb": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_bulb"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_anger": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_anger"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_sparkle": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_sparkle"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_zzz": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_zzz"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_spiral": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_spiral"
+      ],
+      "crossfade": 0.3
+    },
+    "fx_lines": {
+      "duration": 1.5,
+      "loop": false,
+      "props": [
+        "fx_lines"
+      ],
+      "crossfade": 0.3
+    },
+    "pop_in": {
+      "duration": 1.2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "pop_out": {
+      "duration": 1.2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "slide_in_L": {
+      "duration": 1.2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "slide_in_R": {
+      "duration": 1.2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_relaxed": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_fist": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_point": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_open": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_thumbs_up": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_OK": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_pinch_grip": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_tool_grip": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_count_1": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_count_2": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_count_3": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_count_4": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "hand_count_5": {
+      "duration": 1.8,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_happy": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_excited": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_surprised": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_confused": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_worried": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_angry": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_proud": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_thinking": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    },
+    "emotion_shocked": {
+      "duration": 2,
+      "loop": false,
+      "props": [],
+      "crossfade": 0.3
+    }
+  },
+  "props": [
+    "phone",
+    "hardhat",
+    "clipboard",
+    "screwdriver",
+    "multimeter",
+    "probe_red",
+    "probe_black",
+    "pen",
+    "laptop",
+    "pointer_stick",
+    "coffee_mug",
+    "rs485",
+    "stool",
+    "fx_question",
+    "fx_exclaim",
+    "fx_sweat",
+    "fx_bulb",
+    "fx_anger",
+    "fx_sparkle",
+    "fx_zzz",
+    "fx_spiral",
+    "fx_lines"
+  ],
+  "anchors": [
+    "fx_head",
+    "fx_bubble",
+    "look_at",
+    "tip_index_L",
+    "ik_hand_L",
+    "pole_L",
+    "ik_foot_L",
+    "tip_index_R",
+    "ik_hand_R",
+    "pole_R",
+    "ik_foot_R"
+  ],
+  "hands": {
+    "relaxed": [
+      18,
+      12,
+      15,
+      20,
+      23
+    ],
+    "fist": [
+      51,
+      71,
+      76,
+      80,
+      81
+    ],
+    "point": [
+      43,
+      0,
+      75,
+      76,
+      78
+    ],
+    "open": [
+      7,
+      0,
+      3,
+      6,
+      10
+    ],
+    "thumbs_up": [
+      0,
+      78,
+      80,
+      81,
+      82
+    ],
+    "OK": [
+      36,
+      53,
+      7,
+      9,
+      13
+    ],
+    "pinch_grip": [
+      39,
+      48,
+      43,
+      34,
+      28
+    ],
+    "tool_grip": [
+      38,
+      50,
+      52,
+      55,
+      60
+    ],
+    "count_1": [
+      44,
+      0,
+      73,
+      73,
+      73
+    ],
+    "count_2": [
+      44,
+      0,
+      0,
+      73,
+      73
+    ],
+    "count_3": [
+      44,
+      0,
+      0,
+      0,
+      73
+    ],
+    "count_4": [
+      44,
+      0,
+      0,
+      0,
+      0
+    ],
+    "count_5": [
+      4,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "emotions": {
+    "happy": [
+      "smile",
+      "up",
+      1
+    ],
+    "excited": [
+      "AA",
+      "up",
+      1.12
+    ],
+    "surprised": [
+      "o",
+      "up",
+      1.14
+    ],
+    "confused": [
+      "WQ",
+      "worried",
+      1
+    ],
+    "worried": [
+      "sad",
+      "worried",
+      0.95
+    ],
+    "angry": [
+      "sad",
+      "angry",
+      0.78
+    ],
+    "proud": [
+      "smile",
+      "neutral",
+      0.87
+    ],
+    "thinking": [
+      "MBP",
+      "worried",
+      0.93
+    ],
+    "shocked": [
+      "OO",
+      "up",
+      1.18
+    ]
+  },
+  "visemes": [
+    "rest",
+    "MBP",
+    "AA",
+    "EE",
+    "OO",
+    "FV",
+    "L",
+    "WQ"
+  ],
+  "poses": [
+    "rest.rest",
+    "fold.chin",
+    "cross.fold",
+    "hip.hip",
+    "offer.rest",
+    "side.hip",
+    "offer.fold",
+    "belly.cheek",
+    "wide.wide",
+    "offer.rest",
+    "hip.up",
+    "side.hip",
+    "talk.talk",
+    "wide.wide",
+    "five.write",
+    "belly.wave",
+    "offer.offer",
+    "wide.heart",
+    "offer.write",
+    "belly.belly",
+    "hip.high",
+    "high.hip",
+    "hip.side",
+    "side.hip",
+    "hip.low",
+    "low.hip",
+    "rest.rest",
+    "rest.rest",
+    "fold.chin",
+    "rest.temple",
+    "fold.chin",
+    "cheek.fold"
+  ],
+  "ik": {
+    "axes": "Y up +Z forward",
+    "lengths_m": [
+      0.143,
+      0.129
+    ],
+    "axis": [
+      0,
+      -1,
+      0
+    ],
+    "solver": "two bone local rotations + pole; wrist target in parent space"
+  },
+  "bytes": 3251456
+}
