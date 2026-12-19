@@ -1,9 +1,9 @@
 {
   "cable-cutaway": {
     "clipless": true,
-    "triangles": 53348,
-    "meshes": 31,
-    "bytes": 899028,
+    "triangles": 102892,
+    "meshes": 37,
+    "bytes": 1571608,
     "checks": {
       "validator": {
         "pass": true,
@@ -16,14 +16,14 @@
       "triangle_budget": {
         "pass": true,
         "detail": {
-          "actual": 53348,
+          "actual": 102892,
           "limit": 120000
         }
       },
       "file_budget": {
         "pass": true,
         "detail": {
-          "bytes": 899028
+          "bytes": 1571608
         }
       },
       "required_nodes": {
@@ -101,6 +101,55 @@
             14,
             14
           ]
+        }
+      },
+      "seven_strand_drain": {
+        "pass": true,
+        "detail": {
+          "strand_count": 7,
+          "dimensions_mm": [
+            1000.01,
+            0.598,
+            0.6
+          ],
+          "center": [
+            0,
+            5.407,
+            18.633
+          ]
+        }
+      },
+      "foil_PBR": {
+        "pass": true,
+        "detail": [
+          {
+            "name": "foil_left",
+            "metallic": 1,
+            "roughness": 0.25
+          },
+          {
+            "name": "foil_peel_1",
+            "metallic": 1,
+            "roughness": 0.25
+          },
+          {
+            "name": "foil_peel_-1",
+            "metallic": 1,
+            "roughness": 0.25
+          },
+          {
+            "name": "foil_right",
+            "metallic": 1,
+            "roughness": 0.25
+          }
+        ]
+      },
+      "drain_outside_foil": {
+        "pass": true,
+        "detail": {
+          "centre_radius_mm": 2.6799884328108576,
+          "foil_radius_mm": 2.35,
+          "drain_radius_mm": 0.3
         }
       }
     },
@@ -249,9 +298,9 @@
   },
   "factory-line": {
     "clipless": true,
-    "triangles": 46799,
-    "meshes": 390,
-    "bytes": 2219500,
+    "triangles": 44849,
+    "meshes": 373,
+    "bytes": 2133996,
     "checks": {
       "validator": {
         "pass": true,
@@ -264,14 +313,14 @@
       "triangle_budget": {
         "pass": true,
         "detail": {
-          "actual": 46799,
+          "actual": 44849,
           "limit": 250000
         }
       },
       "file_budget": {
         "pass": true,
         "detail": {
-          "bytes": 2219500
+          "bytes": 2133996
         }
       },
       "required_nodes": {
@@ -325,14 +374,14 @@
         "pass": true,
         "detail": {
           "pivot_mm": [
-            4700,
+            4570,
             1025,
-            2035
+            -2195
           ],
           "door_bounds_min_mm": [
-            4703.5,
+            4573.5,
             33,
-            2021.5
+            -2208.5
           ],
           "axis": "+Y"
         }
@@ -351,9 +400,9 @@
           [
             "a_panel_entry",
             [
-              5100,
+              4970,
               2030,
-              1825
+              -2405
             ]
           ],
           [
@@ -383,9 +432,9 @@
           [
             "a_hmi",
             [
-              3960,
-              1400,
-              1805
+              5650,
+              1525,
+              -2440
             ]
           ]
         ]
@@ -416,10 +465,6 @@
             {
               "n": "Panel cabinet shell",
               "bottom_mm": 25
-            },
-            {
-              "n": "HMI stand foot",
-              "bottom_mm": 24.5
             }
           ]
         }
@@ -428,14 +473,14 @@
         "pass": true,
         "detail": {
           "tray_min_mm": [
-            -4777.5,
+            -4760,
             1455,
-            619.5
+            -2437.5
           ],
           "tray_max_mm": [
-            5237.5,
+            5090,
             2490,
-            1857.5
+            684.5
           ],
           "tc_anchor_mm": [
             -4640,
@@ -443,10 +488,49 @@
             652
           ],
           "panel_anchor_mm": [
-            5100,
+            4970,
             2030,
-            1825
+            -2405
           ]
+        }
+      },
+      "panel_back_wall": {
+        "pass": true,
+        "detail": {
+          "wall_gap_mm": 50,
+          "right_of_machine3_base_mm": 1000,
+          "cabinet_min_mm": [
+            4570,
+            25,
+            -2605
+          ],
+          "cabinet_max_mm": [
+            5370,
+            2025,
+            -2205
+          ]
+        }
+      },
+      "HMI_wall_bracket": {
+        "pass": true,
+        "detail": {
+          "eye_height_above_floor_mm": 1500,
+          "wall_plate_contact_mm": 0,
+          "screen_mm": [
+            5650,
+            1525,
+            -2373.8
+          ]
+        }
+      },
+      "TC_display_texture_only": {
+        "pass": true,
+        "detail": {
+          "texture": true,
+          "embedded_images": 1,
+          "display_children": 0,
+          "baked_geometry": [],
+          "uv": true
         }
       }
     },

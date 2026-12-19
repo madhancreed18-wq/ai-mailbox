@@ -1,7 +1,7 @@
 {
   "panel_door": {
     "pivot_fixed_mm": 0.0,
-    "latch_travel_mm": 828.3489032570243,
+    "latch_travel_mm": 828.3485434771206,
     "angle_deg": 75,
     "pass": true
   },
@@ -104,5 +104,28 @@
       "grip_travel_mm": 15.962,
       "pass": true
     }
-  ]
+  ],
+  "tc_display_texture": {
+    "images": [
+      {
+        "name": "tc-display-texture",
+        "size": [
+          420,
+          300
+        ],
+        "packed": true
+      },
+      {
+        "name": "tc-display-texture",
+        "size": [
+          420,
+          300
+        ],
+        "packed": true
+      }
+    ],
+    "children": 0,
+    "polygons": 2,
+    "pass": true
+  }
 }

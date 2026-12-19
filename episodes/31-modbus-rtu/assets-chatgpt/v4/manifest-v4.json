@@ -6,12 +6,12 @@
   "assets": {
     "factory-line": {
       "file": "factory-line.glb",
-      "bytes": 2219500,
-      "triangles_evaluated": 46799,
+      "bytes": 2133996,
+      "triangles_evaluated": 44849,
       "triangle_limit": 250000,
       "axis": "metres, glTF +Y up +Z front",
       "origin": "bottom centre",
-      "description": "12 m plastic extrusion-style production line. Three guarded stages, three belt conveyors with drive motors, control box, standalone main panel and 7-inch HMI.",
+      "description": "12 m extrusion-style line, main panel at back wall 50 mm off wall and 1000 mm right of machine 3 base; 7-inch HMI on real wall bracket at 1500 mm above floor. Empty tray branches down to cabinet/TC.",
       "named_nodes": {
         "machine_1": {
           "pivot_mm": [
@@ -133,33 +133,33 @@
             "max_mm": [
               -4618.99996,
               1322.99995,
-              786.80003
+              786.00001
             ],
             "dimensions_mm": [
               42.0,
               30.0,
-              0.8
+              0.0
             ]
           },
           "type": "MESH"
         },
         "panel_door": {
           "pivot_mm": [
-            4699.99981,
+            4570.00017,
             1024.99998,
-            2035.00009
+            -2194.99993
           ],
           "parent": "main_panel",
           "bounds": {
             "min_mm": [
-              4703.49979,
+              4573.49968,
               32.99999,
-              2021.49987
+              -2208.50015
             ],
             "max_mm": [
-              5496.50002,
+              5366.4999,
               2016.99996,
-              2070.4999
+              -2159.50012
             ],
             "dimensions_mm": [
               793.0,
@@ -171,21 +171,21 @@
         },
         "hmi_screen": {
           "pivot_mm": [
-            3960.00004,
-            1399.99998,
-            1871.19997
+            5650.0001,
+            1524.99998,
+            -2373.80004
           ],
           "parent": "HMI enclosure",
           "bounds": {
             "min_mm": [
-              3882.51686,
-              1356.41575,
-              1871.19997
+              5572.51692,
+              1481.41575,
+              -2373.80004
             ],
             "max_mm": [
-              4037.48322,
-              1443.5842,
-              1873.00003
+              5727.48327,
+              1568.5842,
+              -2371.99998
             ],
             "dimensions_mm": [
               154.966,
@@ -204,19 +204,19 @@
           "parent": "factory_line",
           "bounds": {
             "min_mm": [
-              -4777.49968,
+              -4759.99975,
               1455.00004,
-              619.50004
+              -2437.5
             ],
             "max_mm": [
-              5237.49971,
+              5089.99968,
               2490.00001,
-              1857.50008
+              684.49998
             ],
             "dimensions_mm": [
-              10014.999,
+              9849.999,
               1035.0,
-              1238.0
+              3122.0
             ]
           },
           "type": "EMPTY"
@@ -233,9 +233,9 @@
         },
         "a_panel_entry": {
           "pivot_mm": [
-            5099.9999,
+            4969.99979,
             2029.99997,
-            1825.00005
+            -2404.99997
           ],
           "parent": "main_panel",
           "bounds": null,
@@ -273,13 +273,33 @@
         },
         "a_hmi": {
           "pivot_mm": [
-            3960.00004,
-            1399.99998,
-            1804.99995
+            5650.0001,
+            1524.99998,
+            -2440.00006
           ],
           "parent": "HMI enclosure",
           "bounds": null,
           "type": "EMPTY"
+        },
+        "main_panel": {
+          "pivot_mm": [
+            4970,
+            25,
+            -2405
+          ],
+          "parent": "factory_line",
+          "type": "EMPTY",
+          "bounds": null
+        },
+        "hmi_stand": {
+          "pivot_mm": [
+            5650,
+            1525,
+            -2655
+          ],
+          "parent": "factory_line",
+          "type": "EMPTY",
+          "bounds": null
         }
       },
       "checks": {
@@ -349,14 +369,14 @@
         "triangle_budget": {
           "pass": true,
           "detail": {
-            "actual": 46799,
+            "actual": 44849,
             "limit": 250000
           }
         },
         "file_size": {
           "pass": true,
           "detail": {
-            "bytes": 2219500,
+            "bytes": 2133996,
             "limit_bytes": 8000000
           }
         }
@@ -421,16 +441,16 @@
         {
           "name": "factory-panel-macro.jpg",
           "position_m": [
-            6.5,
-            2.700000047683716,
-            4.300000190734863
+            7.400000095367432,
+            3.049999952316284,
+            1.600000023841858
           ],
           "look_at_m": [
-            4.619999885559082,
-            1.100000023841858,
-            1.75
+            5.150000095367432,
+            1.25,
+            -2.3399999141693115
           ],
-          "orthographic_span_m": 2.55
+          "orthographic_span_m": 3.35
         },
         {
           "name": "factory-drive-macro.jpg",
@@ -445,15 +465,29 @@
             -0.0
           ],
           "orthographic_span_m": 3.0
+        },
+        {
+          "name": "factory-panel-top.jpg",
+          "position_m": [
+            5.25,
+            5.5,
+            -1.100000023841858
+          ],
+          "look_at_m": [
+            5.199999809265137,
+            1.7999999523162842,
+            -2.200000047683716
+          ],
+          "orthographic_span_m": 2.4
         }
       ],
       "proof": "proof/factory-line-proof.jpg",
-      "sha256": "c81852ee05bf91bb4600c3f9f8e6d170691d3221a4faa5cf48f62d93ed358898",
+      "sha256": "dcac137e6b6157645ecb0b5bd85aa46a1876d9efc1d01661f59b5847abc05deb",
       "export_QA": {
         "clipless": true,
-        "triangles": 46799,
-        "meshes": 390,
-        "bytes": 2219500,
+        "triangles": 44849,
+        "meshes": 373,
+        "bytes": 2133996,
         "checks": {
           "validator": {
             "pass": true,
@@ -466,14 +500,14 @@
           "triangle_budget": {
             "pass": true,
             "detail": {
-              "actual": 46799,
+              "actual": 44849,
               "limit": 250000
             }
           },
           "file_budget": {
             "pass": true,
             "detail": {
-              "bytes": 2219500
+              "bytes": 2133996
             }
           },
           "required_nodes": {
@@ -527,14 +561,14 @@
             "pass": true,
             "detail": {
               "pivot_mm": [
-                4700,
+                4570,
                 1025,
-                2035
+                -2195
               ],
               "door_bounds_min_mm": [
-                4703.5,
+                4573.5,
                 33,
-                2021.5
+                -2208.5
               ],
               "axis": "+Y"
             }
@@ -553,9 +587,9 @@
               [
                 "a_panel_entry",
                 [
-                  5100,
+                  4970,
                   2030,
-                  1825
+                  -2405
                 ]
               ],
               [
@@ -585,9 +619,9 @@
               [
                 "a_hmi",
                 [
-                  3960,
-                  1400,
-                  1805
+                  5650,
+                  1525,
+                  -2440
                 ]
               ]
             ]
@@ -618,10 +652,6 @@
                 {
                   "n": "Panel cabinet shell",
                   "bottom_mm": 25
-                },
-                {
-                  "n": "HMI stand foot",
-                  "bottom_mm": 24.5
                 }
               ]
             }
@@ -630,14 +660,14 @@
             "pass": true,
             "detail": {
               "tray_min_mm": [
-                -4777.5,
+                -4760,
                 1455,
-                619.5
+                -2437.5
               ],
               "tray_max_mm": [
-                5237.5,
+                5090,
                 2490,
-                1857.5
+                684.5
               ],
               "tc_anchor_mm": [
                 -4640,
@@ -645,10 +675,49 @@
                 652
               ],
               "panel_anchor_mm": [
-                5100,
+                4970,
                 2030,
-                1825
+                -2405
               ]
+            }
+          },
+          "panel_back_wall": {
+            "pass": true,
+            "detail": {
+              "wall_gap_mm": 50,
+              "right_of_machine3_base_mm": 1000,
+              "cabinet_min_mm": [
+                4570,
+                25,
+                -2605
+              ],
+              "cabinet_max_mm": [
+                5370,
+                2025,
+                -2205
+              ]
+            }
+          },
+          "HMI_wall_bracket": {
+            "pass": true,
+            "detail": {
+              "eye_height_above_floor_mm": 1500,
+              "wall_plate_contact_mm": 0,
+              "screen_mm": [
+                5650,
+                1525,
+                -2373.8
+              ]
+            }
+          },
+          "TC_display_texture_only": {
+            "pass": true,
+            "detail": {
+              "texture": true,
+              "embedded_images": 1,
+              "display_children": 0,
+              "baked_geometry": [],
+              "uv": true
             }
           }
         },
@@ -656,19 +725,39 @@
       },
       "animation_guidance": {
         "panel_door": "rotate about local Y in glTF; negative 75 degrees opens toward front; tested",
-        "tc_display": "separate plane, display digit geometry parented for easy replace",
-        "hmi_screen": "separate screen plane with original generic status graphics",
-        "factory_camera": "overhead, front/reverse three-quarter, TC and cabinet macro. Rear wall single-sided location boundary, no need orbit behind wall."
+        "tc_display": "UV-mapped single plane (two triangles), material TC display replaceable texture, one embedded 420x300 PNG used for base color and emission; digits are entirely texture, no child geometry. Replace material or texture on tc_display; blank replacement proof verifies no residual digits.",
+        "hmi_screen": "7-inch plane at 1500 mm height above floor, on HMI wall bracket alongside right of cabinet, screen faces walkway",
+        "factory_camera": "Overhead establishes clear walkway; front/reverse three-quarter, staggered panel macro/top and TC macro; no camera behind wall."
+      },
+      "placement_mm": {
+        "main_panel_pivot": [
+          4970,
+          25,
+          -2405
+        ],
+        "panel_wall_gap": 50,
+        "machine_3_base_to_panel_left": 1000,
+        "hmi_wall_bracket_pivot": [
+          5650,
+          1525,
+          -2655
+        ],
+        "hmi_screen_height_above_floor": 1500,
+        "panel_entry_anchor": [
+          4970,
+          2030,
+          -2405
+        ]
       }
     },
     "cable-cutaway": {
       "file": "cable-cutaway.glb",
-      "bytes": 899028,
-      "triangles_evaluated": 53348,
+      "bytes": 1571608,
+      "triangles_evaluated": 102892,
       "triangle_limit": 120000,
       "axis": "metres, glTF +Y up +Z front",
       "origin": "bottom centre",
-      "description": "1 m educational shielded twisted-pair cutaway; approximate 7 mm OD; parallel 4-core power cable.",
+      "description": "1 m shielded twisted pair with 7 mm matte PVC outer jacket, crinkled metallic foil, 0.6 mm seven-strand drain outside foil and continuous 25 mm-pitch white/blue twisted pair. Parallel motor cable.",
       "named_nodes": {
         "jacket": {
           "pivot_mm": [
@@ -706,18 +795,18 @@
           "bounds": {
             "min_mm": [
               -500.0,
-              0.73,
-              8.5151
+              1.07528,
+              8.90828
             ],
             "max_mm": [
               500.0,
-              13.21632,
-              19.52
+              12.77801,
+              19.17242
             ],
             "dimensions_mm": [
               1000.0,
-              12.486,
-              11.005
+              11.703,
+              10.264
             ]
           },
           "type": "EMPTY"
@@ -725,28 +814,28 @@
         "drain": {
           "pivot_mm": [
             0.0,
-            0.0,
-            1.75
+            5.40675,
+            18.63327
           ],
           "parent": "cable_cutaway",
           "bounds": {
             "min_mm": [
-              -500.0,
-              3.63,
-              14.18
+              -500.00495,
+              5.10785,
+              18.33327
             ],
             "max_mm": [
-              500.0,
-              4.15,
-              14.7
+              500.00495,
+              5.70565,
+              18.93327
             ],
             "dimensions_mm": [
-              1000.0,
-              0.52,
-              0.52
+              1000.01,
+              0.598,
+              0.6
             ]
           },
-          "type": "MESH"
+          "type": "EMPTY"
         },
         "filler": {
           "pivot_mm": [
@@ -929,14 +1018,14 @@
         "triangle_budget": {
           "pass": true,
           "detail": {
-            "actual": 53348,
+            "actual": 102892,
             "limit": 120000
           }
         },
         "file_size": {
           "pass": true,
           "detail": {
-            "bytes": 899028,
+            "bytes": 1571608,
             "limit_bytes": 8000000
           }
         }
@@ -945,16 +1034,16 @@
         {
           "name": "cable-cutaway-proof.jpg",
           "position_m": [
-            -0.18000000715255737,
-            0.0820000022649765,
-            0.10374999791383743
+            -0.20600000023841858,
+            0.04399999976158142,
+            0.06475000083446503
           ],
           "look_at_m": [
-            -0.22499999403953552,
+            -0.2460000067949295,
             0.004000000189989805,
-            0.0017499998211860657
+            0.016750000417232513
           ],
-          "orthographic_span_m": 0.175
+          "orthographic_span_m": 0.145
         },
         {
           "name": "cable-full.jpg",
@@ -973,16 +1062,30 @@
         {
           "name": "cable-layer-macro.jpg",
           "position_m": [
-            -0.1899999976158142,
-            0.029999999329447746,
-            0.041749998927116394
+            -0.20200000703334808,
+            0.03400000184774399,
+            0.05375000089406967
           ],
           "look_at_m": [
-            -0.2160000056028366,
+            -0.2409999966621399,
             0.004000000189989805,
             0.016750000417232513
           ],
-          "orthographic_span_m": 0.068
+          "orthographic_span_m": 0.115
+        },
+        {
+          "name": "cable-drain-close.jpg",
+          "position_m": [
+            -0.1720000058412552,
+            0.027000000700354576,
+            0.04774999991059303
+          ],
+          "look_at_m": [
+            -0.1860000044107437,
+            0.004999999888241291,
+            0.016750000417232513
+          ],
+          "orthographic_span_m": 0.045
         },
         {
           "name": "cable-end.jpg",
@@ -997,15 +1100,29 @@
             0.0017499998211860657
           ],
           "orthographic_span_m": 0.071
+        },
+        {
+          "name": "cable-reverse-macro.jpg",
+          "position_m": [
+            0.19499999284744263,
+            0.050999999046325684,
+            0.06875000149011612
+          ],
+          "look_at_m": [
+            0.2409999966621399,
+            0.004000000189989805,
+            0.016750000417232513
+          ],
+          "orthographic_span_m": 0.145
         }
       ],
       "proof": "proof/cable-cutaway-proof.jpg",
-      "sha256": "c898ede75455d28f49ee28012c705f358a980e447b7ad2f671e2678413b32744",
+      "sha256": "341102b761dc4f963934b93d8bd012cab1324f69c9891d12c97550707702cff0",
       "export_QA": {
         "clipless": true,
-        "triangles": 53348,
-        "meshes": 31,
-        "bytes": 899028,
+        "triangles": 102892,
+        "meshes": 37,
+        "bytes": 1571608,
         "checks": {
           "validator": {
             "pass": true,
@@ -1018,14 +1135,14 @@
           "triangle_budget": {
             "pass": true,
             "detail": {
-              "actual": 53348,
+              "actual": 102892,
               "limit": 120000
             }
           },
           "file_budget": {
             "pass": true,
             "detail": {
-              "bytes": 899028
+              "bytes": 1571608
             }
           },
           "required_nodes": {
@@ -1104,6 +1221,55 @@
                 14
               ]
             }
+          },
+          "seven_strand_drain": {
+            "pass": true,
+            "detail": {
+              "strand_count": 7,
+              "dimensions_mm": [
+                1000.01,
+                0.598,
+                0.6
+              ],
+              "center": [
+                0,
+                5.407,
+                18.633
+              ]
+            }
+          },
+          "foil_PBR": {
+            "pass": true,
+            "detail": [
+              {
+                "name": "foil_left",
+                "metallic": 1,
+                "roughness": 0.25
+              },
+              {
+                "name": "foil_peel_1",
+                "metallic": 1,
+                "roughness": 0.25
+              },
+              {
+                "name": "foil_peel_-1",
+                "metallic": 1,
+                "roughness": 0.25
+              },
+              {
+                "name": "foil_right",
+                "metallic": 1,
+                "roughness": 0.25
+              }
+            ]
+          },
+          "drain_outside_foil": {
+            "pass": true,
+            "detail": {
+              "centre_radius_mm": 2.6799884328108576,
+              "foil_radius_mm": 2.35,
+              "drain_radius_mm": 0.3
+            }
           }
         },
         "issues": []
@@ -1113,7 +1279,10 @@
         "camera": "use macro layer view and cable end, not 1 m wide full view for explaining construction",
         "cable_spacing_mm": 30,
         "cutaway_jacket_mm": 600,
-        "cutaway_foil_mm": 400
+        "cutaway_foil_mm": 400,
+        "drain": "drain group contains drain_strand_0..6; straight centre axis, actual 0.6 mm stranded envelope, outside the 2.35 mm foil radius; full exposed 400 mm opening",
+        "foil": "metallic=1, roughness=.25; subtle physical surface creases survive GLB export; no renderer-only bump",
+        "macro_views": "proof/cable-layer-macro.jpg shows staged jacket/foil/drain/pair; proof/cable-drain-close.jpg shows actual strand geometry and pair; use front/top 3/4 framing so the drain remains readable."
       }
     },
     "meter-inside": {
@@ -3176,7 +3345,7 @@
   "motion_QA": {
     "panel_door": {
       "pivot_fixed_mm": 0.0,
-      "latch_travel_mm": 828.3489032570243,
+      "latch_travel_mm": 828.3485434771206,
       "angle_deg": 75,
       "pass": true
     },
@@ -3279,7 +3448,30 @@
         "grip_travel_mm": 15.962,
         "pass": true
       }
-    ]
+    ],
+    "tc_display_texture": {
+      "images": [
+        {
+          "name": "tc-display-texture",
+          "size": [
+            420,
+            300
+          ],
+          "packed": true
+        },
+        {
+          "name": "tc-display-texture",
+          "size": [
+            420,
+            300
+          ],
+          "packed": true
+        }
+      ],
+      "children": 0,
+      "polygons": 2,
+      "pass": true
+    }
   },
   "references": [
     {
@@ -3307,7 +3499,9 @@
     "Owner reference YouTube Short could not be played here; used storyboard description of device-to-chip push-in.",
     "Camera guides are framing suggestions, not animated shot tracks.",
     "Meter is a hero-scale educational environment; drawers represent data symbolically.",
-    "Factory panel is external cabinet; use existing EP31 panel asset for internal PLC/electrical placings.",
-    "Static QA and tested poses are not the final 890s edited video; collision-free continuous camera/animation paths need checking in the edit."
-  ]
+    "Static QA and tested poses are not the final 890s edited video; collision-free continuous camera/animation paths need checking in the edit.",
+    "Rear-wall cabinet is an external model, not a populated panel interior. The 1 m offset is measured edge-to-edge from machine 3 base, not from its center. No final edit camera-path collision sweep."
+  ],
+  "revision": "184 fixes / 185 handoff",
+  "revision_proofs": "184-review.jpg; individual 1600px proofs in proof/; TC blank material replacement verifies display texture isolation"
 }
