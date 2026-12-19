@@ -1,0 +1,659 @@
+{
+  "cable-cutaway": {
+    "clipless": true,
+    "triangles": 53348,
+    "meshes": 31,
+    "bytes": 899028,
+    "checks": {
+      "validator": {
+        "pass": true,
+        "detail": {
+          "errors": 0,
+          "warnings": 0,
+          "messages": []
+        }
+      },
+      "triangle_budget": {
+        "pass": true,
+        "detail": {
+          "actual": 53348,
+          "limit": 120000
+        }
+      },
+      "file_budget": {
+        "pass": true,
+        "detail": {
+          "bytes": 899028
+        }
+      },
+      "required_nodes": {
+        "pass": true,
+        "detail": []
+      },
+      "asset_no_cameras_lights_animation": {
+        "pass": true,
+        "detail": {
+          "cameras": 0,
+          "animations": 0,
+          "lights": 0
+        }
+      },
+      "origin_bottom_centre": {
+        "pass": true,
+        "detail": {
+          "minimum_mm": [
+            -500.235,
+            0,
+            -20.25
+          ],
+          "maximum_mm": [
+            500.235,
+            14,
+            20.25
+          ],
+          "dimensions_mm": [
+            1000.469,
+            14,
+            40.5
+          ]
+        }
+      },
+      "path_count": {
+        "pass": true,
+        "detail": {
+          "a": 201,
+          "b": 201
+        }
+      },
+      "pitch_and_separation": {
+        "pass": true,
+        "detail": {
+          "pitch_mm": 25,
+          "core_centre_separation_mm": 2.2,
+          "turns": 40
+        }
+      },
+      "core_length": {
+        "pass": true,
+        "detail": {
+          "a_mm": [
+            1000.469,
+            3.975,
+            3.971
+          ],
+          "b_mm": [
+            1000.469,
+            3.975,
+            3.971
+          ]
+        }
+      },
+      "layer_dimensions": {
+        "pass": true,
+        "detail": {
+          "jacket_mm": [
+            1000,
+            7,
+            7
+          ],
+          "motor_mm": [
+            1000.4,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    "issues": []
+  },
+  "meter-inside": {
+    "clipless": true,
+    "triangles": 23781,
+    "meshes": 359,
+    "bytes": 1216944,
+    "checks": {
+      "validator": {
+        "pass": true,
+        "detail": {
+          "errors": 0,
+          "warnings": 0,
+          "messages": []
+        }
+      },
+      "triangle_budget": {
+        "pass": true,
+        "detail": {
+          "actual": 23781,
+          "limit": 150000
+        }
+      },
+      "file_budget": {
+        "pass": true,
+        "detail": {
+          "bytes": 1216944
+        }
+      },
+      "required_nodes": {
+        "pass": true,
+        "detail": []
+      },
+      "asset_no_cameras_lights_animation": {
+        "pass": true,
+        "detail": {
+          "cameras": 0,
+          "animations": 0,
+          "lights": 0
+        }
+      },
+      "origin_bottom_centre": {
+        "pass": true,
+        "detail": {
+          "minimum_mm": [
+            -458,
+            0,
+            -100.686
+          ],
+          "maximum_mm": [
+            458,
+            540,
+            100.686
+          ],
+          "dimensions_mm": [
+            916,
+            540,
+            201.373
+          ]
+        }
+      },
+      "blank_labels_UV_4to1": {
+        "pass": true,
+        "detail": {
+          "count": 12,
+          "issues": []
+        }
+      },
+      "drawers_aligned": {
+        "pass": true,
+        "detail": [
+          [
+            86,
+            65,
+            13.314
+          ],
+          [
+            86,
+            126,
+            13.314
+          ],
+          [
+            86,
+            187,
+            13.314
+          ],
+          [
+            86,
+            248,
+            13.314
+          ],
+          [
+            86,
+            309,
+            13.314
+          ],
+          [
+            86,
+            370,
+            13.314
+          ],
+          [
+            86,
+            431,
+            13.314
+          ],
+          [
+            86,
+            492,
+            13.314
+          ]
+        ]
+      },
+      "pin_counts": {
+        "pass": true,
+        "detail": {
+          "mcu": 64,
+          "xcvr": 8
+        }
+      },
+      "transceiver_placement": {
+        "pass": true,
+        "detail": {
+          "mcu_mm": [
+            -313,
+            285,
+            -3.686
+          ],
+          "xcvr_mm": [
+            -190,
+            168,
+            -6.686
+          ],
+          "term_ab_mm": [
+            -176,
+            85,
+            0.314
+          ]
+        }
+      }
+    },
+    "issues": []
+  },
+  "factory-line": {
+    "clipless": true,
+    "triangles": 46799,
+    "meshes": 390,
+    "bytes": 2219500,
+    "checks": {
+      "validator": {
+        "pass": true,
+        "detail": {
+          "errors": 0,
+          "warnings": 0,
+          "messages": []
+        }
+      },
+      "triangle_budget": {
+        "pass": true,
+        "detail": {
+          "actual": 46799,
+          "limit": 250000
+        }
+      },
+      "file_budget": {
+        "pass": true,
+        "detail": {
+          "bytes": 2219500
+        }
+      },
+      "required_nodes": {
+        "pass": true,
+        "detail": []
+      },
+      "asset_no_cameras_lights_animation": {
+        "pass": true,
+        "detail": {
+          "cameras": 0,
+          "animations": 0,
+          "lights": 0
+        }
+      },
+      "origin_bottom_centre": {
+        "pass": true,
+        "detail": {
+          "minimum_mm": [
+            -6000,
+            0,
+            -2800
+          ],
+          "maximum_mm": [
+            6000,
+            3600,
+            2800
+          ],
+          "dimensions_mm": [
+            12000,
+            3600,
+            5600
+          ]
+        }
+      },
+      "TC_size": {
+        "pass": true,
+        "detail": {
+          "controller_with_children_mm": [
+            48,
+            48,
+            18
+          ],
+          "bezel_geometry_mm": [
+            48,
+            48,
+            16
+          ]
+        }
+      },
+      "panel_hinge_pivot": {
+        "pass": true,
+        "detail": {
+          "pivot_mm": [
+            4700,
+            1025,
+            2035
+          ],
+          "door_bounds_min_mm": [
+            4703.5,
+            33,
+            2021.5
+          ],
+          "axis": "+Y"
+        }
+      },
+      "anchors": {
+        "pass": true,
+        "detail": [
+          [
+            "a_tc_box",
+            [
+              -4640,
+              1455,
+              652
+            ]
+          ],
+          [
+            "a_panel_entry",
+            [
+              5100,
+              2030,
+              1825
+            ]
+          ],
+          [
+            "a_motor_1",
+            [
+              -2320,
+              1020,
+              520
+            ]
+          ],
+          [
+            "a_motor_2",
+            [
+              1410,
+              1020,
+              520
+            ]
+          ],
+          [
+            "a_motor_3",
+            [
+              4970,
+              1020,
+              520
+            ]
+          ],
+          [
+            "a_hmi",
+            [
+              3960,
+              1400,
+              1805
+            ]
+          ]
+        ]
+      },
+      "HMI_diagonal": {
+        "pass": true,
+        "detail": {
+          "diagonal_mm": 177.8
+        }
+      },
+      "floor_contact": {
+        "pass": true,
+        "detail": {
+          "floor_top_mm": 25,
+          "bases": [
+            {
+              "n": "Extruder welded base",
+              "bottom_mm": 25
+            },
+            {
+              "n": "Cooling machine base",
+              "bottom_mm": 25
+            },
+            {
+              "n": "Cutter base",
+              "bottom_mm": 25
+            },
+            {
+              "n": "Panel cabinet shell",
+              "bottom_mm": 25
+            },
+            {
+              "n": "HMI stand foot",
+              "bottom_mm": 24.5
+            }
+          ]
+        }
+      },
+      "tray_connection_envelope": {
+        "pass": true,
+        "detail": {
+          "tray_min_mm": [
+            -4777.5,
+            1455,
+            619.5
+          ],
+          "tray_max_mm": [
+            5237.5,
+            2490,
+            1857.5
+          ],
+          "tc_anchor_mm": [
+            -4640,
+            1455,
+            652
+          ],
+          "panel_anchor_mm": [
+            5100,
+            2030,
+            1825
+          ]
+        }
+      }
+    },
+    "issues": []
+  },
+  "switch-board": {
+    "clipless": true,
+    "triangles": 9578,
+    "meshes": 64,
+    "bytes": 424396,
+    "checks": {
+      "validator": {
+        "pass": true,
+        "detail": {
+          "errors": 0,
+          "warnings": 0,
+          "messages": []
+        }
+      },
+      "triangle_budget": {
+        "pass": true,
+        "detail": {
+          "actual": 9578,
+          "limit": 40000
+        }
+      },
+      "file_budget": {
+        "pass": true,
+        "detail": {
+          "bytes": 424396
+        }
+      },
+      "required_nodes": {
+        "pass": true,
+        "detail": []
+      },
+      "asset_no_cameras_lights_animation": {
+        "pass": true,
+        "detail": {
+          "cameras": 0,
+          "animations": 0,
+          "lights": 0
+        }
+      },
+      "origin_bottom_centre": {
+        "pass": true,
+        "detail": {
+          "minimum_mm": [
+            -120,
+            0,
+            -30
+          ],
+          "maximum_mm": [
+            120,
+            34.076,
+            30
+          ],
+          "dimensions_mm": [
+            240,
+            34.076,
+            60
+          ]
+        }
+      },
+      "order": {
+        "pass": true,
+        "detail": [
+          [
+            -98,
+            15.6,
+            12
+          ],
+          [
+            -70,
+            15.6,
+            12
+          ],
+          [
+            -42,
+            15.6,
+            12
+          ],
+          [
+            -14,
+            15.6,
+            12
+          ],
+          [
+            14,
+            15.6,
+            12
+          ],
+          [
+            42,
+            15.6,
+            12
+          ],
+          [
+            70,
+            15.6,
+            12
+          ],
+          [
+            98,
+            15.6,
+            12
+          ]
+        ]
+      },
+      "separate_LED_materials": {
+        "pass": true,
+        "detail": 8
+      },
+      "board_size": {
+        "pass": true,
+        "detail": [
+          240,
+          8,
+          60
+        ]
+      }
+    },
+    "issues": []
+  },
+  "manual-open": {
+    "clipless": true,
+    "triangles": 19936,
+    "meshes": 82,
+    "bytes": 469424,
+    "checks": {
+      "validator": {
+        "pass": true,
+        "detail": {
+          "errors": 0,
+          "warnings": 0,
+          "messages": []
+        }
+      },
+      "triangle_budget": {
+        "pass": true,
+        "detail": {
+          "actual": 19936,
+          "limit": 20000
+        }
+      },
+      "file_budget": {
+        "pass": true,
+        "detail": {
+          "bytes": 469424
+        }
+      },
+      "required_nodes": {
+        "pass": true,
+        "detail": []
+      },
+      "asset_no_cameras_lights_animation": {
+        "pass": true,
+        "detail": {
+          "cameras": 0,
+          "animations": 0,
+          "lights": 0
+        }
+      },
+      "origin_bottom_centre": {
+        "pass": true,
+        "detail": {
+          "minimum_mm": [
+            -335,
+            0,
+            -230
+          ],
+          "maximum_mm": [
+            335,
+            46.9,
+            230
+          ],
+          "dimensions_mm": [
+            670,
+            46.9,
+            460
+          ]
+        }
+      },
+      "page_UV_and_size": {
+        "pass": true,
+        "detail": [
+          {
+            "n": "page_left",
+            "uv": true,
+            "size": [
+              210.073,
+              7.464,
+              297
+            ]
+          },
+          {
+            "n": "page_right",
+            "uv": true,
+            "size": [
+              210.073,
+              7.464,
+              297
+            ]
+          }
+        ]
+      }
+    },
+    "issues": []
+  }
+}

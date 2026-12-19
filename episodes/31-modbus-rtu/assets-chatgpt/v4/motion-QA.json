@@ -1,0 +1,108 @@
+{
+  "panel_door": {
+    "pivot_fixed_mm": 0.0,
+    "latch_travel_mm": 828.3489032570243,
+    "angle_deg": 75,
+    "pass": true
+  },
+  "drawer_slides": [
+    {
+      "drawer": 1,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 2,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 3,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 4,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 5,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 6,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 7,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    },
+    {
+      "drawer": 8,
+      "translation_mm": 120.0,
+      "label_translation_mm": 120.0,
+      "pass": true
+    }
+  ],
+  "lever_swings": [
+    {
+      "bit": 0,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 1,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 2,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 3,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 4,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 5,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 6,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    },
+    {
+      "bit": 7,
+      "pivot_error_mm": 0.0,
+      "grip_travel_mm": 15.962,
+      "pass": true
+    }
+  ]
+}
