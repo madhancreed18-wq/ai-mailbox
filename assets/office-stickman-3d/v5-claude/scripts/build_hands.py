@@ -8,9 +8,32 @@ ZCUT=float(sys.argv[-1]) if len(sys.argv)>1 and sys.argv[-1][0].isdigit() else 0
 def strip(ob):
     bm=bmesh.new();bm.from_mesh(ob.data);dl=bm.verts.layers.deform.active
     names={i:g.name for i,g in enumerate(ob.vertex_groups)}
-    kill=[v for v in bm.verts if dl and ((v.co.z<ZCUT+0.003 and any(names[k].startswith(HG) and w>0.3 for k,w in v[dl].items())) or (v.co.z<0.410 and any(names[k].startswith(HG+('forearm',)) and w>0.3 for k,w in v[dl].items())))]
+    cand=[v for v in bm.verts if dl and v.co.z<0.412 and sum(w for k,w in v[dl].items() if names[k].startswith(HG+('forearm',)))>0.6]
+    seeds=[v for v in cand if any(names[k].startswith('index') and w>0.8 for k,w in v[dl].items())]
+    isl=set();stack=list(seeds)
+    while stack:
+        v=stack.pop()
+        if v.index in isl: continue
+        isl.add(v.index)
+        for e in v.link_edges:
+            o2=e.other_vert(v)
+            if o2.index not in isl: stack.append(o2)
+    kill=[v for v in cand if v.index in isl]
+    print(ob.name,'cand',len(cand),'island',len(isl),'kill',len(kill))
     bmesh.ops.delete(bm,geom=kill,context='VERTS');bm.to_mesh(ob.data);bm.free();return len(kill)
 print('strip',[strip(o) for o in (fig,out,cre)])
+ARMB=('upperarm','forearm','hand','thumb','index','middle','ring','pinky','shoulder')
+LEGB=('thigh','shin','hips','foot')
+def clean(ob):
+    vgn={g.index:g.name for g in ob.vertex_groups};n=0
+    for v in ob.data.vertices:
+        leg=sum(g.weight for g in v.groups if vgn[g.group].startswith(LEGB))
+        arm=[g for g in v.groups if vgn[g.group].startswith(ARMB)]
+        if leg>0.15 and arm and v.co.z<0.5:
+            for g in arm: ob.vertex_groups[g.group].remove([v.index])
+            n+=1
+    return n
+print('cleaned',[clean(o) for o in (fig,out,cre,bpy.data.objects['tailoring'],bpy.data.objects['soles'])])
 paper=fig.data.materials[0];ink=bpy.data.materials['Ink']
 ARM=a.data.bones
 def tube(bm,pts,radii,sides=12,cap=True):
@@ -101,7 +124,17 @@ def hull(src,t=0.0045):
     for p in me.polygons: p.use_smooth=True
     return ob
 tl=bpy.data.objects['tailoring']
-bm=bmesh.new();bm.from_mesh(tl.data);kill=[v for v in bm.verts if 0.39<v.co.z<0.44 and abs(abs(v.co.x)-0.093)<0.04]
+bm=bmesh.new();bm.from_mesh(tl.data);seen=set();kill=[]
+for v0 in bm.verts:
+    if v0.index in seen: continue
+    comp=[];st=[v0]
+    while st:
+        v=st.pop()
+        if v.index in seen: continue
+        seen.add(v.index);comp.append(v)
+        st.extend(e.other_vert(v) for e in v.link_edges)
+    xs=[v.co.x for v in comp];ys=[v.co.y for v in comp];zs=[v.co.z for v in comp]
+    if max(max(xs)-min(xs),max(ys)-min(ys),max(zs)-min(zs))<0.015 and 0.37<sum(zs)/len(zs)<0.45 and abs(abs(sum(xs)/len(xs))-0.093)<0.04: kill+=comp
 print('button verts',len(kill));bmesh.ops.delete(bm,geom=kill,context='VERTS');bm.to_mesh(tl.data);bm.free()
 for n in ('teeth','tongue'): bpy.data.objects[n].hide_render=True
 for sd in 'LR':

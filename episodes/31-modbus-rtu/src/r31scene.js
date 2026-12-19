@@ -1,7 +1,7 @@
 /* EP31 Modbus RTU 3D scene. EP29 ChatGPT panel + EP31 ChatGPT devices (plc31, analog card, energy meter, VFD on the plate;
    temperature controller + HMI on the door), RS-485 daisy chain, packets, bit train, register drawers, byte blocks, stickman cut-outs. */
 (function(){
-const T=THREE;let R,S,cam,W=1920,H=1080,P,door,D={},WG={},FX={},BUS=null,BUSPTS=[],BUSU={},SPR={};
+const T=THREE;let CH=[],R,S,cam,W=1920,H=1080,P,door,D={},WG={},FX={},BUS=null,BUSPTS=[],BUSU={},SPR={};
 const ease=x=>x<=0?0:x>=1?1:x*x*(3-2*x);const V=(x,y,z)=>new T.Vector3(x,y,z);
 function env(r){const pm=new T.PMREMGenerator(r),es=new T.Scene();es.add(new T.Mesh(new T.SphereGeometry(20,32,16),new T.MeshBasicMaterial({side:T.BackSide,color:'#b9c3cf'})));
  [[0,8,0,10,4],[6,3,4,3,3],[-6,4,2,3,3]].forEach(([x,y,z,w,h])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:'#fff',side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)});return pm.fromScene(es,.03).texture}
@@ -46,7 +46,7 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
  {const o=put('hmi-7in','hmi',0,py+.615,0);const b=new T.Box3().setFromObject(o);o.position.z+=(.112+.004-b.max.z)+(b.max.z-b.min.z)-.018;door.attach(o)}
  {const o=put('temp-controller','tc',0,py+.30,0);const b=new T.Box3().setFromObject(o);o.position.z+=(.118-b.max.z)+.006;door.attach(o)}
  // pressure transmitter on a pipe to the right of the panel
- {const g=new T.Group();g.position.set(.52,1.05,0);S.add(g);const pm=SM('#9aa3ad',.85,.3);const pipe=new T.Mesh(new T.CylinderGeometry(.03,.03,1.4,24),pm);pipe.rotation.z=Math.PI/2;pipe.position.set(.3,0,0);g.add(pipe);
+ {const g=new T.Group();g.position.set(.95,1.05,0);S.add(g);const pm=SM('#9aa3ad',.85,.3);const pipe=new T.Mesh(new T.CylinderGeometry(.03,.03,1.4,24),pm);pipe.rotation.z=Math.PI/2;pipe.position.set(.7,0,0);g.add(pipe);
   boxM(g,.04,.06,.04,pm,0,.04,0);const o=put('pressure-tx','ptx',0,.07,0,g);D.ptxG=g}
  // displays
  {const m=D.meter.getObjectByName('lcd');setupDisplay('meter',m,512,320,lcdDraw)}
@@ -94,9 +94,18 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
   const s=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,blending:T.AdditiveBlending,color:'#22c55e'}));s.visible=false;S.add(s);FX.glow[n]=s});
  {const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,2,64,64,62);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.3,'rgba(160,210,255,.9)');g.addColorStop(1,'rgba(80,140,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);
   FX.spark=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,blending:T.AdditiveBlending}));FX.spark.visible=false;S.add(FX.spark)}
- // ---- stickman cut-outs (3D billboards in the room) ----
- SPR.st={};Object.entries(window.IMG31||{}).forEach(([k,im])=>{const t=new T.Texture(im);t.colorSpace=T.SRGBColorSpace;t.needsUpdate=true;const hgt=.62,wdt=hgt*im.width/im.height;
-  const m=new T.Mesh(new T.PlaneGeometry(wdt,hgt),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,toneMapped:false}));m.renderOrder=5;m.visible=false;S.add(m);SPR.st[k]=m});
+ // ---- 3D office stickman characters (Blender v5, GLB with clips) ----
+ CH=[];['m31_stickman','m31_stickman2'].forEach(k=>{const src=EP28G[k];if(!src)return;const root=src;root.visible=false;S.add(root);
+  const mix=new T.AnimationMixer(root);const clips={};(root.userData.animations||[]).forEach(c=>clips[c.name]=c);
+  let mouth=null,eyes=[],props={};root.traverse(o=>{if(o.isMesh){o.frustumCulled=false;o.castShadow=true;
+    const m=o.material,nm=(m&&m.name)||'';const COL={Paper:'#ffffff',Kraft:'#c9a26b',Glass:'#34465a',Mint:'#9be3c4',Coral:'#ff8a75',Yellow:'#ffd23f',Slate:'#2a2e35'};
+    if(nm==='Ink'||/^row\d/.test(o.name))o.material=new T.MeshBasicMaterial({color:'#0b0b0d',side:T.FrontSide});
+    else if(nm==='Sole')o.material=new T.MeshBasicMaterial({color:o.name==='soles'?'#ffffff':'#151517'});
+    else if(nm==='Slate')o.material=new T.MeshBasicMaterial({color:'#2a2e35'});
+    else o.material=new T.MeshToonMaterial({color:COL[nm]||'#ffffff',emissive:nm==='Paper'?'#ffffff':'#000000',emissiveIntensity:.42});}
+    if(o.name==='mouth'&&o.morphTargetDictionary)mouth=o;if(/^eye_[LR]$/.test(o.name))eyes.push(o);if(o.name==='phone'||o.name==='clipboard')o.visible=false});
+  let hb=null;root.traverse(o=>{if(o.isBone&&o.name==='hand_R')hb=o});if(hb){const ph=new T.Group();const bx=new T.Mesh(new T.BoxGeometry(.022,.11,.05),new T.MeshBasicMaterial({color:'#111'}));ph.add(bx);ph.position.set(0,.07,.0);ph.visible=false;hb.add(ph);props.phone=ph}
+  CH.push({root,mix,clips,mouth,eyes,props})});
  // phone scene area (white room to the left)
  {const g=new T.Group();g.position.set(-3.2,0,0);S.add(g);const wm=SM('#f4f1ea',0,.95);const bw=new T.Mesh(new T.PlaneGeometry(3,2.4),wm);bw.position.set(0,1.2,-.1);g.add(bw);D.room2=g}
  cam=new T.PerspectiveCamera(30,W/H,.01,30);return Object.keys(D)}
@@ -154,14 +163,25 @@ function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
  {const sp=val(s.spark,t,null);if(sp&&t-sp[0]<sp[1]){FX.spark.visible=true;FX.spark.position.copy(busPt(sp[2]).add(V(0,.005,.015)));FX.spark.scale.setScalar(.02+.025*Math.abs(Math.sin(t*53)));}else FX.spark.visible=false}
  // termination resistors
  {const on=val(s.res,t,0);['plc','tc'].forEach(n=>{const r=D['res_'+n];r.visible=!!on;if(on){const p=n=='plc'?anc('plc','t_485p'):anc('tc','t_A');r.position.copy(p).add(V(n=='plc'?-.004:0,.004,.006))}})}
- // stickman cut-outs: s.st=[[t0,t1,key,[x,y,z],h, faceCam]]
- Object.values(SPR.st).forEach(m=>m.visible=false);(s.stick||[]).forEach(([a,b,k,pos,hh,flip])=>{const m=SPR.st[k];if(!m||t<a||t>b)return;m.visible=true;const kk=Math.min(1,(t-a)/.35,(b-t)/.35);m.position.set(...pos);m.scale.set((flip?-1:1)*hh/.62*(.85+.15*kk),hh/.62*(.85+.15*kk),1);m.position.y+=Math.sin(t*2.2)*.004;m.material.opacity=kk;m.quaternion.copy(cam.quaternion)});
+ // 3D characters: s.chars=[[t0,t1,idx,[x,y,z],rotY,scale,[[tc,clip],...],{talk,props:[...]}]]
+ CH.forEach(c=>{c.root.visible=false});(s.chars||[]).forEach(([a,b,idx,pos,ry,sc,clipsTL,opt])=>{const c=CH[idx];if(!c||t<a||t>b)return;opt=opt||{};
+  const r=c.root;r.visible=true;r.position.set(...pos);r.rotation.set(0,ry*Math.PI/180,0);
+  const pop=Math.min(1,(t-a)/.35,(b-t)/.35);const ps=sc*(pop<1?(.6+.4*ease(pop)):1);r.scale.setScalar(ps);
+  let i=0;while(i<clipsTL.length-1&&clipsTL[i+1][0]<=t)i++;
+  c.mix.stopAllAction();const LOOP=/^(idle|talk_explain|phone_talk|phone_confused|clipboard_read|worry|head_scratch|wave|thinking)$/;
+  const setA=(e,w)=>{const cl=c.clips[e[1]];if(!cl||w<=0)return;const ac=c.mix.clipAction(cl);ac.play();let tt=t-e[0];tt=LOOP.test(e[1])?tt%cl.duration:Math.min(tt,cl.duration*.55);ac.time=Math.max(0,tt);ac.setEffectiveWeight(w)};
+  const cur=clipsTL[i],w=i>0?Math.min(1,(t-cur[0])/.35):1;setA(cur,w);if(i>0&&w<1)setA(clipsTL[i-1],1-w);c.mix.update(0);
+  const pr=opt.props||[];Object.entries(c.props).forEach(([n,o])=>o.visible=pr.includes(n));if(c.props.phone&&opt.phoneOff)c.props.phone.position.set(...opt.phoneOff);
+  if(c.mouth){const D=c.mouth.morphTargetDictionary,I=c.mouth.morphTargetInfluences;I.fill(0);let e=0;
+   if(opt.talk&&window.TIMING31){const f=Math.round(t*30),E=TIMING31.env;e=Math.max(E[f]||0,(E[f-1]||0)*.6,(E[f+1]||0)*.6)}
+   const ph=Math.sin(t*23)*.5+.5;if(e>0.05){if(D.AA!=null)I[D.AA]=Math.min(1,e*1.1)*(.6+.4*ph);if(D.OO!=null)I[D.OO]=e*(1-ph)*.5}else if(D.smile!=null)I[D.smile]=opt.mood==='worry'?0:.7;
+   if(opt.mood==='worry'&&D.sad!=null)I[D.sad]=1}
+  const bl=((t+idx*1.3)%3.4)<.12?.12:1;c.eyes.forEach(o=>{o.userData.s0=o.userData.s0||o.scale.clone();o.scale.set(o.userData.s0.x,o.userData.s0.y*bl,o.userData.s0.z)})});
  // camera
  const c=camAt(s.cam,t);cam.fov=c[7]||30;cam.updateProjectionMatrix();
  const dr=s.drift===0?0:(s.drift||1);const ph=t*.35;const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);const off=pos.clone().sub(tg);const d=off.length();
  off.applyAxisAngle(V(0,1,0),Math.sin(ph)*.03*dr);pos.copy(tg).add(off);pos.y+=Math.sin(ph*.7)*d*.01*dr;cam.position.copy(pos);cam.lookAt(tg);
- Object.values(SPR.st).forEach(m=>{if(m.visible)m.quaternion.copy(cam.quaternion)});
- COS.forEach(o=>{const [a,b,tgt,txt,dx,dy]=o.c;const vis=t>=a&&t<=b;[o.sp,o.ln,o.dot].forEach(q=>q.visible=vis);if(!vis)return;const k=Math.min(1,(t-a)/.35,(b-t)/.3);
+  COS.forEach(o=>{const [a,b,tgt,txt,dx,dy]=o.c;const vis=t>=a&&t<=b;[o.sp,o.ln,o.dot].forEach(q=>q.visible=vis);if(!vis)return;const k=Math.min(1,(t-a)/.35,(b-t)/.3);
   const p=V(...(typeof tgt=='string'?wp(...tgt.split(':')):tgt));const dist=cam.position.distanceTo(p);const sc=dist*Math.tan(cam.fov*Math.PI/360)*2*.06;
   const lp=p.clone().add(V(dx*dist*.25,dy*dist*.25,0).applyQuaternion(cam.quaternion));o.sp.position.copy(lp);o.sp.scale.set(sc*o.sp.userData.ar*k,sc,1);o.sp.material.opacity=k;
   o.ln.geometry.setFromPoints([p,lp]);o.ln.material.opacity=k;o.dot.position.copy(p);o.dot.scale.setScalar(dist*.006);o.dot.material.opacity=k});
