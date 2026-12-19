@@ -124,9 +124,9 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
  cam=new T.PerspectiveCamera(30,W/H,.01,30);return Object.keys(D)}
 /* ---------- helpers for shots ---------- */
 function wp(name,an){const o=D[name]||(P&&P.getObjectByName(name))||S.getObjectByName(name);if(!o)return[0,1,0];if(an){const a=o.getObjectByName(an);if(a)return wpos(a).toArray()}const b=new T.Box3().setFromObject(o);return b.getCenter(new T.Vector3()).toArray()}
-function makeCallout(txt,col){const c=document.createElement('canvas');c.width=1024;c.height=160;const x=c.getContext('2d');x.font='bold 76px Arial';const w=Math.min(1000,x.measureText(txt).width+80);
+function makeCallout(txt,col){const c=document.createElement('canvas');const x0=c.getContext('2d');x0.font='bold 76px Arial';const w=Math.ceil(x0.measureText(txt).width+80);c.width=w+8;c.height=160;const x=c.getContext('2d');x.font='bold 76px Arial';
  x.fillStyle='rgba(15,23,42,.92)';x.beginPath();x.roundRect(0,10,w,140,26);x.fill();x.fillStyle=col||'#facc15';x.fillRect(0,10,14,140);x.fillStyle='#fff';x.textBaseline='middle';x.fillText(txt,40,82);
- const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const sp=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true,depthTest:false}));sp.renderOrder=999;sp.center.set(0,.5);sp.userData.ar=1024/160;
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const sp=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true,depthTest:false}));sp.renderOrder=999;sp.center.set(0,.5);sp.userData.ar=c.width/160;sp.userData.wf=w/c.width;sp.userData.txt=txt;
  const ln=new T.Line(new T.BufferGeometry().setFromPoints([new T.Vector3(),new T.Vector3()]),new T.LineBasicMaterial({color:col||'#facc15',transparent:true,depthTest:false}));ln.renderOrder=998;
  const dot=new T.Mesh(new T.SphereGeometry(1,16,12),new T.MeshBasicMaterial({color:col||'#facc15',transparent:true,depthTest:false}));dot.renderOrder=998;S.add(sp,ln,dot);return{sp,ln,dot}}
 function camAt(keys,t){let i=0;while(i<keys.length-1&&keys[i+1][0]<=t)i++;const a=keys[i],b=keys[i+1];if(!b||t<=a[0])return a;const dur=Math.min(b[0]-a[0],b[8]||1.6),st=b[0]-dur;if(t<st)return a;const k=ease((t-st)/dur);return a.map((v,j)=>j==0?t:v+(b[j]-v)*k)}
@@ -135,9 +135,22 @@ function val(tl,t,d){let v=d;(tl||[]).forEach(([a,x])=>{if(t>=a)v=x});return v}
 let SEG=null,COS=[];
 function setSeg(seg){SEG=seg;COS.forEach(c=>S.remove(c.sp,c.ln,c.dot));COS=(seg.callouts||[]).map(c=>Object.assign(makeCallout(c[3],c[6]),{c}));cam.aspect=W/H;cam.updateProjectionMatrix()}
 function busPt(u){return BUS.curve.getPointAt(Math.max(0,Math.min(1,u)))}
-function placeTag(s,p,dist,txt,col,bg){s.visible=true;drawLabel(s,txt,col,bg);const sc=dist*Math.tan(cam.fov*Math.PI/360)*2*.045;s.scale.set(sc*s.userData.ar,sc,1);s.position.copy(p)}
+const AUD=[];
+function fitScreen(pos,sw,sh,left,tag){ // keep a label (world size sw x sh) fully inside the frame
+ const v=pos.clone().project(cam);const d=pos.clone().sub(cam.position).dot(cam.getWorldDirection(new T.Vector3()));const hy=d*Math.tan(cam.fov*Math.PI/360),hx=hy*cam.aspect;
+ const ww=sw/hx,hh=sh/hy,m=.965;let x0=left?v.x:v.x-ww/2,x1=x0+ww;
+ const out=()=>(x1>1||x0<-1||v.y+hh/2>1||v.y-hh/2<-1)&&d>0;
+ if(window.NOCLAMP31){if(window.AUDIT31&&out())AUD.push(tag);return pos}
+ if(x1>m){v.x-=x1-m;x0-=x1-m;x1=m}if(x0<-m){const dd=-m-x0;v.x+=dd;x0+=dd;x1+=dd}if(v.y+hh/2>m)v.y=m-hh/2;if(v.y-hh/2<-m)v.y=-m+hh/2;
+ if(window.AUDIT31&&out())AUD.push(tag);return v.unproject(cam)}
+function placeTag(s,p,dist,txt,col,bg,mode){s.visible=true;drawLabel(s,txt,col,bg);const sc=dist*Math.tan(cam.fov*Math.PI/360)*2*.045;s.scale.set(sc*s.userData.ar,sc,1);
+ if(mode==='tag'){const v=p.clone().project(cam);if(Math.abs(v.x)>.98||Math.abs(v.y)>.98||v.z>1){s.visible=false;return}s.position.copy(fitScreen(p,sc*s.userData.ar*.97,sc*.9,false,'tag:'+txt))}else s.position.copy(p)}
 function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
  door.rotation.y=-1.95*ramp(s.door||[[0,1]],t);S.updateMatrixWorld(true);
+ // camera
+ const c=camAt(s.cam,t);cam.fov=c[7]||30;cam.updateProjectionMatrix();
+ const dr=s.drift===0?0:(s.drift||1);const ph=t*.35;const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);const off=pos.clone().sub(tg);const d=off.length();
+ off.applyAxisAngle(V(0,1,0),Math.sin(ph)*.03*dr);pos.copy(tg).add(off);pos.y+=Math.sin(ph*.7)*d*.01*dr;cam.position.copy(pos);cam.lookAt(tg);cam.updateMatrixWorld();
  // displays
  updDisplay('meter',st.lcd||{lines:['230.5 V','15.2 A','50.0 Hz']});updDisplay('vfd',st.vfd==null?'35.0':st.vfd);updDisplay('pv',st.pv==null?85:st.pv);updDisplay('sv',st.sv==null?90:st.sv);
  updDisplay('hmi',st.hmi||{title:'LINE 1',rows:[['Temperature','85 °C']]});
@@ -155,7 +168,7 @@ function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
  // device glow + tags
  Object.entries(FX.glow).forEach(([n,g])=>{const on=(st.lit||[]).includes(n);g.visible=on;if(on){const p=V(...wp(n));g.position.copy(p).add(V(0,0,.02));const d=cam.position.distanceTo(p);g.scale.setScalar(.16*(1+.08*Math.sin(t*8)));g.material.color.set(st.litCol||'#22c55e');g.material.opacity=.55}});
  const dim=st.dim||[];
- Object.entries(FX.tags).forEach(([n,sp])=>{const txt=(st.tags||{})[n];if(!txt){sp.visible=false;return}const p=V(...wp(n));const b=new T.Box3().setFromObject(D[n]);p.y=b.max.y+.022;placeTag(sp,p,cam.position.distanceTo(p),txt,dim.includes(n)?'#64748b':(st.tagCol||'#facc15'),dim.includes(n)?'rgba(30,41,59,.7)':null)});
+ Object.entries(FX.tags).forEach(([n,sp])=>{const txt=(st.tags||{})[n];if(!txt){sp.visible=false;return}const p=V(...wp(n));const b=new T.Box3().setFromObject(D[n]);p.y=b.max.y+.022;placeTag(sp,p,cam.position.distanceTo(p),txt,dim.includes(n)?'#64748b':(st.tagCol||'#facc15'),dim.includes(n)?'rgba(30,41,59,.7)':null,'tag')});
  // packets on the bus: st.pk=[[t0,dur,label,col,dir,u0,u1]]
  let pi=0;(s.packets||[]).forEach(([a,d,lab,col,u0,u1])=>{if(t<a||t>a+d+.3||pi>=FX.pk.length)return;const k=Math.min(1,(t-a)/d);const uu=(typeof u0=='string'?BUSU[u0]:u0)+((typeof u1=='string'?BUSU[u1]:u1)-(typeof u0=='string'?BUSU[u0]:u0))*ease(k);
   const p=busPt(uu).add(V(0,.018,.012));placeTag(FX.pk[pi],p,cam.position.distanceTo(p),lab,col);FX.pk[pi].material.opacity=t>a+d?Math.max(0,1-(t-a-d)/.3):1;pi++});
@@ -193,14 +206,15 @@ function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
    const ph=Math.sin(t*23)*.5+.5;if(e>0.05){if(D.AA!=null)I[D.AA]=Math.min(1,e*1.1)*(.6+.4*ph);if(D.OO!=null)I[D.OO]=e*(1-ph)*.5}else if(D.smile!=null)I[D.smile]=opt.mood==='worry'?0:.7;
    if(opt.mood==='worry'&&D.sad!=null)I[D.sad]=1}
   const bl=((t+idx*1.3)%3.4)<.12?.12:1;c.eyes.forEach(o=>{o.userData.s0=o.userData.s0||o.scale.clone();o.scale.set(o.userData.s0.x,o.userData.s0.y*bl,o.userData.s0.z)})});
- // camera
- const c=camAt(s.cam,t);cam.fov=c[7]||30;cam.updateProjectionMatrix();
- const dr=s.drift===0?0:(s.drift||1);const ph=t*.35;const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);const off=pos.clone().sub(tg);const d=off.length();
- off.applyAxisAngle(V(0,1,0),Math.sin(ph)*.03*dr);pos.copy(tg).add(off);pos.y+=Math.sin(ph*.7)*d*.01*dr;cam.position.copy(pos);cam.lookAt(tg);
-  COS.forEach(o=>{const [a,b,tgt,txt,dx,dy]=o.c;const vis=t>=a&&t<=b;[o.sp,o.ln,o.dot].forEach(q=>q.visible=vis);if(!vis)return;const k=Math.min(1,(t-a)/.35,(b-t)/.3);
+  const BX=[];COS.forEach(o=>{const [a,b,tgt,txt,dx,dy]=o.c;const vis=t>=a&&t<=b;[o.sp,o.ln,o.dot].forEach(q=>q.visible=vis);if(!vis)return;const k=Math.min(1,(t-a)/.35,(b-t)/.3);
   const p=V(...(typeof tgt=='string'?wp(...tgt.split(':')):tgt));const dist=cam.position.distanceTo(p);const sc=dist*Math.tan(cam.fov*Math.PI/360)*2*.06;
-  const lp=p.clone().add(V(dx*dist*.25,dy*dist*.25,0).applyQuaternion(cam.quaternion));o.sp.position.copy(lp);o.sp.scale.set(sc*o.sp.userData.ar*k,sc,1);o.sp.material.opacity=k;
-  o.ln.geometry.setFromPoints([p,lp]);o.ln.material.opacity=k;o.dot.position.copy(p);o.dot.scale.setScalar(dist*.006);o.dot.material.opacity=k});
- R.render(S,cam);return R.domElement.toDataURL('image/jpeg',.9)}
-window.R31={init,setSeg,frame,wp,get cam(){return cam},get BUSU(){return BUSU}};
+  const sw=sc*o.sp.userData.ar*o.sp.userData.wf,sh=sc*.9;const lp=fitScreen(p.clone().add(V(dx*dist*.25,dy*dist*.25,0).applyQuaternion(cam.quaternion)),sw,sh,true,'callout:'+o.sp.userData.txt);
+  const v=lp.clone().project(cam);const d=lp.clone().sub(cam.position).dot(cam.getWorldDirection(new T.Vector3()));const hy=d*Math.tan(cam.fov*Math.PI/360),hx=hy*cam.aspect;
+  BX.push({o,p,k,sc,v,ww:sw/hx,hh:sh/hy,a});o.dot.position.copy(p);o.dot.scale.setScalar(dist*.006);o.dot.material.opacity=k;o.sp.material.opacity=k;o.ln.material.opacity=k;o.sp.scale.set(sc*o.sp.userData.ar*k,sc,1)});
+  // keep labels from overlapping: older labels stay, newer ones move down (or up near the bottom)
+  BX.sort((p,q)=>p.a-q.a);for(let i=0;i<BX.length;i++){const B=BX[i];for(let it=0;it<8;it++){let hit=null;for(let j=0;j<i;j++){const C=BX[j];if(B.v.x<C.v.x+C.ww&&C.v.x<B.v.x+B.ww&&Math.abs(B.v.y-C.v.y)<(B.hh+C.hh)/2+.01){hit=C;break}}
+   if(!hit)break;let ny=hit.v.y-(B.hh+hit.hh)/2-.015;if(ny-B.hh/2<-.965)ny=hit.v.y+(B.hh+hit.hh)/2+.015;B.v.y=ny}}
+  BX.forEach(B=>{const lp=B.v.clone().unproject(cam);B.o.sp.position.copy(lp);B.o.ln.geometry.setFromPoints([B.p,lp])});
+ if(window.NORENDER31)return null;R.render(S,cam);return R.domElement.toDataURL('image/jpeg',.9)}
+window.R31={init,setSeg,frame,wp,AUD,get cam(){return cam},get BUSU(){return BUSU}};
 })();
