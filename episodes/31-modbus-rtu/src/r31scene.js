@@ -55,11 +55,24 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
  setupDisplay('hmi',D.hmi.getObjectByName('screen'),640,400,hmiDraw);
  S.updateMatrixWorld(true);
  // ---- RS-485 bus: PLC COM2 -> meter A/B -> VFD 485 -> terminal strip -> door -> TC ----
- const pA=anc('plc','t_485p'),mA=anc('meter','t_A'),vA=anc('vfd','t_485p');
+ // RS-485 terminals: two-core (D+/A white, D-/B blue) into each device's 485 terminals; cable splits ~25 mm below
+ const P1=anc('plc','t_485p'),P2=anc('plc','t_485n'),M1=anc('meter','t_A'),M2=anc('meter','t_B'),V1=anc('vfd','t_485p'),V2=anc('vfd','t_485n');
+ // PLC: add a visible RS-485 terminal block (D+ D- SG) at the PLC's 485 port
+ {const c=document.createElement('canvas');c.width=256;c.height=96;const x=c.getContext('2d');x.fillStyle='#1f7a3a';x.fillRect(0,0,256,96);x.fillStyle='#fff';x.font='bold 30px Arial';x.textAlign='center';x.fillText('D+',48,34);x.fillText('D-',128,34);x.fillText('SG',208,34);
+  x.font='bold 22px Arial';x.fillText('RS-485',128,82);const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;
+  const mid=P1.clone().lerp(P2,.5).add(V(.0025,0,0));const mats=[SM('#1f7a3a',0,.6),SM('#1f7a3a',0,.6),SM('#1f7a3a',0,.6),SM('#1f7a3a',0,.6),new T.MeshStandardMaterial({map:tx,roughness:.6}),SM('#1f7a3a',0,.6)];
+  const tb=new T.Mesh(new T.BoxGeometry(.017,.011,.007),mats);tb.position.copy(mid).add(V(0,.0,.0035));S.add(tb);
+  [P1,P2,P2.clone().add(P2.clone().sub(P1))].forEach(p=>{const sc=new T.Mesh(new T.CylinderGeometry(.0015,.0015,.002,12),SM('#c9ced4',.9,.3));sc.rotation.x=Math.PI/2;sc.position.copy(p).add(V(0,.0035,.0075));S.add(sc)})}
+ const split=(a,b,dy,dz)=>a.clone().lerp(b,.5).add(V(0,dy,dz));
+ const pA=split(P1,P2,-.026,.022),mA=split(M1,M2,-.03,.022),vA=split(V1,V2,-.03,.022);
+ FX.cores=[];const core=(from,to,col,key)=>{const c=new T.CatmullRomCurve3([from,from.clone().lerp(to,.5).add(V(0,0,.008)),to.clone().add(V(0,-.004,.006)),to.clone().add(V(0,0,.002))]);const m=new T.Mesh(new T.TubeGeometry(c,24,.0011,8),SM(col,0,.5));S.add(m);FX.cores.push({m,key})};
+ [[P1,'#f2f2f2'],[P2,'#2f6fc0']].forEach(([p,c])=>core(pA,p,c,'plc'));[[M1,'#f2f2f2'],[M2,'#2f6fc0']].forEach(([p,c])=>core(mA,p,c,'meter'));[[V1,'#f2f2f2'],[V2,'#2f6fc0']].forEach(([p,c])=>core(vA,p,c,'vfd'));
  const yd=.6+.221;
- BUSPTS=[pA,V(pA.x,pA.y,pA.z+.02),V(pA.x+.01,.6+.40,pA.z+.03),V(mA.x,.6+.40,mA.z+.03),V(mA.x,mA.y+.01,mA.z+.02),mA,
-  V(mA.x+.01,mA.y-.01,mA.z+.03),V(mA.x+.03,yd,mA.z+.04),V(vA.x-.02,yd,vA.z+.04),V(vA.x,vA.y-.01,vA.z+.03),vA,
-  V(vA.x+.01,vA.y-.03,vA.z+.04),V(vA.x-.01,yd-.005,vA.z+.03),V(.05,.6+.205,-.06),V(-.15,.6+.205,-.06),V(-.24,.6+.19,-.04)];
+ {const DZ=-.078,D1=.6+.389,D2=.6+.221,xv=mA.x-.047;
+ BUSPTS=[pA,V(pA.x,pA.y-.008,pA.z-.004),V(pA.x+.004,D1+.004,DZ+.02),V(pA.x+.012,D1,DZ),V(xv-.01,D1,DZ),V(xv,D1-.01,DZ),V(xv,D2+.012,DZ),V(xv+.01,D2,DZ),
+  V(mA.x-.006,D2,DZ),V(mA.x-.002,D2+.008,DZ+.03),mA,V(mA.x+.004,D2+.008,DZ+.03),V(mA.x+.01,D2,DZ),
+  V(vA.x-.008,D2,DZ),V(vA.x-.003,D2+.008,DZ+.03),vA,V(vA.x+.003,D2+.008,DZ+.03),V(vA.x+.01,D2-.002,DZ),
+  V(vA.x+.03,D2-.004,DZ),V(-.2,D2-.004,DZ),V(-.24,D2-.01,DZ+.01),V(-.255,.6+.19,-.04)];}
  const busCurve=new T.CatmullRomCurve3(BUSPTS,false,'centripetal');
  const bm=new T.MeshStandardMaterial({color:'#6b4fa3',roughness:.45});BUS={curve:busCurve,mesh:new T.Mesh(new T.TubeGeometry(busCurve,260,.0028,10),bm),mat:bm};BUS.mesh.castShadow=true;S.add(BUS.mesh);WG.bus={mats:[bm],objs:[BUS.mesh]};
  // u of each device along the bus
@@ -128,9 +141,12 @@ function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
  // displays
  updDisplay('meter',st.lcd||{lines:['230.5 V','15.2 A','50.0 Hz']});updDisplay('vfd',st.vfd==null?'35.0':st.vfd);updDisplay('pv',st.pv==null?85:st.pv);updDisplay('sv',st.sv==null?90:st.sv);
  updDisplay('hmi',st.hmi||{title:'LINE 1',rows:[['Temperature','85 °C']]});
+ // cable build (RS-485 bus is drawn when communication is introduced)
+ {const k=SEG.build?ramp(SEG.build,t):1;const g=BUS.mesh.geometry;const n=g.index.count;g.setDrawRange(0,Math.floor(n*k/60)*60);BUS.mesh.visible=k>0.002;
+  FX.cores.forEach(c=>c.m.visible=k>=(BUSU[c.key]||0)+(c.key==='plc'?0.002:0));BUS.build=k}
  // TC drop cable: from bus end to TC rear A/B (door moves)
  {const a=BUSPTS[BUSPTS.length-1],b=anc('tc','t_A');const k=Math.round(door.rotation.y*100);if(BUS.k!==k){BUS.k=k;if(BUS.tc){S.remove(BUS.tc);BUS.tc.geometry.dispose()}
-  const hinge=V(-.285,.6+.19,.09);const c=new T.CatmullRomCurve3([a,hinge,b.clone().add(V(0,-.02,-.03)),b],false,'centripetal');BUS.tc=new T.Mesh(new T.TubeGeometry(c,60,.0026,8),BUS.tcMat);S.add(BUS.tc);BUS.tcCurve=c}}
+  const hinge=V(-.285,.6+.19,.09);const c=new T.CatmullRomCurve3([a,hinge,b.clone().add(V(0,-.02,-.03)),b],false,'centripetal');BUS.tc=new T.Mesh(new T.TubeGeometry(c,60,.0026,8),BUS.tcMat);S.add(BUS.tc);BUS.tcCurve=c}BUS.tc.visible=BUS.build>=.999}
  // glow groups
  Object.values(WG).forEach(g=>g.mats.forEach(m=>{m.emissive=new T.Color('#000');m.emissiveIntensity=0}));
  (s.glow||[]).forEach(([a,b,names,col])=>{if(t<a||t>b)return;const k=Math.min(1,(t-a)/.4,(b-t)/.4)*(.65+.35*Math.sin(t*7));names.forEach(n=>(WG[n]||{mats:[]}).mats.forEach(m=>{m.emissive=new T.Color(col||'#38bdf8');m.emissiveIntensity=2.2*k}))});
