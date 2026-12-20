@@ -8,12 +8,13 @@ const p=await b.newPage({viewport:{width:W,height:H}});p.on('pageerror',e=>conso
 await p.goto('file://'+path.resolve(HTML));await p.waitForFunction(()=>window.EP28G_READY,null,{timeout:120000});
 await p.evaluate(()=>window.EP28G_READY);
 const glbs=fs.readdirSync(A).filter(f=>f.endsWith('.glb')).map(f=>[f.replace('.glb',''),fs.readFileSync(A+'/'+f).toString('base64')]);
-const st=process.env.STICK||'/home/claude/work5/stickman-v5.glb';if(fs.existsSync(st)){const b64=fs.readFileSync(st).toString('base64');glbs.push(['stickman',b64],['stickman2',b64])}
+if(fs.existsSync(A+'/v4'))fs.readdirSync(A+'/v4').filter(f=>f.endsWith('.glb')).forEach(f=>glbs.push(['v4_'+f.replace('.glb','').replace(/-/g,'_'),fs.readFileSync(A+'/v4/'+f).toString('base64')]));
+const st=process.env.STICK||'/none';if(fs.existsSync(st)){const b64=fs.readFileSync(st).toString('base64');glbs.push(['stickman',b64],['stickman2',b64])}
 await p.evaluate(async G=>{const L=new GLTFLoaderX();for(const [n,b64] of G){const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0)).buffer;const g=await new Promise((res,rej)=>L.parse(bin,'',res,rej));const sc=g.scene;sc.userData.animations=g.animations;window.EP28G['m31_'+n]=sc}},glbs);
 const tl=fs.existsSync(SRC+'/timing.json')?fs.readFileSync(SRC+'/timing.json','utf8'):'null';await p.evaluate(t=>{window.TIMING31=JSON.parse(t)},tl);
-await p.addScriptTag({path:SRC+'/r31scene.js'});await p.addScriptTag({path:SRC+'/shots31.js'});
+await p.addScriptTag({path:SRC+'/r31scene.js'});await p.addScriptTag({path:SRC+'/loc31.js'});await p.addScriptTag({path:SRC+'/shots31.js'});await p.addScriptTag({path:SRC+'/shots31v4.js'});
 await p.evaluate(([w,h])=>R31.init(w,h),[W,H]);
-const seg=await p.evaluate(s=>{const S=SHOTS31(R31.wp)[s];R31.setSeg(S);return {t0:S.t0,t1:S.t1}},SEG);
+const seg=await p.evaluate(s=>{const S=(window.SHOTS31V4||SHOTS31)(R31.wp)[s];R31.setSeg(S);return {t0:S.t0,t1:S.t1}},SEG);
 const save=(f,d)=>fs.writeFileSync(f,Buffer.from(d.split(',')[1],'base64'));
 if(MODE==='stills'){for(const t of R){await p.evaluate(t=>{for(let k=20;k>0;k--)R31.frame(t-k/30)},+t);const d=await p.evaluate(t=>R31.frame(t),+t);save(`${OUT}/${SEG}-${t}.jpg`,d)}}
 else{const N=Math.round((seg.t1-seg.t0)*30);const n0=+(R[0]||0),n1=Math.min(+(R[1]||N),N);

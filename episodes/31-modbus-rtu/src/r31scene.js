@@ -1,7 +1,7 @@
 /* EP31 Modbus RTU 3D scene. EP29 ChatGPT panel + EP31 ChatGPT devices (plc31, analog card, energy meter, VFD on the plate;
    temperature controller + HMI on the door), RS-485 daisy chain, packets, bit train, register drawers, byte blocks, stickman cut-outs. */
 (function(){
-const T=THREE;let CH=[],R,S,cam,W=1920,H=1080,P,door,D={},WG={},FX={},BUS=null,BUSPTS=[],BUSU={},SPR={};
+const T=THREE;let KEY,CH=[],R,S,cam,W=1920,H=1080,P,door,D={},WG={},FX={},BUS=null,BUSPTS=[],BUSU={},SPR={};
 const ease=x=>x<=0?0:x>=1?1:x*x*(3-2*x);const V=(x,y,z)=>new T.Vector3(x,y,z);
 function env(r){const pm=new T.PMREMGenerator(r),es=new T.Scene();es.add(new T.Mesh(new T.SphereGeometry(20,32,16),new T.MeshBasicMaterial({side:T.BackSide,color:'#b9c3cf'})));
  [[0,8,0,10,4],[6,3,4,3,3],[-6,4,2,3,3]].forEach(([x,y,z,w,h])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:'#fff',side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)});return pm.fromScene(es,.03).texture}
@@ -12,8 +12,9 @@ function anc(dev,n){const a=D[dev].getObjectByName(n);return a?wpos(a):wpos(D[de
 function canvasTex(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.flipY=false;return{c,x:c.getContext('2d'),t,last:null}}
 function textSprite(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const s=new T.Sprite(new T.SpriteMaterial({map:t,transparent:true,depthTest:false}));s.renderOrder=990;s.userData={c,x:c.getContext('2d'),t,last:null,ar:w/h};S.add(s);return s}
 function drawLabel(s,txt,col,bg){const u=s.userData,key=txt+col+bg;if(u.last===key)return;u.last=key;const x=u.x,w=u.c.width,h=u.c.height;x.clearRect(0,0,w,h);
- x.fillStyle=bg||'rgba(15,23,42,.92)';x.beginPath();x.roundRect(4,4,w-8,h-8,h*.18);x.fill();x.strokeStyle=col||'#facc15';x.lineWidth=h*.06;x.stroke();
- x.fillStyle='#fff';x.font=`bold ${Math.round(h*.5)}px Arial`;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,w/2,h/2+2);u.t.needsUpdate=true}
+ x.font=`bold ${Math.round(h*.5)}px Arial`;const bw=w>300?Math.min(w-8,x.measureText(txt).width+h*.7):w-8;const x0=(w-bw)/2;
+ x.fillStyle=bg||'rgba(15,23,42,.92)';x.beginPath();x.roundRect(x0,4,bw,h-8,h*.18);x.fill();x.strokeStyle=col||'#facc15';x.lineWidth=h*.06;x.stroke();
+ x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,w/2,h/2+2,w-h*.4);u.t.needsUpdate=true}
 /* ---------- displays ---------- */
 const DISP={};
 function setupDisplay(key,mesh,w,h,draw){if(!mesh)return;const ct=canvasTex(w,h);mesh.material=new T.MeshBasicMaterial({map:ct.t,toneMapped:false});DISP[key]={ct,draw}}
@@ -27,7 +28,7 @@ function hmiDraw(x,w,h,v){x.fillStyle='#0b1220';x.fillRect(0,0,w,h);x.fillStyle=
 function tube(name,pts,col,r,closed){const m=new T.MeshStandardMaterial({color:col,roughness:.5});const c=new T.CatmullRomCurve3(pts,false,'centripetal');const g=new T.Mesh(new T.TubeGeometry(c,Math.max(16,pts.length*12),r||.0016,8),m);g.castShadow=true;S.add(g);(WG[name]=WG[name]||{mats:[],objs:[]});WG[name].mats.push(m);WG[name].objs.push(g);return{g,c}}
 function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.12;R.outputColorSpace=T.SRGBColorSpace;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
  S=new T.Scene();S.background=new T.Color('#141c2b');S.environment=env(R);S.environmentIntensity=.75;S.fog=new T.Fog('#141c2b',5,11);
- S.add(new T.HemisphereLight('#fff','#6b7686',.6));const key=new T.DirectionalLight('#fff6ea',2.1);key.position.set(1.6,3,2.6);key.castShadow=true;key.shadow.mapSize.set(1536,1536);key.shadow.bias=-.0004;key.shadow.normalBias=.01;['left','bottom'].forEach(k=>key.shadow.camera[k]=-1.6);['right','top'].forEach(k=>key.shadow.camera[k]=1.6);key.shadow.camera.near=.5;key.shadow.camera.far=8;S.add(key);
+ S.add(new T.HemisphereLight('#fff','#6b7686',.6));const key=new T.DirectionalLight('#fff6ea',2.1);key.position.set(1.6,3,2.6);key.castShadow=true;key.shadow.mapSize.set(1536,1536);key.shadow.bias=-.0004;key.shadow.normalBias=.01;['left','bottom'].forEach(k=>key.shadow.camera[k]=-1.6);['right','top'].forEach(k=>key.shadow.camera[k]=1.6);key.shadow.camera.near=.5;key.shadow.camera.far=8;S.add(key);KEY=key;S.add(key.target);
  const rim=new T.DirectionalLight('#cfe0ff',.7);rim.position.set(-2,2,-1.5);S.add(rim);
  const wall=new T.Mesh(new T.PlaneGeometry(14,6),SM('#2a3447',0,.9));wall.position.set(0,3,-.13);wall.receiveShadow=true;S.add(wall);
  const fl=new T.Mesh(new T.PlaneGeometry(14,8),SM('#3a4352',.1,.6));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;S.add(fl);
@@ -121,7 +122,7 @@ function init(w,h){W=w;H=h;R=new T.WebGLRenderer({antialias:true,preserveDrawing
   CH.push({root,mix,clips,mouth,eyes,props})});
  // phone scene area (white room to the left)
  {const g=new T.Group();g.position.set(-3.2,0,0);S.add(g);const wm=SM('#f4f1ea',0,.95);const bw=new T.Mesh(new T.PlaneGeometry(3,2.4),wm);bw.position.set(0,1.2,-.1);g.add(bw);D.room2=g}
- cam=new T.PerspectiveCamera(30,W/H,.01,30);return Object.keys(D)}
+ cam=new T.PerspectiveCamera(30,W/H,.005,60);window.R31I=I;if(window.LOC31)LOC31.init();return Object.keys(D)}
 /* ---------- helpers for shots ---------- */
 function wp(name,an){const o=D[name]||(P&&P.getObjectByName(name))||S.getObjectByName(name);if(!o)return[0,1,0];if(an){const a=o.getObjectByName(an);if(a)return wpos(a).toArray()}const b=new T.Box3().setFromObject(o);return b.getCenter(new T.Vector3()).toArray()}
 function makeCallout(txt,col){const c=document.createElement('canvas');const x0=c.getContext('2d');x0.font='bold 76px Arial';const w=Math.ceil(x0.measureText(txt).width+80);c.width=w+8;c.height=160;const x=c.getContext('2d');x.font='bold 76px Arial';
@@ -215,6 +216,8 @@ function frame(t){const s=SEG;const st=Object.assign({},val(s.state,t,{}));
   BX.sort((p,q)=>p.a-q.a);for(let i=0;i<BX.length;i++){const B=BX[i];for(let it=0;it<8;it++){let hit=null;for(let j=0;j<i;j++){const C=BX[j];if(B.v.x<C.v.x+C.ww&&C.v.x<B.v.x+B.ww&&Math.abs(B.v.y-C.v.y)<(B.hh+C.hh)/2+.01){hit=C;break}}
    if(!hit)break;let ny=hit.v.y-(B.hh+hit.hh)/2-.015;if(ny-B.hh/2<-.965)ny=hit.v.y+(B.hh+hit.hh)/2+.015;B.v.y=ny}}
   BX.forEach(B=>{const lp=B.v.clone().unproject(cam);B.o.sp.position.copy(lp);B.o.ln.geometry.setFromPoints([B.p,lp])});
- if(window.NORENDER31)return null;R.render(S,cam);return R.domElement.toDataURL('image/jpeg',.9)}
+ if(window.LOC31)LOC31.frame(t,s,st);
+ if(window.NORENDER31)return null;R.render(S,cam);if(window.LOC31)LOC31.hud(R,t,s);return R.domElement.toDataURL('image/jpeg',.9)}
+const I={get S(){return S},get cam(){return cam},get KEY(){return KEY},get R(){return R},D,FX,DISP,setupDisplay,updDisplay,canvasTex,textSprite,placeTag,drawLabel,lcdDraw,hmiDraw,segDraw,SM,V,ease,ramp,val,tube,WG,fitScreen,wpos};
 window.R31={init,setSeg,frame,wp,AUD,get cam(){return cam},get BUSU(){return BUSU}};
 })();
