@@ -1,0 +1,233 @@
+Night shift. Conveyor line-la oru remote I O module burn aayiduchu.
+
+Maintenance team store-la irundhu adhe model spare eduththu maaththuraanga.
+
+Wiring correct. Power correct. Pazhaya module-la irundha adhe IP address-ai pudhu module-la set panraanga.
+
+<short pause>
+
+Aanaa PLC-la red light. Bus fault. Line start aagala.
+
+<long pause>
+
+Adhe model. Adhe IP. Apram yen pesala?
+
+Indha kelvikku answer, Profinet eppadi vela seiyudhu-nu puriyumbodhu dhaan kidaikkum.
+
+<long pause>
+
+Siemens PLC use panra plant-la, PLC-yum remote I O-vum, drive-um, HMI-yum pesuradhu perumbaalum Profinet-la dhaan.
+
+Profinet-um Ethernet cable-la dhaan pogudhu. Hundred megabit speed. Switch, RJ forty five connector, ellaam irukku.
+
+Aanaa Ethernet-la pogura ellaa protocol-um orey maadhiri vela seiyaadhu.
+
+<short pause>
+
+Profinet-la mukkiyamaana vishayam, I O data-vai fixed time-la, thirumba thirumba anuppuradhu.
+
+<long pause>
+
+Oru packing machine-ai nenachukkonga.
+
+Conveyor-la product varudhu. Sensor detect pannudhu. PLC cylinder-ai push pannanum.
+
+Sensor signal PLC-kku late-aa pochunaa, product pushed aagaamale poyidum.
+
+Late-aa pogaama irukka, eppo pogum-nu munnaadiye theriyanum.
+
+<short pause>
+
+Adhanaala Profinet-la ovvoru device-kkum oru update time set pannuvom. Udhaaranamaa, two milliseconds.
+
+Ovvoru two milliseconds-kkum, remote I O module, ellaa sensor input-aiyum PLC-kku anuppum. PLC, ellaa output-aiyum module-kku anuppum.
+
+Yaarum kekka vendaam. Clock maadhiri, thaanaagave nadakkum.
+
+<long pause>
+
+Indha network-la moonu role irukku.
+
+PLC, I O controller. Data-vai control pannum.
+
+Remote I O, drive, valve terminal maadhiri device ellaam, I O device.
+
+Programming laptop, HMI maadhiri, paakkura, diagnose panra device, I O supervisor.
+
+<long pause>
+
+Ippo, PLC endha device-kitta pesanum-nu eppadi therinjukkum?
+
+Inga dhaan Profinet vera maadhiri.
+
+Ovvoru device-kkum oru name irukku. Device name.
+
+Udhaaranamaa, conveyor I O one. Packing drive. Filler valve.
+
+<short pause>
+
+TIA Portal project-la, PLC-kku solli vaippom. Conveyor I O one-nu oru device irukku. Adhoda IP address idhu.
+
+<short pause>
+
+PLC on aanadhum, network-la keppadhu IP illa. Name-ai vechu dhaan thedum.
+
+Conveyor I O one yaaru?
+
+Andha name irukkura device, naan dhaan-nu reply pannum.
+
+Appo dhaan PLC adhukku IP address-ai kudukkum. Cyclic data aarambikkum.
+
+<long pause>
+
+Ippo aarambathula paarththa night shift prachanai.
+
+Pudhu spare module store-la irundhu vandhadhu. Adhukku device name kidaiyaadhu. Blank.
+
+Maintenance team IP mattum set pannaanga. Aanaa PLC IP-ai thedala. Conveyor I O one-nu name-ai thedudhu.
+
+Andha name-oda yaarum reply pannala. Adhanaala bus fault.
+
+<short pause>
+
+Solution simple.
+
+TIA Portal-la online poyi, andha module-kku conveyor I O one-nu device name assign pannanum.
+
+Name assign pannadhum, PLC thaanaagave IP kudukkum. Red light green aagum. Line start aagum.
+
+<short pause>
+
+Field-la indha mistake romba common. Profinet device-ai maaththinaa, muthalla device name-ai check pannunga.
+
+<long pause>
+
+Rendu device-kku orey name kuduththaa enna aagum?
+
+Moonu drive-kku orey name. PLC confuse aagum. Communication maari maari varum, pogum.
+
+Ovvoru name-um network-la unique-aa irukkanum. Name-la space, capital letter, special character vendaam. Small letters-um, hyphen-um podhum.
+
+<long pause>
+
+Innonnu mukkiyamaana file. G S D M L file.
+
+Pudhu brand drive-ai Siemens PLC-la serkkanum-naa, TIA Portal-kku andha drive-ai theriyaadhu.
+
+Drive company oru G S D M L file kudukkum. Adhula andha device-la enna modules irukku, evvalavu data, enna settings, ellaam irukkum.
+
+Andha file-ai TIA Portal-la install pannaa, hardware catalog-la andha drive varum. Drag panni network-la podalaam.
+
+<short pause>
+
+Firmware version-um match aaganum. Pazhaya G S D M L, pudhu firmware-na, configuration error varalaam.
+
+<long pause>
+
+Device-ai serththadhum, adhoda data PLC address-la varum.
+
+Remote I O-la oru sixteen channel input card irundhaa, adhu I zero point zero-lendhu varalaam. Program-la andha address-ai use pannuvom.
+
+Drive-la speed setpoint, Q W two fifty six maadhiri output word-la pogum.
+
+<short pause>
+
+Modbus-la register number kudukkuravum, address offset paakkuravum vendaam. TIA Portal address-ai neradiyaa kaattum.
+
+<long pause>
+
+Wiring eppadi?
+
+Profinet device-la perumbaalum rendu port irukkum. Ulla oru chinna switch irukku.
+
+Adhanaala PLC-lendhu device one, device one-lendhu device two, apram device three-nu line-aa podalaam. Ovvoru device-kkum thani switch vaanga vendaam.
+
+Star maadhiri switch vechum podalaam. Kooda ring-aa-vum podalaam.
+
+<short pause>
+
+Cable, industrial Profinet cable. Green colour. Shield irukku. Motor power cable-oda serththu podaama, thani tray-la podunga.
+
+<long pause>
+
+Device-kku prachanai vandhaa enna nadakkum?
+
+PLC ovvoru update time-kkum data edhirpaarkkum. Konja cycles thodarndhu data varalaina, udhaaranamaa moonu cycle, PLC andha device fail-nu mark pannum.
+
+Output-ai safe state-kku kondu pogum. Diagnostic buffer-la endha device, eppo-nu record aagum.
+
+<short pause>
+
+Profinet device innum detail-aa sollum. Endha channel-la wire break, endha channel-la short circuit-nu kooda.
+
+Troubleshooting-la idhu romba help pannum.
+
+<long pause>
+
+Field-la Profinet prachanai vandhaa, indha order-la check pannunga.
+
+Onnu. Port link LED eriyudhaa.
+
+Rendu. Device name correct-aa, unique-aa.
+
+Moonu. IP subnet match aagudhaa.
+
+Naalu. G S D M L, firmware version match aagudhaa.
+
+Anju. Diagnostic buffer-la enna error.
+
+<long pause>
+
+Summary.
+
+Profinet, Ethernet-la ovvoru update time-kkum I O data anuppum.
+
+PLC, I O controller. Remote I O, drive, I O device.
+
+PLC device-ai name vechu dhaan kandupidikkum. Device-ai maaththinaa, name assign pannanum.
+
+Pudhu brand device-kku G S D M L file.
+
+Data neradiyaa I, Q address-la varum.
+
+<long pause>
+
+Ippo ungalukku oru kelvi.
+
+Oru bottling line-la anju drive, Profinet-la irukku. Ellaa device name-um correct. Ellaam work aagudhu.
+
+Oru drive-oda pazhaya model-ukku badhilaa, adhe company-oda pudhu model drive maaththuraanga. Name assign pannaanga. Link LED eriyudhu.
+
+Aanaa PLC-la andha drive-kku module mismatch error.
+
+Enna prachanai?
+
+Option A. IP address-la subnet thappu.
+
+Option B. TIA Portal hardware configuration-la innum pazhaya model dhaan irukku. Pudhu model-oda G S D M L-ai install panni configuration update pannala.
+
+Option C. Update time romba fast-aa irukku.
+
+<long pause>
+
+Answer, option B.
+
+Name correct-aa irundhadhaala dhaan PLC andha drive-ai kandupidichadhu. Link LED eriyudhu, appo cable correct.
+
+Aanaa PLC-kulla irukkura configuration-la, pazhaya model-oda modules dhaan irukku. Pudhu drive vera modules-oda reply pannudhu. Adhanaala mismatch.
+
+Pudhu model-oda G S D M L-ai install panni, hardware configuration-la andha drive-ai maaththi, PLC-kku download pannaa, error clear aagum.
+
+<short pause>
+
+Unga plant-la endha PLC brand use pannureenga? Profinet-aa, illa vera protocol-aa? Comment-la sollunga.
+
+<short pause>
+
+Indha video useful-aa irundhaa like pannunga.
+
+Panel vela paakkura ungal nanbargalukku share pannunga.
+
+Innum idhu maadhiri practical industrial automation video-kku Factory Decode Tamil channel-ai subscribe pannunga.
+
+Bell icon-aiyum click pannunga.

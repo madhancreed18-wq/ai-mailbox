@@ -1,0 +1,235 @@
+Oru pazhaya plant-la weighing scale indicator-ai PLC-oda connect pannanum.
+
+Indicator manual-la Modbus support irukku-nu pottirukku.
+
+R S four eighty five wiring correct. Baud rate nine thousand six hundred, rendu pakkamum match. Slave ID one, adhuvum match.
+
+<short pause>
+
+PLC request anuppudhu. Reply varala. Timeout.
+
+<long pause>
+
+Laptop-la serial monitor software pottu, line-la enna pogudhu-nu paakkuraanga.
+
+PLC pakkam irundhu varradhu, puriyaadha symbols.
+
+Indicator pakkam irundhu varradhu, colon-la aarambichu, number-um letter-um, padikkura maadhiri text.
+
+<short pause>
+
+Rendum Modbus dhaan. Aanaa rendu device-um vera vera Modbus pesudhu.
+
+<long pause>
+
+Modbus serial line-la rendu mode irukku. R T U. A S C I I.
+
+Rendu mode-laiyum, slave ID, function code, register address, ellaam orey maadhiri dhaan.
+
+Viththiyaasam, andha information-ai wire-la eppadi anuppuradhu-nu dhaan.
+
+<long pause>
+
+R T U mode-la, ovvoru byte-um, appadiye eight bit-aa pogum.
+
+Slave ID one, function three, address zero, count one. Idhai R T U-la anuppinaa, aaru byte. Kooda rendu byte C R C. Mottham ettu byte.
+
+<short pause>
+
+A S C I I mode-la, adhe byte-ai, keyboard-la type panra maadhiri, text character-aa maaththi anuppuvom.
+
+Zero one-ngra byte-ai, zero-nu oru character, one-nu oru character. Rendu character.
+
+Zero three-ai, zero, three. Rendu character.
+
+<short pause>
+
+Adhanaala ovvoru byte-um, A S C I I-la rendu character aagidum.
+
+<long pause>
+
+A S C I I frame eppadi irukkum-nu paappom.
+
+Muthalla oru colon symbol. Idhu dhaan message start.
+
+Apram slave ID, zero one.
+
+Function code, zero three.
+
+Address, zero zero zero zero.
+
+Count, zero zero zero one.
+
+<short pause>
+
+Apram error check. A S C I I-la C R C illa. Badhilaa L R C.
+
+Kadaisiyila carriage return, line feed. Keyboard-la Enter press panra maadhiri. Idhu message end.
+
+<long pause>
+
+L R C eppadi calculate pannuvom?
+
+Longitudinal Redundancy Check. C R C-ai vida romba simple.
+
+Ellaa byte-aiyum kootanum. Zero one, plus zero three, plus zero, zero, zero, plus zero one. Mottham anju.
+
+Andha total-ai, two fifty six-la irundhu kazhikkanum. Two fifty one varum. Hex-la F B.
+
+<short pause>
+
+Receiver-um adhe kanakku podum. F B vandhaa message correct. Vera number vandhaa, message-ai reject pannum.
+
+<short pause>
+
+Simple-aa irukkuradhaala, C R C alavukku strong illa. Sila error-ai L R C miss pannalaam.
+
+<long pause>
+
+Ippo moonu mukkiyamaana viththiyaasam.
+
+<short pause>
+
+Onnu. Length.
+
+R T U-la ettu byte. A S C I I-la adhe message, colon, panniru hex character, rendu L R C character, C R, L F. Mottham padhinezhu character.
+
+Kittaththatta rendu madangu. Adhanaala adhe baud rate-la, A S C I I slow.
+
+<short pause>
+
+Rendu. Data bits.
+
+R T U eight data bit. A S C I I-la character-kku seven bit podhum. Adhanaala A S C I I device perumbaalum seven data bit, even parity, one stop bit. Seven E one.
+
+PLC-la eight data bit set pannittu, indicator seven bit-la irundhaa, baud rate match aanaalum, ellaam garbage-aa varum.
+
+<short pause>
+
+Moonu. Timing.
+
+R T U-la message end-ai, silent gap vechu dhaan kandupidippom. Message naduvula chinna gap vandhaalum, message udanjidum.
+
+A S C I I-la start-ku colon, end-ku Enter. Naduvula character-kku character oru second varaikkum gap irundhaalum, message break aagaadhu.
+
+<long pause>
+
+Appo yen innum A S C I I irukku?
+
+Muthal kaaranam, pazhaya device. Weighing indicator, flow computer, sila pazhaya controller, A S C I I-la dhaan pesum.
+
+<short pause>
+
+Rendaavadhu, slow, gap vara link. Radio modem, pazhaya telephone modem maadhiri link-la, character naduvula delay varum. R T U-ku adhu prachanai. A S C I I-ku illa.
+
+<short pause>
+
+Moonaavadhu, debug panna easy. Serial monitor-la paarththaa, message-ai kannaala padikkalaam. R T U-la hex viewer illaama onnum puriyaadhu.
+
+<long pause>
+
+Data-vai eppadi padikkuradhu?
+
+Indicator reply-la, data character-aa varum. Udhaaranamaa, zero nine zero one.
+
+Idhu hex number. Decimal-aa maaththinaa, two thousand three hundred five.
+
+Manual-la scale point one-nu irundhaa, two thirty point five.
+
+<short pause>
+
+Hex-la A-lendhu F varaikkum letter-um varum. Ten-ku A. Fifteen-ku F. Calculator-la hex mode-la pottu maaththalaam.
+
+<long pause>
+
+Ippo aarambathula paarththa scale indicator prachanai.
+
+Indicator settings-la Modbus mode, A S C I I. Seven E one.
+
+PLC communication settings-la Modbus R T U, eight N one.
+
+Rendum Modbus dhaan. Aanaa onnu text-la pesudhu. Innonnu raw byte-la pesudhu. Onnukkonnu puriyala.
+
+<short pause>
+
+Solution. Indicator R T U support pannaa, adhai R T U-aa maaththunga. Illaina PLC port-ai A S C I I mode-ku maaththunga. Data bits, parity, stop bits-um match pannunga.
+
+<short pause>
+
+Orey R S four eighty five line-la, R T U device-um A S C I I device-um mix panna mudiyaadhu. Line-la ellaa device-um orey mode-la dhaan irukkanum.
+
+<long pause>
+
+Field-la check list.
+
+Onnu. Modbus mode. R T U-aa, A S C I I-aa.
+
+Rendu. Data bits, parity, stop bits. A S C I I-na perumbaalum seven E one.
+
+Moonu. Baud rate, slave ID.
+
+Naalu. Serial monitor-la colon-la aarambikkudhaa-nu paarunga. Colon theriyudhaa, A S C I I.
+
+<long pause>
+
+Summary.
+
+Modbus A S C I I-um R T U-um, orey Modbus. Slave ID, function code, register ellaam orey maadhiri.
+
+A S C I I-la ovvoru byte-um rendu text character. Colon start, Enter end.
+
+Error check L R C. Message length kittaththatta rendu madangu.
+
+Perumbaalum seven E one. Character naduvula gap vandhaalum paravaaillai.
+
+Orey line-la ellaa device-um orey mode.
+
+<long pause>
+
+Ippo ungalukku oru kelvi.
+
+Oru weighing indicator A S C I I-la reply pannudhu.
+
+Colon, zero one, zero three, zero two, zero one, nine zero, six nine, Enter.
+
+Weight register-ai manual-la, scale point one, kilogram-nu pottirukku.
+
+Indha reply-la weight evvalavu?
+
+Option A. Nineteen kilogram.
+
+Option B. Forty kilogram.
+
+Option C. Four hundred kilogram.
+
+<long pause>
+
+Answer, option B.
+
+Zero one slave ID. Zero three function code. Zero two, pinnaadi rendu byte data.
+
+Data, zero one nine zero. Idhu hex. Decimal-aa maaththinaa four hundred.
+
+Scale point one. Four hundred into point one, forty kilogram.
+
+<short pause>
+
+Kadaisi six nine, L R C. Zero one, zero three, zero two, zero one, nine zero, ellaam kootinaa, hex-la nine seven. Two fifty six-la kazhichaa, six nine. Correct.
+
+<short pause>
+
+One ninety-ai decimal-aa padichaa nineteen kilogram varum. Scale-ai vittutaa four hundred kilogram varum. Rendum thappu.
+
+<short pause>
+
+Unga plant-la innum endha device A S C I I-la pesudhu? Comment-la sollunga.
+
+<short pause>
+
+Indha video useful-aa irundhaa like pannunga.
+
+Panel vela paakkura ungal nanbargalukku share pannunga.
+
+Innum idhu maadhiri practical industrial automation video-kku Factory Decode Tamil channel-ai subscribe pannunga.
+
+Bell icon-aiyum click pannunga.
