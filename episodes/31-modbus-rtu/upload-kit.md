@@ -58,6 +58,6 @@ Part 2 – Modbus TCP (coming next)
 **Tags**
 modbus rtu tamil, modbus tamil, modbus rtu explained, rs485 tamil, rs485 vs modbus, modbus registers, modbus function codes, modbus slave id, modbus crc, modbus address offset, 40001 register, energy meter modbus, vfd modbus communication, plc communication tamil, industrial communication tamil, plc tamil, factory decode tamil, industrial automation tamil
 
-**Thumbnail**: pending (thumbs/)
+**Thumbnail**: thumbs/thumb-A.png
 **Pinned comment**
 Quiz answer enna – A, B, illa C? Unga factory-la endha device-ku Modbus use pannureenga? Comment-la sollunga 👇

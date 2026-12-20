@@ -1,0 +1,2 @@
+{"headline": "MODBUS RTU \u2022 RS-485", "chip": "INDUSTRIAL COMMUNICATION \u2022 PART 1", "board_title": "MODBUS?", "board_lines": ["SLAVE ID?", "40001 \u2192 0?", "CRC?"],
+ "devices": [{"png": "message-packet.png", "box": [585, 262, 1265, 352], "label": "", "label_xy": [0, 0]}, {"png": "rs485-devices.png", "box": [575, 372, 1265, 712], "label": "", "label_xy": [0, 0]}]}
