@@ -260,21 +260,35 @@ Gateway pinnaadi irukkura meter-kku, unit ID dhaan flat number.
 
 Ippo ungalukku oru kelvi.
 
-SCADA-la irundhu oru energy meter-ai padikkumbodhu value correct-aa varudhu.
+Pudhusaa oru Ethernet energy meter install panraanga. IP one ninety two, one sixty eight, one, forty. SCADA-vum adhe subnet.
 
-Adhe meter-ai PLC-la irundhum padikka aarambichaa, SCADA-la value appappo no response aagudhu.
+Ping pannaa reply varudhu. Firewall illa.
 
-Enna prachanai-aa irukkalaam?
+Aanaa SCADA Modbus connect pannumbodhu, wait pannaama udane connection refused-nu error varudhu.
 
-Option A. Subnet mask thappu.
+Enna prachanai?
 
-Option B. Meter-oda connection limit thaandiyaachu.
+Option A. Unit ID thappu.
 
-Option C. Termination resistor illa.
+Option B. Meter-la Modbus TCP server enable pannala, illa port number vera.
+
+Option C. Subnet mask thappu.
+
+<long pause>
+
+Answer, option B.
+
+Ping reply vandhadhaala, IP-um subnet-um correct. Adhanaala option C illa.
+
+Unit ID thappaa irundhaa, connection open aagum. Kelvi pogum. Apram dhaan timeout illa error reply varum. Udane refuse aagaadhu.
+
+Connection refused-na, meter network-la irukku, aanaa port five hundred two-la yaarum kaathu irukkala-nu artham. Building irukku, aanaa andha counter moodiyirukku.
+
+Meter settings-la Modbus TCP enable pannunga. Port five hundred two-nu check pannunga.
 
 <short pause>
 
-Ungal answer-ai comment-la sollunga.
+Unga plant-la Modbus TCP-la endha devices pesudhu? Comment-la sollunga.
 
 <short pause>
 
