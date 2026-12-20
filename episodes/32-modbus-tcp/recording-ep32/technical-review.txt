@@ -1,0 +1,65 @@
+start|end|sentence|script term|ASR hypothesis|minimum lexical support|minimum acoustic token probability|status
+23.37|24.47|9|R S four eighty five|ரர்ஸ் 485|0.750|0.001|ASR supported; pronunciation not independently certified
+26.91|27.49|10|R T U|ர்டியு,|0.909|0.196|ASR supported; pronunciation not independently certified
+30.67|31.18|11|C R C|சிர்சி.|0.909|0.051|ASR supported; pronunciation not independently certified
+38.62|39.76|14|R S four eighty five|Rs 485ல்லை|0.865|0.001|ASR supported; pronunciation not independently certified
+42.94|44.16|15|nineteen thousand two hundred|19 ,200|0.000|0.000|Listen/review: ASR did not reliably resolve term
+87.82|89.28|29|R T U|RTO 'ல,|0.667|0.022|Listen/review: ASR did not reliably resolve term
+95.69|96.43|31|one ninety two|192|1.000|0.001|ASR supported; pronunciation not independently certified
+96.43|97.07|31|one sixty eight|.168|1.000|0.618|ASR supported; pronunciation not independently certified
+98.69|99.53|32|one ninety two|192|1.000|0.814|ASR supported; pronunciation not independently certified
+99.53|100.13|32|one sixty eight|.168|1.000|0.976|ASR supported; pronunciation not independently certified
+101.83|102.59|33|one ninety two|192|1.000|0.860|ASR supported; pronunciation not independently certified
+102.59|103.23|33|one sixty eight|.168|1.000|0.990|ASR supported; pronunciation not independently certified
+106.56|107.59|35|Two fifty five|255|1.000|0.074|ASR supported; pronunciation not independently certified
+107.59|108.35|35|two fifty five|.255|1.000|0.004|ASR supported; pronunciation not independently certified
+108.35|109.11|35|two fifty five|.250,|0.000|0.406|Listen/review: ASR did not reliably resolve term
+117.26|118.06|37|one ninety two|192|1.000|0.248|ASR supported; pronunciation not independently certified
+118.06|118.80|37|one sixty eight|.168|1.000|0.764|ASR supported; pronunciation not independently certified
+154.23|154.82|53|R T U|RT்யுள்ள|0.880|0.040|ASR supported; pronunciation not independently certified
+176.02|177.23|60|five hundred two|500 -2க்கு|1.000|0.003|ASR supported; pronunciation not independently certified
+190.79|191.46|65|five hundred two|502.|1.000|0.002|ASR supported; pronunciation not independently certified
+207.32|208.50|71|R T U|ர்டியூல,|0.933|0.009|ASR supported; pronunciation not independently certified
+209.48|210.62|71|forty thousand one|40 ,001 ரிஸ்டர|0.540|0.009|Listen/review: ASR did not reliably resolve term
+213.28|214.38|72|Zero one|0 1,|1.000|0.195|ASR supported; pronunciation not independently certified
+214.38|215.86|72|zero three|0 3,|1.000|0.317|ASR supported; pronunciation not independently certified
+215.86|216.72|72|zero zero|0 0,|1.000|0.924|ASR supported; pronunciation not independently certified
+216.72|217.94|72|zero zero|0 0,|1.000|0.950|ASR supported; pronunciation not independently certified
+217.94|218.90|72|zero zero|0 0,|1.000|0.896|ASR supported; pronunciation not independently certified
+218.90|220.10|72|zero one|0 1,|1.000|0.720|ASR supported; pronunciation not independently certified
+220.38|221.50|72|C R C|CRC.|1.000|0.033|ASR supported; pronunciation not independently certified
+222.72|223.18|73|C R C|CRC|1.000|0.897|ASR supported; pronunciation not independently certified
+227.47|228.61|75|M B A P|mbap|0.880|0.109|ASR supported; pronunciation not independently certified
+234.29|235.01|78|Zero zero|00001|0.909|0.037|ASR supported; pronunciation not independently certified
+235.01|235.48|78|zero one|00001|0.909|0.907|ASR supported; pronunciation not independently certified
+244.13|244.91|81|Zero zero|0 0|1.000|0.003|ASR supported; pronunciation not independently certified
+244.91|245.51|81|zero zero|0 0|1.000|0.822|ASR supported; pronunciation not independently certified
+250.70|251.47|84|Zero zero|0 0|1.000|0.935|ASR supported; pronunciation not independently certified
+251.47|252.12|84|zero six|0 6|1.000|0.967|ASR supported; pronunciation not independently certified
+257.83|258.27|87|Zero one|பின்னாடி, நான் இதை|0.480|0.797|Listen/review: ASR did not reliably resolve term
+262.78|263.28|89|R T U|ஐட்டியுள்ளை|0.824|0.004|ASR supported; pronunciation not independently certified
+264.96|265.72|90|zero three|03,|1.000|0.141|ASR supported; pronunciation not independently certified
+266.18|266.96|91|zero zero|000,|1.000|0.468|ASR supported; pronunciation not independently certified
+266.96|267.40|91|zero zero|000,|0.000|0.311|Listen/review: ASR did not reliably resolve term
+267.82|268.64|92|zero zero|0001.|0.966|0.750|ASR supported; pronunciation not independently certified
+268.64|268.99|92|zero one|0001.|0.966|0.938|ASR supported; pronunciation not independently certified
+271.11|271.69|93|C R C|CRC|1.000|0.048|ASR supported; pronunciation not independently certified
+281.39|281.85|96|R T U|rtuல்|0.754|0.004|ASR supported; pronunciation not independently certified
+293.54|294.64|102|forty thousand one|40 நான்|0.000|0.004|Listen/review: ASR did not reliably resolve term
+298.96|299.44|103|thirty two|32|1.000|0.002|ASR supported; pronunciation not independently certified
+304.78|305.64|105|R T U|யோ டியோலையும்|0.640|0.009|Listen/review: ASR did not reliably resolve term
+314.04|314.98|107|R S four eighty five|ஐர்ஸ்|0.000|0.001|Listen/review: ASR did not reliably resolve term
+326.68|327.66|113|R S four eighty five|ரச -485|0.880|0.001|ASR supported; pronunciation not independently certified
+333.28|334.08|115|one ninety two|192|1.000|0.135|ASR supported; pronunciation not independently certified
+334.08|334.80|115|one sixty eight|168|1.000|0.745|ASR supported; pronunciation not independently certified
+352.89|353.41|120|C R C|CRC|1.000|0.005|ASR supported; pronunciation not independently certified
+353.91|354.79|120|R S four eighty five|RS485|0.941|0.014|ASR supported; pronunciation not independently certified
+403.17|403.87|137|two fifty five|255|1.000|0.000|ASR supported; pronunciation not independently certified
+424.87|425.61|149|five hundred two||0.000|0.005|Listen/review: ASR did not reliably resolve term
+459.58|461.31|163|five hundred two|டைந்து, டைந்து,|0.000|0.003|Listen/review: ASR did not reliably resolve term
+461.57|462.12|164|M B A P|டைந்து, டைந்து,|0.000|0.005|Listen/review: ASR did not reliably resolve term
+466.97|467.54|166|C R C||0.000|0.059|Listen/review: ASR did not reliably resolve term
+479.85|481.13|170|one ninety two|ஏத்தனட் எண்ணைஜி|0.000|0.001|Listen/review: ASR did not reliably resolve term
+481.13|482.05|170|one sixty eight||0.000|0.625|Listen/review: ASR did not reliably resolve term
+529.93|530.71|189|five hundred two|500 தூலா|0.704|0.014|Listen/review: ASR did not reliably resolve term
+539.24|539.92|192|five hundred two|500 and 2 நிச்ச்சு|0.587|0.001|Listen/review: ASR did not reliably resolve term

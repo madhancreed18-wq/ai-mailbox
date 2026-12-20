@@ -1,0 +1,450 @@
+start|end|sentence|category|script|independent ASR|similarity|ASR probability|notes
+270.02|270.82|93|likely_added_phrase||குஞ்சு சந்தித்து பாருங்க,|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+308.84|309.66|106|likely_added_phrase||குஞ்சு சந்தித்து பாருங்க,|||Independent beam-3 excerpt also recognized the extra phrase
+329.46|330.26|114|likely_added_phrase||கொஞ்சு சந்தித்து பாருங்க|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+342.38|343.18|117|likely_added_phrase||கொஞ்சு சிந்தித்துப் பாருங்கள்|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+368.20|368.96|125|likely_added_phrase||கொஞ்சம் சிந்தித்துப் பாருங்கள்|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+387.92|388.70|133|likely_added_phrase||கொஞ்சு சந்தித்து பாருங்க|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+393.47|394.29|134|likely_added_phrase||கொஞ்சு சிந்தித்து பாருங்க|||Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+0.00|0.48|0|possible_substitution_or_transliteration_error|SCADA|ச்கேரா|0.600|0.563|Candidate only; review audio, not asserted deviation.
+0.48|0.86|0|possible_substitution_or_transliteration_error|screen-la|ச்கிரின்ல|0.704|0.668|Candidate only; review audio, not asserted deviation.
+1.82|2.80|0|possible_substitution_or_transliteration_error|energy meter value-um|உன்னிடம் வேலையும்|0.518|0.566|Candidate only; review audio, not asserted deviation.
+2.80|3.30|0|possible_substitution_or_transliteration_error|varudhu.|வருகிறது.|0.660|0.813|Candidate only; review audio, not asserted deviation.
+3.88|4.16|1|possible_substitution_or_transliteration_error|meter|மீட்டு|0.704|0.710|Candidate only; review audio, not asserted deviation.
+4.16|4.92|1|low_confidence_transcription|mattum dhaan,|மட்டும்தான்|0.880|0.905|Candidate only; review audio, not asserted deviation.
+5.12|5.68|1|low_confidence_transcription|response.|ரச்பான்ச|0.880|0.598|Candidate only; review audio, not asserted deviation.
+7.50|7.60|2|possible_substitution_or_transliteration_error|irundhu|இந்தப்|0.587|0.801|Candidate only; review audio, not asserted deviation.
+7.60|7.90|2|possible_substitution_or_transliteration_error|ping|பிங்குப்|0.727|0.702|Candidate only; review audio, not asserted deviation.
+8.82|9.22|2|possible_substitution_or_transliteration_error|varudhu.|வருகிறது.|0.660|0.630|Candidate only; review audio, not asserted deviation.
+9.47|10.20|3|possible_substitution_or_transliteration_error|Cable|கேபில்|0.587|0.737|Candidate only; review audio, not asserted deviation.
+10.20|10.47|3|possible_extra_or_ASR_artifact||கருக்க,|0.000|0.620|Candidate only; review audio, not asserted deviation.
+10.10|10.82|3|possible_omission_or_ASR_miss|correct.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+10.76|11.12|4|low_confidence_transcription|IP|அப்பி|0.857|0.471|Candidate only; review audio, not asserted deviation.
+11.04|11.26|4|possible_omission_or_ASR_miss|address||0.000|0.000|Candidate only; review audio, not asserted deviation.
+11.12|12.36|4|possible_substitution_or_transliteration_error|correct. Switch-la|அடித்தை கருக்க, சுவ்சில்ல|0.489|0.551|Candidate only; review audio, not asserted deviation.
+12.36|13.39|5|possible_substitution_or_transliteration_error|light eriyudhu.|லை்ட் தெரிக்கிறது|0.518|0.567|Candidate only; review audio, not asserted deviation.
+13.39|13.88|6|possible_substitution_or_transliteration_error|Apram|அப்படியென்றால்|0.500|0.814|Candidate only; review audio, not asserted deviation.
+13.94|14.21|6|possible_substitution_or_transliteration_error|value|வேலையும்|0.587|0.778|Candidate only; review audio, not asserted deviation.
+17.00|17.80|7|possible_substitution_or_transliteration_error|TCP-la romba|திச்சிப்பில் மிகவும்|0.593|0.673|Candidate only; review audio, not asserted deviation.
+17.80|18.48|7|possible_substitution_or_transliteration_error|common.|காமன்|0.587|0.635|Candidate only; review audio, not asserted deviation.
+18.48|19.05|8|possible_substitution_or_transliteration_error|Video|வீடியோ|0.704|0.865|Candidate only; review audio, not asserted deviation.
+19.89|20.11|8|possible_substitution_or_transliteration_error|idhukku|இதற்கு|0.704|0.960|Candidate only; review audio, not asserted deviation.
+20.11|20.31|8|possible_omission_or_ASR_miss|answer||0.000|0.000|Candidate only; review audio, not asserted deviation.
+23.62|23.91|9|low_confidence_transcription|R S|ரர்ஸ்|0.750|0.581|Candidate only; review audio, not asserted deviation.
+24.95|25.59|9|low_confidence_transcription|wire line-la dhaan|வைர்லையில்லாதான்|0.754|0.742|Candidate only; review audio, not asserted deviation.
+26.29|26.50|10|possible_substitution_or_transliteration_error|Adhu|அது|0.571|0.915|Candidate only; review audio, not asserted deviation.
+26.50|26.89|10|low_confidence_transcription|Modbus|மாட்பச|0.880|0.592|Candidate only; review audio, not asserted deviation.
+27.70|28.34|11|possible_substitution_or_transliteration_error|Slave|செலே|0.704|0.375|Candidate only; review audio, not asserted deviation.
+28.34|29.30|11|possible_substitution_or_transliteration_error|ID, function|வாய்டி, விருந்து|0.500|0.454|Candidate only; review audio, not asserted deviation.
+29.30|30.57|11|possible_substitution_or_transliteration_error|code, register,|கோட, ரெஜிஸ்டர்|0.629|0.610|Candidate only; review audio, not asserted deviation.
+31.43|32.35|12|possible_substitution_or_transliteration_error|Adhe|அதே|0.571|0.892|Candidate only; review audio, not asserted deviation.
+33.16|33.63|12|possible_substitution_or_transliteration_error|Ethernet|இத்தர் நேர்|0.660|0.670|Candidate only; review audio, not asserted deviation.
+33.63|34.12|12|possible_substitution_or_transliteration_error|cable-la-um|கேபல்லியும்|0.528|0.758|Candidate only; review audio, not asserted deviation.
+37.49|38.44|13|possible_substitution_or_transliteration_error|edhukku?|எதற்கு?|0.704|0.942|Candidate only; review audio, not asserted deviation.
+38.44|39.13|14|low_confidence_transcription|R S|Rs|0.880|0.260|Candidate only; review audio, not asserted deviation.
+39.13|40.17|14|low_confidence_transcription|four eighty five line-la|485ல்லை|0.865|0.628|Candidate only; review audio, not asserted deviation.
+41.12|41.53|14|possible_substitution_or_transliteration_error|device dhaan|வேறுதான்|0.587|0.526|Candidate only; review audio, not asserted deviation.
+43.36|43.80|15|possible_omission_or_ASR_miss|thousand||0.000|0.000|Candidate only; review audio, not asserted deviation.
+44.42|45.66|15|low_confidence_transcription|maadhiri dhaan.|மாதிரித்தான்|0.880|0.795|Candidate only; review audio, not asserted deviation.
+45.87|46.34|16|possible_substitution_or_transliteration_error|plant-la|பல்லான்றில்|0.704|0.536|Candidate only; review audio, not asserted deviation.
+46.83|47.47|16|possible_substitution_or_transliteration_error|computer,|கும்பூட்டிர்|0.704|0.623|Candidate only; review audio, not asserted deviation.
+48.66|48.74|16|possible_extra_or_ASR_artifact||பில்|0.000|0.552|Candidate only; review audio, not asserted deviation.
+48.74|49.05|16|possible_substitution_or_transliteration_error|energy|ஏனர்ஜி|0.503|0.662|Candidate only; review audio, not asserted deviation.
+49.56|50.02|16|possible_substitution_or_transliteration_error|HMI,|ஹ்ஜம்மை|0.615|0.614|Candidate only; review audio, not asserted deviation.
+53.15|53.92|17|possible_substitution_or_transliteration_error|wire line-la queue-la|வாயிர்லையில் கீழ்ல|0.587|0.456|Candidate only; review audio, not asserted deviation.
+56.70|57.12|18|possible_substitution_or_transliteration_error|adhe|அதே|0.571|0.793|Candidate only; review audio, not asserted deviation.
+57.62|58.08|18|low_confidence_transcription|message-ai,|மேசையை|0.750|0.556|Candidate only; review audio, not asserted deviation.
+58.08|58.72|18|low_confidence_transcription|Ethernet|ஏத்தர் நேட்|0.880|0.727|Candidate only; review audio, not asserted deviation.
+58.72|59.88|18|low_confidence_transcription|network-la anuppurom.|ட்னெட் வர்க்கலானுப்போம்.|0.792|0.462|Candidate only; review audio, not asserted deviation.
+59.88|60.91|19|low_confidence_transcription|Idhu dhaan|இதுதான்|0.880|0.897|Candidate only; review audio, not asserted deviation.
+64.88|65.30|21|possible_substitution_or_transliteration_error|device|டிவைச்|0.587|0.688|Candidate only; review audio, not asserted deviation.
+67.72|68.58|22|low_confidence_transcription|Ethernet-la|ஏதர் நேட்டில்|0.880|0.538|Candidate only; review audio, not asserted deviation.
+68.88|69.32|22|possible_omission_or_ASR_miss|daisy||0.000|0.000|Candidate only; review audio, not asserted deviation.
+69.32|69.54|22|possible_omission_or_ASR_miss|chain||0.000|0.000|Candidate only; review audio, not asserted deviation.
+69.02|69.72|22|possible_substitution_or_transliteration_error|illa.|கேட்டில்ல,|0.667|0.462|Candidate only; review audio, not asserted deviation.
+70.74|71.22|23|possible_substitution_or_transliteration_error|device-um|வியத்தும்|0.533|0.554|Candidate only; review audio, not asserted deviation.
+71.46|71.86|23|low_confidence_transcription|Ethernet|ஏதர் நேட்டி|0.880|0.774|Candidate only; review audio, not asserted deviation.
+71.86|72.12|23|possible_substitution_or_transliteration_error|switch-kku|விஷ்கு|0.660|0.620|Candidate only; review audio, not asserted deviation.
+72.14|72.42|23|possible_omission_or_ASR_miss|thani||0.000|0.000|Candidate only; review audio, not asserted deviation.
+72.42|72.82|23|possible_omission_or_ASR_miss|cable-la||0.000|0.000|Candidate only; review audio, not asserted deviation.
+72.82|73.13|23|possible_omission_or_ASR_miss|pogum.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+73.40|73.70|24|possible_omission_or_ASR_miss|Star||0.000|0.000|Candidate only; review audio, not asserted deviation.
+73.70|74.11|24|possible_omission_or_ASR_miss|maadhiri.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+75.04|75.36|25|possible_extra_or_ASR_artifact||கேவில்|0.000|0.719|Candidate only; review audio, not asserted deviation.
+75.00|75.22|25|possible_omission_or_ASR_miss|cable||0.000|0.000|Candidate only; review audio, not asserted deviation.
+75.92|76.18|25|possible_substitution_or_transliteration_error|matha|மற்று|0.500|0.806|Candidate only; review audio, not asserted deviation.
+76.12|76.32|25|possible_omission_or_ASR_miss|device||0.000|0.000|Candidate only; review audio, not asserted deviation.
+76.32|76.76|25|possible_omission_or_ASR_miss|ellaam||0.000|0.000|Candidate only; review audio, not asserted deviation.
+76.18|76.96|25|low_confidence_transcription|vela|வெளி|0.880|0.539|Candidate only; review audio, not asserted deviation.
+76.96|79.06|25|possible_substitution_or_transliteration_error|seiyum. Field-la|செய்யும் காபியில்|0.560|0.423|Candidate only; review audio, not asserted deviation.
+79.47|80.44|26|possible_substitution_or_transliteration_error|check, switch-la|செய்து, சுவிச்சில்|0.587|0.639|Candidate only; review audio, not asserted deviation.
+82.94|83.75|27|possible_substitution_or_transliteration_error|eriyalaina,|ஏடியில்லையென்றால்|0.667|0.710|Candidate only; review audio, not asserted deviation.
+83.75|84.23|27|possible_substitution_or_transliteration_error|cable|கேபல்|0.587|0.665|Candidate only; review audio, not asserted deviation.
+84.23|84.45|27|possible_substitution_or_transliteration_error|illa|இல்லையும்|0.600|0.790|Candidate only; review audio, not asserted deviation.
+84.45|84.83|27|possible_extra_or_ASR_artifact||கணைக்குறப்|0.000|0.654|Candidate only; review audio, not asserted deviation.
+84.42|84.66|27|possible_omission_or_ASR_miss|connector||0.000|0.000|Candidate only; review audio, not asserted deviation.
+85.38|85.95|28|possible_substitution_or_transliteration_error|Software|சாவ்ட்டுவர்|0.704|0.623|Candidate only; review audio, not asserted deviation.
+86.19|86.53|28|low_confidence_transcription|pogave|போக வே|0.880|0.777|Candidate only; review audio, not asserted deviation.
+87.33|89.08|29|low_confidence_transcription|R T|RTO|0.880|0.276|Candidate only; review audio, not asserted deviation.
+89.08|89.22|29|possible_substitution_or_transliteration_error|U-la|'ல,|0.667|0.263|Candidate only; review audio, not asserted deviation.
+89.94|90.38|29|possible_substitution_or_transliteration_error|device-kkum|விதியாதுக்கும்|0.500|0.516|Candidate only; review audio, not asserted deviation.
+90.38|90.83|29|low_confidence_transcription|slave ID.|செல்வாய்டி,|0.782|0.638|Candidate only; review audio, not asserted deviation.
+90.83|92.61|30|low_confidence_transcription|Ethernet-la|இத்தர் நேட்டில் ஊர்|0.800|0.528|Candidate only; review audio, not asserted deviation.
+92.61|93.19|30|possible_substitution_or_transliteration_error|ovvoru device-kkum|ஒரு விரையுடையும்|0.503|0.487|Candidate only; review audio, not asserted deviation.
+93.36|93.64|30|low_confidence_transcription|IP|அய்பி|0.750|0.477|Candidate only; review audio, not asserted deviation.
+93.64|95.36|30|possible_substitution_or_transliteration_error|address. Udhaaranamaa,|அடித்து உதாரணமா|0.677|0.612|Candidate only; review audio, not asserted deviation.
+104.44|105.50|34|low_confidence_transcription|Kooda|CODA|0.750|0.362|Candidate only; review audio, not asserted deviation.
+108.67|109.11|35|possible_omission_or_ASR_miss|five,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+109.11|109.45|35|possible_omission_or_ASR_miss|zero.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+109.67|110.47|36|possible_substitution_or_transliteration_error|Idhu|இது|0.571|0.887|Candidate only; review audio, not asserted deviation.
+111.86|112.00|36|possible_extra_or_ASR_artifact||3|0.000|0.542|Candidate only; review audio, not asserted deviation.
+111.80|112.14|36|possible_omission_or_ASR_miss|moonu||0.000|0.000|Candidate only; review audio, not asserted deviation.
+114.06|114.39|36|possible_substitution_or_transliteration_error|device-um|டிவைசம்|0.660|0.747|Candidate only; review audio, not asserted deviation.
+115.08|117.36|37|low_confidence_transcription|Meter-la|மீதிரல்|0.880|0.497|Candidate only; review audio, not asserted deviation.
+118.61|119.30|37|possible_substitution_or_transliteration_error|zero, thirty-nu|.030|0.545|0.736|Candidate only; review audio, not asserted deviation.
+123.95|124.19|40|possible_substitution_or_transliteration_error|meter|மீட்டு|0.704|0.717|Candidate only; review audio, not asserted deviation.
+126.59|127.11|41|possible_substitution_or_transliteration_error|ingey dhaan|இங்கேதான்|0.706|0.883|Candidate only; review audio, not asserted deviation.
+128.63|129.59|42|possible_substitution_or_transliteration_error|Innonnu.|இன்னும்|0.667|0.847|Candidate only; review audio, not asserted deviation.
+130.33|130.79|43|possible_extra_or_ASR_artifact||வியாத்திற்கு|0.000|0.644|Candidate only; review audio, not asserted deviation.
+130.32|130.78|43|possible_omission_or_ASR_miss|device-kku||0.000|0.000|Candidate only; review audio, not asserted deviation.
+132.71|133.75|43|possible_substitution_or_transliteration_error|disconnect aagum.|திச்சிக்கட்டாம்.|0.541|0.560|Candidate only; review audio, not asserted deviation.
+133.75|134.09|44|possible_substitution_or_transliteration_error|Ovvoru|ஒர்|0.571|0.453|Candidate only; review audio, not asserted deviation.
+134.57|134.99|44|possible_substitution_or_transliteration_error|unique-aa|யுனிக்கா|0.615|0.714|Candidate only; review audio, not asserted deviation.
+138.43|138.51|45|possible_extra_or_ASR_artifact||என்று|0.000|0.837|Candidate only; review audio, not asserted deviation.
+139.83|140.31|46|low_confidence_transcription|Kekkuravan|கேக்கிற வேன்|0.880|0.639|Candidate only; review audio, not asserted deviation.
+140.31|140.69|46|possible_substitution_or_transliteration_error|client.|கிளைந்த,|0.660|0.607|Candidate only; review audio, not asserted deviation.
+141.05|141.79|47|possible_substitution_or_transliteration_error|Reply|ரிப்பிள்ளைப்|0.660|0.718|Candidate only; review audio, not asserted deviation.
+141.79|142.01|47|low_confidence_transcription|panravan|பண்ண வேன்|0.800|0.607|Candidate only; review audio, not asserted deviation.
+143.73|144.49|48|possible_substitution_or_transliteration_error|client.|கிளைந்த,|0.660|0.938|Candidate only; review audio, not asserted deviation.
+147.01|147.55|50|possible_substitution_or_transliteration_error|rendum aagalaam.|2 மாகலா|0.587|0.386|Candidate only; review audio, not asserted deviation.
+152.59|153.35|52|low_confidence_transcription|server.|சர்வர்|0.880|0.506|Candidate only; review audio, not asserted deviation.
+154.12|154.88|53|low_confidence_transcription|R T U-la|RT்யுள்ள|0.880|0.428|Candidate only; review audio, not asserted deviation.
+155.07|155.76|53|low_confidence_transcription|master dhaan.|மாஸ்ட்டர்தான்|0.880|0.786|Candidate only; review audio, not asserted deviation.
+157.44|158.03|54|low_confidence_transcription|server-kitta|சர்வர் கிட்ட|0.880|0.744|Candidate only; review audio, not asserted deviation.
+158.21|158.59|54|possible_extra_or_ASR_artifact||கலையின்று|0.000|0.576|Candidate only; review audio, not asserted deviation.
+158.28|158.50|54|possible_omission_or_ASR_miss|client||0.000|0.000|Candidate only; review audio, not asserted deviation.
+163.82|164.31|56|possible_substitution_or_transliteration_error|device-kkum|விடுவைச்சிற்கும்|0.587|0.670|Candidate only; review audio, not asserted deviation.
+164.31|165.03|56|possible_substitution_or_transliteration_error|connection limit|கண்ணையிலிமீட்டி|0.518|0.627|Candidate only; review audio, not asserted deviation.
+165.71|166.56|57|possible_substitution_or_transliteration_error|Sila|சிலமீட்டர்|0.615|0.763|Candidate only; review audio, not asserted deviation.
+166.56|166.78|57|possible_substitution_or_transliteration_error|meter moonu|3|0.503|0.504|Candidate only; review audio, not asserted deviation.
+166.78|167.44|57|possible_extra_or_ASR_artifact||கண்க்ஷ்ண்ட்டாய்|0.000|0.635|Candidate only; review audio, not asserted deviation.
+166.92|167.10|57|possible_omission_or_ASR_miss|connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+167.10|167.46|57|possible_omission_or_ASR_miss|dhaan||0.000|0.000|Candidate only; review audio, not asserted deviation.
+168.65|169.00|58|possible_substitution_or_transliteration_error|client-kku|கிளைந்துக்கு|0.704|0.781|Candidate only; review audio, not asserted deviation.
+170.82|171.28|59|possible_substitution_or_transliteration_error|client|கிளைந்த|0.660|0.610|Candidate only; review audio, not asserted deviation.
+171.50|172.00|59|possible_substitution_or_transliteration_error|pesudhu?|பேசுகிறது?|0.660|0.843|Candidate only; review audio, not asserted deviation.
+173.68|174.38|60|low_confidence_transcription|server-oda|சர்வர் ஓட|0.880|0.530|Candidate only; review audio, not asserted deviation.
+174.38|174.74|60|low_confidence_transcription|IP|அப்பி|0.857|0.452|Candidate only; review audio, not asserted deviation.
+174.74|175.09|60|possible_extra_or_ASR_artifact||அடித்துக்குப்|0.000|0.698|Candidate only; review audio, not asserted deviation.
+174.62|175.06|60|possible_omission_or_ASR_miss|address-kku||0.000|0.000|Candidate only; review audio, not asserted deviation.
+177.53|177.90|60|possible_substitution_or_transliteration_error|TCP|தீச்சிப்|0.727|0.559|Candidate only; review audio, not asserted deviation.
+177.90|178.29|60|possible_extra_or_ASR_artifact||பிக்கணக்கும்|0.000|0.562|Candidate only; review audio, not asserted deviation.
+177.80|178.10|60|possible_omission_or_ASR_miss|connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+178.29|178.57|60|low_confidence_transcription|open|அப்பன்|0.880|0.528|Candidate only; review audio, not asserted deviation.
+178.57|179.09|60|possible_substitution_or_transliteration_error|pannum.|மட்டுமான்|0.500|0.638|Candidate only; review audio, not asserted deviation.
+181.24|181.85|62|possible_substitution_or_transliteration_error|Building-la|விள்டிங்கள்|0.677|0.637|Candidate only; review audio, not asserted deviation.
+182.07|182.44|62|possible_substitution_or_transliteration_error|counter|காவ்ந்தர்|0.587|0.683|Candidate only; review audio, not asserted deviation.
+186.95|187.63|64|low_confidence_transcription|building-kulla|the building குளை|0.889|0.537|Candidate only; review audio, not asserted deviation.
+187.63|187.87|64|low_confidence_transcription|endha|என்ன the|0.880|0.256|Candidate only; review audio, not asserted deviation.
+193.04|193.74|66|possible_substitution_or_transliteration_error|firewall|பார்வால்|0.660|0.530|Candidate only; review audio, not asserted deviation.
+194.42|195.42|66|possible_substitution_or_transliteration_error|block pannaa,|பில்லாக்கும்|0.528|0.470|Candidate only; review audio, not asserted deviation.
+195.84|196.54|66|low_confidence_transcription|varum. Aanaa|வரும்|0.769|0.875|Candidate only; review audio, not asserted deviation.
+196.45|196.77|67|possible_omission_or_ASR_miss|Modbus||0.000|0.000|Candidate only; review audio, not asserted deviation.
+196.77|197.14|67|possible_omission_or_ASR_miss|varaadhu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+198.72|199.54|68|possible_substitution_or_transliteration_error|correct-nu nenaikkaadheenga.|கருட்டு நினைக்காதீர்கள்|0.587|0.628|Candidate only; review audio, not asserted deviation.
+200.66|201.48|69|possible_substitution_or_transliteration_error|Ping, building varaikkum|பிங்க்…பிழிக்கும்|0.625|0.669|Candidate only; review audio, not asserted deviation.
+201.90|202.32|69|low_confidence_transcription|irukku-nu|இருக்கும் என்று|0.824|0.799|Candidate only; review audio, not asserted deviation.
+202.32|202.84|69|low_confidence_transcription|mattum dhaan|மட்டும்தான்|0.880|0.847|Candidate only; review audio, not asserted deviation.
+204.85|205.69|70|possible_substitution_or_transliteration_error|actual message|அக்ஷ்வுள் மசேஜ்|0.500|0.550|Candidate only; review audio, not asserted deviation.
+207.85|209.74|71|possible_substitution_or_transliteration_error|slave one-oda|சிலேய் ஒன்றும்|0.480|0.553|Candidate only; review audio, not asserted deviation.
+210.01|211.06|71|possible_substitution_or_transliteration_error|thousand one register-ai|,001 ரிஸ்டர|0.540|0.599|Candidate only; review audio, not asserted deviation.
+211.56|212.35|71|possible_substitution_or_transliteration_error|frame idhu.|பிரேமிது|0.660|0.581|Candidate only; review audio, not asserted deviation.
+220.13|220.41|72|possible_extra_or_ASR_artifact||அப்போது|0.000|0.622|Candidate only; review audio, not asserted deviation.
+220.10|220.38|72|possible_omission_or_ASR_miss|apram||0.000|0.000|Candidate only; review audio, not asserted deviation.
+221.65|222.53|73|low_confidence_transcription|TCP-la|TCP 'லே|0.880|0.174|Candidate only; review audio, not asserted deviation.
+227.77|228.55|75|low_confidence_transcription|M B A P|mbap|0.880|0.681|Candidate only; review audio, not asserted deviation.
+228.55|229.73|75|low_confidence_transcription|header. Ezhu|ஹெடர்|0.754|0.826|Candidate only; review audio, not asserted deviation.
+229.73|230.03|76|possible_extra_or_ASR_artifact||7|0.000|0.779|Candidate only; review audio, not asserted deviation.
+230.03|230.51|76|low_confidence_transcription|byte.|பயட்|0.880|0.398|Candidate only; review audio, not asserted deviation.
+230.51|231.97|77|possible_substitution_or_transliteration_error|Muthal rendu|smothal 2|0.587|0.265|Candidate only; review audio, not asserted deviation.
+235.92|236.74|79|possible_substitution_or_transliteration_error|Client|கல்ண்டு|0.660|0.559|Candidate only; review audio, not asserted deviation.
+239.78|240.10|79|possible_substitution_or_transliteration_error|match|மாத்து|0.704|0.631|Candidate only; review audio, not asserted deviation.
+239.99|240.25|79|possible_omission_or_ASR_miss|panna||0.000|0.000|Candidate only; review audio, not asserted deviation.
+240.10|240.52|79|possible_substitution_or_transliteration_error|idhu dhaan.|செய்துதா|0.503|0.833|Candidate only; review audio, not asserted deviation.
+242.14|242.72|80|low_confidence_transcription|byte,|பயிட்…|0.880|0.472|Candidate only; review audio, not asserted deviation.
+242.72|243.12|80|possible_substitution_or_transliteration_error|protocol|பிரோட்டுக்குள்|0.704|0.785|Candidate only; review audio, not asserted deviation.
+246.84|247.14|82|possible_substitution_or_transliteration_error|eppavume|பூமி|0.704|0.652|Candidate only; review audio, not asserted deviation.
+248.94|249.47|83|low_confidence_transcription|byte,|பய்ட்,|0.880|0.556|Candidate only; review audio, not asserted deviation.
+252.74|253.17|85|possible_omission_or_ASR_miss|Pinnaadi||0.000|0.000|Candidate only; review audio, not asserted deviation.
+253.17|253.55|85|possible_omission_or_ASR_miss|innum||0.000|0.000|Candidate only; review audio, not asserted deviation.
+253.55|253.87|85|possible_omission_or_ASR_miss|aaru||0.000|0.000|Candidate only; review audio, not asserted deviation.
+253.87|254.05|85|possible_omission_or_ASR_miss|byte||0.000|0.000|Candidate only; review audio, not asserted deviation.
+254.05|254.41|85|possible_omission_or_ASR_miss|varudhu-nu||0.000|0.000|Candidate only; review audio, not asserted deviation.
+254.41|254.74|85|possible_omission_or_ASR_miss|artham.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+255.65|255.97|86|possible_omission_or_ASR_miss|Kadaisi||0.000|0.000|Candidate only; review audio, not asserted deviation.
+257.89|258.65|86|possible_substitution_or_transliteration_error|byte, unit ID. Zero|பின்னாடி,|0.480|0.868|Candidate only; review audio, not asserted deviation.
+258.65|259.30|87|possible_substitution_or_transliteration_error|one. Idhai|நான் இதை|0.704|0.558|Candidate only; review audio, not asserted deviation.
+259.51|260.36|88|low_confidence_transcription|kazhichu detail-aa|கிழித்தியுட்டிலா|0.733|0.665|Candidate only; review audio, not asserted deviation.
+262.60|263.30|89|low_confidence_transcription|R T U-la|ஐட்டியுள்ளை|0.824|0.627|Candidate only; review audio, not asserted deviation.
+263.57|263.80|89|possible_substitution_or_transliteration_error|adhe|அதே|0.571|0.376|Candidate only; review audio, not asserted deviation.
+267.21|267.40|91|possible_omission_or_ASR_miss|zero.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+272.82|273.43|94|possible_substitution_or_transliteration_error|Ethernet-um|ETHARNATONE|0.704|0.352|Candidate only; review audio, not asserted deviation.
+273.43|274.14|94|low_confidence_transcription|TCP-um|TCP யோம்|0.824|0.646|Candidate only; review audio, not asserted deviation.
+274.14|274.56|94|low_confidence_transcription|already|அல்லிரியே|0.754|0.520|Candidate only; review audio, not asserted deviation.
+274.75|276.14|94|possible_substitution_or_transliteration_error|check pannudhu. Packet|செய்து பக்கேட்டு|0.550|0.670|Candidate only; review audio, not asserted deviation.
+276.14|276.75|95|low_confidence_transcription|kettupochunaa,|கெட்டு போட்டு நான்|0.818|0.635|Candidate only; review audio, not asserted deviation.
+277.29|277.87|95|low_confidence_transcription|thirumba anuppum.|திரும்பானுப்போம்|0.880|0.873|Candidate only; review audio, not asserted deviation.
+281.39|281.83|96|low_confidence_transcription|R T U-la|rtuல்|0.754|0.407|Candidate only; review audio, not asserted deviation.
+282.10|282.92|96|possible_substitution_or_transliteration_error|adhe dhaan.|அதேதாம்|0.587|0.616|Candidate only; review audio, not asserted deviation.
+287.13|287.63|99|low_confidence_transcription|oru register|1. register|0.818|0.413|Candidate only; review audio, not asserted deviation.
+289.33|289.80|100|possible_substitution_or_transliteration_error|register|ரெஜஸ்த்தர்|0.704|0.606|Candidate only; review audio, not asserted deviation.
+292.50|292.68|101|possible_substitution_or_transliteration_error|adhe.|ஆதே,|0.571|0.737|Candidate only; review audio, not asserted deviation.
+293.10|293.62|102|low_confidence_transcription|Manual-la|மனுவல்ல்|0.857|0.584|Candidate only; review audio, not asserted deviation.
+293.81|294.24|102|possible_extra_or_ASR_artifact||,000்|0.000|0.566|Candidate only; review audio, not asserted deviation.
+294.24|294.39|102|possible_extra_or_ASR_artifact||ஒன்று|0.000|0.708|Candidate only; review audio, not asserted deviation.
+293.78|294.12|102|possible_omission_or_ASR_miss|thousand||0.000|0.000|Candidate only; review audio, not asserted deviation.
+294.63|295.21|102|possible_substitution_or_transliteration_error|message-la|மேசேஜில்|0.667|0.647|Candidate only; review audio, not asserted deviation.
+296.50|297.50|103|possible_substitution_or_transliteration_error|Energy-maadhiri|ஏன்றுர்ஞ்சி மாதிரி|0.571|0.547|Candidate only; review audio, not asserted deviation.
+299.25|299.39|103|possible_extra_or_ASR_artifact||22|0.000|0.305|Candidate only; review audio, not asserted deviation.
+299.39|299.69|103|low_confidence_transcription|bit-aa|-BITா|0.880|0.157|Candidate only; review audio, not asserted deviation.
+300.33|300.81|104|possible_substitution_or_transliteration_error|Word order|வரடாட்டு|0.704|0.480|Candidate only; review audio, not asserted deviation.
+304.40|304.74|105|possible_substitution_or_transliteration_error|moonu-um|மூனோ|0.704|0.741|Candidate only; review audio, not asserted deviation.
+304.74|305.56|105|possible_substitution_or_transliteration_error|R T U-la-um,|யோ டியோலையும்|0.640|0.488|Candidate only; review audio, not asserted deviation.
+306.94|307.35|105|possible_extra_or_ASR_artifact||செய்துவிட்டோம்.|0.000|0.610|Candidate only; review audio, not asserted deviation.
+306.92|307.06|105|possible_omission_or_ASR_miss|check||0.000|0.000|Candidate only; review audio, not asserted deviation.
+307.06|307.38|105|possible_omission_or_ASR_miss|pannanum.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+310.13|311.53|106|possible_substitution_or_transliteration_error|Ippo andha|இப்போது|0.704|0.841|Candidate only; review audio, not asserted deviation.
+311.53|311.89|106|possible_substitution_or_transliteration_error|unit|யோனிட்|0.704|0.605|Candidate only; review audio, not asserted deviation.
+314.06|314.32|107|possible_extra_or_ASR_artifact||யார்|0.000|0.640|Candidate only; review audio, not asserted deviation.
+314.32|314.44|107|low_confidence_transcription|R S|ஐர்ஸ்|0.880|0.638|Candidate only; review audio, not asserted deviation.
+314.42|314.62|107|possible_omission_or_ASR_miss|four||0.000|0.000|Candidate only; review audio, not asserted deviation.
+314.62|314.80|107|possible_omission_or_ASR_miss|eighty||0.000|0.000|Candidate only; review audio, not asserted deviation.
+314.80|314.98|107|possible_omission_or_ASR_miss|five||0.000|0.000|Candidate only; review audio, not asserted deviation.
+314.44|315.34|107|possible_substitution_or_transliteration_error|energy|ஏன்ர்ஜி|0.545|0.570|Candidate only; review audio, not asserted deviation.
+318.44|318.78|109|possible_substitution_or_transliteration_error|address-um|அடித்தும்|0.503|0.784|Candidate only; review audio, not asserted deviation.
+319.66|320.00|110|possible_extra_or_ASR_artifact||நான்|0.000|0.712|Candidate only; review audio, not asserted deviation.
+320.00|320.38|110|low_confidence_transcription|Appo SCADA|போச்காடா|0.880|0.732|Candidate only; review audio, not asserted deviation.
+321.56|322.93|111|possible_substitution_or_transliteration_error|Adhukku|அதற்கு|0.704|0.925|Candidate only; review audio, not asserted deviation.
+323.40|324.02|111|possible_substitution_or_transliteration_error|gateway use pannuvom.|பச்கேட்டு வேண்டும்|0.518|0.619|Candidate only; review audio, not asserted deviation.
+324.02|324.73|112|possible_extra_or_ASR_artifact||செய்யும்.|0.000|0.701|Candidate only; review audio, not asserted deviation.
+324.73|325.35|112|low_confidence_transcription|Oru pakkam|உருபக்கும்|0.880|0.848|Candidate only; review audio, not asserted deviation.
+325.35|325.69|112|low_confidence_transcription|Ethernet|இதனட்|0.754|0.392|Candidate only; review audio, not asserted deviation.
+326.25|326.79|113|low_confidence_transcription|Oru pakkam|உருபக்கும்|0.880|0.989|Candidate only; review audio, not asserted deviation.
+326.79|327.06|113|low_confidence_transcription|R S|ரச|0.880|0.342|Candidate only; review audio, not asserted deviation.
+335.93|336.61|116|possible_substitution_or_transliteration_error|Adhukku|அதற்கு|0.704|0.890|Candidate only; review audio, not asserted deviation.
+337.23|337.71|116|possible_substitution_or_transliteration_error|wire line-la,|வைர்லையில்ல,|0.704|0.763|Candidate only; review audio, not asserted deviation.
+338.15|338.43|116|low_confidence_transcription|slave|செல்வாய்|0.754|0.374|Candidate only; review audio, not asserted deviation.
+338.43|339.35|116|possible_substitution_or_transliteration_error|ID one,|டி ஊ டி|0.500|0.129|Candidate only; review audio, not asserted deviation.
+339.35|339.79|116|possible_substitution_or_transliteration_error|ID two,|டி டி|0.704|0.729|Candidate only; review audio, not asserted deviation.
+339.79|340.11|116|low_confidence_transcription|ID|டி டி|0.750|0.846|Candidate only; review audio, not asserted deviation.
+340.11|340.13|116|possible_extra_or_ASR_artifact||டி|0.000|0.903|Candidate only; review audio, not asserted deviation.
+340.13|340.15|116|possible_extra_or_ASR_artifact||டி|0.000|0.928|Candidate only; review audio, not asserted deviation.
+340.15|340.19|116|possible_extra_or_ASR_artifact||டி|0.000|0.949|Candidate only; review audio, not asserted deviation.
+340.19|340.39|116|possible_extra_or_ASR_artifact||டி|0.000|0.965|Candidate only; review audio, not asserted deviation.
+340.39|340.59|116|possible_extra_or_ASR_artifact||டி|0.000|0.970|Candidate only; review audio, not asserted deviation.
+340.59|340.63|116|possible_extra_or_ASR_artifact||டி|0.000|0.981|Candidate only; review audio, not asserted deviation.
+340.63|341.09|116|possible_extra_or_ASR_artifact||டி|0.000|0.984|Candidate only; review audio, not asserted deviation.
+341.09|341.57|116|possible_substitution_or_transliteration_error|five-nu moonu|நான்|0.503|0.570|Candidate only; review audio, not asserted deviation.
+340.76|341.08|116|possible_omission_or_ASR_miss|meter.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+344.81|345.40|117|low_confidence_transcription|gateway-oda|கேட் வேயோட|0.880|0.536|Candidate only; review audio, not asserted deviation.
+345.82|346.81|117|low_confidence_transcription|kelvi anuppum.|கேள்வியானுப்போம்|0.870|0.825|Candidate only; review audio, not asserted deviation.
+346.81|347.19|118|low_confidence_transcription|Unit|யுணிட்|0.889|0.577|Candidate only; review audio, not asserted deviation.
+348.20|348.26|118|possible_extra_or_ASR_artifact||என்று|0.000|0.886|Candidate only; review audio, not asserted deviation.
+350.50|351.36|119|possible_substitution_or_transliteration_error|TCP message-ai|தீச்சிப் பிம்பாட்டால்|0.593|0.372|Candidate only; review audio, not asserted deviation.
+351.36|351.72|119|possible_substitution_or_transliteration_error|RTU|ர்ட்டு|0.704|0.537|Candidate only; review audio, not asserted deviation.
+351.72|352.22|119|possible_substitution_or_transliteration_error|frame-aa|யுப்ப்ரேமா|0.503|0.526|Candidate only; review audio, not asserted deviation.
+355.46|355.80|120|possible_substitution_or_transliteration_error|meter-kitta|மீட்டிர்|0.660|0.743|Candidate only; review audio, not asserted deviation.
+361.58|361.98|122|possible_substitution_or_transliteration_error|courier|குறியர்|0.571|0.839|Candidate only; review audio, not asserted deviation.
+362.16|362.48|122|possible_substitution_or_transliteration_error|nenachukkonga.|நினைத்துக்கொள்ளுங்கள்|0.643|0.826|Candidate only; review audio, not asserted deviation.
+373.20|373.62|126|possible_substitution_or_transliteration_error|gateway-kku|கேட் வேற்கு|0.704|0.720|Candidate only; review audio, not asserted deviation.
+373.62|374.12|126|possible_substitution_or_transliteration_error|poyiduchu.|போயிட்டது.|0.660|0.689|Candidate only; review audio, not asserted deviation.
+374.12|375.12|127|possible_substitution_or_transliteration_error|Courier|குரியர்|0.571|0.797|Candidate only; review audio, not asserted deviation.
+375.12|375.52|127|possible_substitution_or_transliteration_error|building|பிள்ளிங்க|0.704|0.616|Candidate only; review audio, not asserted deviation.
+377.94|378.32|128|low_confidence_transcription|unit|யுணிட்|0.889|0.590|Candidate only; review audio, not asserted deviation.
+378.55|378.90|128|possible_substitution_or_transliteration_error|one-nu|ஒன்று|0.667|0.798|Candidate only; review audio, not asserted deviation.
+378.90|379.38|128|possible_substitution_or_transliteration_error|irundhuchu.|இருந்தது.|0.660|0.768|Candidate only; review audio, not asserted deviation.
+380.25|380.79|129|low_confidence_transcription|meter-oda|மீட்டிர் உடல்|0.782|0.537|Candidate only; review audio, not asserted deviation.
+380.79|381.05|129|low_confidence_transcription|slave|செல்வ|0.880|0.553|Candidate only; review audio, not asserted deviation.
+381.25|382.93|129|possible_substitution_or_transliteration_error|five. Flat number|5. டாப்பு,|0.545|0.410|Candidate only; review audio, not asserted deviation.
+385.27|385.95|131|low_confidence_transcription|thirakkala.|தரக்கலாய்|0.824|0.559|Candidate only; review audio, not asserted deviation.
+391.00|391.42|133|low_confidence_transcription|five-aa|5ா|0.889|0.600|Candidate only; review audio, not asserted deviation.
+391.42|391.88|133|possible_substitution_or_transliteration_error|maaththunadhum,|மாற்றுவதும்|0.632|0.783|Candidate only; review audio, not asserted deviation.
+391.88|392.20|133|possible_substitution_or_transliteration_error|value|வேலையும்|0.587|0.745|Candidate only; review audio, not asserted deviation.
+392.20|392.58|133|possible_substitution_or_transliteration_error|vandhudum.|வந்துவோம்.|0.704|0.868|Candidate only; review audio, not asserted deviation.
+399.18|399.60|135|low_confidence_transcription|Unit|யுணிட்ட|0.800|0.513|Candidate only; review audio, not asserted deviation.
+401.57|401.73|136|possible_omission_or_ASR_miss|device||0.000|0.000|Candidate only; review audio, not asserted deviation.
+401.54|402.65|136|possible_substitution_or_transliteration_error|one kekkum.|யார் ஒரு கேட்கும்,|0.600|0.492|Candidate only; review audio, not asserted deviation.
+402.89|403.25|137|possible_extra_or_ASR_artifact||யார்|0.000|0.967|Candidate only; review audio, not asserted deviation.
+402.93|403.17|137|possible_omission_or_ASR_miss|device||0.000|0.000|Candidate only; review audio, not asserted deviation.
+404.77|405.10|138|possible_extra_or_ASR_artifact||யார்|0.000|0.987|Candidate only; review audio, not asserted deviation.
+405.10|408.27|138|possible_substitution_or_transliteration_error|device ignore pannum.|அனைத்துக்கொண்டும் குறும்புகிறேன்|0.480|0.429|Candidate only; review audio, not asserted deviation.
+408.27|409.10|139|possible_extra_or_ASR_artifact||குறும்புகிறேன்|0.000|0.791|Candidate only; review audio, not asserted deviation.
+407.30|408.36|139|possible_omission_or_ASR_miss|Field-la||0.000|0.000|Candidate only; review audio, not asserted deviation.
+409.10|409.39|139|possible_substitution_or_transliteration_error|adhigamaa varra mistakes, onnu|குறும்புகிறேன்|0.489|0.894|Candidate only; review audio, not asserted deviation.
+409.39|410.18|139|possible_extra_or_ASR_artifact||குறும்புகிறேன்|0.000|0.940|Candidate only; review audio, not asserted deviation.
+410.18|410.56|139|possible_substitution_or_transliteration_error|onnaa.|நான்|0.667|0.550|Candidate only; review audio, not asserted deviation.
+413.69|414.53|142|possible_substitution_or_transliteration_error|Cable,|கேபல்|0.587|0.660|Candidate only; review audio, not asserted deviation.
+414.53|415.39|142|possible_substitution_or_transliteration_error|connector.|கண்ணிக்கட்டர,|0.528|0.587|Candidate only; review audio, not asserted deviation.
+415.39|416.37|143|possible_extra_or_ASR_artifact||2.|0.000|0.456|Candidate only; review audio, not asserted deviation.
+416.11|416.55|143|possible_omission_or_ASR_miss|Rendu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+417.85|418.31|145|possible_extra_or_ASR_artifact||3.|0.000|0.669|Candidate only; review audio, not asserted deviation.
+418.17|418.56|145|possible_omission_or_ASR_miss|Moonaavadhu||0.000|0.000|Candidate only; review audio, not asserted deviation.
+418.83|420.42|145|possible_substitution_or_transliteration_error|match aagala. Moonu.|மாற்றாகலாம் 3.|0.538|0.372|Candidate only; review audio, not asserted deviation.
+421.34|421.80|147|possible_extra_or_ASR_artifact||வியாட்சிற்கு|0.000|0.606|Candidate only; review audio, not asserted deviation.
+421.32|421.76|147|possible_omission_or_ASR_miss|device-kku||0.000|0.000|Candidate only; review audio, not asserted deviation.
+423.36|423.95|148|possible_omission_or_ASR_miss|Naalu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+422.44|423.60|149|possible_substitution_or_transliteration_error|Firewall|4.|0.587|0.566|Candidate only; review audio, not asserted deviation.
+424.16|424.52|149|possible_extra_or_ASR_artifact||டாப்பாக|0.000|0.310|Candidate only; review audio, not asserted deviation.
+424.52|424.96|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.418|Candidate only; review audio, not asserted deviation.
+424.96|425.34|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.810|Candidate only; review audio, not asserted deviation.
+425.34|425.48|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.899|Candidate only; review audio, not asserted deviation.
+424.57|424.87|149|possible_omission_or_ASR_miss|port||0.000|0.000|Candidate only; review audio, not asserted deviation.
+424.87|425.13|149|possible_omission_or_ASR_miss|five||0.000|0.000|Candidate only; review audio, not asserted deviation.
+425.13|425.31|149|possible_omission_or_ASR_miss|hundred||0.000|0.000|Candidate only; review audio, not asserted deviation.
+425.31|425.61|149|possible_omission_or_ASR_miss|two-ai||0.000|0.000|Candidate only; review audio, not asserted deviation.
+425.48|425.80|149|possible_substitution_or_transliteration_error|block|ஏற்பாக|0.503|0.916|Candidate only; review audio, not asserted deviation.
+425.80|426.10|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.935|Candidate only; review audio, not asserted deviation.
+426.10|428.62|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.973|Candidate only; review audio, not asserted deviation.
+428.62|429.74|149|possible_extra_or_ASR_artifact||ஏற்பாக|0.000|0.979|Candidate only; review audio, not asserted deviation.
+425.89|426.73|149|possible_omission_or_ASR_miss|pannudhu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+426.73|427.95|150|possible_omission_or_ASR_miss|Anju.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+428.07|428.39|151|possible_omission_or_ASR_miss|Gateway||0.000|0.000|Candidate only; review audio, not asserted deviation.
+429.74|430.24|151|possible_substitution_or_transliteration_error|pinnaadi unit ID|ஏற்பாக நான்|0.480|0.577|Candidate only; review audio, not asserted deviation.
+430.24|430.28|151|possible_extra_or_ASR_artifact||நான்|0.000|0.610|Candidate only; review audio, not asserted deviation.
+430.28|430.32|151|possible_extra_or_ASR_artifact||செய்துகொள்ளுங்கள்|0.000|0.857|Candidate only; review audio, not asserted deviation.
+430.36|431.12|151|possible_extra_or_ASR_artifact||6.|0.000|0.362|Candidate only; review audio, not asserted deviation.
+431.58|431.96|151|possible_extra_or_ASR_artifact||கணக்கின்ற்ற|0.000|0.528|Candidate only; review audio, not asserted deviation.
+429.39|429.83|151|possible_omission_or_ASR_miss|thappu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+430.82|431.61|152|possible_omission_or_ASR_miss|Aaru.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+431.61|431.89|153|possible_omission_or_ASR_miss|Connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+432.16|432.74|153|low_confidence_transcription|thaandiyaachu.|தாண்டி ஆசு|0.782|0.450|Candidate only; review audio, not asserted deviation.
+433.36|433.82|154|possible_extra_or_ASR_artifact||7.|0.000|0.837|Candidate only; review audio, not asserted deviation.
+433.59|433.98|154|possible_omission_or_ASR_miss|Ezhu.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+434.80|435.32|155|possible_substitution_or_transliteration_error|offset,|சிறித்து,|0.587|0.467|Candidate only; review audio, not asserted deviation.
+435.40|435.92|155|possible_substitution_or_transliteration_error|word order|விருட்ட அடுத்து|0.640|0.341|Candidate only; review audio, not asserted deviation.
+437.38|438.18|156|possible_substitution_or_transliteration_error|Value|வேலையுடைய|0.503|0.548|Candidate only; review audio, not asserted deviation.
+438.86|439.16|156|possible_substitution_or_transliteration_error|list-ai|விஷ்ட|0.667|0.635|Candidate only; review audio, not asserted deviation.
+439.98|441.52|156|possible_substitution_or_transliteration_error|check pannunga. Muthalla|செய்துவிடுங்கள். முதல்லாள்|0.564|0.682|Candidate only; review audio, not asserted deviation.
+441.52|441.84|157|possible_substitution_or_transliteration_error|light,|லை்ட்,|0.667|0.568|Candidate only; review audio, not asserted deviation.
+442.20|442.42|157|possible_substitution_or_transliteration_error|apram|அப்புறு|0.704|0.604|Candidate only; review audio, not asserted deviation.
+442.42|442.86|157|low_confidence_transcription|network,|நேட்வாக,|0.782|0.572|Candidate only; review audio, not asserted deviation.
+443.08|443.42|157|possible_substitution_or_transliteration_error|apram|அப்புறு|0.704|0.977|Candidate only; review audio, not asserted deviation.
+448.02|449.12|159|possible_substitution_or_transliteration_error|adhe|அதே|0.571|0.890|Candidate only; review audio, not asserted deviation.
+449.84|450.38|159|possible_substitution_or_transliteration_error|Ethernet-la.|இதன் திலையா.|0.704|0.449|Candidate only; review audio, not asserted deviation.
+450.84|451.86|160|possible_substitution_or_transliteration_error|Switch-la|சுவிச்சிலாக|0.704|0.587|Candidate only; review audio, not asserted deviation.
+451.86|452.28|160|possible_substitution_or_transliteration_error|star|யார்|0.571|0.546|Candidate only; review audio, not asserted deviation.
+453.14|453.52|161|low_confidence_transcription|Ovvoru|ஊவோர்|0.880|0.488|Candidate only; review audio, not asserted deviation.
+453.52|454.22|161|possible_substitution_or_transliteration_error|device-kkum|வியத்துக்கும்|0.556|0.750|Candidate only; review audio, not asserted deviation.
+454.22|454.66|161|possible_substitution_or_transliteration_error|unique|ஊணிக்|0.600|0.696|Candidate only; review audio, not asserted deviation.
+455.66|457.40|161|possible_substitution_or_transliteration_error|subnet. Client|சப்ணிட்ட, கலையட்|0.660|0.492|Candidate only; review audio, not asserted deviation.
+457.96|458.38|162|low_confidence_transcription|server|சேவர்|0.754|0.509|Candidate only; review audio, not asserted deviation.
+458.26|458.54|162|possible_omission_or_ASR_miss|reply||0.000|0.000|Candidate only; review audio, not asserted deviation.
+459.34|459.66|163|low_confidence_transcription|Port|போட்,|0.857|0.564|Candidate only; review audio, not asserted deviation.
+459.70|460.24|163|possible_extra_or_ASR_artifact||டைந்து,|0.000|0.402|Candidate only; review audio, not asserted deviation.
+459.58|459.84|163|possible_omission_or_ASR_miss|five||0.000|0.000|Candidate only; review audio, not asserted deviation.
+460.50|461.90|163|possible_substitution_or_transliteration_error|hundred two. M|டைந்து, டைந்து,|0.503|0.673|Candidate only; review audio, not asserted deviation.
+461.98|462.12|164|possible_extra_or_ASR_artifact||டைந்து,|0.000|0.957|Candidate only; review audio, not asserted deviation.
+461.76|461.88|164|possible_omission_or_ASR_miss|B||0.000|0.000|Candidate only; review audio, not asserted deviation.
+461.88|461.98|164|possible_omission_or_ASR_miss|A||0.000|0.000|Candidate only; review audio, not asserted deviation.
+461.98|462.12|164|possible_omission_or_ASR_miss|P||0.000|0.000|Candidate only; review audio, not asserted deviation.
+462.12|462.43|164|possible_omission_or_ASR_miss|header.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+462.24|462.78|165|possible_substitution_or_transliteration_error|Transaction, protocol, length,|டைந்து, டைந்து,|0.480|0.975|Candidate only; review audio, not asserted deviation.
+465.92|466.08|165|possible_omission_or_ASR_miss|unit||0.000|0.000|Candidate only; review audio, not asserted deviation.
+466.08|466.44|165|possible_omission_or_ASR_miss|ID.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+466.97|467.22|166|possible_omission_or_ASR_miss|C||0.000|0.000|Candidate only; review audio, not asserted deviation.
+467.22|467.38|166|possible_omission_or_ASR_miss|R||0.000|0.000|Candidate only; review audio, not asserted deviation.
+467.38|467.54|166|possible_omission_or_ASR_miss|C||0.000|0.000|Candidate only; review audio, not asserted deviation.
+467.54|467.89|166|possible_omission_or_ASR_miss|illa.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+468.88|469.32|167|possible_omission_or_ASR_miss|Gateway||0.000|0.000|Candidate only; review audio, not asserted deviation.
+470.04|470.82|167|possible_omission_or_ASR_miss|meter-kku,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+470.82|471.30|167|low_confidence_transcription|unit|யூனிட்டி|0.800|0.556|Candidate only; review audio, not asserted deviation.
+471.30|471.60|167|low_confidence_transcription|ID dhaan|ஐடிதான்|0.880|0.524|Candidate only; review audio, not asserted deviation.
+471.60|471.82|167|possible_omission_or_ASR_miss|flat||0.000|0.000|Candidate only; review audio, not asserted deviation.
+477.23|477.57|169|possible_omission_or_ASR_miss|Ethernet||0.000|0.000|Candidate only; review audio, not asserted deviation.
+477.57|477.79|169|possible_omission_or_ASR_miss|energy||0.000|0.000|Candidate only; review audio, not asserted deviation.
+477.79|478.07|169|possible_omission_or_ASR_miss|meter||0.000|0.000|Candidate only; review audio, not asserted deviation.
+478.07|478.35|169|possible_omission_or_ASR_miss|install||0.000|0.000|Candidate only; review audio, not asserted deviation.
+477.24|484.68|169|possible_substitution_or_transliteration_error|panraanga. IP one|ஏத்தனட் எண்ணைஜி|0.518|0.510|Candidate only; review audio, not asserted deviation.
+484.68|485.42|170|possible_extra_or_ASR_artifact||மீட்டுர்|0.000|0.716|Candidate only; review audio, not asserted deviation.
+480.43|480.63|170|possible_omission_or_ASR_miss|ninety||0.000|0.000|Candidate only; review audio, not asserted deviation.
+480.63|481.13|170|possible_omission_or_ASR_miss|two,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+481.13|481.25|170|possible_omission_or_ASR_miss|one||0.000|0.000|Candidate only; review audio, not asserted deviation.
+481.25|481.45|170|possible_omission_or_ASR_miss|sixty||0.000|0.000|Candidate only; review audio, not asserted deviation.
+481.45|482.05|170|possible_omission_or_ASR_miss|eight,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+482.05|482.49|170|possible_omission_or_ASR_miss|one,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+482.49|482.88|170|possible_omission_or_ASR_miss|forty.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+483.58|484.17|171|possible_omission_or_ASR_miss|SCADA-vum||0.000|0.000|Candidate only; review audio, not asserted deviation.
+484.17|484.41|171|possible_omission_or_ASR_miss|adhe||0.000|0.000|Candidate only; review audio, not asserted deviation.
+484.41|485.47|171|possible_omission_or_ASR_miss|subnet.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+485.45|486.39|172|possible_substitution_or_transliteration_error|Ping|பிங்க்கும்|0.727|0.623|Candidate only; review audio, not asserted deviation.
+486.11|486.47|172|possible_omission_or_ASR_miss|pannaa||0.000|0.000|Candidate only; review audio, not asserted deviation.
+486.47|486.59|172|possible_omission_or_ASR_miss|reply||0.000|0.000|Candidate only; review audio, not asserted deviation.
+486.39|487.19|172|possible_substitution_or_transliteration_error|varudhu.|வருகிறது.|0.660|0.492|Candidate only; review audio, not asserted deviation.
+487.19|487.88|173|possible_substitution_or_transliteration_error|Firewall|பிர்வால்|0.660|0.507|Candidate only; review audio, not asserted deviation.
+490.31|491.24|174|possible_substitution_or_transliteration_error|connect pannumbodhu,|கண்ணிட்டும்போது,|0.587|0.701|Candidate only; review audio, not asserted deviation.
+491.24|491.74|174|possible_substitution_or_transliteration_error|wait|வேண்டும்|0.587|0.703|Candidate only; review audio, not asserted deviation.
+492.44|493.31|174|possible_extra_or_ASR_artifact||கண்ணைக்குறையின்|0.000|0.522|Candidate only; review audio, not asserted deviation.
+492.35|492.96|174|possible_omission_or_ASR_miss|connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+493.31|493.80|174|possible_substitution_or_transliteration_error|refused-nu|திருவித்து என்று|0.480|0.515|Candidate only; review audio, not asserted deviation.
+493.80|493.98|174|possible_substitution_or_transliteration_error|error|ஏறு|0.571|0.587|Candidate only; review audio, not asserted deviation.
+496.18|497.07|176|possible_substitution_or_transliteration_error|Option|ஐப்ஷன்|0.587|0.649|Candidate only; review audio, not asserted deviation.
+498.06|498.51|177|low_confidence_transcription|ID thappu.|டித்தப்ப்|0.880|0.684|Candidate only; review audio, not asserted deviation.
+498.51|499.89|178|possible_substitution_or_transliteration_error|Option|ஐப்ஷன்|0.587|0.852|Candidate only; review audio, not asserted deviation.
+501.57|502.00|179|low_confidence_transcription|TCP|தீசிப்பி|0.833|0.546|Candidate only; review audio, not asserted deviation.
+502.00|502.50|179|low_confidence_transcription|server|சேவார்|0.754|0.503|Candidate only; review audio, not asserted deviation.
+502.50|502.74|179|possible_substitution_or_transliteration_error|enable|ரேபில்|0.587|0.566|Candidate only; review audio, not asserted deviation.
+505.51|506.27|180|possible_substitution_or_transliteration_error|Option C.|ஊப்ஷென்சி|0.660|0.690|Candidate only; review audio, not asserted deviation.
+510.00|510.86|182|low_confidence_transcription|Answer,|அன்சர்|0.754|0.528|Candidate only; review audio, not asserted deviation.
+510.86|511.30|182|possible_substitution_or_transliteration_error|option|ஓப்ஷன்|0.587|0.693|Candidate only; review audio, not asserted deviation.
+513.77|514.32|183|possible_substitution_or_transliteration_error|IP-um|IPயும்|0.727|0.612|Candidate only; review audio, not asserted deviation.
+514.74|515.41|183|possible_extra_or_ASR_artifact||கருக்கிறது.|0.000|0.612|Candidate only; review audio, not asserted deviation.
+514.70|515.13|183|possible_omission_or_ASR_miss|correct.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+515.41|515.86|184|low_confidence_transcription|Adhanaala|அடனால்|0.880|0.562|Candidate only; review audio, not asserted deviation.
+515.86|516.17|184|possible_substitution_or_transliteration_error|option|அப்ஷன்|0.587|0.695|Candidate only; review audio, not asserted deviation.
+516.17|516.58|184|low_confidence_transcription|C illa.|சீல்|0.880|0.818|Candidate only; review audio, not asserted deviation.
+517.11|518.49|185|possible_substitution_or_transliteration_error|Unit ID|யுணிடி|0.714|0.565|Candidate only; review audio, not asserted deviation.
+519.30|519.64|185|possible_extra_or_ASR_artifact||கணக்ஷ்ண்|0.000|0.634|Candidate only; review audio, not asserted deviation.
+519.34|519.50|185|possible_omission_or_ASR_miss|connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+519.64|520.47|185|low_confidence_transcription|open aagum.|உபனாகும்|0.880|0.702|Candidate only; review audio, not asserted deviation.
+521.47|522.40|187|low_confidence_transcription|Apram dhaan|அப்பறைத்தான்|0.782|0.731|Candidate only; review audio, not asserted deviation.
+522.40|523.37|187|possible_substitution_or_transliteration_error|timeout illa|தாய்மாட்டியில்லையே|0.640|0.562|Candidate only; review audio, not asserted deviation.
+523.37|523.66|187|possible_substitution_or_transliteration_error|error|ஏற்ற|0.571|0.746|Candidate only; review audio, not asserted deviation.
+525.00|525.30|188|possible_substitution_or_transliteration_error|refuse|ரேப்பிச்|0.587|0.585|Candidate only; review audio, not asserted deviation.
+525.30|525.71|188|possible_substitution_or_transliteration_error|aagaadhu.|சாகாது.|0.704|0.854|Candidate only; review audio, not asserted deviation.
+526.12|527.22|189|possible_extra_or_ASR_artifact||கண்ணெக்ஷ்ணின்|0.000|0.654|Candidate only; review audio, not asserted deviation.
+527.22|527.84|189|possible_extra_or_ASR_artifact||திரும்பின்னா|0.000|0.477|Candidate only; review audio, not asserted deviation.
+526.52|527.14|189|possible_omission_or_ASR_miss|Connection||0.000|0.000|Candidate only; review audio, not asserted deviation.
+527.14|528.19|189|possible_omission_or_ASR_miss|refused-na,||0.000|0.000|Candidate only; review audio, not asserted deviation.
+530.32|530.72|189|possible_substitution_or_transliteration_error|two-la|தூலா|0.704|0.507|Candidate only; review audio, not asserted deviation.
+531.17|531.36|189|possible_substitution_or_transliteration_error|kaathu|கா|0.667|0.976|Candidate only; review audio, not asserted deviation.
+532.20|532.89|189|low_confidence_transcription|irukkala-nu artham.|பாத்திருக்கலானார்த்தோம்|0.800|0.776|Candidate only; review audio, not asserted deviation.
+534.08|534.50|190|possible_substitution_or_transliteration_error|counter|காவ்வுண்டர்|0.587|0.543|Candidate only; review audio, not asserted deviation.
+534.50|534.96|190|low_confidence_transcription|moodiyirukku.|மூடி இருக்கு|0.782|0.795|Candidate only; review audio, not asserted deviation.
+535.35|536.51|191|possible_substitution_or_transliteration_error|Meter|மீட்ட|0.704|0.765|Candidate only; review audio, not asserted deviation.
+537.49|538.39|191|possible_substitution_or_transliteration_error|TCP enable pannunga.|பிரச்சியை எனைப்புள்ளுங்கள்.|0.537|0.440|Candidate only; review audio, not asserted deviation.
+539.63|540.19|192|possible_substitution_or_transliteration_error|two-nu check|and 2 நிச்ச்சு|0.587|0.129|Candidate only; review audio, not asserted deviation.
+540.19|543.05|192|possible_substitution_or_transliteration_error|pannunga. Unga|செய்துவிடுங்கள். உங்கள்|0.516|0.699|Candidate only; review audio, not asserted deviation.
+544.69|545.73|193|possible_substitution_or_transliteration_error|devices pesudhu?|வைச்சியைப் பேசுவது|0.587|0.584|Candidate only; review audio, not asserted deviation.
+545.73|546.19|194|possible_substitution_or_transliteration_error|Comment-la|கமாட்டில்|0.587|0.690|Candidate only; review audio, not asserted deviation.
+546.63|547.27|195|possible_extra_or_ASR_artifact||செல்லுங்கள்|0.000|0.552|Candidate only; review audio, not asserted deviation.
+548.58|548.79|195|possible_substitution_or_transliteration_error|video|வீடியோ|0.704|0.806|Candidate only; review audio, not asserted deviation.
+548.79|549.22|195|possible_substitution_or_transliteration_error|useful-aa|யுச்விலா|0.571|0.538|Candidate only; review audio, not asserted deviation.
+551.34|551.94|196|possible_omission_or_ASR_miss|nanbargalukku||0.000|0.000|Candidate only; review audio, not asserted deviation.
+551.94|552.14|196|possible_omission_or_ASR_miss|share||0.000|0.000|Candidate only; review audio, not asserted deviation.
+552.14|552.88|196|possible_omission_or_ASR_miss|pannunga.||0.000|0.000|Candidate only; review audio, not asserted deviation.
+553.00|553.20|197|possible_omission_or_ASR_miss|Innum||0.000|0.000|Candidate only; review audio, not asserted deviation.
+553.20|553.50|197|possible_omission_or_ASR_miss|idhu||0.000|0.000|Candidate only; review audio, not asserted deviation.
+553.50|553.74|197|possible_omission_or_ASR_miss|maadhiri||0.000|0.000|Candidate only; review audio, not asserted deviation.
+553.74|554.04|197|possible_omission_or_ASR_miss|practical||0.000|0.000|Candidate only; review audio, not asserted deviation.
+554.04|554.46|197|possible_omission_or_ASR_miss|industrial||0.000|0.000|Candidate only; review audio, not asserted deviation.
+554.46|554.96|197|possible_omission_or_ASR_miss|automation||0.000|0.000|Candidate only; review audio, not asserted deviation.
+554.96|555.60|197|possible_omission_or_ASR_miss|video-kku||0.000|0.000|Candidate only; review audio, not asserted deviation.
+555.60|556.06|197|possible_omission_or_ASR_miss|Factory||0.000|0.000|Candidate only; review audio, not asserted deviation.
+556.06|556.44|197|possible_omission_or_ASR_miss|Decode||0.000|0.000|Candidate only; review audio, not asserted deviation.
+556.44|556.62|197|possible_omission_or_ASR_miss|Tamil||0.000|0.000|Candidate only; review audio, not asserted deviation.
+556.62|557.04|197|possible_omission_or_ASR_miss|channel-ai||0.000|0.000|Candidate only; review audio, not asserted deviation.
+557.04|557.26|197|possible_omission_or_ASR_miss|subscribe||0.000|0.000|Candidate only; review audio, not asserted deviation.
+552.05|559.27|197|possible_substitution_or_transliteration_error|pannunga. Bell|நண்ப செய்துகொள்ளுங்கள்.|0.483|0.729|Candidate only; review audio, not asserted deviation.
+558.28|558.74|198|possible_omission_or_ASR_miss|icon-aiyum||0.000|0.000|Candidate only; review audio, not asserted deviation.
+558.74|558.88|198|possible_omission_or_ASR_miss|click||0.000|0.000|Candidate only; review audio, not asserted deviation.
+558.88|559.23|198|possible_omission_or_ASR_miss|pannunga.||0.000|0.000|Candidate only; review audio, not asserted deviation.

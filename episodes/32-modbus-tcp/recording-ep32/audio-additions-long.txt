@@ -1,0 +1,8 @@
+start|end|before script sentence|next script start|ASR hypothesis|status
+270.02|270.82|93|271.11|குஞ்சு சந்தித்து பாருங்க,|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+308.84|309.66|106|310.72|குஞ்சு சந்தித்து பாருங்க,|Independent beam-3 excerpt also recognized the extra phrase
+329.46|330.26|114|331.03|கொஞ்சு சந்தித்து பாருங்க|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+342.38|343.18|117|344.03|கொஞ்சு சிந்தித்துப் பாருங்கள்|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+368.20|368.96|125|370.44|கொஞ்சம் சிந்தித்துப் பாருங்கள்|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+387.92|388.70|133|389.54|கொஞ்சு சந்தித்து பாருங்க|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
+393.47|394.29|134|395.01|கொஞ்சு சிந்தித்து பாருங்க|Repeated phrase independently recognized in full pass, voiced island verified; exact wording needs listening review
