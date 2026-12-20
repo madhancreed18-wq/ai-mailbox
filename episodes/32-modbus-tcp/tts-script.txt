@@ -16,9 +16,9 @@ Indha prachanai Modbus TCP-la romba common. Video mudiyurathukkulla idhukku answ
 
 <short pause>
 
-Last video-la Modbus RTU paarththom. R S four eighty five rendu wire line, slave ID, function code, register, C R C.
+Modbus-ai neraya per R S four eighty five rendu wire line-la dhaan paaththiruppom. Adhu Modbus R T U. Slave ID, function code, register, C R C.
 
-Indha video-la adhe Modbus, Ethernet cable-la eppadi pogudhu-nu paappom.
+Adhe Modbus, Ethernet cable-la-um pogum.
 
 <long pause>
 
@@ -54,7 +54,7 @@ LED eriyalaina, cable illa connector prachanai. Software pakkam pogave vendaam.
 
 <long pause>
 
-RTU-la ovvoru device-kkum slave ID irundhuchu. Ethernet-la ovvoru device-kkum oru IP address.
+R T U-la ovvoru device-kkum slave ID. Ethernet-la ovvoru device-kkum oru IP address.
 
 Udhaaranamaa, SCADA one ninety two, one sixty eight, one, ten.
 
@@ -94,7 +94,7 @@ PLC rendum aagalaam. Meter-kitta kekkumbodhu PLC client. SCADA PLC-kitta kekkumb
 
 <short pause>
 
-RTU-la oru master dhaan. Aanaa TCP-la orey server-kitta pala client pesalaam. SCADA-vum PLC-um orey meter-ai padikkalaam.
+R T U-la oru master dhaan. Aanaa TCP-la orey server-kitta pala client pesalaam. SCADA-vum PLC-um orey meter-ai padikkalaam.
 
 Aanaa ovvoru device-kkum connection limit irukku. Sila meter moonu connection dhaan edukkum. Naalaavadhu client-kku reply varaadhu.
 
@@ -122,7 +122,7 @@ Ping vandhaa ellaam correct-nu nenaikkaadheenga. Ping, building varaikkum road i
 
 Ippo actual message paappom.
 
-Last video-la RTU frame paarththom. Zero one, zero three, zero zero, zero zero, zero zero, zero one, apram C R C.
+Modbus R T U-la, slave one-oda forty thousand one register-ai padikka, frame idhu. Zero one, zero three, zero zero, zero zero, zero zero, zero one, apram C R C.
 
 TCP-la andha C R C kidaiyaadhu.
 
@@ -150,7 +150,7 @@ Kadaisi byte, unit ID. Zero one. Idhai konjam kazhichu detail-aa paappom.
 
 <short pause>
 
-Header-kku pinnaadi, RTU-la paarththa adhe maadhiri. Function code zero three. Address zero zero, zero zero. Count zero zero, zero one.
+Header-kku pinnaadi, R T U-la irukkura adhe maadhiri. Function code zero three. Address zero zero, zero zero. Count zero zero, zero one.
 
 <short pause>
 
@@ -158,7 +158,7 @@ C R C yen illa? Ethernet-um TCP-um already error check pannudhu. Packet kettupoc
 
 <long pause>
 
-Function code, register ellaam RTU-la paarththa adhe dhaan.
+Function code, register ellaam R T U-la irukkura adhe dhaan.
 
 Three, holding register padi. Four, input register padi. Six, oru register ezhudhu. Sixteen, neraya register ezhudhu.
 
@@ -168,7 +168,7 @@ Address offset-um adhe. Manual-la forty thousand one-na, message-la zero.
 
 Energy-maadhiri periya value rendu register-la thirty two bit-aa varum. Word order thappaa irundhaa, periya thappaana number varum.
 
-Indha moonu-um RTU-la kaththukkittadhu. TCP-la-um appadiye check pannunga.
+Indha moonu-um R T U-la-um, TCP-la-um orey maadhiri check pannanum.
 
 <long pause>
 
