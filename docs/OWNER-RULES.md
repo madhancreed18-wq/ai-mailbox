@@ -6,7 +6,7 @@ Every team member (Claude's agents and ChatGPT) reads this first. If an older do
 1,000 subscribers + watch hours. 3 long videos a week. Judge every choice by: does a viewer keep watching?
 
 ## Script and story
-- Spoken Tanglish, short sentences, one idea each. Only spoken words: no stage notes, no sound effects written in. `<short pause>` / `<long pause>` tags are allowed. Acronyms and numbers are spelled the way TTS must say them.
+- Spoken Tanglish, short sentences, one idea each. Only spoken words: no stage notes, no sound effects written in. No `<pause>` tags or other expression tags: the owner's TTS reads them aloud. Paragraph breaks only. Acronyms and numbers are spelled the way TTS must say them.
 - Open on a problem. No "pona video-la", no "indha video-la paappom" agenda. Flow: problem → cause → reason → explanation → back to the opening problem, solved.
 - One connected story. No jumping between topics, no question answered in the next breath.
 - Real-life examples are explained and connected to the concept, not just mentioned.
