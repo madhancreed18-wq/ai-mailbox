@@ -1,3 +1,5 @@
+# DRAFT – not approved (owner: research first, see style-research-2026-12-21.md)
+
 # 3D explainer style lock – Factory Decode Tamil (from EP31/EP32, Dec 2026)
 
 Owner feedback (21 Dec 2026): "vara vara style maarittae varudhu" – the look, captions, intro, music and end change every video. Explaining quality must also go up.
