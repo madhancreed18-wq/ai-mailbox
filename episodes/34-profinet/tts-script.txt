@@ -172,11 +172,11 @@ Andha drive ellaathukkum power irukku. Name correct. Cable correct.
 
 Enna prachanai?
 
-Option A. Anjaavadhu drive off aanadhum, matha drive-oda device name azhinjiduchu.
+Option A. Power off aanadhum, matha drive-oda device name azhinjiduchu.
 
-Option B. Ovvoru drive-kkulla irukkura switch-la dhaan data adutha drive-kku pogudhu. Anjaavadhu drive off-naa, adhoda switch-um off. Data adhukku mela pogaadhu.
+Option B. Data, anjaavadhu drive-oda ulla irukkura switch vazhiyaa dhaan pogudhu.
 
-Option C. Oru drive off aanadhum, PLC update time-ai automatic-aa maaththiduchu.
+Option C. Oru drive off aanadhum, PLC update time thaanaa maariduchu.
 
 <long pause>
 
