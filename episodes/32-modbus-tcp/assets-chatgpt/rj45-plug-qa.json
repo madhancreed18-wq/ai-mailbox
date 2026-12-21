@@ -1,0 +1,17 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    11.8,
+    11.1467,
+    22.3
+  ],
+  "origin_bottom_centre": true,
+  "triangles": 3052,
+  "missing_nodes": [],
+  "led_count": 0,
+  "led_materials_unique": true,
+  "jack_contact_counts": {},
+  "plug_pin_count": 8,
+  "screen_uv": {},
+  "no_lights_cameras_animations": true
+}

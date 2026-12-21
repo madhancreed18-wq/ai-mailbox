@@ -1,0 +1,3581 @@
+{
+  "schema_version": 1,
+  "coordinate_system": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom centre of mesh bounds",
+    "pivot_values": "mm in glTF coordinate system",
+    "camera_guides": "suggested only; no cameras embedded"
+  },
+  "reference_policy": "Original unbranded educational geometry, using industrial product families as shape/scale references, not an exact manufacturer CAD model.",
+  "assets": {
+    "rj45-cable-cutaway": {
+      "file": "rj45-cable-cutaway.glb",
+      "size_bytes": 1353088,
+      "sha256": "dd65235e608517b3cf577dab03db3c199429cbd04fb7655ac2fe968413fefbbd",
+      "dimensions_mm": [
+        1022.4149,
+        11.1467,
+        11.7999
+      ],
+      "triangles": 64052,
+      "requirements": {
+        "cable_length_mm": 1000,
+        "jacket_od_mm": 6.5,
+        "jacket_removed_mm": 600,
+        "foil_removed_mm": 400,
+        "pairs": 4,
+        "conductor_count": 8,
+        "lay_lengths_mm": [
+          13,
+          17,
+          21,
+          25
+        ],
+        "path_children": 201,
+        "contact_count": 8,
+        "pin_order": [
+          "white-orange",
+          "orange",
+          "white-green",
+          "blue",
+          "white-blue",
+          "green",
+          "white-brown",
+          "brown"
+        ]
+      },
+      "nodes": {
+        "a_path": {
+          "pivot_mm": [
+            -11.0926,
+            2.99667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45-cable-cutaway",
+          "children": 201,
+          "gltf_node_index": 201,
+          "local_translation_m": [
+            -0.011092603206634521,
+            0.00299666915088892,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "rj45_plug": {
+          "pivot_mm": [
+            500.00745,
+            6.89667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45-cable-cutaway",
+          "children": 34,
+          "gltf_node_index": 248,
+          "local_translation_m": [
+            0.5000074505805969,
+            0.006896669510751963,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0.7071068286895752,
+            0,
+            0.7071068286895752
+          ]
+        },
+        "a_plug_tip": {
+          "pivot_mm": [
+            511.25747,
+            6.89667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45_plug",
+          "children": 0,
+          "gltf_node_index": 214,
+          "local_translation_m": [
+            0,
+            0,
+            0.011250019073486328
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/rj45-cable-cutaway-close.jpg",
+        "proof/rj45-cable-cutaway-layers.jpg",
+        "proof/rj45-cable-cutaway-plug.jpg",
+        "proof/rj45-cable-cutaway-proof.jpg"
+      ],
+      "editable_source": "source/rj45-cable-cutaway.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.0689074,
+            0.2929967,
+            0.48
+          ],
+          "target_m": [
+            -0.0030926,
+            0.0059967,
+            0
+          ],
+          "ortho_scale_m": 1.12
+        },
+        {
+          "location_m": [
+            -0.0110926,
+            0.1079967,
+            0.135
+          ],
+          "target_m": [
+            -0.0110926,
+            0.0059967,
+            0
+          ],
+          "ortho_scale_m": 0.105
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          1022.4149,
+          11.1467,
+          11.7999
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 64052,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "jack_contact_counts": {},
+        "plug_pin_count": 8,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "path_children": 201,
+        "eight_cores": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 100,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/1"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/2"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/3"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/4"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/5"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/6"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/7"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/8"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/9"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/10"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/11"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/12"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/13"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/14"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/15"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/16"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/17"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/18"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/19"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/20"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/21"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/22"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/23"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/24"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/25"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/26"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/27"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/28"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/29"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/30"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/31"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/32"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/33"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/34"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/35"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/36"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/37"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/38"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/39"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/40"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/41"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/42"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/43"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/44"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/45"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/46"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/47"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/48"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/49"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/50"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/51"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/52"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/53"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/54"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/55"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/56"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/57"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/58"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/59"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/60"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/61"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/62"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/63"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/64"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/65"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/66"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/67"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/68"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/69"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/70"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/71"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/72"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/73"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/74"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/75"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/76"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/77"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/78"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/79"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/80"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/81"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/82"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/83"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/84"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/85"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/86"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/87"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/88"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/89"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/90"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/91"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/92"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/93"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/94"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/95"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/96"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/97"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/98"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/99"
+            }
+          ]
+        },
+        "gltf_node_count": 251,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.belden.com/products/cable/ethernet-cable/industrial-ethernet-cable/7903a"
+      ]
+    },
+    "rj45-plug": {
+      "file": "rj45-plug.glb",
+      "size_bytes": 110948,
+      "sha256": "477b2759eb99061d179b16babeb6633335aa5a0719fb05c65398739456c75789",
+      "dimensions_mm": [
+        11.8,
+        11.1467,
+        22.3
+      ],
+      "triangles": 3052,
+      "requirements": {
+        "contact_count": 8,
+        "pin_order": [
+          "white-orange",
+          "orange",
+          "white-green",
+          "blue",
+          "white-blue",
+          "green",
+          "white-brown",
+          "brown"
+        ]
+      },
+      "nodes": {
+        "rj45_plug": {
+          "pivot_mm": [
+            0,
+            6.89667,
+            -0.05
+          ],
+          "type": "EMPTY",
+          "parent": "rj45-plug",
+          "children": 34,
+          "gltf_node_index": 34,
+          "local_translation_m": [
+            0,
+            0.006896669045090675,
+            -0.000049999915063381195
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_plug_tip": {
+          "pivot_mm": [
+            0,
+            6.89667,
+            11.2
+          ],
+          "type": "EMPTY",
+          "parent": "rj45_plug",
+          "children": 0,
+          "gltf_node_index": 0,
+          "local_translation_m": [
+            0,
+            0,
+            0.011250000447034836
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/rj45-plug-close.jpg",
+        "proof/rj45-plug-proof.jpg"
+      ],
+      "editable_source": "source/rj45-plug.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.02,
+            0.0258967,
+            0.03195
+          ],
+          "target_m": [
+            0,
+            0.0068967,
+            -0.00005
+          ],
+          "ortho_scale_m": 0.035
+        },
+        {
+          "location_m": [
+            0.004,
+            0.0178967,
+            0.03095
+          ],
+          "target_m": [
+            0,
+            0.0068967,
+            0.00695
+          ],
+          "ortho_scale_m": 0.019
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          11.8,
+          11.1467,
+          22.3
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 3052,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "jack_contact_counts": {},
+        "plug_pin_count": 8,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 1,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/0"
+            }
+          ]
+        },
+        "gltf_node_count": 36,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": []
+    },
+    "modbus-gateway": {
+      "file": "modbus-gateway.glb",
+      "size_bytes": 307372,
+      "sha256": "cca6fea762248039092670eac52d1859b2b140bea7135389511c8e921c15aa32",
+      "dimensions_mm": [
+        25.35,
+        100,
+        91.42
+      ],
+      "triangles": 7720,
+      "requirements": {
+        "port_count": 1,
+        "contact_count_per_port": 8,
+        "led_count": 6,
+        "dimensions_requested_mm": [
+          25,
+          100,
+          90
+        ]
+      },
+      "nodes": {
+        "din_clip": {
+          "pivot_mm": [
+            0,
+            50,
+            -42.71
+          ],
+          "type": "EMPTY",
+          "parent": "modbus-gateway",
+          "children": 4,
+          "gltf_node_index": 4,
+          "local_translation_m": [
+            0,
+            0.05000000074505806,
+            -0.04271000251173973
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_eth": {
+          "pivot_mm": [
+            0,
+            74,
+            44.44
+          ],
+          "type": "EMPTY",
+          "parent": "modbus-gateway",
+          "children": 21,
+          "gltf_node_index": 45,
+          "local_translation_m": [
+            0,
+            0.07400000095367432,
+            0.04444000497460365
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link": {
+          "pivot_mm": [
+            -4.8,
+            83,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            -0.004800000227987766,
+            0.08300000429153442,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act": {
+          "pivot_mm": [
+            4.8,
+            83,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_act_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            0.004800000227987766,
+            0.08300000429153442,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_pwr": {
+          "pivot_mm": [
+            -7,
+            59,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_pwr_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 20,
+          "local_translation_m": [
+            -0.007000000216066837,
+            0.05900000408291817,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_tx": {
+          "pivot_mm": [
+            7,
+            59,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_tx_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            0.007000000216066837,
+            0.05900000408291817,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_rx": {
+          "pivot_mm": [
+            -7,
+            50,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_rx_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            -0.007000000216066837,
+            0.05000000074505806,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_err": {
+          "pivot_mm": [
+            7,
+            50,
+            44.84
+          ],
+          "type": "MESH",
+          "parent": "modbus-gateway",
+          "children": 0,
+          "material_names": [
+            "led_err_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            0.007000000216066837,
+            0.05000000074505806,
+            0.044840000569820404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_485": {
+          "pivot_mm": [
+            0,
+            29,
+            45.09
+          ],
+          "type": "EMPTY",
+          "parent": "modbus-gateway",
+          "children": 21,
+          "gltf_node_index": 99,
+          "local_translation_m": [
+            0,
+            0.029000001028180122,
+            0.045090001076459885
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pin_dp": {
+          "pivot_mm": [
+            -5.08,
+            29.65,
+            45.41
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 79,
+          "local_translation_m": [
+            -0.005080000031739473,
+            0.0006499998271465302,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pin_dm": {
+          "pivot_mm": [
+            0,
+            29.65,
+            45.41
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 78,
+          "local_translation_m": [
+            0,
+            0.0006499998271465302,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pin_sg": {
+          "pivot_mm": [
+            5.08,
+            29.65,
+            45.41
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 80,
+          "local_translation_m": [
+            0.005080000031739473,
+            0.0006499998271465302,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_24v": {
+          "pivot_mm": [
+            0,
+            9,
+            45.09
+          ],
+          "type": "EMPTY",
+          "parent": "modbus-gateway",
+          "children": 12,
+          "gltf_node_index": 77,
+          "local_translation_m": [
+            0,
+            0.009000000543892384,
+            0.045090001076459885
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/modbus-gateway-close.jpg",
+        "proof/modbus-gateway-proof.jpg"
+      ],
+      "editable_source": "source/modbus-gateway.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.04,
+            0.128,
+            0.14729
+          ],
+          "target_m": [
+            0,
+            0.05,
+            0.00729
+          ],
+          "ortho_scale_m": 0.117
+        },
+        {
+          "location_m": [
+            0.012,
+            0.072,
+            0.10729
+          ],
+          "target_m": [
+            0,
+            0.052,
+            0.04429
+          ],
+          "ortho_scale_m": 0.106
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          25.35,
+          100,
+          91.42
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 7720,
+        "missing_nodes": [],
+        "led_count": 6,
+        "led_materials_unique": true,
+        "jack_contact_counts": {
+          "port_eth": 8
+        },
+        "plug_pin_count": 0,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "eth_above_rs485": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 17,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/9/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/10/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/12/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/13/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/14/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/15/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/44/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/45/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/64/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/65/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/76/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/77/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/78/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/78"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/79"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/80"
+            }
+          ]
+        },
+        "gltf_node_count": 101,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.moxa.com/en/products/industrial-edge-connectivity/protocol-gateways/modbus-tcp-gateways/mgate-mb3180-mb3280-mb3480-series"
+      ]
+    },
+    "eth-switch": {
+      "file": "eth-switch.glb",
+      "size_bytes": 746648,
+      "sha256": "38db9ccf7964bd384dc2a85d5bec60b3188799d340c6dfcd80f2187df96bda54",
+      "dimensions_mm": [
+        45.35,
+        139.875,
+        111.075
+      ],
+      "triangles": 19456,
+      "requirements": {
+        "port_count": 8,
+        "contact_count_per_port": 8,
+        "led_count": 18,
+        "dimensions_requested_mm": [
+          45,
+          140,
+          110
+        ]
+      },
+      "nodes": {
+        "din_clip": {
+          "pivot_mm": [
+            0,
+            66,
+            -52.5375
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 4,
+          "gltf_node_index": 5,
+          "local_translation_m": [
+            0,
+            0.06599999964237213,
+            -0.052537500858306885
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_1": {
+          "pivot_mm": [
+            -10.5,
+            101,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 52,
+          "local_translation_m": [
+            -0.010500000789761543,
+            0.10100000351667404,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_1": {
+          "pivot_mm": [
+            -15.2,
+            109.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_1_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            -0.015200000256299973,
+            0.10920000076293945,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_1": {
+          "pivot_mm": [
+            -5.8,
+            109.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_1_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 11,
+          "local_translation_m": [
+            -0.005800000391900539,
+            0.10920000076293945,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_2": {
+          "pivot_mm": [
+            10.5,
+            101,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 74,
+          "local_translation_m": [
+            0.010500000789761543,
+            0.10100000351667404,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_2": {
+          "pivot_mm": [
+            5.8,
+            109.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_2_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 20,
+          "local_translation_m": [
+            0.005800000391900539,
+            0.10920000076293945,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_2": {
+          "pivot_mm": [
+            15.2,
+            109.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_2_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 12,
+          "local_translation_m": [
+            0.015200000256299973,
+            0.10920000076293945,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_3": {
+          "pivot_mm": [
+            -10.5,
+            78,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 96,
+          "local_translation_m": [
+            -0.010500000789761543,
+            0.07800000160932541,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_3": {
+          "pivot_mm": [
+            -15.2,
+            86.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_3_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            -0.015200000256299973,
+            0.08619999885559082,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_3": {
+          "pivot_mm": [
+            -5.8,
+            86.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_3_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 13,
+          "local_translation_m": [
+            -0.005800000391900539,
+            0.08619999885559082,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_4": {
+          "pivot_mm": [
+            10.5,
+            78,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 118,
+          "local_translation_m": [
+            0.010500000789761543,
+            0.07800000160932541,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_4": {
+          "pivot_mm": [
+            5.8,
+            86.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_4_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            0.005800000391900539,
+            0.08619999885559082,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_4": {
+          "pivot_mm": [
+            15.2,
+            86.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_4_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            0.015200000256299973,
+            0.08619999885559082,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_5": {
+          "pivot_mm": [
+            -10.5,
+            55,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 140,
+          "local_translation_m": [
+            -0.010500000789761543,
+            0.055000003427267075,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_5": {
+          "pivot_mm": [
+            -15.2,
+            63.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_5_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 23,
+          "local_translation_m": [
+            -0.015200000256299973,
+            0.06320000439882278,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_5": {
+          "pivot_mm": [
+            -5.8,
+            63.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_5_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            -0.005800000391900539,
+            0.06320000439882278,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_6": {
+          "pivot_mm": [
+            10.5,
+            55,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 162,
+          "local_translation_m": [
+            0.010500000789761543,
+            0.055000003427267075,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_6": {
+          "pivot_mm": [
+            5.8,
+            63.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_6_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 24,
+          "local_translation_m": [
+            0.005800000391900539,
+            0.06320000439882278,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_6": {
+          "pivot_mm": [
+            15.2,
+            63.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_6_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 16,
+          "local_translation_m": [
+            0.015200000256299973,
+            0.06320000439882278,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_7": {
+          "pivot_mm": [
+            -10.5,
+            32,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 184,
+          "local_translation_m": [
+            -0.010500000789761543,
+            0.03200000151991844,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_7": {
+          "pivot_mm": [
+            -15.2,
+            40.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_7_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 25,
+          "local_translation_m": [
+            -0.015200000256299973,
+            0.04020000249147415,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_7": {
+          "pivot_mm": [
+            -5.8,
+            40.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_7_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            -0.005800000391900539,
+            0.04020000249147415,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_8": {
+          "pivot_mm": [
+            10.5,
+            32,
+            54.61251
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 21,
+          "gltf_node_index": 206,
+          "local_translation_m": [
+            0.010500000789761543,
+            0.03200000151991844,
+            0.05461250618100166
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_8": {
+          "pivot_mm": [
+            5.8,
+            40.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_link_8_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 26,
+          "local_translation_m": [
+            0.005800000391900539,
+            0.04020000249147415,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_8": {
+          "pivot_mm": [
+            15.2,
+            40.2,
+            55.0125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_act_8_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            0.015200000256299973,
+            0.04020000249147415,
+            0.055012501776218414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_pwr1": {
+          "pivot_mm": [
+            -8,
+            13,
+            55.1125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_pwr1_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 27,
+          "local_translation_m": [
+            -0.00800000037997961,
+            0.013000000268220901,
+            0.055112503468990326
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_pwr2": {
+          "pivot_mm": [
+            8,
+            13,
+            55.1125
+          ],
+          "type": "MESH",
+          "parent": "eth-switch",
+          "children": 0,
+          "material_names": [
+            "led_pwr2_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 28,
+          "local_translation_m": [
+            0.00800000037997961,
+            0.013000000268220901,
+            0.055112503468990326
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pwr_terminal": {
+          "pivot_mm": [
+            0,
+            132,
+            30.4625
+          ],
+          "type": "EMPTY",
+          "parent": "eth-switch",
+          "children": 17,
+          "gltf_node_index": 234,
+          "local_translation_m": [
+            0,
+            0.13199999928474426,
+            0.03046250157058239
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/eth-switch-close.jpg",
+        "proof/eth-switch-proof.jpg"
+      ],
+      "editable_source": "source/eth-switch.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.07,
+            0.185,
+            0.1994625
+          ],
+          "target_m": [
+            0,
+            0.072,
+            0.0074625
+          ],
+          "ortho_scale_m": 0.157
+        },
+        {
+          "location_m": [
+            0.02,
+            0.11,
+            0.1294625
+          ],
+          "target_m": [
+            0,
+            0.067,
+            0.0544625
+          ],
+          "ortho_scale_m": 0.093
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          45.35,
+          139.875,
+          111.075
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 19456,
+        "missing_nodes": [],
+        "led_count": 18,
+        "led_materials_unique": true,
+        "jack_contact_counts": {
+          "port_6": 8,
+          "port_3": 8,
+          "port_2": 8,
+          "port_1": 8,
+          "port_4": 8,
+          "port_8": 8,
+          "port_5": 8,
+          "port_7": 8
+        },
+        "plug_pin_count": 0,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 16,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/28/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/198/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/199/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/200/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/201/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/202/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/203/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/204/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/205/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/206/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/207/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/209/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/210/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/211/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/212/primitives/0/attributes/TEXCOORD_0"
+            }
+          ]
+        },
+        "gltf_node_count": 252,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.phoenixcontact.com/en-pc/products/industrial-ethernet-switch-fl-switch-1008e-2891065"
+      ]
+    },
+    "eth-meter": {
+      "file": "eth-meter.glb",
+      "size_bytes": 341184,
+      "sha256": "9c33109c16ce62846e0caa8bc3ee14be96bca80014dcabf43e9633c9e15397e1",
+      "dimensions_mm": [
+        96,
+        96,
+        83.46
+      ],
+      "triangles": 8205,
+      "requirements": {
+        "lcd_mm": [
+          70,
+          50
+        ],
+        "bezel_mm": [
+          96,
+          96
+        ],
+        "rear_port": true,
+        "buttons": 4
+      },
+      "nodes": {
+        "lcd": {
+          "pivot_mm": [
+            0,
+            58,
+            40.67001
+          ],
+          "type": "MESH",
+          "parent": "eth-meter",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            70,
+            50,
+            0
+          ],
+          "gltf_node_index": 48,
+          "local_translation_m": [
+            0,
+            0.058000002056360245,
+            0.0406700074672699
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_eth": {
+          "pivot_mm": [
+            -28,
+            73.00001,
+            -40.56
+          ],
+          "type": "EMPTY",
+          "parent": "eth-meter",
+          "children": 21,
+          "gltf_node_index": 77,
+          "local_translation_m": [
+            -0.02800000086426735,
+            0.07300000637769699,
+            -0.04055999964475632
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link": {
+          "pivot_mm": [
+            -32.5,
+            82,
+            -40.99
+          ],
+          "type": "MESH",
+          "parent": "eth-meter",
+          "children": 0,
+          "material_names": [
+            "led_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 51,
+          "local_translation_m": [
+            -0.0325000025331974,
+            0.0820000022649765,
+            -0.04099000245332718
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act": {
+          "pivot_mm": [
+            -23.5,
+            82,
+            -40.99
+          ],
+          "type": "MESH",
+          "parent": "eth-meter",
+          "children": 0,
+          "material_names": [
+            "led_act_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 50,
+          "local_translation_m": [
+            -0.023500001057982445,
+            0.0820000022649765,
+            -0.04099000245332718
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "voltage_term": {
+          "pivot_mm": [
+            12,
+            72,
+            -41.11
+          ],
+          "type": "EMPTY",
+          "parent": "eth-meter",
+          "children": 24,
+          "gltf_node_index": 121,
+          "local_translation_m": [
+            0.012000000104308128,
+            0.07200000435113907,
+            -0.041110001504421234
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "current_term": {
+          "pivot_mm": [
+            0,
+            40,
+            -41.11
+          ],
+          "type": "EMPTY",
+          "parent": "eth-meter",
+          "children": 36,
+          "gltf_node_index": 38,
+          "local_translation_m": [
+            0,
+            0.04000000283122063,
+            -0.041110001504421234
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "power_term": {
+          "pivot_mm": [
+            23,
+            17,
+            -41.11
+          ],
+          "type": "EMPTY",
+          "parent": "eth-meter",
+          "children": 12,
+          "gltf_node_index": 90,
+          "local_translation_m": [
+            0.023000001907348633,
+            0.017000000923871994,
+            -0.041110001504421234
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/eth-meter-close.jpg",
+        "proof/eth-meter-proof.jpg"
+      ],
+      "editable_source": "source/eth-meter.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.14,
+            0.154,
+            0.16959
+          ],
+          "target_m": [
+            0,
+            0.048,
+            -0.00041
+          ],
+          "ortho_scale_m": 0.145
+        },
+        {
+          "location_m": [
+            -0.125,
+            0.14,
+            -0.18541
+          ],
+          "target_m": [
+            0,
+            0.049,
+            -0.04041
+          ],
+          "ortho_scale_m": 0.12
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          96,
+          96,
+          83.46
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 8205,
+        "missing_nodes": [],
+        "led_count": 2,
+        "led_materials_unique": true,
+        "jack_contact_counts": {
+          "port_eth": 8
+        },
+        "plug_pin_count": 0,
+        "screen_uv": {
+          "lcd": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              70,
+              0,
+              50
+            ],
+            "mapping_max_error": 0
+          }
+        },
+        "no_lights_cameras_animations": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 22,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/6/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/7/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/8/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/43/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/44/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/45/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/46/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/47/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/52/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/77/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/78/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/91/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/95/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/96/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/97/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/98/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/118/primitives/0/attributes/TEXCOORD_0"
+            }
+          ]
+        },
+        "gltf_node_count": 124,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": [
+        "https://productinfo.se.com/pm5500/595e2aa946e0fb0001f715da/PM5500%20user%20manual/English/PM5500SeriesUserManualv02_0000044889.ditamap/$/C_Meter_PM5500SeriesMeterModels_0000034377"
+      ]
+    },
+    "scada-room": {
+      "file": "scada-room.glb",
+      "size_bytes": 768188,
+      "sha256": "ed9a7da086027485593de617f827b0d7c670116d4b3a72a9663f2bd68af5b345",
+      "dimensions_mm": [
+        6000.0005,
+        2935.0002,
+        4000
+      ],
+      "triangles": 21550,
+      "requirements": {
+        "room_footprint_mm": [
+          6000,
+          4000
+        ],
+        "desk_height_mm": 750,
+        "monitor_diagonal_inches": 24,
+        "monitor_screen_mm": [
+          531.3,
+          298.856
+        ],
+        "screen_count": 3,
+        "room_style": "open front and partial side walls for camera access"
+      },
+      "nodes": {
+        "scr_left": {
+          "pivot_mm": [
+            -385.00002,
+            1154.00004,
+            -881.80006
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            531.3,
+            298.856,
+            0
+          ],
+          "gltf_node_index": 207,
+          "local_translation_m": [
+            -0.3850000202655792,
+            1.1540000438690186,
+            -0.8818000555038452
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_monitor_left": {
+          "pivot_mm": [
+            -139.00001,
+            1005,
+            -881.50007
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "led_monitor_left_unique_material"
+          ],
+          "dimensions_mm": [
+            4,
+            3,
+            1.2
+          ],
+          "gltf_node_index": 158,
+          "local_translation_m": [
+            -0.13900001347064972,
+            1.0049999952316284,
+            -0.8815000653266907
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "scr_right": {
+          "pivot_mm": [
+            210.00001,
+            1154.00004,
+            -881.80006
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            531.3,
+            298.856,
+            0
+          ],
+          "gltf_node_index": 208,
+          "local_translation_m": [
+            0.21000000834465027,
+            1.1540000438690186,
+            -0.8818000555038452
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_monitor_right": {
+          "pivot_mm": [
+            456.00003,
+            1005,
+            -881.50007
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "led_monitor_right_unique_material"
+          ],
+          "dimensions_mm": [
+            4,
+            3,
+            1.2
+          ],
+          "gltf_node_index": 159,
+          "local_translation_m": [
+            0.45600003004074097,
+            1.0049999952316284,
+            -0.8815000653266907
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "scr_laptop": {
+          "pivot_mm": [
+            1050.00007,
+            973.46759,
+            -834.06705
+          ],
+          "type": "MESH",
+          "parent": "laptop_display_assembly",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            344,
+            193.5,
+            0
+          ],
+          "gltf_node_index": 103,
+          "local_translation_m": [
+            0,
+            0.11000002920627594,
+            0.009000018239021301
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_din_rail": {
+          "pivot_mm": [
+            -2050.00019,
+            1480.00014,
+            -1805.00007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 0,
+          "gltf_node_index": 172,
+          "local_translation_m": [
+            0,
+            0,
+            -0.08500003814697266
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/scada-room-cabinet.jpg",
+        "proof/scada-room-close.jpg",
+        "proof/scada-room-proof.jpg"
+      ],
+      "editable_source": "source/scada-room.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            4.7000003,
+            4.8400002,
+            6.8000002
+          ],
+          "target_m": [
+            0,
+            1.2400001,
+            -0.3
+          ],
+          "ortho_scale_m": 7.6
+        },
+        {
+          "location_m": [
+            1.08,
+            1.9900001,
+            2.4000001
+          ],
+          "target_m": [
+            0.32,
+            1.1100001,
+            -0.7450001
+          ],
+          "ortho_scale_m": 2.85
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          6000.0005,
+          2935.0002,
+          4000
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 21550,
+        "missing_nodes": [],
+        "led_count": 2,
+        "led_materials_unique": true,
+        "jack_contact_counts": {},
+        "plug_pin_count": 0,
+        "screen_uv": {
+          "scr_left": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              531.3,
+              0,
+              298.856
+            ],
+            "mapping_max_error": 0
+          },
+          "scr_right": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              531.3,
+              0,
+              298.856
+            ],
+            "mapping_max_error": 0
+          },
+          "scr_laptop": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              344,
+              0,
+              193.5
+            ],
+            "mapping_max_error": 0
+          }
+        },
+        "no_lights_cameras_animations": true,
+        "desk_height_mm": 750,
+        "floor_contact": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 4,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/103/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/203/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/204/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/172"
+            }
+          ]
+        },
+        "gltf_node_count": 218,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": []
+    },
+    "firewall": {
+      "file": "firewall.glb",
+      "size_bytes": 313124,
+      "sha256": "962a08551fd75f8781e6d0762c3a5783e78d2ad1ceeffbf3d177872d6173077c",
+      "dimensions_mm": [
+        50.35,
+        140,
+        111.5
+      ],
+      "triangles": 7991,
+      "requirements": {
+        "port_count": 2,
+        "contact_count_per_port": 8,
+        "led_count": 6,
+        "dimensions_requested_mm": [
+          50,
+          140,
+          110
+        ]
+      },
+      "nodes": {
+        "din_clip": {
+          "pivot_mm": [
+            0,
+            70,
+            -52.75
+          ],
+          "type": "EMPTY",
+          "parent": "firewall",
+          "children": 4,
+          "gltf_node_index": 4,
+          "local_translation_m": [
+            0,
+            0.07000000029802322,
+            -0.05274999886751175
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_wan": {
+          "pivot_mm": [
+            -10,
+            85,
+            54.4
+          ],
+          "type": "EMPTY",
+          "parent": "firewall",
+          "children": 21,
+          "gltf_node_index": 67,
+          "local_translation_m": [
+            -0.010000000707805157,
+            0.08500000089406967,
+            0.0544000044465065
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_wan": {
+          "pivot_mm": [
+            -14.8,
+            93.2,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_link_wan_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 16,
+          "local_translation_m": [
+            -0.014800000935792923,
+            0.09319999814033508,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_wan": {
+          "pivot_mm": [
+            -5.2,
+            93.2,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_act_wan_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 13,
+          "local_translation_m": [
+            -0.005200000014156103,
+            0.09319999814033508,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_lan": {
+          "pivot_mm": [
+            10,
+            85,
+            54.4
+          ],
+          "type": "EMPTY",
+          "parent": "firewall",
+          "children": 21,
+          "gltf_node_index": 45,
+          "local_translation_m": [
+            0.010000000707805157,
+            0.08500000089406967,
+            0.0544000044465065
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link_lan": {
+          "pivot_mm": [
+            5.2,
+            93.2,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_link_lan_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            0.005200000014156103,
+            0.09319999814033508,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act_lan": {
+          "pivot_mm": [
+            14.8,
+            93.2,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_act_lan_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 12,
+          "local_translation_m": [
+            0.014800000935792923,
+            0.09319999814033508,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_pwr": {
+          "pivot_mm": [
+            -7,
+            54,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_pwr_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            -0.007000000216066837,
+            0.05400000140070915,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_fw": {
+          "pivot_mm": [
+            10,
+            54,
+            54.8
+          ],
+          "type": "MESH",
+          "parent": "firewall",
+          "children": 0,
+          "material_names": [
+            "led_fw_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            0.010000000707805157,
+            0.05400000140070915,
+            0.05480000376701355
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pwr_terminal": {
+          "pivot_mm": [
+            3,
+            16,
+            55.05
+          ],
+          "type": "EMPTY",
+          "parent": "firewall",
+          "children": 12,
+          "gltf_node_index": 81,
+          "local_translation_m": [
+            0.003000000026077032,
+            0.01600000075995922,
+            0.05505000054836273
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/firewall-close.jpg",
+        "proof/firewall-proof.jpg"
+      ],
+      "editable_source": "source/firewall.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.08,
+            0.188,
+            0.19925
+          ],
+          "target_m": [
+            0,
+            0.074,
+            0.00625
+          ],
+          "ortho_scale_m": 0.167
+        },
+        {
+          "location_m": [
+            0.018,
+            0.112,
+            0.13125
+          ],
+          "target_m": [
+            0,
+            0.079,
+            0.05425
+          ],
+          "ortho_scale_m": 0.099
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          50.35,
+          140,
+          111.5
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 7991,
+        "missing_nodes": [],
+        "led_count": 6,
+        "led_materials_unique": true,
+        "jack_contact_counts": {
+          "port_wan": 8,
+          "port_lan": 8
+        },
+        "plug_pin_count": 0,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 9,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/9/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/10/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/17/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/18/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/21/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/22/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/65/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/67/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/68/primitives/0/attributes/TEXCOORD_0"
+            }
+          ]
+        },
+        "gltf_node_count": 99,
+        "embedded_cameras_lights_animations": false,
+        "pass": true
+      },
+      "reference_families": []
+    }
+  },
+  "all_pass": true,
+  "notes": [
+    "Cable jacket is 1000 mm excluding connector; total assembly is about 1022 mm.",
+    "Room is intentionally open front with partial side walls for camera access.",
+    "Blank display surfaces have independent node names and full rectangular UVs.",
+    "Proof renders are physically separate from assets; GLBs contain no cameras, lights, or animations.",
+    "Mating geometry is illustrative; not a tested electrical/mechanical part or certified CAD.",
+    "Blender 5.3.1 clean reimport and Khronos glTF validation; target Blender 4.3 integration has not been executed."
+  ],
+  "source_delivery": {
+    "native_blender_files": "The source/*.blend paths refer to the separate owner Library archive EP32-Modbus-TCP-3D-Assets.zip. They are not present in this repository commit.",
+    "repository_sources": [
+      "source/ep32_build.py",
+      "source/ep32_review.py",
+      "source/ep32-validate.mjs"
+    ]
+  }
+}

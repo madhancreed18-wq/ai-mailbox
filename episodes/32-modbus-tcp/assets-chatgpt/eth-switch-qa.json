@@ -1,0 +1,26 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    45.35,
+    139.875,
+    111.075
+  ],
+  "origin_bottom_centre": true,
+  "triangles": 19456,
+  "missing_nodes": [],
+  "led_count": 18,
+  "led_materials_unique": true,
+  "jack_contact_counts": {
+    "port_6": 8,
+    "port_3": 8,
+    "port_2": 8,
+    "port_1": 8,
+    "port_4": 8,
+    "port_8": 8,
+    "port_5": 8,
+    "port_7": 8
+  },
+  "plug_pin_count": 0,
+  "screen_uv": {},
+  "no_lights_cameras_animations": true
+}

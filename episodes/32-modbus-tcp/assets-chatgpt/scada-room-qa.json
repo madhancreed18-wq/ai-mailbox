@@ -1,0 +1,65 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    6000.0005,
+    2935.0002,
+    4000.0
+  ],
+  "origin_bottom_centre": true,
+  "triangles": 21550,
+  "missing_nodes": [],
+  "led_count": 2,
+  "led_materials_unique": true,
+  "jack_contact_counts": {},
+  "plug_pin_count": 0,
+  "screen_uv": {
+    "scr_left": {
+      "pass": true,
+      "uv_bounds": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "local_span_mm": [
+        531.3,
+        0.0,
+        298.856
+      ],
+      "mapping_max_error": 0.0
+    },
+    "scr_right": {
+      "pass": true,
+      "uv_bounds": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "local_span_mm": [
+        531.3,
+        0.0,
+        298.856
+      ],
+      "mapping_max_error": 0.0
+    },
+    "scr_laptop": {
+      "pass": true,
+      "uv_bounds": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "local_span_mm": [
+        344.0,
+        0.0,
+        193.5
+      ],
+      "mapping_max_error": 0.0
+    }
+  },
+  "no_lights_cameras_animations": true,
+  "desk_height_mm": 750.0,
+  "floor_contact": true
+}

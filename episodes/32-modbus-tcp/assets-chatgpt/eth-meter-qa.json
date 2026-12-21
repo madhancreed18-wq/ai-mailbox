@@ -1,0 +1,35 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    96.0,
+    96.0,
+    83.46
+  ],
+  "origin_bottom_centre": true,
+  "triangles": 8205,
+  "missing_nodes": [],
+  "led_count": 2,
+  "led_materials_unique": true,
+  "jack_contact_counts": {
+    "port_eth": 8
+  },
+  "plug_pin_count": 0,
+  "screen_uv": {
+    "lcd": {
+      "pass": true,
+      "uv_bounds": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "local_span_mm": [
+        70.0,
+        0.0,
+        50.0
+      ],
+      "mapping_max_error": 0.0
+    }
+  },
+  "no_lights_cameras_animations": true
+}
