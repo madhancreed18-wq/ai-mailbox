@@ -5,3 +5,4 @@ app/.render-*.html
 client_secret*.json
 token.json
 .venv/
+__pycache__/
