@@ -24,6 +24,7 @@ Every team member (Claude's agents and ChatGPT) reads this first. If an older do
 - Exact values (addresses, IPs, settings, frame bytes) hold cleanly for 2–3 s.
 - Correct occlusion and real-world motion. Panels are realistic and detailed, not bare boxes.
 - Each brand uses its own address format, port and terminal names.
+- Look, colour roles, captions, camera grammar, sound and end are locked in `docs/3D-STYLE-LOCK.md` – same in every 3D video.
 - No stickman in 3D videos until he is reworked.
 - The channel intro (6 s) goes where it fits the story, not at random.
 
