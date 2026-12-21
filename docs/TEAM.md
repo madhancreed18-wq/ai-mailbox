@@ -32,3 +32,5 @@ Recording happens only after gate 2, because the owner's TTS quota is about 10 g
 - At most **two** review rounds per gate. Anything still open goes to the owner as one clear choice.
 - Findings are `BLOCKER` (wrong or will lose viewers), `FIX` (worth doing) or `IDEA` (optional). No praise lists.
 - Every finding quotes the line or timestamp and gives the replacement, not just the complaint.
+- ChatGPT runs on **6.2 Sol High**. Don't use Astra: it burns too many tokens.
+- ChatGPT chats live in the "Factory decode" project: "Create Community Images" for community posts, "Approval clarification" for episode assets. Reuse them; don't open new ones.
