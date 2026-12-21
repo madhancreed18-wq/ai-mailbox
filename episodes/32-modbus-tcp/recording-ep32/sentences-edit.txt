@@ -1,0 +1,199 @@
+0|0|0.00|3.11|SCADA screen-la plant-oda ellaa energy meter value-um varudhu.
+1|1|3.54|5.76|Oru meter mattum dhaan, no response.
+2|2|6.76|9.21|Laptop-la irundhu ping pannaa, reply varudhu.
+3|3|9.70|10.82|Cable correct.
+4|3|10.82|11.74|IP address correct.
+5|3|11.82|13.00|Switch-la light eriyudhu.
+6|4|13.57|15.85|Apram yen value varala?
+7|5|15.93|17.97|Indha prachanai Modbus TCP-la romba common.
+8|5|18.26|20.69|Video mudiyurathukkulla idhukku answer kandupidippom.
+9|6|21.68|25.60|Modbus-ai neraya per R S four eighty five rendu wire line-la dhaan paaththiruppom.
+10|6|25.85|27.11|Adhu Modbus R T U.
+11|6|27.43|30.80|Slave ID, function code, register, C R C.
+12|7|31.31|34.04|Adhe Modbus, Ethernet cable-la-um pogum.
+13|8|34.94|37.40|Muthalla, Modbus TCP edhukku?
+14|9|38.17|41.57|R S four eighty five line-la orey neraththula oru device dhaan pesa mudiyum.
+15|9|41.95|44.43|Speed-um nineteen thousand two hundred baud maadhiri dhaan.
+16|10|44.99|50.82|Ippo plant-la oru SCADA computer, pala PLC, pala energy meter, HMI, ellaam data kekkudhu.
+17|11|51.32|54.15|Ellaarum orey rendu wire line-la queue-la nikka mudiyaadhu.
+18|12|55.10|59.90|Adhanaala adhe Modbus message-ai, Ethernet network-la anuppurom.
+19|13|60.02|61.52|Idhu dhaan Modbus TCP.
+20|14|62.01|63.60|Speed hundred megabit.
+21|14|64.15|65.99|Pala device orey neraththula pesalaam.
+22|15|66.93|69.31|Ethernet-la wiring daisy chain illa.
+23|16|69.70|72.60|Ovvoru device-um oru Ethernet switch-kku thani cable-la pogum.
+24|16|72.87|73.58|Star maadhiri.
+25|17|73.94|76.63|Oru cable kattaanaalum, matha device ellaam vela seiyum.
+26|18|77.63|81.16|Field-la muthal check, switch-la link LED eriyudhaa-nu paarunga.
+27|19|81.85|84.53|LED eriyalaina, cable illa connector prachanai.
+28|19|84.86|86.17|Software pakkam pogave vendaam.
+29|20|87.14|90.04|R T U-la ovvoru device-kkum slave ID.
+30|20|90.50|93.18|Ethernet-la ovvoru device-kkum oru IP address.
+31|21|93.75|96.72|Udhaaranamaa, SCADA one ninety two, one sixty eight, one, ten.
+32|22|97.20|99.83|PLC one ninety two, one sixty eight, one, twenty.
+33|23|100.43|103.00|Energy meter one ninety two, one sixty eight, one, thirty.
+34|24|103.90|105.24|Kooda subnet mask.
+35|24|105.52|108.41|Two fifty five, two fifty five, two fifty five, zero.
+36|25|108.86|114.54|Idhu enna solludhu-naa, muthal moonu number orey maadhiri irundhaa dhaan, rendu device-um orey network.
+37|26|114.54|118.42|Meter-la one ninety two, one sixty eight, zero, thirty-nu irundhaa?
+38|27|119.35|120.24|Moonaavadhu number vera.
+39|27|120.75|121.44|Vera network.
+40|27|121.80|124.04|SCADA-kku andha meter theriyave theriyaadhu.
+41|28|124.04|126.89|Neraya per ingey dhaan muthal thappu pannuvaanga.
+42|29|127.75|128.40|Innonnu.
+43|29|128.57|132.07|Rendu device-kku orey IP kuduththaa, rendu-um maari maari disconnect aagum.
+44|29|132.47|133.88|Ovvoru IP-um unique-aa irukkanum.
+45|30|134.85|137.71|Modbus TCP-la master, slave-nu sollamaattom.
+46|31|138.52|139.49|Kekkuravan client.
+47|31|140.04|141.16|Reply panravan server.
+48|32|141.98|142.82|SCADA client.
+49|32|143.41|144.46|Energy meter server.
+50|33|145.22|146.21|PLC rendum aagalaam.
+51|33|146.81|148.55|Meter-kitta kekkumbodhu PLC client.
+52|33|149.07|151.30|SCADA PLC-kitta kekkumbodhu, PLC server.
+53|34|152.30|153.62|R T U-la oru master dhaan.
+54|34|154.19|156.95|Aanaa TCP-la orey server-kitta pala client pesalaam.
+55|34|157.59|159.75|SCADA-vum PLC-um orey meter-ai padikkalaam.
+56|35|160.68|163.29|Aanaa ovvoru device-kkum connection limit irukku.
+57|35|163.89|165.94|Sila meter moonu connection dhaan edukkum.
+58|35|166.08|167.61|Naalaavadhu client-kku reply varaadhu.
+59|36|168.49|169.89|Ippo client eppadi pesudhu?
+60|37|170.87|176.46|Muthalla server-oda IP address-kku poyi, port five hundred two-kku oru TCP connection open pannum.
+61|38|176.46|178.06|Port-na enna?
+62|38|178.64|179.93|Building-la oru counter maadhiri.
+63|39|180.87|182.52|IP address building address.
+64|39|183.10|185.29|Port, andha building-kulla endha counter.
+65|40|186.07|188.19|Modbus-kku counter number, five hundred two.
+66|41|189.15|192.75|Network-la firewall andha port-ai block pannaa, ping varum.
+67|41|192.99|193.87|Aanaa Modbus varaadhu.
+68|42|194.76|196.33|Ping vandhaa ellaam correct-nu nenaikkaadheenga.
+69|42|196.84|199.58|Ping, building varaikkum road irukku-nu mattum dhaan sollum.
+70|43|200.58|202.33|Ippo actual message paappom.
+71|44|203.26|208.62|Modbus R T U-la, slave one-oda forty thousand one register-ai padikka, frame idhu.
+72|44|209.22|217.33|Zero one, zero three, zero zero, zero zero, zero zero, zero one, apram C R C.
+73|45|217.33|219.42|TCP-la andha C R C kidaiyaadhu.
+74|46|220.40|221.93|Badhilaa munnaadi oru header varum.
+75|46|222.52|224.64|Idhukku peru M B A P header.
+76|46|225.11|225.81|Ezhu byte.
+77|47|226.72|228.84|Muthal rendu byte, transaction number.
+78|47|229.43|230.62|Zero zero, zero one.
+79|48|231.50|235.74|Client pala kelvi anuppumbodhu, endha kelvi-kku endha reply-nu match panna idhu dhaan.
+80|49|236.70|238.65|Adutha rendu byte, protocol number.
+81|49|239.27|240.65|Zero zero, zero zero.
+82|49|241.25|242.38|Modbus-kku eppavume zero.
+83|50|243.37|244.93|Adutha rendu byte, length.
+84|50|245.53|246.95|Zero zero, zero six.
+85|50|247.57|249.57|Pinnaadi innum aaru byte varudhu-nu artham.
+86|51|250.48|251.95|Kadaisi byte, unit ID.
+87|51|252.51|252.95|Zero one.
+88|51|253.54|255.13|Idhai konjam kazhichu detail-aa paappom.
+89|52|256.02|258.43|Header-kku pinnaadi, R T U-la irukkura adhe maadhiri.
+90|52|258.74|260.00|Function code zero three.
+91|52|260.16|261.68|Address zero zero, zero zero.
+92|52|261.82|263.27|Count zero zero, zero one.
+93|53|264.26|265.87|C R C yen illa?
+94|53|265.87|268.32|Ethernet-um TCP-um already error check pannudhu.
+95|53|268.71|271.44|Packet kettupochunaa, TCP thirumba anuppum.
+96|54|271.44|275.07|Function code, register ellaam R T U-la irukkura adhe dhaan.
+97|55|275.18|276.95|Three, holding register padi.
+98|55|277.04|278.64|Four, input register padi.
+99|55|278.83|280.39|Six, oru register ezhudhu.
+100|55|280.65|282.93|Sixteen, neraya register ezhudhu.
+101|56|283.30|284.29|Address offset-um adhe.
+102|56|284.57|287.19|Manual-la forty thousand one-na, message-la zero.
+103|57|288.03|291.55|Energy-maadhiri periya value rendu register-la thirty two bit-aa varum.
+104|57|291.86|294.65|Word order thappaa irundhaa, periya thappaana number varum.
+105|58|294.65|298.57|Indha moonu-um R T U-la-um, TCP-la-um orey maadhiri check pannanum.
+106|59|299.57|301.02|Ippo andha unit ID.
+107|60|301.84|305.45|Plant-la pazhaya R S four eighty five energy meter neraya irukkum.
+108|60|305.45|306.79|Avangalukku Ethernet port kidaiyaadhu.
+109|60|306.97|307.98|IP address-um kidaiyaadhu.
+110|61|308.75|310.82|Appo SCADA eppadi padikkum?
+111|62|311.14|312.79|Adhukku Modbus gateway use pannuvom.
+112|63|313.42|314.62|Oru pakkam Ethernet port.
+113|63|314.85|316.65|Oru pakkam R S four eighty five terminal.
+114|64|317.86|319.17|Gateway-kku oru IP.
+115|64|319.57|323.06|Udhaaranamaa one ninety two, one sixty eight, one, fifty.
+116|65|323.15|327.91|Adhukku pinnaadi rendu wire line-la, slave ID one, ID two, ID five-nu moonu meter.
+117|66|329.92|332.34|SCADA gateway-oda IP-kku kelvi anuppum.
+118|66|332.64|334.91|Unit ID-la endha meter-nu sollum.
+119|67|334.91|338.28|Gateway andha TCP message-ai RTU frame-aa maaththum.
+120|67|338.67|341.99|C R C serththu, R S four eighty five line-la andha meter-kitta kekkum.
+121|68|342.94|345.42|Reply vandhadhum, thirumba TCP-aa maaththi SCADA-kku anuppum.
+122|69|346.86|348.14|Oru courier maadhiri nenachukkonga.
+123|69|348.70|350.40|IP address apartment address.
+124|69|350.88|352.42|Unit ID, flat number.
+125|70|353.92|355.14|Ippo aarambathula paarththa prachanai.
+126|71|356.13|357.17|Ping gateway-kku poyiduchu.
+127|71|357.74|359.42|Courier building gate-kku vandhudaaru.
+128|72|360.28|362.44|Aanaa SCADA-la unit ID one-nu irundhuchu.
+129|72|363.01|365.42|Andha meter-oda slave ID five.
+130|73|365.56|366.53|Flat number thappu.
+131|73|367.07|368.47|Kadhavai thattinaa yaarum thirakkala.
+132|73|368.90|369.37|Timeout.
+133|74|370.37|373.34|SCADA-la unit ID-ai five-aa maaththunadhum, value vandhudum.
+134|75|374.26|377.99|Gateway illaama, neradiyaa Ethernet meter-aa irundhaa?
+135|75|378.35|379.90|Unit ID-ai manual-la paarunga.
+136|75|380.55|381.66|Sila device one kekkum.
+137|75|381.89|383.44|Sila device two fifty five kekkum.
+138|75|383.80|384.88|Sila device ignore pannum.
+139|76|385.82|388.61|Field-la adhigamaa varra mistakes, onnu onnaa.
+140|77|389.61|389.93|Onnu.
+141|77|390.31|391.89|Switch-la link LED eriyala.
+142|77|392.49|393.71|Cable, connector.
+143|78|394.54|394.98|Rendu.
+144|78|395.34|396.25|Subnet vera.
+145|78|396.60|398.25|Moonaavadhu number match aagala.
+146|79|398.25|399.32|Moonu.
+147|79|399.42|400.93|Rendu device-kku orey IP.
+148|80|401.79|402.38|Naalu.
+149|80|402.53|405.16|Firewall port five hundred two-ai block pannudhu.
+150|81|405.16|406.38|Anju.
+151|81|406.50|408.26|Gateway pinnaadi unit ID thappu.
+152|82|409.19|409.98|Aaru.
+153|82|409.98|411.18|Connection limit thaandiyaachu.
+154|83|411.96|412.35|Ezhu.
+155|83|412.71|414.56|Address offset, word order thappu.
+156|84|415.55|418.37|Value varalaina, indha list-ai indha order-la check pannunga.
+157|84|418.98|421.81|Muthalla light, apram network, apram Modbus.
+158|85|422.79|423.19|Summary.
+159|86|424.06|427.31|Modbus TCP, adhe Modbus, Ethernet-la.
+160|87|428.21|429.97|Switch-la star wiring.
+161|87|430.09|433.09|Ovvoru device-kkum unique IP, orey subnet.
+162|88|433.83|435.81|Client kekkum, server reply pannum.
+163|88|436.33|438.23|Port five hundred two.
+164|89|438.49|439.35|M B A P header.
+165|89|439.91|443.18|Transaction, protocol, length, unit ID.
+166|89|443.71|444.63|C R C illa.
+167|90|445.62|448.98|Gateway pinnaadi irukkura meter-kku, unit ID dhaan flat number.
+168|91|449.84|451.90|Ippo ungalukku oru kelvi.
+169|92|452.23|454.56|Pudhusaa oru Ethernet energy meter install panraanga.
+170|92|455.10|458.38|IP one ninety two, one sixty eight, one, forty.
+171|92|458.98|460.82|SCADA-vum adhe subnet.
+172|93|460.82|462.36|Ping pannaa reply varudhu.
+173|93|462.63|463.49|Firewall illa.
+174|94|464.36|469.62|Aanaa SCADA Modbus connect pannumbodhu, wait pannaama udane connection refused-nu error varudhu.
+175|95|470.47|470.99|Enna prachanai?
+176|96|472.02|472.57|Option A.
+177|96|473.02|473.86|Unit ID thappu.
+178|97|474.86|475.52|Option B.
+179|97|475.92|480.50|Meter-la Modbus TCP server enable pannala, illa port number vera.
+180|98|480.50|481.58|Option C.
+181|98|481.92|483.00|Subnet mask thappu.
+182|99|483.99|485.21|Answer, option B.
+183|100|486.17|488.55|Ping reply vandhadhaala, IP-um subnet-um correct.
+184|100|488.90|491.15|Adhanaala option C illa.
+185|101|491.48|493.61|Unit ID thappaa irundhaa, connection open aagum.
+186|101|493.97|494.76|Kelvi pogum.
+187|101|495.29|497.59|Apram dhaan timeout illa error reply varum.
+188|101|498.06|499.14|Udane refuse aagaadhu.
+189|102|499.94|505.50|Connection refused-na, meter network-la irukku, aanaa port five hundred two-la yaarum kaathu irukkala-nu artham.
+190|102|506.09|508.15|Building irukku, aanaa andha counter moodiyirukku.
+191|103|508.90|511.70|Meter settings-la Modbus TCP enable pannunga.
+192|103|512.28|513.71|Port five hundred two-nu check pannunga.
+193|104|514.63|517.37|Unga plant-la Modbus TCP-la endha devices pesudhu?
+194|104|517.75|518.46|Comment-la sollunga.
+195|105|519.45|521.68|Indha video useful-aa irundhaa like pannunga.
+196|106|521.78|524.27|Panel vela paakkura ungal nanbargalukku share pannunga.
+197|107|524.39|529.32|Innum idhu maadhiri practical industrial automation video-kku Factory Decode Tamil channel-ai subscribe pannunga.
+198|108|529.43|530.62|Bell icon-aiyum click pannunga.
