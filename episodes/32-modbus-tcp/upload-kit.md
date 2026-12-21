@@ -43,4 +43,4 @@ modbus tcp tamil, modbus tcp explained, modbus tcp ip, modbus tcp port 502, mbap
 **Pinned comment**
 Quiz answer enna – A, B, illa C? Unga plant-la Modbus TCP-la endha devices pesudhu? Comment-la sollunga 👇
 
-**Thumbnail**: pending (device images from ChatGPT)
+**Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout; spec `thumbs/spec-A.json`)

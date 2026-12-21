@@ -1,0 +1,2 @@
+{"headline": "MODBUS TCP \u2022 ETHERNET", "chip": "INDUSTRIAL COMMUNICATION \u2022 PART 2", "board_title": "MODBUS TCP?", "board_lines": ["IP ADDRESS?", "PORT 502?", "UNIT ID?"],
+ "devices": [{"png": "mbap-bytes.png", "box": [585, 262, 1265, 352], "label": "", "label_xy": [0, 0]}, {"png": "ethernet-devices-crop.png", "box": [565, 380, 1270, 708], "label": "", "label_xy": [0, 0]}]}
