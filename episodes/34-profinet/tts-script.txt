@@ -56,7 +56,7 @@ Ippo dhaan cyclic data aarambikkum.
 
 <long pause>
 
-Ippo cyclic data. Ovvoru two milliseconds-kkum, remote I O, ellaa sixteen input-oda nilamaiyum oru chinna Ethernet frame-la PLC-kku anuppum.
+Cyclic data-la, ovvoru two milliseconds-kkum, remote I O, ellaa sixteen input-oda nilamaiyum oru chinna Ethernet frame-la PLC-kku anuppum.
 
 Adhe two milliseconds-kkulla, PLC ellaa output-oda nilamaiyum innoru frame-la remote I O-kku anuppum.
 
