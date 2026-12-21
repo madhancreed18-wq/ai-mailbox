@@ -1,0 +1,8 @@
+{
+  "video": "E:/electricity/Claude outputs/EPxx.mp4",
+  "thumbnail": "E:/electricity/Claude outputs/EPxx-thumb.jpg",
+  "title": "Title (max 100 characters)",
+  "description": "Description with chapters",
+  "tags": ["plc tamil", "industrial automation"],
+  "publish_at": "2027-01-01T18:30:00+05:30"
+}

@@ -14,7 +14,7 @@
 7. Mention parity as the unchecked item in the opening, so the solution feels fair.
 8. Checklist and summary repeat each other (54 s). Shorten the summary.
 9. Questions answered in the next breath, and the "paappom" agenda line: rewrite.
-10. End on the comment question, not on like/share/subscribe lines.
+10. Four like/share/subscribe lines after the comment question are too many; keep one short line. (The owner wants a CTA at the end.)
 
 ## Verified correct
 Request LRC FB; RTU 8 bytes / ASCII 17 characters; 0901 hex = 2305 → 230.5; quiz LRC 69 and 0190 hex = 400 → 40 kg.
