@@ -100,7 +100,7 @@ window.SHOTS32=function(wp){const O=SHOTS31(wp);const off=LOC31.off;
   cap:[[356.2,360,'Ping gateway ✔ = building gate ✔',G],[360.4,362.8,'SCADA Unit ID = 1',Y],[363.1,370.2,'Meter slave ID = 5 → wrong flat',Rd],[370.5,374.1,'Unit ID 5 → value comes ✔',G],[378.5,385.6,'Direct Ethernet device: unit ID 1 / 255 / ignored (manual)',Y],
    [389.7,394.3,'1 · Switch link LED off',Rd],[394.6,398,'2 · Different subnet',Rd],[398.3,401.6,'3 · Same IP twice',Rd],[401.9,405,'4 · Firewall blocks 502',Rd],[405.3,409,'5 · Wrong unit ID behind gateway',Rd],[409.3,411.8,'6 · Connection limit',Rd],[412.1,415.4,'7 · Address offset / word order',Rd],[415.7,422.7,'Light → Network → Modbus',G]]});
  /* s7 summary */
- S.s7=seg(422.8,449.8,{
+ S.s7=seg(422.8,449.8,{rm:[[0,{scr:{bad:-1,ok:true},scr2:{mode:'config',uid:5,ok:true}}]],
   cam:[KL(422.8,'room',R_WIDE,40),KL(424,'cable',C_WIDE,34,C),KL(428.1,'net',N_TOP,45,C),KL(430,'net',N_IP,40,C),KL(433.7,'net',N_WIDE,40,C),KL(436.2,'net',N_MET,32,C),KL(438.4,'cable',C_ROW,34,C),KL(445.5,'gw',G_WIDE,38,C)],
   cb:[[424,{flow:1}],[438.4,{bytes:row({}),tags:[...TT,...TP,...TL,...TU]}]],
   nt:[[428.1,{busy:1}],[430,{lab:{lap:ipG(10),plc:ipG(20),met:ipG(30)}}],[433.7,{lab:{lap:role('CLIENT',B),met:role('SERVER',G)}}],[436.2,{lab:{met:[[['192.168.1.30',W],[' : 502',Y]],Y]}}]],
@@ -108,7 +108,7 @@ window.SHOTS32=function(wp){const O=SHOTS31(wp);const off=LOC31.off;
   gwf:[[445.5,{lab:{gw:[[['192.168.1.50',W]],Pu],ids:IDS},hlm:2}]],
   cap:[[424.2,428,'Modbus TCP = Modbus over Ethernet',Y],[428.3,429.9,'Star wiring via switch',B],[430.2,433.6,'Unique IP · same subnet',B],[433.9,436.1,'Client asks · server replies',G],[436.4,438.3,'Port 502',Y],[438.6,445.4,'MBAP header · no CRC',Pu],[445.7,449.7,'Behind gateway: Unit ID = flat number',Y]]});
  /* s8 quiz + answer + CTA */
- S.s8=seg(449.8,531.1,{
+ S.s8=seg(449.8,531.1,{rm:[[0,{scr:{bad:-1,ok:true},scr2:{mode:'config',uid:5,ok:true}}]],
   cam:[KL(449.8,'net',N_WIDE,40),KL(452.1,'net',N_MET,32,1.4),KL(460.7,'net',N_LAP,32,C),KL(464.3,'net',N_WIDE,40,C),KL(470.4,'net',N_IP2,36,1.6),KL(484,'net',N_IP,40,C),KL(499.8,'net',N_MET,32,1.4),KL(508.8,'net',N_METF,30,C),KL(514.5,'room',R_WIDE,40,C),KL(531,'room',[[2.0,1.6,1.5],[-.2,1.1,-.9]],40,16)],
   nt:[[449.8,{}],[452.2,{lab:{met:ip(40)},lcd:{v:'231.0'}}],[459,{lab:{lap:ipG(10),met:ipG(40)}}],
    [460.8,{lab:{met:ip(40)},lap:{lines:[['C:\\> ping 192.168.1.40','#e5e7eb'],['Reply from 192.168.1.40: time<1ms','#4ade80'],['Reply from 192.168.1.40: time<1ms','#4ade80']]}}],
