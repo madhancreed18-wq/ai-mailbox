@@ -177,7 +177,7 @@ function frameGw(t,s){const W=X.w;const gs=val(s.gwf,t,{});const g=G.gw;
   else if(d<7.0){ // along the RS-485 line as an RTU frame
    const c=W.r485[0].c;const end=tgt>=0?.2+.27*tgt:1;rtu.forEach((l,i)=>{const u=Math.min(1,Math.max(0,(d-4.4)/2.4*1.0-i*.02))*end+.02;show(i,l,rtc[i],c.getPointAt(Math.min(1,u)).add(V(0,.012,.012)),.75)});txOn=true}
   else if(!fr.timeout&&d<9.2){ // reply back
-   const c=W.r485[0].c;const end=tgt>=0?.2+.27*tgt:1;const u=end*(1-(d-7)/1.2);if(u>.02){W.glow[0].visible=true;W.glow[0].position.copy(c.getPointAt(Math.max(0,u))).add(V(0,.012,.012));rxOn=true}else{const u2=1-Math.min(1,(d-8.2)/1.0);W.glow[0].visible=true;W.glow[0].position.copy(W.eth.getPointAt(Math.max(0,u2))).add(V(0,.012,0))}
+   const c=W.r485[0].c;const end=tgt>=0?.2+.27*tgt:1;const u=end*(1-(d-7)/1.2);if(u>.02){W.glow[0].visible=true;W.glow[0].position.copy(c.getPointAt(Math.max(0,u))).add(V(0,.012,.012));rxOn=true}else{const u2=1-Math.min(1,(d-8.2)/1.0);W.glow[0].visible=true;W.glow[0].position.copy(W.eth.getPointAt(Math.min(1,Math.max(0,u2)))).add(V(0,.012,0))}
    W.glow[0].material.color.set('#22c55e');kt=tag(W.tags,kt,g.localToWorld(W.glow[0].position.clone().add(V(0,.03,0))),'Reply','#22c55e')}
   else if(fr.timeout&&d>=7.0){kt=tag(W.tags,kt,g.localToWorld(gp.clone().add(V(0,.05,0))),'⌛ Timeout','#ef4444')}
   if(tgt>=0&&d>6.2&&d<9.2&&!fr.timeout){W.glow[1].visible=true;W.glow[1].position.copy(ab(W.met[tgt],-.06));W.glow[1].material.color.set('#22c55e');W.glow[1].scale.setScalar(.12)}}
