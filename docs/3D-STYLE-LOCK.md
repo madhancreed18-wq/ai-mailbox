@@ -1,4 +1,4 @@
-# DRAFT – not approved (owner: research first, see style-research-2026-12-21.md)
+# Updated 21 Dec 2026 after the style research: from the Profinet episode on, LIGHT studio (not dark navy) + realistic cutaway devices (Lesics/Animagraffs style) + real panel/hardware where it helps. Sections below that say dark navy are replaced by this.
 
 # 3D explainer style lock – Factory Decode Tamil (from EP31/EP32, Dec 2026)
 
@@ -10,7 +10,7 @@ From EP33 onward every 3D long video uses **these fixed values**. Change one onl
 | Item | Value |
 |---|---|
 | Renderer | `episodes/31-modbus-rtu/src/r31scene.js` – no per-episode copies of the base look |
-| Background / fog | `#141c2b`, fog 5–11 m (dark navy studio) for device close-ups and boards |
+| Background | light grey studio (#e9edf2 → white floor fade), soft shadows; devices realistic, cutaway parts in bright colour |
 | Real places | max 2 per video (control room, panel, field). Same light rig: ACES, exposure 1.12, env 0.75, soft shadows |
 | Devices | ChatGPT GLBs only, original materials. Never recoloured per episode |
 | Cables | Ethernet = real jacket colours (blue/green/grey patch). RS-485 = white/blue twisted pair. Profinet = green |
