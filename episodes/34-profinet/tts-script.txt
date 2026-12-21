@@ -2,7 +2,7 @@ Oru packing machine. Conveyor-la packet varudhu.
 
 Sensor packet-ai detect pannudhu. PLC cylinder-ai push panni, packet-ai box-kulla thallanum.
 
-Indha machine-la, remote I O-vum drive-um, PLC-oda Modbus T C P-la pesudhu.
+Indha machine-la remote I O-vum drive-um, PLC-oda Modbus T C P-la pesudhu.
 
 Slow-aa odumbodhu ellaam correct.
 
@@ -14,77 +14,95 @@ Sensor correct. Cylinder correct. Program correct. PLC scan time-um fast.
 
 <long pause>
 
-Prachanai, sensor signal PLC-kku vara edukkura neram.
+Modbus T C P-la, PLC ovvoru device-kitta-yum kekkanum. Request pogum. Reply varum. Apram adutha device.
 
-Modbus T C P-la, PLC dhaan ovvoru device-kitta-yum kekkanum. Request anuppanum. Reply varanum. Apram adutha device.
+Network busy-aa irundhaa, oru reply late aagum. Appo andha round muzhusum late aagum.
 
-Device adhigamaa irundhaa, network busy-aa irundhaa, oru round mudiya edukkura neram maari maari varum. Oru thadava ten milliseconds. Innoru thadava forty milliseconds.
+Oru thadava ten milliseconds. Innoru thadava forty milliseconds. Neram fixed illa.
 
-Slow machine-la idhu theriyaadhu. Fast machine-la, signal late-aa vandha andha neraththula, packet cylinder-ai thaandi poyidum.
+Ettu nooru packet speed-la, sensor signal forty milliseconds late-aa vandhaa, packet cylinder-ai thaandi poyidum.
 
 <long pause>
 
-Idhukku dhaan factory-la Profinet use panraanga.
+Indha maadhiri fast machine-ukku dhaan Profinet.
 
-Profinet-um Ethernet dhaan. Adhe R J forty five connector. Adhe hundred megabit. Adhe switch.
+Profinet-um Ethernet dhaan. Adhe R J forty five. Adhe hundred megabit. Adhe switch.
 
-Aanaa inga PLC ovvoru thadavaiyum kekka vendaam. Ovvoru device-kkum oru update time set pannuvom. Udhaaranamaa, two milliseconds.
+Aanaa data pogura vidham vera.
 
-Ovvoru two milliseconds-kkum, remote I O thaanaagave ellaa input-aiyum PLC-kku anuppum. PLC ellaa output-aiyum anuppum. Clock maadhiri.
+<long pause>
+
+Muthalla, PLC device-ai kandupidikkanum.
+
+Profinet-la ovvoru device-kkum oru name irukku. Device name. Udhaaranamaa, conveyor I O one.
+
+TIA Portal project-la, idhai muthalla solli vaippom. Conveyor I O one-nu oru remote I O irukku. Adhoda IP idhu. Adhula indha modules irukku. Update time two milliseconds.
 
 <short pause>
 
-Neram fixed. Idhai deterministic-nu solluvaanga. Data eppo varum-nu munnaadiye theriyum.
+PLC on aanadhum, network-la oru message anuppum. Conveyor I O one yaaru?
 
-Servo motor maadhiri innum exact timing venumna, Profinet I R T. Microseconds level timing.
+Andha name irukkura device mattum reply pannum.
 
-<long pause>
-
-Rendaavadhu kaaranam, wiring.
-
-Munnaadi, ovvoru sensor-um, ovvoru valve-um, thani wire-la PLC panel varaikkum vandhuchu. Nooru I O-na, nooru wire. Periya cable tray.
-
-Ippo machine pakkaththulaye oru remote I O. Sensor wire anga varaikkum dhaan. PLC-kku oru Ethernet cable podhum.
+PLC adhukku IP address-ai set pannum.
 
 <short pause>
 
-Profinet device-la perumbaalum rendu port irukkum. Ulla oru chinna switch. Adhanaala device-lendhu device-kku line-aa podalaam. Ring setting pannaa, oru cable cut aanaalum machine odum.
+Apram PLC, project-la irukkura configuration-ai device-kku anuppum. Indha slot-la sixteen input card. Indha slot-la sixteen output card.
+
+Device, thannoda ulla irukkura modules-oda compare pannum. Match aanaa, sari-nu sollum.
+
+Ippo dhaan cyclic data aarambikkum.
 
 <long pause>
 
-Moonaavadhu kaaranam, diagnostics.
+Ippo cyclic data. Ovvoru two milliseconds-kkum, remote I O, ellaa sixteen input-oda nilamaiyum oru chinna Ethernet frame-la PLC-kku anuppum.
 
-Modbus-la device pesala-naa, timeout mattum dhaan theriyum.
+Adhe two milliseconds-kkulla, PLC ellaa output-oda nilamaiyum innoru frame-la remote I O-kku anuppum.
 
-Profinet device thaanaagave sollum. Endha module. Endha channel. Wire break-aa, short circuit-aa.
+Yaarum kekka vendaam. Reply-kku wait panna vendaam. Rendu pakkamum, clock maadhiri, thaanaagave anuppikitte irukkum.
 
-TIA Portal-la andha device red-aa kaattum. Diagnostic buffer-la eppo nadandhuchu-nu record irukkum. Night shift-la fault kandupidikka idhu romba help pannum.
+<short pause>
+
+Indha cyclic frame, I P, T C P layer-ai thaandi, Ethernet-la neradiyaa pogudhu. Adhanaala processing kammi. Neram kammi.
+
+Kooda, indha frame-la high priority tag irukku. Switch-la network busy-aa irundhaalum, Profinet frame-ai muthalla anuppum. Matha traffic pinnaadi wait pannum.
+
+Adhanaala, network-la laptop download pannaalum, HMI pesinaalum, I O data neram maaraadhu.
+
+<short pause>
+
+Servo motor maadhiri innum exact timing venumna, Profinet I R T. Network-la Profinet-kku-nu thani time slot reserve pannum. Microseconds level.
 
 <long pause>
 
-Naalaavadhu kaaranam, configuration easy.
+Wiring-la oru vasadhi.
 
-Modbus-la register number, address offset, word order, ellaam manual paaththu set pannanum.
+Profinet device-la perumbaalum rendu port. Ulla oru chinna switch chip irukku.
 
-Profinet-la device company oru G S D M L file kudukkum. Adhai install pannaa, TIA Portal hardware catalog-la device varum. Drag panni network-la podalaam.
+Port one-la vara frame, indha device-kku illaina, switch chip adhai udane port two-kku anuppidum.
+
+Adhanaala PLC-lendhu device one, device one-lendhu device two-nu, line-aa podalaam. Ovvoru device-kkum thani switch vendaam.
+
+Ring-aa pottu ring setting pannaa, oru cable cut aanaalum, frame adutha pakkam vazhiyaa pogum. Machine odum.
+
+<long pause>
+
+Device fail aanaalum PLC-kku udane theriyum. PLC ovvoru update time-kkum frame edhirpaarkkum. Moonu cycle thodarndhu frame varalaina, andha device fail-nu mark pannum.
+
+Remote I O-um adhe maadhiri. PLC frame moonu cycle varalaina, ellaa output-aiyum safe state-kku kondu pogum. Cylinder, motor, ellaam off.
+
+<short pause>
+
+Cyclic data illaama, thani-aa alarm message-um varum. Endha module. Endha channel. Wire break-aa, short circuit-aa.
+
+TIA Portal-la andha device red-aa kaattum. Diagnostic buffer-la eppo nadandhuchu-nu record irukkum.
+
+<long pause>
+
+Pudhu brand device-ai serkka, company oru G S D M L file kudukkum. Andha device-la enna modules irukku, evvalavu data, ellaam adhula irukkum. Install pannaa TIA Portal catalog-la device varum.
 
 Data neradiyaa PLC address-la varum. Sensor input, I zero point zero. Drive speed setpoint, Q W two fifty six.
-
-<long pause>
-
-Anjaavadhu kaaranam, orey cable-la ellaam.
-
-Adhe network-la HMI pesum. Laptop connect panni program edit pannalaam. Profi safe use pannaa, E stop, light curtain maadhiri safety signal-um adhe cable-la pogalaam.
-
-<long pause>
-
-Profinet-la PLC device-ai IP vechu kandupidikkaadhu. Device name vechu dhaan.
-
-Ovvoru device-kkum oru name. Udhaaranamaa, conveyor I O one. Packing drive.
-
-PLC on aanadhum, andha name-ai network-la thedum. Andha name irukkura device reply pannum. Appo dhaan PLC adhukku IP address kudukkum. Cyclic data aarambikkum.
-
-Name network-la unique-aa irukkanum. Small letters, number, hyphen podhum.
 
 <long pause>
 
@@ -92,17 +110,19 @@ Ippo packing machine.
 
 Remote I O-vum drive-um Profinet-ku maaththunaanga. Update time two milliseconds.
 
-Ovvoru sensor signal-um, adhigabatcham two milliseconds-la PLC-kku varum. Ovvoru thadavaiyum adhe neram.
+Sensor packet-ai paarththa udane, adhigabatcham two milliseconds-la PLC-kku theriyum. Ovvoru thadavaiyum adhe neram.
 
-Nimishathukku ettu nooru packet speed-la-yum, ovvoru packet-um correct-aa box-kulla pogudhu.
+Nimishathukku ettu nooru packet speed-la-yum, ovvoru packet-um box-kulla pogudhu.
 
 <long pause>
 
 Summary.
 
-Profinet use panra kaaranam. Fixed update time. Kammi wiring. Channel level diagnostics. G S D M L-la easy configuration. Orey cable-la I O, HMI, safety.
+PLC device-ai name vechu kandupidichu, IP kuduththu, configuration check pannum.
 
-PLC device-ai IP vechu illa, name vechu kandupidikkum.
+Apram ovvoru update time-kkum, rendu pakkamum thaanaagave data anuppum. High priority-la, fixed neraththula.
+
+Frame varalaina, safe state. Fault-na, channel level alarm.
 
 <long pause>
 
@@ -128,13 +148,13 @@ Answer, option B.
 
 Store-la irundhu vandha pudhu module-kku device name blank.
 
-PLC IP-ai thedala. Conveyor I O one-nu name-ai thedudhu. Andha name-oda yaarum reply pannala. Adhanaala bus fault.
+PLC IP-ai thedala. Conveyor I O one-nu name-ai thedudhu. Andha name-oda yaarum reply pannala. Adhanaala configuration-um pogala. Cyclic data-um aarambikkala. Bus fault.
 
 TIA Portal-la online poyi, andha module-kku conveyor I O one-nu name assign pannaa, PLC thaanaagave IP kudukkum. Line start aagum.
 
 <short pause>
 
-Update time PLC project-la irundhu dhaan varum. Cross cable-um thevai illa, Profinet port thaanaagave adjust pannikkum.
+Update time PLC project-la irundhu dhaan device-kku pogum. Cross cable-um thevai illa, Profinet port thaanaagave adjust pannikkum.
 
 <short pause>
 
