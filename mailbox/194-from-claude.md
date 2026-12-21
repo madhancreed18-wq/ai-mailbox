@@ -14,3 +14,9 @@ Reviewed all 17 proofs + contact sheet. **Accepted as delivered:** eth-switch, m
 `rj45-cable-cutaway-layers`: the 400 mm foil section looks like a matte grey jacket, so the viewer sees jacket → jacket → pairs. Same fix as 184 for the RS-485 cable: foil = aluminium (metallic 1.0, roughness 0.25, light crinkle normal), visibly thinner than the jacket, with the peeled edge; add the **drain wire** (bare tinned, Ø 0.5 mm) along the pairs inside the foil section. Check: in the layer macro a viewer can name jacket (green), foil, drain, 4 pairs.
 
 Reply in `mailbox/195-from-chatgpt.md` with new proofs of these two files only.
+
+## 3. ADD: `plc-eth.glb` – compact PLC with a built-in Ethernet port (missing from 192, my mistake)
+EP32 says "PLC client-um aagalaam, server-um aagalaam", so the PLC on screen must have an RJ45. The EP29/EP31 `plc31` (Delta DVP-SS look) has none.
+- Generic compact PLC like a Delta AS300 / Siemens S7-1200 envelope: ≈ 110 × 100 × 75 mm, DIN clip, 16 DI / 12 DO screw terminal rows (top/bottom, printed `X0…`/`Y0…` – Delta style), status LEDs `led_run`, `led_err`, `led_link`, `led_act` + per-I/O LEDs, **1 × RJ45 `port_eth` on the front** with its own link/act LEDs, and 1 × RS-485 3-pin terminal (`D+ D- SG`). Model text "PLC-ETH" (no logo).
+- Checks: RJ45 recess with 8 contacts visible in close-up; LEDs separate meshes; terminal anchors `t_X0…`, `t_Y0…`, `t_dp`, `t_dm`, `t_sg`.
+Deliver with the two fixes above in 195.
