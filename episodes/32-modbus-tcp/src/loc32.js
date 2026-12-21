@@ -54,9 +54,6 @@ function buildRoom(){const g=grp('room');const r=grab('e32_scada_room');g.add(r)
  const rail=by(r,'a_din_rail');const rp=r.worldToLocal(wp(rail));X.r.cab={};
  [['e32_eth_switch',-.22,'sw'],['e32_modbus_gateway',-.08,'gw'],['e32_firewall',.06,'fw']].forEach(([k,dx,n])=>{if(!has(k))return;const o=grab(k);const clip=by(o,'din_clip');const cy=clip?clip.position.y:.06;o.position.set(rp.x+dx,rp.y-cy,rp.z+.053);r.add(o);X.r.cab[n]=o});
  X.r.leds=[];const sw=X.r.cab.sw;if(sw)for(let i=1;i<=8;i++)X.r.leds.push([by(sw,'led_link_'+i),by(sw,'led_act_'+i)]);
- // short patch cables from the switch down into the cabinet
- if(sw&&has('e32_rj45_plug')){S.updateMatrixWorld(true);[1,2,3,4,5].forEach((i,k)=>{const p=by(sw,'port_'+i);const a=r.worldToLocal(wp(p));const pl=grab('e32_rj45_plug');pl.position.copy(a).add(V(0,0,.011));pl.rotation.y=Math.PI;r.add(pl);
-  const c=new T.CatmullRomCurve3([a.clone().add(V(0,0,.02)),a.clone().add(V(0,-.02,.07)),a.clone().add(V(.02+k*.01,-.18,.06)),a.clone().add(V(.03+k*.012,-.36,.0))]);const m=new T.Mesh(new T.TubeGeometry(c,40,.0028,8),new T.MeshStandardMaterial({color:['#2563eb','#16a34a','#eab308','#9333ea','#dc2626'][k],roughness:.5}));r.add(m)})}
  X.r.tags=pool(4,480)}
 function frameRoom(t,s){const R=X.r;const rs=val(s.rm,t,{});
  const scr={bad:4,t,...(rs.scr||{})};I.updDisplay('scrL',{...scr,t:Math.floor(t*2.5)/2.5});I.updDisplay('scrR',rs.scr2||{mode:'config',uid:1,ok:false});I.updDisplay('scrLap',rs.lap||{lines:[['C:\\> _','#d1d5db']]});
