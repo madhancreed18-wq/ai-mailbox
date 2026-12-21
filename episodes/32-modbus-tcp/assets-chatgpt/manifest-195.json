@@ -1,0 +1,4669 @@
+{
+  "revision": 195,
+  "coordinate_system": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom centre of mesh bounds",
+    "pivot_values": "mm in glTF coordinate system",
+    "camera_guides": "suggested only; no cameras embedded"
+  },
+  "revised_assets": {
+    "scada-room": {
+      "file": "scada-room.glb",
+      "size_bytes": 3170256,
+      "sha256": "d266bda714b8960c6060c1e014966889d796e9e0a4729696210c57a6be6f23aa",
+      "dimensions_mm": [
+        6000.0005,
+        2935.0002,
+        4000
+      ],
+      "triangles": 93475,
+      "requirements": {
+        "room_footprint_mm": [
+          6000,
+          4000
+        ],
+        "desk_height_mm": 750,
+        "monitor_diagonal_inches": 24,
+        "monitor_screen_mm": [
+          531.3,
+          298.856
+        ],
+        "screen_count": 4,
+        "room_style": "detailed plant control room; open front for camera access",
+        "wall_display_mm": [
+          1600,
+          900
+        ],
+        "wall_lamp_count": 5,
+        "stack_lamp_count": 3,
+        "patch_ports": 12,
+        "glass_door_deg": 100,
+        "floor_joint_pitch_mm": 600,
+        "desk_props": [
+          "phone",
+          "notepad+pen",
+          "mug",
+          "document tray",
+          "grommet/3 drops",
+          "stack light",
+          "PC tower"
+        ],
+        "cabinet_features": [
+          "open glass door",
+          "upper/lower duct",
+          "12 RJ45 patch panel",
+          "3 patch leads",
+          "light grey mount plate"
+        ]
+      },
+      "nodes": {
+        "scr_left": {
+          "pivot_mm": [
+            -385.00002,
+            1154.00004,
+            -881.80006
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            531.3,
+            298.856,
+            0
+          ],
+          "gltf_node_index": 915,
+          "local_translation_m": [
+            -0.3850000202655792,
+            1.1540000438690186,
+            -0.8818000555038452
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_monitor_left": {
+          "pivot_mm": [
+            -139.00001,
+            1005,
+            -881.50007
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "led_monitor_left_unique_material"
+          ],
+          "dimensions_mm": [
+            4,
+            3,
+            1.2
+          ],
+          "gltf_node_index": 297,
+          "local_translation_m": [
+            -0.13900001347064972,
+            1.0049999952316284,
+            -0.8815000653266907
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "scr_right": {
+          "pivot_mm": [
+            210.00001,
+            1154.00004,
+            -881.80006
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            531.3,
+            298.856,
+            0
+          ],
+          "gltf_node_index": 916,
+          "local_translation_m": [
+            0.21000000834465027,
+            1.1540000438690186,
+            -0.8818000555038452
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_monitor_right": {
+          "pivot_mm": [
+            456.00003,
+            1005,
+            -881.50007
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "led_monitor_right_unique_material"
+          ],
+          "dimensions_mm": [
+            4,
+            3,
+            1.2
+          ],
+          "gltf_node_index": 298,
+          "local_translation_m": [
+            0.45600003004074097,
+            1.0049999952316284,
+            -0.8815000653266907
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "scr_laptop": {
+          "pivot_mm": [
+            1050.00007,
+            973.46759,
+            -834.06705
+          ],
+          "type": "MESH",
+          "parent": "laptop_display_assembly",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            344,
+            193.5,
+            0
+          ],
+          "gltf_node_index": 242,
+          "local_translation_m": [
+            0,
+            0.11000002920627594,
+            0.009000018239021301
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_din_rail": {
+          "pivot_mm": [
+            -2050.00019,
+            1480.00014,
+            -1805.00007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 0,
+          "gltf_node_index": 312,
+          "local_translation_m": [
+            0,
+            0,
+            -0.08500003814697266
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "scr_wall": {
+          "pivot_mm": [
+            -1020.0001,
+            2380.00011,
+            -1796.80014
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "blank dark glass"
+          ],
+          "dimensions_mm": [
+            1600,
+            900,
+            0
+          ],
+          "gltf_node_index": 917,
+          "local_translation_m": [
+            -1.0200001001358032,
+            2.380000114440918,
+            -1.796800136566162
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "lamp_1": {
+          "pivot_mm": [
+            -1408.00011,
+            1838.00006,
+            -1796.00012
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "lamp_1_independent"
+          ],
+          "dimensions_mm": [
+            50,
+            12,
+            50
+          ],
+          "gltf_node_index": 230,
+          "local_translation_m": [
+            -1.408000111579895,
+            1.8380000591278076,
+            -1.7960001230239868
+          ],
+          "local_rotation_xyzw": [
+            0.70710688829422,
+            0,
+            0,
+            0.7071066498756409
+          ]
+        },
+        "lamp_2": {
+          "pivot_mm": [
+            -1214.00011,
+            1838.00006,
+            -1796.00012
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "lamp_2_independent"
+          ],
+          "dimensions_mm": [
+            50,
+            12,
+            50
+          ],
+          "gltf_node_index": 231,
+          "local_translation_m": [
+            -1.2140001058578491,
+            1.8380000591278076,
+            -1.7960001230239868
+          ],
+          "local_rotation_xyzw": [
+            0.70710688829422,
+            0,
+            0,
+            0.7071066498756409
+          ]
+        },
+        "lamp_3": {
+          "pivot_mm": [
+            -1020.0001,
+            1838.00006,
+            -1796.00012
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "lamp_3_independent"
+          ],
+          "dimensions_mm": [
+            50,
+            12,
+            50
+          ],
+          "gltf_node_index": 232,
+          "local_translation_m": [
+            -1.0200001001358032,
+            1.8380000591278076,
+            -1.7960001230239868
+          ],
+          "local_rotation_xyzw": [
+            0.70710688829422,
+            0,
+            0,
+            0.7071066498756409
+          ]
+        },
+        "lamp_4": {
+          "pivot_mm": [
+            -826.00003,
+            1838.00006,
+            -1796.00012
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "lamp_4_independent"
+          ],
+          "dimensions_mm": [
+            50,
+            12,
+            50
+          ],
+          "gltf_node_index": 233,
+          "local_translation_m": [
+            -0.8260000348091125,
+            1.8380000591278076,
+            -1.7960001230239868
+          ],
+          "local_rotation_xyzw": [
+            0.70710688829422,
+            0,
+            0,
+            0.7071066498756409
+          ]
+        },
+        "lamp_5": {
+          "pivot_mm": [
+            -632.00003,
+            1838.00006,
+            -1796.00012
+          ],
+          "type": "MESH",
+          "parent": "scada-room",
+          "children": 0,
+          "material_names": [
+            "lamp_5_independent"
+          ],
+          "dimensions_mm": [
+            50,
+            12,
+            50
+          ],
+          "gltf_node_index": 234,
+          "local_translation_m": [
+            -0.6320000290870667,
+            1.8380000591278076,
+            -1.7960001230239868
+          ],
+          "local_rotation_xyzw": [
+            0.70710688829422,
+            0,
+            0,
+            0.7071066498756409
+          ]
+        },
+        "stack_g": {
+          "pivot_mm": [
+            1520.0001,
+            921,
+            -420.00002
+          ],
+          "type": "MESH",
+          "parent": "desk_stack_light",
+          "children": 0,
+          "material_names": [
+            "stack_g_independent"
+          ],
+          "dimensions_mm": [
+            48,
+            26,
+            48
+          ],
+          "gltf_node_index": 74,
+          "local_translation_m": [
+            0,
+            0.08099997043609619,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "stack_y": {
+          "pivot_mm": [
+            1520.0001,
+            953.00001,
+            -420.00002
+          ],
+          "type": "MESH",
+          "parent": "desk_stack_light",
+          "children": 0,
+          "material_names": [
+            "stack_y_independent"
+          ],
+          "dimensions_mm": [
+            48,
+            26,
+            48
+          ],
+          "gltf_node_index": 80,
+          "local_translation_m": [
+            0,
+            0.11299997568130493,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "stack_r": {
+          "pivot_mm": [
+            1520.0001,
+            985.00001,
+            -420.00002
+          ],
+          "type": "MESH",
+          "parent": "desk_stack_light",
+          "children": 0,
+          "material_names": [
+            "stack_r_independent"
+          ],
+          "dimensions_mm": [
+            48,
+            26,
+            48
+          ],
+          "gltf_node_index": 75,
+          "local_translation_m": [
+            0,
+            0.14499998092651367,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "patch_1": {
+          "pivot_mm": [
+            -2270.00022,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 358,
+          "local_translation_m": [
+            -0.2200000286102295,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_2": {
+          "pivot_mm": [
+            -2230.00002,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 380,
+          "local_translation_m": [
+            -0.17999982833862305,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_3": {
+          "pivot_mm": [
+            -2190.00006,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 402,
+          "local_translation_m": [
+            -0.1399998664855957,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_4": {
+          "pivot_mm": [
+            -2150.0001,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 424,
+          "local_translation_m": [
+            -0.09999990463256836,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_5": {
+          "pivot_mm": [
+            -2110.00013,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 446,
+          "local_translation_m": [
+            -0.059999942779541016,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_6": {
+          "pivot_mm": [
+            -2070.00017,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 468,
+          "local_translation_m": [
+            -0.019999980926513672,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_7": {
+          "pivot_mm": [
+            -2030.00021,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 490,
+          "local_translation_m": [
+            0.019999980926513672,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_8": {
+          "pivot_mm": [
+            -1990.00013,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 512,
+          "local_translation_m": [
+            0.060000061988830566,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_9": {
+          "pivot_mm": [
+            -1950.00005,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 534,
+          "local_translation_m": [
+            0.10000014305114746,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_10": {
+          "pivot_mm": [
+            -1910.00009,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 556,
+          "local_translation_m": [
+            0.1400001049041748,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_11": {
+          "pivot_mm": [
+            -1870.00012,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 578,
+          "local_translation_m": [
+            0.18000006675720215,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_12": {
+          "pivot_mm": [
+            -1830.00004,
+            1750.00012,
+            -1607.85007
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 21,
+          "gltf_node_index": 600,
+          "local_translation_m": [
+            0.22000014781951904,
+            0.26999998092651367,
+            0.11214995384216309
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_plug_2": {
+          "pivot_mm": [
+            -2230.00002,
+            1750.00012,
+            -1598.00005
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 34,
+          "gltf_node_index": 651,
+          "local_translation_m": [
+            -0.17999982833862305,
+            0.26999998092651367,
+            0.12199997901916504
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "patch_plug_2_tip": {
+          "pivot_mm": [
+            -2230.00002,
+            1750.00012,
+            -1609.25007
+          ],
+          "type": "EMPTY",
+          "parent": "patch_plug_2",
+          "children": 0,
+          "gltf_node_index": 642,
+          "local_translation_m": [
+            0,
+            0,
+            0.011249975301325321
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_plug_6": {
+          "pivot_mm": [
+            -2070.00017,
+            1750.00012,
+            -1598.00005
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 34,
+          "gltf_node_index": 686,
+          "local_translation_m": [
+            -0.019999980926513672,
+            0.26999998092651367,
+            0.12199997901916504
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "patch_plug_6_tip": {
+          "pivot_mm": [
+            -2070.00017,
+            1750.00012,
+            -1609.25007
+          ],
+          "type": "EMPTY",
+          "parent": "patch_plug_6",
+          "children": 0,
+          "gltf_node_index": 677,
+          "local_translation_m": [
+            0,
+            0,
+            0.011249961331486702
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "patch_plug_10": {
+          "pivot_mm": [
+            -1910.00009,
+            1750.00012,
+            -1598.00005
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 34,
+          "gltf_node_index": 721,
+          "local_translation_m": [
+            0.1400001049041748,
+            0.26999998092651367,
+            0.12199997901916504
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -1,
+            0,
+            4.371138828673793e-8
+          ]
+        },
+        "patch_plug_10_tip": {
+          "pivot_mm": [
+            -1910.00009,
+            1750.00012,
+            -1609.25007
+          ],
+          "type": "EMPTY",
+          "parent": "patch_plug_10",
+          "children": 0,
+          "gltf_node_index": 712,
+          "local_translation_m": [
+            0,
+            0,
+            0.011250066570937634
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cabinet_glass_door": {
+          "pivot_mm": [
+            -2405.00021,
+            1480.00014,
+            -1543.0001
+          ],
+          "type": "EMPTY",
+          "parent": "network_cabinet",
+          "children": 6,
+          "gltf_node_index": 320,
+          "local_translation_m": [
+            -0.35500001907348633,
+            0,
+            0.17699992656707764
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -0.7660444378852844,
+            0,
+            0.6427876949310303
+          ]
+        }
+      },
+      "proofs": [
+        "proof/scada-room-cabinet.jpg",
+        "proof/scada-room-close.jpg",
+        "proof/scada-room-desk-alt.jpg",
+        "proof/scada-room-proof.jpg"
+      ],
+      "editable_source": "source/scada-room.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            4.7000003,
+            4.8400002,
+            6.8000002
+          ],
+          "target_m": [
+            0,
+            1.2400001,
+            -0.3
+          ],
+          "ortho_scale_m": 7.6
+        },
+        {
+          "location_m": [
+            0.73,
+            1.7600001,
+            2.6400001
+          ],
+          "target_m": [
+            0.11,
+            1.33,
+            -0.77
+          ],
+          "ortho_scale_m": 3.5
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          6000.0005,
+          2935.0002,
+          4000
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 93475,
+        "missing_nodes": [],
+        "led_count": 10,
+        "led_materials_unique": true,
+        "screen_uv": {
+          "scr_left": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              531.3,
+              0,
+              298.856
+            ],
+            "mapping_max_error": 0
+          },
+          "scr_wall": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              1600,
+              0,
+              900
+            ],
+            "mapping_max_error": 0
+          },
+          "scr_laptop": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              344,
+              0,
+              193.5
+            ],
+            "mapping_max_error": 0
+          },
+          "scr_right": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              531.3,
+              0,
+              298.856
+            ],
+            "mapping_max_error": 0
+          }
+        },
+        "no_lights_cameras_animations": true,
+        "protected_anchor_deltas_over_0_02mm": {},
+        "desk_height_mm": 750,
+        "patch_ports": {
+          "patch_1": 8,
+          "patch_2": 8,
+          "patch_3": 8,
+          "patch_4": 8,
+          "patch_5": 8,
+          "patch_6": 8,
+          "patch_7": 8,
+          "patch_8": 8,
+          "patch_9": 8,
+          "patch_10": 8,
+          "patch_11": 8,
+          "patch_12": 8
+        },
+        "named_features": {
+          "scr_wall": true,
+          "lamp_1": true,
+          "lamp_2": true,
+          "lamp_3": true,
+          "lamp_4": true,
+          "lamp_5": true,
+          "desk_phone": true,
+          "notepad": true,
+          "pen": true,
+          "coffee_mug": true,
+          "document_tray": true,
+          "desk_cable_grommet": true,
+          "desk_drop_cable_1": true,
+          "desk_drop_cable_2": true,
+          "desk_drop_cable_3": true,
+          "stack_r": true,
+          "stack_y": true,
+          "stack_g": true,
+          "pc_tower": true,
+          "cabinet_glass_door": true,
+          "a_din_rail": true,
+          "cabinet_mount_panel": true,
+          "cabinet_patch_cable_2": true,
+          "cabinet_patch_cable_6": true,
+          "cabinet_patch_cable_10": true,
+          "control_room_sign": true,
+          "fire_extinguisher": true
+        },
+        "support_check_mm": {
+          "phone_base": 0,
+          "notepad_cover": 0,
+          "mug_base": 0,
+          "stack_base": 0
+        },
+        "floor_support_mm": {
+          "pc_foot": 0,
+          "extinguisher_foot": 0,
+          "desk_leg": 0,
+          "pedestal_plinth": 0
+        },
+        "floor_joint_count": 15,
+        "door_angle_deg": 100,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 28,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/115/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/122/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/229/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/230/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/231/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/232/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/233/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/236/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/580/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/581/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/582/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/583/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/584/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/585/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/586/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/587/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/588/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/589/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/590/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/591/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/884/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/885/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/886/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/887/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/312"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/642"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/677"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/712"
+            }
+          ]
+        },
+        "gltf_node_count": 953,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.intelliactind.com/"
+      ]
+    },
+    "rj45-cable-cutaway": {
+      "file": "rj45-cable-cutaway.glb",
+      "size_bytes": 2376228,
+      "sha256": "004098bb87d6c58c595c9571cd98280dfd5817c3a348ec0ee923e329bf76418b",
+      "dimensions_mm": [
+        1022.4149,
+        11.1467,
+        11.7999
+      ],
+      "triangles": 98872,
+      "requirements": {
+        "cable_length_mm": 1000,
+        "jacket_od_mm": 6.5,
+        "jacket_removed_mm": 600,
+        "foil_removed_mm": 400,
+        "pairs": 4,
+        "conductor_count": 8,
+        "lay_lengths_mm": [
+          13,
+          17,
+          21,
+          25
+        ],
+        "path_children": 201,
+        "contact_count": 8,
+        "pin_order": [
+          "white-orange",
+          "orange",
+          "white-green",
+          "blue",
+          "white-blue",
+          "green",
+          "white-brown",
+          "brown"
+        ],
+        "foil_metallic": 1,
+        "foil_roughness": 0.25,
+        "foil_nominal_thickness_mm": 0.1,
+        "foil_normal_embedded": true,
+        "drain_wire_diameter_mm": 0.5,
+        "drain_wire_continuous": true
+      },
+      "nodes": {
+        "a_path": {
+          "pivot_mm": [
+            -11.0926,
+            2.99667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45-cable-cutaway",
+          "children": 201,
+          "gltf_node_index": 201,
+          "local_translation_m": [
+            -0.011092603206634521,
+            0.00299666915088892,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "rj45_plug": {
+          "pivot_mm": [
+            500.00745,
+            6.89667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45-cable-cutaway",
+          "children": 34,
+          "gltf_node_index": 250,
+          "local_translation_m": [
+            0.5000074505805969,
+            0.006896669510751963,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0.7071068286895752,
+            0,
+            0.7071068286895752
+          ]
+        },
+        "a_plug_tip": {
+          "pivot_mm": [
+            511.25747,
+            6.89667,
+            -0.00003
+          ],
+          "type": "EMPTY",
+          "parent": "rj45_plug",
+          "children": 0,
+          "gltf_node_index": 216,
+          "local_translation_m": [
+            0,
+            0,
+            0.011250019073486328
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drain_wire": {
+          "pivot_mm": [
+            -11.0926,
+            2.99667,
+            -0.00003
+          ],
+          "type": "MESH",
+          "parent": "rj45-cable-cutaway",
+          "children": 0,
+          "material_names": [
+            "bare tinned copper drain wire"
+          ],
+          "dimensions_mm": [
+            1000.002,
+            0.64,
+            0.59
+          ],
+          "gltf_node_index": 210,
+          "local_translation_m": [
+            -0.011092603206634521,
+            0.00299666915088892,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/rj45-cable-cutaway-close.jpg",
+        "proof/rj45-cable-cutaway-drain.jpg",
+        "proof/rj45-cable-cutaway-layers.jpg",
+        "proof/rj45-cable-cutaway-pairs-reverse.jpg",
+        "proof/rj45-cable-cutaway-proof.jpg"
+      ],
+      "editable_source": "source/rj45-cable-cutaway.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.0689074,
+            0.2929967,
+            0.48
+          ],
+          "target_m": [
+            -0.0030926,
+            0.0059967,
+            0
+          ],
+          "ortho_scale_m": 1.12
+        },
+        {
+          "location_m": [
+            -0.0110926,
+            0.1079967,
+            0.135
+          ],
+          "target_m": [
+            -0.0110926,
+            0.0059967,
+            0
+          ],
+          "ortho_scale_m": 0.105
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          1022.4149,
+          11.1467,
+          11.7999
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 98872,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "protected_anchor_deltas_over_0_02mm": {},
+        "path_children": 201,
+        "cores": 8,
+        "plug_pin_count": 8,
+        "foil_peeled_edge": true,
+        "drain_wire_present": true,
+        "drain_span_mm": [
+          1000.0023,
+          0.64,
+          -0.59
+        ],
+        "foil_metallic": 1,
+        "foil_roughness": 0.25,
+        "foil_normal_connected": true,
+        "foil_normal_image": true,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 100,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/1"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/2"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/3"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/4"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/5"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/6"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/7"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/8"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/9"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/10"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/11"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/12"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/13"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/14"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/15"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/16"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/17"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/18"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/19"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/20"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/21"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/22"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/23"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/24"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/25"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/26"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/27"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/28"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/29"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/30"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/31"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/32"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/33"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/34"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/35"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/36"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/37"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/38"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/39"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/40"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/41"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/42"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/43"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/44"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/45"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/46"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/47"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/48"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/49"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/50"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/51"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/52"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/53"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/54"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/55"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/56"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/57"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/58"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/59"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/60"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/61"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/62"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/63"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/64"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/65"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/66"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/67"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/68"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/69"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/70"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/71"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/72"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/73"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/74"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/75"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/76"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/77"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/78"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/79"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/80"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/81"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/82"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/83"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/84"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/85"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/86"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/87"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/88"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/89"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/90"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/91"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/92"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/93"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/94"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/95"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/96"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/97"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/98"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/99"
+            }
+          ]
+        },
+        "gltf_node_count": 253,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.belden.com/products/cable/ethernet-cable/industrial-ethernet-cable/127937a",
+        "https://www.belden.com/products/cable/power-cable/low-voltage-power-cable/poe-cable/7860bly"
+      ]
+    },
+    "plc-eth": {
+      "file": "plc-eth.glb",
+      "size_bytes": 847256,
+      "sha256": "cf697632ee78719ec057df3b237e57d775f90adf06483297d26ff3440ffbe814",
+      "dimensions_mm": [
+        110.35,
+        100,
+        76.9
+      ],
+      "triangles": 21156,
+      "requirements": {
+        "dimensions_requested_mm": [
+          110,
+          100,
+          75
+        ],
+        "input_count": 16,
+        "output_count": 12,
+        "io_address_style": "octal (Delta DVP-style, generic no logo)",
+        "di_labels": [
+          "X0",
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X6",
+          "X7",
+          "X10",
+          "X11",
+          "X12",
+          "X13",
+          "X14",
+          "X15",
+          "X16",
+          "X17"
+        ],
+        "do_labels": [
+          "Y0",
+          "Y1",
+          "Y2",
+          "Y3",
+          "Y4",
+          "Y5",
+          "Y6",
+          "Y7",
+          "Y10",
+          "Y11",
+          "Y12",
+          "Y13"
+        ],
+        "led_count": 32,
+        "port_count": 1,
+        "contact_count_per_port": 8,
+        "rs485_terminals": [
+          "D+",
+          "D-",
+          "SG"
+        ]
+      },
+      "nodes": {
+        "din_clip": {
+          "pivot_mm": [
+            0,
+            50,
+            -35.45
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 4,
+          "gltf_node_index": 5,
+          "local_translation_m": [
+            0,
+            0.05000000074505806,
+            -0.035450004041194916
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_di": {
+          "pivot_mm": [
+            0,
+            90,
+            37.55
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 112,
+          "gltf_node_index": 265,
+          "local_translation_m": [
+            0,
+            0.09000000357627869,
+            0.037550002336502075
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X0": {
+          "pivot_mm": [
+            -45,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 153,
+          "local_translation_m": [
+            -0.04500000178813934,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X1": {
+          "pivot_mm": [
+            -39,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 154,
+          "local_translation_m": [
+            -0.039000000804662704,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X2": {
+          "pivot_mm": [
+            -33,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 155,
+          "local_translation_m": [
+            -0.032999999821186066,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X3": {
+          "pivot_mm": [
+            -27,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 156,
+          "local_translation_m": [
+            -0.027000000700354576,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X4": {
+          "pivot_mm": [
+            -21,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 157,
+          "local_translation_m": [
+            -0.021000001579523087,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X5": {
+          "pivot_mm": [
+            -15,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 158,
+          "local_translation_m": [
+            -0.015000000596046448,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X6": {
+          "pivot_mm": [
+            -9,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 159,
+          "local_translation_m": [
+            -0.009000000543892384,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X7": {
+          "pivot_mm": [
+            -3,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 160,
+          "local_translation_m": [
+            -0.003000000026077032,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X10": {
+          "pivot_mm": [
+            3,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 161,
+          "local_translation_m": [
+            0.003000000026077032,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X11": {
+          "pivot_mm": [
+            9,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 162,
+          "local_translation_m": [
+            0.009000000543892384,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X12": {
+          "pivot_mm": [
+            15,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 163,
+          "local_translation_m": [
+            0.015000000596046448,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X13": {
+          "pivot_mm": [
+            21,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 164,
+          "local_translation_m": [
+            0.021000001579523087,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X14": {
+          "pivot_mm": [
+            27,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 165,
+          "local_translation_m": [
+            0.027000000700354576,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X15": {
+          "pivot_mm": [
+            33,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 166,
+          "local_translation_m": [
+            0.032999999821186066,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X16": {
+          "pivot_mm": [
+            39,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 167,
+          "local_translation_m": [
+            0.039000000804662704,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_X17": {
+          "pivot_mm": [
+            45,
+            90.65001,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_di",
+          "children": 0,
+          "gltf_node_index": 168,
+          "local_translation_m": [
+            0.04500000178813934,
+            0.0006500035524368286,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_do": {
+          "pivot_mm": [
+            -6,
+            10,
+            37.55
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 84,
+          "gltf_node_index": 350,
+          "local_translation_m": [
+            -0.006000000052154064,
+            0.010000000707805157,
+            0.037550002336502075
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y0": {
+          "pivot_mm": [
+            -41.2,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 266,
+          "local_translation_m": [
+            -0.035200003534555435,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y1": {
+          "pivot_mm": [
+            -34.8,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 267,
+          "local_translation_m": [
+            -0.02879999950528145,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y2": {
+          "pivot_mm": [
+            -28.4,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 268,
+          "local_translation_m": [
+            -0.02239999920129776,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y3": {
+          "pivot_mm": [
+            -22,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 269,
+          "local_translation_m": [
+            -0.01600000262260437,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y4": {
+          "pivot_mm": [
+            -15.6,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 270,
+          "local_translation_m": [
+            -0.009600001387298107,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y5": {
+          "pivot_mm": [
+            -9.2,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 271,
+          "local_translation_m": [
+            -0.003200000151991844,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y6": {
+          "pivot_mm": [
+            -2.8,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 272,
+          "local_translation_m": [
+            0.0031999999191612005,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y7": {
+          "pivot_mm": [
+            3.6,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 273,
+          "local_translation_m": [
+            0.009600000455975533,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y10": {
+          "pivot_mm": [
+            10,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 274,
+          "local_translation_m": [
+            0.01600000075995922,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y11": {
+          "pivot_mm": [
+            16.4,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 275,
+          "local_translation_m": [
+            0.02239999920129776,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y12": {
+          "pivot_mm": [
+            22.8,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 276,
+          "local_translation_m": [
+            0.02879999950528145,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_Y13": {
+          "pivot_mm": [
+            29.2,
+            10.65,
+            37.87
+          ],
+          "type": "EMPTY",
+          "parent": "term_do",
+          "children": 0,
+          "gltf_node_index": 277,
+          "local_translation_m": [
+            0.035200003534555435,
+            0.0006499998271465302,
+            0.00031999871134757996
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X0": {
+          "pivot_mm": [
+            -47,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X0_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 46,
+          "local_translation_m": [
+            -0.04700000211596489,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X1": {
+          "pivot_mm": [
+            -40,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X1_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 47,
+          "local_translation_m": [
+            -0.04000000283122063,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X2": {
+          "pivot_mm": [
+            -33,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X2_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 48,
+          "local_translation_m": [
+            -0.032999999821186066,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X3": {
+          "pivot_mm": [
+            -26,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X3_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 49,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X4": {
+          "pivot_mm": [
+            -19,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X4_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 50,
+          "local_translation_m": [
+            -0.01900000125169754,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X5": {
+          "pivot_mm": [
+            -12,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X5_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 51,
+          "local_translation_m": [
+            -0.012000000104308128,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X6": {
+          "pivot_mm": [
+            -5,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X6_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 52,
+          "local_translation_m": [
+            -0.005000000353902578,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X7": {
+          "pivot_mm": [
+            2,
+            60,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X7_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 53,
+          "local_translation_m": [
+            0.0020000000949949026,
+            0.06000000238418579,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X10": {
+          "pivot_mm": [
+            -47,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X10_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 54,
+          "local_translation_m": [
+            -0.04700000211596489,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X11": {
+          "pivot_mm": [
+            -40,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X11_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 55,
+          "local_translation_m": [
+            -0.04000000283122063,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X12": {
+          "pivot_mm": [
+            -33,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X12_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 56,
+          "local_translation_m": [
+            -0.032999999821186066,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X13": {
+          "pivot_mm": [
+            -26,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X13_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 57,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X14": {
+          "pivot_mm": [
+            -19,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X14_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 58,
+          "local_translation_m": [
+            -0.01900000125169754,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X15": {
+          "pivot_mm": [
+            -12,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X15_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 59,
+          "local_translation_m": [
+            -0.012000000104308128,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X16": {
+          "pivot_mm": [
+            -5,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X16_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 60,
+          "local_translation_m": [
+            -0.005000000353902578,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_X17": {
+          "pivot_mm": [
+            2,
+            50.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_X17_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 61,
+          "local_translation_m": [
+            0.0020000000949949026,
+            0.05050000175833702,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y0": {
+          "pivot_mm": [
+            -47,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y0_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 62,
+          "local_translation_m": [
+            -0.04700000211596489,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y1": {
+          "pivot_mm": [
+            -40,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y1_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 63,
+          "local_translation_m": [
+            -0.04000000283122063,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y2": {
+          "pivot_mm": [
+            -33,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y2_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 64,
+          "local_translation_m": [
+            -0.032999999821186066,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y3": {
+          "pivot_mm": [
+            -26,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y3_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 65,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y4": {
+          "pivot_mm": [
+            -19,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y4_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 66,
+          "local_translation_m": [
+            -0.01900000125169754,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y5": {
+          "pivot_mm": [
+            -12,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y5_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 67,
+          "local_translation_m": [
+            -0.012000000104308128,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y6": {
+          "pivot_mm": [
+            -5,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y6_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 68,
+          "local_translation_m": [
+            -0.005000000353902578,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y7": {
+          "pivot_mm": [
+            2,
+            40,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y7_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 69,
+          "local_translation_m": [
+            0.0020000000949949026,
+            0.04000000283122063,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y10": {
+          "pivot_mm": [
+            -47,
+            30.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y10_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 70,
+          "local_translation_m": [
+            -0.04700000211596489,
+            0.030500002205371857,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y11": {
+          "pivot_mm": [
+            -40,
+            30.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y11_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 71,
+          "local_translation_m": [
+            -0.04000000283122063,
+            0.030500002205371857,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y12": {
+          "pivot_mm": [
+            -33,
+            30.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y12_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 72,
+          "local_translation_m": [
+            -0.032999999821186066,
+            0.030500002205371857,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_Y13": {
+          "pivot_mm": [
+            -26,
+            30.5,
+            37.2
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_Y13_unique_material"
+          ],
+          "dimensions_mm": [
+            3.5,
+            2.2,
+            0.84
+          ],
+          "gltf_node_index": 73,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.030500002205371857,
+            0.03720000386238098
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_eth": {
+          "pivot_mm": [
+            34,
+            55,
+            36.7
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 21,
+          "gltf_node_index": 98,
+          "local_translation_m": [
+            0.03400000184774399,
+            0.055000003427267075,
+            0.03670000284910202
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_link": {
+          "pivot_mm": [
+            29,
+            64,
+            37.17
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 44,
+          "local_translation_m": [
+            0.029000001028180122,
+            0.06400000303983688,
+            0.03717000037431717
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_act": {
+          "pivot_mm": [
+            39,
+            64,
+            37.17
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_act_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 42,
+          "local_translation_m": [
+            0.039000000804662704,
+            0.06400000303983688,
+            0.03717000037431717
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_run": {
+          "pivot_mm": [
+            24,
+            79,
+            37.17
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_run_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 45,
+          "local_translation_m": [
+            0.024000000208616257,
+            0.07900000363588333,
+            0.03717000037431717
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_err": {
+          "pivot_mm": [
+            43,
+            79,
+            37.17
+          ],
+          "type": "MESH",
+          "parent": "plc-eth",
+          "children": 0,
+          "material_names": [
+            "led_err_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 43,
+          "local_translation_m": [
+            0.0430000014603138,
+            0.07900000363588333,
+            0.03717000037431717
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_485": {
+          "pivot_mm": [
+            34,
+            31,
+            37.35
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 21,
+          "gltf_node_index": 152,
+          "local_translation_m": [
+            0.03400000184774399,
+            0.03100000135600567,
+            0.03734999895095825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_dp": {
+          "pivot_mm": [
+            28.92,
+            31.65,
+            37.67
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 132,
+          "local_translation_m": [
+            -0.005079999566078186,
+            0.0006499979645013809,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_dm": {
+          "pivot_mm": [
+            34,
+            31.65,
+            37.67
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 131,
+          "local_translation_m": [
+            0,
+            0.0006499979645013809,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "t_sg": {
+          "pivot_mm": [
+            39.08001,
+            31.65,
+            37.67
+          ],
+          "type": "EMPTY",
+          "parent": "term_485",
+          "children": 0,
+          "gltf_node_index": 133,
+          "local_translation_m": [
+            0.0050800032913684845,
+            0.0006499979645013809,
+            0.0003200024366378784
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_24v": {
+          "pivot_mm": [
+            43,
+            10,
+            37.35
+          ],
+          "type": "EMPTY",
+          "parent": "plc-eth",
+          "children": 12,
+          "gltf_node_index": 130,
+          "local_translation_m": [
+            0.0430000014603138,
+            0.010000000707805157,
+            0.03734999895095825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/plc-eth-close.jpg",
+        "proof/plc-eth-port.jpg",
+        "proof/plc-eth-proof.jpg",
+        "proof/plc-eth-rear.jpg"
+      ],
+      "editable_source": "source/plc-eth.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.119,
+            0.155,
+            0.18405
+          ],
+          "target_m": [
+            0,
+            0.05,
+            0.00505
+          ],
+          "ortho_scale_m": 0.165
+        },
+        {
+          "location_m": [
+            0.038,
+            0.09,
+            0.10505
+          ],
+          "target_m": [
+            0.018,
+            0.054,
+            0.03655
+          ],
+          "ortho_scale_m": 0.1
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "dimensions_mm": [
+          110.35,
+          100,
+          76.9
+        ],
+        "origin_bottom_centre": true,
+        "triangles": 21156,
+        "missing_nodes": [],
+        "led_count": 32,
+        "led_materials_unique": true,
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "jack_contacts": 8,
+        "input_anchors": [
+          "t_X0",
+          "t_X1",
+          "t_X10",
+          "t_X11",
+          "t_X12",
+          "t_X13",
+          "t_X14",
+          "t_X15",
+          "t_X16",
+          "t_X17",
+          "t_X2",
+          "t_X3",
+          "t_X4",
+          "t_X5",
+          "t_X6",
+          "t_X7"
+        ],
+        "output_anchors": [
+          "t_Y0",
+          "t_Y1",
+          "t_Y10",
+          "t_Y11",
+          "t_Y12",
+          "t_Y13",
+          "t_Y2",
+          "t_Y3",
+          "t_Y4",
+          "t_Y5",
+          "t_Y6",
+          "t_Y7"
+        ],
+        "rs485_anchors": true,
+        "io_anchor_alignment": {
+          "X0": 0,
+          "X1": 0,
+          "X2": 0,
+          "X3": 0,
+          "X4": 0,
+          "X5": 0,
+          "X6": 0,
+          "X7": 0,
+          "X10": 0,
+          "X11": 0,
+          "X12": 0,
+          "X13": 0,
+          "X14": 0,
+          "X15": 0,
+          "X16": 0,
+          "X17": 0,
+          "Y0": 0,
+          "Y1": 0,
+          "Y2": 0,
+          "Y3": 0,
+          "Y4": 0,
+          "Y5": 0,
+          "Y6": 0,
+          "Y7": 0,
+          "Y10": 0,
+          "Y11": 0,
+          "Y12": 0,
+          "Y13": 0
+        },
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 99,
+          "hints": 0,
+          "messages": [
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/6/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/13/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/14/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/15/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/16/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/17/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/18/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/19/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/20/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/21/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/22/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/23/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/24/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/25/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/26/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/27/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/28/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/29/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/30/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/31/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/32/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/33/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/34/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/35/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/36/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/37/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/38/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/39/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/40/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/74/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/75/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/97/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/98/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/115/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/117/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/118/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/129/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/130/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/131/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/147/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/148/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/149/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/150/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/151/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/152/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/153/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/154/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/155/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/156/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/157/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/158/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/159/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/160/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/161/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/162/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/243/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/244/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/245/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/246/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/247/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/248/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/249/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/250/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/251/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/252/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/253/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "UNUSED_OBJECT",
+              "message": "This object may be unused.",
+              "severity": 2,
+              "pointer": "/meshes/254/primitives/0/attributes/TEXCOORD_0"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/131"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/132"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/133"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/153"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/154"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/155"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/156"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/157"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/158"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/159"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/160"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/161"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/162"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/163"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/164"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/165"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/166"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/167"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/168"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/266"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/267"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/268"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/269"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/270"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/271"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/272"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/273"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/274"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/275"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/276"
+            },
+            {
+              "code": "NODE_EMPTY",
+              "message": "Empty node encountered.",
+              "severity": 2,
+              "pointer": "/nodes/277"
+            }
+          ]
+        },
+        "gltf_node_count": 354,
+        "pass": true
+      },
+      "reference_families": [
+        "https://www.deltaww.com/IA/downloadcenter/catalogue/3.Control/AS/DELTA_IA-PLC_AS_C_EN_20230116.pdf"
+      ]
+    }
+  },
+  "all_pass": true,
+  "unchanged_assets": [
+    "eth-switch",
+    "modbus-gateway",
+    "eth-meter",
+    "firewall",
+    "rj45-plug"
+  ],
+  "notes": [
+    "Previous room and cable required anchors protected; measured 0.02 mm tolerance.",
+    "Native Blender 5.3.1 clean reimport; actual target Blender 4.3 integration not tested.",
+    "PLC is generic and uses Delta-style octal X/Y address labels rather than a claim of exact manufacturer model.",
+    "No embedded cameras, lights or animations; cabinet diffuser/fixtures are meshes."
+  ]
+}

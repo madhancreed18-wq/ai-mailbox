@@ -6,14 +6,25 @@
     11.7999
   ],
   "origin_bottom_centre": true,
-  "triangles": 64052,
+  "triangles": 98872,
   "missing_nodes": [],
   "led_count": 0,
   "led_materials_unique": true,
-  "jack_contact_counts": {},
-  "plug_pin_count": 8,
   "screen_uv": {},
   "no_lights_cameras_animations": true,
+  "protected_anchor_deltas_over_0_02mm": {},
   "path_children": 201,
-  "eight_cores": true
+  "cores": 8,
+  "plug_pin_count": 8,
+  "foil_peeled_edge": true,
+  "drain_wire_present": true,
+  "drain_span_mm": [
+    1000.0023,
+    0.64,
+    -0.59
+  ],
+  "foil_metallic": 1.0,
+  "foil_roughness": 0.25,
+  "foil_normal_connected": true,
+  "foil_normal_image": true
 }

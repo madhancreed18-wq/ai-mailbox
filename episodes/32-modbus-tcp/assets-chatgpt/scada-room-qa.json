@@ -6,12 +6,10 @@
     4000.0
   ],
   "origin_bottom_centre": true,
-  "triangles": 21550,
+  "triangles": 93475,
   "missing_nodes": [],
-  "led_count": 2,
+  "led_count": 10,
   "led_materials_unique": true,
-  "jack_contact_counts": {},
-  "plug_pin_count": 0,
   "screen_uv": {
     "scr_left": {
       "pass": true,
@@ -28,7 +26,7 @@
       ],
       "mapping_max_error": 0.0
     },
-    "scr_right": {
+    "scr_wall": {
       "pass": true,
       "uv_bounds": [
         0.0,
@@ -37,9 +35,9 @@
         1.0
       ],
       "local_span_mm": [
-        531.3,
+        1600.0,
         0.0,
-        298.856
+        900.0
       ],
       "mapping_max_error": 0.0
     },
@@ -57,9 +55,81 @@
         193.5
       ],
       "mapping_max_error": 0.0
+    },
+    "scr_right": {
+      "pass": true,
+      "uv_bounds": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "local_span_mm": [
+        531.3,
+        0.0,
+        298.856
+      ],
+      "mapping_max_error": 0.0
     }
   },
   "no_lights_cameras_animations": true,
+  "protected_anchor_deltas_over_0_02mm": {},
   "desk_height_mm": 750.0,
-  "floor_contact": true
+  "patch_ports": {
+    "patch_1": 8,
+    "patch_2": 8,
+    "patch_3": 8,
+    "patch_4": 8,
+    "patch_5": 8,
+    "patch_6": 8,
+    "patch_7": 8,
+    "patch_8": 8,
+    "patch_9": 8,
+    "patch_10": 8,
+    "patch_11": 8,
+    "patch_12": 8
+  },
+  "named_features": {
+    "scr_wall": true,
+    "lamp_1": true,
+    "lamp_2": true,
+    "lamp_3": true,
+    "lamp_4": true,
+    "lamp_5": true,
+    "desk_phone": true,
+    "notepad": true,
+    "pen": true,
+    "coffee_mug": true,
+    "document_tray": true,
+    "desk_cable_grommet": true,
+    "desk_drop_cable_1": true,
+    "desk_drop_cable_2": true,
+    "desk_drop_cable_3": true,
+    "stack_r": true,
+    "stack_y": true,
+    "stack_g": true,
+    "pc_tower": true,
+    "cabinet_glass_door": true,
+    "a_din_rail": true,
+    "cabinet_mount_panel": true,
+    "cabinet_patch_cable_2": true,
+    "cabinet_patch_cable_6": true,
+    "cabinet_patch_cable_10": true,
+    "control_room_sign": true,
+    "fire_extinguisher": true
+  },
+  "support_check_mm": {
+    "phone_base": 0.0,
+    "notepad_cover": -0.0,
+    "mug_base": -0.0,
+    "stack_base": 0.0
+  },
+  "floor_support_mm": {
+    "pc_foot": 0.0,
+    "extinguisher_foot": 0.0,
+    "desk_leg": 0.0,
+    "pedestal_plinth": 0.0
+  },
+  "floor_joint_count": 15,
+  "door_angle_deg": 100.0
 }
