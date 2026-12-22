@@ -42,4 +42,4 @@ profinet tamil, profinet explained, how profinet works, profinet device name, pr
 **Pinned comment**
 Quiz answer enna – A, B, illa C? Unga plant-la remote I/O-vum drive-um endha protocol-la pesudhu – Profinet-aa, Modbus-aa? Comment-la sollunga 👇
 
-**Thumbnail**: pending (device images from ChatGPT)
+**Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout; spec `thumbs/spec-A.json`, images from ChatGPT 209)

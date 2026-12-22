@@ -1,0 +1,2 @@
+{"headline": "PROFINET \u2022 HOW IT WORKS", "chip": "INDUSTRIAL COMMUNICATION \u2022 PART 3", "board_title": "PROFINET?", "board_lines": ["DEVICE NAME?", "2 ms DATA?", "BUS FAULT?"],
+ "devices": [{"png": "frame-slab-crop.png", "box": [585, 262, 1265, 352], "label": "", "label_xy": [0, 0]}, {"png": "profinet-cluster-crop.png", "box": [565, 372, 1270, 708], "label": "", "label_xy": [0, 0]}]}
