@@ -1,0 +1,14 @@
+14|30.10|Modbus T C P-la, PLC ovvoru device|modbus tcp 'ல, PLC ஒவ்வொரு deviceக்குட்டியும்
+24|54.71|Indha maadhiri fast machine-ukku dhaan Profinet|போயிடும் இந்த மாறி பாஸ்ட் மிஷினுக்குத் தான் பிரோஷினேட்
+30|65.74|Muthalla, PLC device-ai kandupidikkanum|முதல்லை PLC девைசை கண்டுபிடிக்குணோ, பிரோஅபினேட்டில்
+49|109.71|Cyclic data-la|சைக்க்கிளிக் கண்டிப்புகளை ஒரு 2 மிலிச்சிக்கும்
+54|130.72|Indha cyclic frame|இந்த சைக்கிலிக் பிரையம் IP, TCP லேயர தாண்டி
+64|162.38|Wiring-la oru vasadhi|பிரும்பாடும்
+72|187.51|Device fail aanaalum|ஓனும் டிவைச் செய்லானாலும் பில்சிக்கு உடனே தெரியும்.
+84|219.06|Pudhu brand device-ai serkka|செய்திருக்கும் புதூ பிராண்டி வைசா சேர்க்க, கம்பனி ஒரு GSTML பிள்ளை
+90|238.67|Ippo packing machine|விருவ்டில்லை இப்போ பாக்கின்னில் மஷின்
+96|255.65|Summary|சமரி,
+102|271.57|Ippo ungalukku oru kelvi|செய்துக்கொண்டு இருக்கிறது,
+118|300.71|Answer, option B|
+130|330.78|Unga plant-la|உங்கள் பிள்ளான்ட்டில் ரிமூட ஐயோவும் டிரைவும் எந்த பிரோட்டோகாளில் பேசுக்கிறது?
+133|337.74|Video useful-aa|சொல்லுங்கள். வீடியோ யுச்விலா இருந்தால் லைக் சேர் சாப்ப்பிர் சுர்க்கிறீர்கள்

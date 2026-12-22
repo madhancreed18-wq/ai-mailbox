@@ -1,0 +1,134 @@
+0|0|0.00|1.08|Oru packing machine.
+1|0|1.36|3.00|Conveyor-la packet varudhu.
+2|1|3.12|5.08|Sensor packet-ai detect pannudhu.
+3|1|5.16|8.78|PLC cylinder-ai push panni, packet-ai box-kulla thallanum.
+4|2|8.78|13.09|Indha machine-la remote I O-vum drive-um, PLC-oda Modbus T C P-la pesudhu.
+5|3|13.36|15.14|Slow-aa odumbodhu ellaam correct.
+6|4|15.63|18.08|Speed-ai nimishathukku ettu nooru packet-kku ethunaanga.
+7|4|18.54|20.97|Ippo sila packet push aagaama thaandi poyidudhu.
+8|4|21.43|22.35|Ellaa packet-um illa.
+9|4|22.48|24.03|Sila packet mattum, random-aa.
+10|5|24.38|25.50|Sensor correct.
+11|5|25.74|26.58|Cylinder correct.
+12|5|26.89|27.93|Program correct.
+13|5|27.93|29.60|PLC scan time-um fast.
+14|6|30.10|33.61|Modbus T C P-la, PLC ovvoru device-kitta-yum kekkanum.
+15|6|34.12|35.03|Request pogum.
+16|6|35.03|36.03|Reply varum.
+17|6|36.12|37.05|Apram adutha device.
+18|7|37.34|40.49|Network busy-aa irundhaa, oru reply late aagum.
+19|7|40.69|42.94|Appo andha round muzhusum late aagum.
+20|8|43.12|44.57|Oru thadava ten milliseconds.
+21|8|44.87|46.63|Innoru thadava forty milliseconds.
+22|8|46.73|47.79|Neram fixed illa.
+23|9|48.14|54.63|Ettu nooru packet speed-la, sensor signal forty milliseconds late-aa vandhaa, packet cylinder-ai thaandi poyidum.
+24|10|54.71|57.00|Indha maadhiri fast machine-ukku dhaan Profinet.
+25|11|57.35|58.94|Profinet-um Ethernet dhaan.
+26|11|59.23|60.32|Adhe R J forty five.
+27|11|60.54|61.56|Adhe hundred megabit.
+28|11|61.72|62.32|Adhe switch.
+29|12|62.77|65.01|Aanaa data pogura vidham vera.
+30|13|65.74|67.47|Muthalla, PLC device-ai kandupidikkanum.
+31|14|67.73|70.37|Profinet-la ovvoru device-kkum oru name irukku.
+32|14|70.54|71.28|Device name.
+33|14|71.66|74.08|Udhaaranamaa, conveyor I O one.
+34|15|74.16|76.57|TIA Portal project-la, idhai muthalla solli vaippom.
+35|15|76.98|79.25|Conveyor I O one-nu oru remote I O irukku.
+36|15|79.52|80.44|Adhoda IP idhu.
+37|15|80.68|81.88|Adhula indha modules irukku.
+38|15|82.04|83.59|Update time two milliseconds.
+39|16|84.00|86.89|PLC on aanadhum, network-la oru message anuppum.
+40|16|87.18|88.56|Conveyor I O one yaaru?
+41|17|88.96|91.21|Andha name irukkura device mattum reply pannum.
+42|18|91.85|93.70|PLC adhukku IP address-ai set pannum.
+43|19|93.97|98.04|Apram PLC, project-la irukkura configuration-ai device-kku anuppum.
+44|19|98.12|99.85|Indha slot-la sixteen input card.
+45|19|100.15|102.33|Indha slot-la sixteen output card.
+46|20|102.42|104.87|Device, thannoda ulla irukkura modules-oda compare pannum.
+47|20|105.38|107.29|Match aanaa, sari-nu sollum.
+48|21|107.48|109.14|Ippo dhaan cyclic data aarambikkum.
+49|22|109.71|118.36|Cyclic data-la, ovvoru two milliseconds-kkum, remote I O, ellaa sixteen input-oda nilamaiyum oru chinna Ethernet frame-la PLC-kku anuppum.
+50|23|118.36|123.55|Adhe two milliseconds-kkulla, PLC ellaa output-oda nilamaiyum innoru frame-la remote I O-kku anuppum.
+51|24|124.04|125.09|Yaarum kekka vendaam.
+52|24|125.23|126.69|Reply-kku wait panna vendaam.
+53|24|126.96|130.14|Rendu pakkamum, clock maadhiri, thaanaagave anuppikitte irukkum.
+54|25|130.72|136.00|Indha cyclic frame, I P, T C P layer-ai thaandi, Ethernet-la neradiyaa pogudhu.
+55|25|136.19|137.43|Adhanaala processing kammi.
+56|25|137.71|138.52|Neram kammi.
+57|26|138.94|141.15|Kooda, indha frame-la high priority tag irukku.
+58|26|141.27|144.80|Switch-la network busy-aa irundhaalum, Profinet frame-ai muthalla anuppum.
+59|26|145.12|147.06|Matha traffic pinnaadi wait pannum.
+60|27|147.32|152.45|Adhanaala, network-la laptop download pannaalum, HMI pesinaalum, I O data neram maaraadhu.
+61|28|152.82|157.61|Servo motor maadhiri innum exact timing venumna, Profinet I R T.
+62|28|157.81|160.40|Network-la Profinet-kku-nu thani time slot reserve pannum.
+63|28|160.82|161.80|Microseconds level.
+64|29|162.38|163.71|Wiring-la oru vasadhi.
+65|30|163.97|166.12|Profinet device-la perumbaalum rendu port.
+66|30|166.27|168.14|Ulla oru chinna switch chip irukku.
+67|31|168.53|174.16|Port one-la vara frame, indha device-kku illaina, switch chip adhai udane port two-kku anuppidum.
+68|32|174.34|178.62|Adhanaala PLC-lendhu device one, device one-lendhu device two-nu, line-aa podalaam.
+69|32|178.93|180.60|Ovvoru device-kkum thani switch vendaam.
+70|33|181.14|185.91|Ring-aa pottu ring setting pannaa, oru cable cut aanaalum, frame adutha pakkam vazhiyaa pogum.
+71|33|186.36|186.99|Machine odum.
+72|34|187.51|189.71|Device fail aanaalum PLC-kku udane theriyum.
+73|34|190.25|192.71|PLC ovvoru update time-kkum frame edhirpaarkkum.
+74|34|192.95|197.06|Moonu cycle thodarndhu frame varalaina, andha device fail-nu mark pannum.
+75|35|197.45|198.83|Remote I O-um adhe maadhiri.
+76|35|199.05|203.51|PLC frame moonu cycle varalaina, ellaa output-aiyum safe state-kku kondu pogum.
+77|35|203.85|205.71|Cylinder, motor, ellaam off.
+78|36|206.26|209.00|Cyclic data illaama, thani-aa alarm message-um varum.
+79|36|209.54|210.27|Endha module.
+80|36|210.39|211.09|Endha channel.
+81|36|211.38|213.16|Wire break-aa, short circuit-aa.
+82|37|213.71|215.71|TIA Portal-la andha device red-aa kaattum.
+83|37|216.15|218.54|Diagnostic buffer-la eppo nadandhuchu-nu record irukkum.
+84|38|219.06|222.94|Pudhu brand device-ai serkka, company oru G S D M L file kudukkum.
+85|38|223.08|226.88|Andha device-la enna modules irukku, evvalavu data, ellaam adhula irukkum.
+86|38|227.27|229.79|Install pannaa TIA Portal catalog-la device varum.
+87|39|230.30|232.76|Data neradiyaa PLC address-la varum.
+88|39|232.90|234.86|Sensor input, I zero point zero.
+89|39|235.32|238.00|Drive speed setpoint, Q W two fifty six.
+90|40|238.67|239.56|Ippo packing machine.
+91|41|240.21|242.43|Remote I O-vum drive-um Profinet-ku maaththunaanga.
+92|41|242.88|244.35|Update time two milliseconds.
+93|42|244.75|248.89|Sensor packet-ai paarththa udane, adhigabatcham two milliseconds-la PLC-kku theriyum.
+94|42|249.02|251.16|Ovvoru thadavaiyum adhe neram.
+95|43|251.26|255.00|Nimishathukku ettu nooru packet speed-la-yum, ovvoru packet-um box-kulla pogudhu.
+96|44|255.65|256.04|Summary.
+97|45|256.49|260.93|PLC device-ai name vechu kandupidichu, IP kuduththu, configuration check pannum.
+98|46|261.08|265.12|Apram ovvoru update time-kkum, rendu pakkamum thaanaagave data anuppum.
+99|46|265.24|267.19|High priority-la, fixed neraththula.
+100|47|267.62|269.10|Frame varalaina, safe state.
+101|47|269.28|270.87|Fault-na, channel level alarm.
+102|48|271.57|272.93|Ippo ungalukku oru kelvi.
+103|49|273.22|273.80|Night shift.
+104|49|274.12|277.52|Conveyor line-la oru Profinet remote I O module burn aayiduchu.
+105|50|277.62|280.17|Store-la irundhu adhe model spare eduththu maaththuraanga.
+106|50|280.29|281.19|Wiring correct.
+107|50|281.32|282.72|Link LED eriyudhu.
+108|50|282.87|285.65|Pazhaya module-oda adhe IP address-ai set panraanga.
+109|51|285.85|287.77|Aanaa PLC-la bus fault.
+110|51|287.85|288.84|Line start aagala.
+111|52|289.33|290.00|Enna prachanai?
+112|53|290.63|291.21|Option A.
+113|53|291.47|293.45|Pudhu module-oda update time set pannala.
+114|54|294.10|294.77|Option B.
+115|54|294.91|296.93|Pudhu module-kku device name assign pannala.
+116|55|297.45|298.05|Option C.
+117|55|298.35|300.01|Pudhu module-kku cross cable venum.
+118|56|300.71|302.74|Answer, option B.
+119|57|302.87|306.07|Store-la irundhu vandha pudhu module-kku device name blank.
+120|58|306.15|307.67|PLC IP-ai thedala.
+121|58|307.89|309.83|Conveyor I O one-nu name-ai thedudhu.
+122|58|310.01|312.04|Andha name-oda yaarum reply pannala.
+123|58|312.04|313.50|Adhanaala configuration-um pogala.
+124|58|313.50|314.81|Cyclic data-um aarambikkala.
+125|58|314.95|315.46|Bus fault.
+126|59|316.16|322.69|TIA Portal-la online poyi, andha module-kku conveyor I O one-nu name assign pannaa, PLC thaanaagave IP kudukkum.
+127|59|322.78|324.05|Line start aagum.
+128|60|324.41|326.81|Update time PLC project-la irundhu dhaan device-kku pogum.
+129|60|327.13|330.00|Cross cable-um thevai illa, Profinet port thaanaagave adjust pannikkum.
+130|61|330.78|333.83|Unga plant-la remote I O-vum drive-um endha protocol-la pesudhu?
+131|61|334.03|336.14|Profinet-aa, Modbus-aa, vera edhavadhu-aa?
+132|61|336.47|337.03|Comment-la sollunga.
+133|62|337.74|340.20|Video useful-aa irundhaa like, share, subscribe pannunga.

@@ -1,0 +1,21 @@
+window|start|end|term(s)|independent beam-3 Tamil/English transcript|normalized phonetic approximation
+0|10.23|13.87|Modbus T C P|பில்சியோடை மாட்புச் திச்சிப்பில் பேசுகிறது.|pilsiyotai matpus tisipil pesukiratu
+1|28.85|32.71|Modbus T C P|மாட்புச் திச்சிப்பில் பிள்சி ஒவ்வொரு|matpus tisipil pilsi ovoru
+2|58.25|61.57|R J forty five|இதுதான் இதுதான் அடே ர ஜ 45 அடே 100 மேகா பிட்|itutan itutan ate ra ja fortyfive ate onehundred meka pit
+3|71.13|79.35|conveyor I O one, conveyor I O one|உதாரணமா கன்வேர் ஐயோ 1 டியாய் போட்டல் பிராஜக்கில் இதை முதல்லச் சொல்லி வேப்போம். கன்வேர் ஐயோ 1 ஒரு ரிமோட ஐயோ இருக்கே|utaranama kanver aiyo one tiyay potal pirajakil itai mutalas soli vepom kanver aiyo one oru rimota aiyo iruke
+4|81.39|84.84|two milliseconds|பிள்சியில் பிள்சியில் பிள்சியில் பிள்சியில் பிள்சியில் பிள்சியில்|pilsiyil pilsiyil pilsiyil pilsiyil pilsiyil pilsiyil
+5|85.93|89.37|conveyor I O one|கலோரு மசேஜ் அனுப்பும் கன்வேர் ஐோ ஓன் யாரு? அந்தப் பிறகு|kaloru masej anupum kanver ai on yaru antap piraku
+6|110.09|113.99|two milliseconds|திட்டிக்குச் செய்துக்கொண்டு இருக்கும் ரிமோட் ஐயோ எல்லாம்|titikus seytukontu irukum rimot aiyo elam
+7|117.37|121.18|two milliseconds|அதே 2 மிலிச்சிட்டிற்குள் பிள்சி எல்லா வாட்டு|ate two milisitirkul pilsi ela vatu
+8|155.32|158.86|I R T|பிராஹினேட் ஐயார்ட்டி. நெட்வாக்கில் பிராவ்வி நேட்டுக்கு|pirahinet aiyarti netvakil piravi netuku
+9|219.99|223.25|G S D M L|சேர்க்க, கம்பணி ஒரு GSTML பையில் கொடுக்கும்.|serka kampani oru gstml paiyil kotukum
+10|232.65|239.25|I zero point zero, Q W two fifty six|சென்சார் இன்பொட்ட I0 .0, டிர்வ் ச்பிட்டுச் சென்சார் குவ்வ 256, இப்போ பாக்கின்…|sensar inpota izero zero tirv spitus sensar kuva twofiftysix ipo pakin
+11|242.22|249.34|two milliseconds, two milliseconds|அப்டேட்டு நிறுவனத்திற்கு இருக்கிறது. ஓம்|aptetu niruvanatirku irukiratu om
+12|306.64|310.29|conveyor I O one|இப்பையைத் தேட்டல கன்வேர் ஐோ ஒன்று நேமைத் தேடுகிறது.|ipaiyait tetala kanver ai onru nemait tetukiratu
+13|317.39|321.11|conveyor I O one|அந்த மாடியுலுக்கு கன்வேர் ஐோ ஒன்று நேம் அசைந்துவிட்டான்|anta matiyuluku kanver ai onru nem asaintuvitan
+14|157.40|170.12|low-coverage-window|நெட்வாக்கில் பிரும்பாளும் பிரும்பாளும் இரண்டு போர்ட்டும் உள்ள ஒரு சின்ன சுவிச்ச்சிப் பிருக்கு போர்ட் ஒன்லவர் ரைப்பிரேம்|netvakil pirumpalum pirumpalum irantu portum ula oru sina suvisip piruku port onlavar raipirem
+15|189.98|201.36|low-coverage-window|PLC ஒவ்வொர் அப்டேட்டாய்முக்கும் பிரம் எதிர் பார்க்கும். மூனு சைக்கில் தொடர்ந்து பிரம் வரல்லானா அந்த டிவைச் செயல் என்று மார்க் ரிமோட ஐயோவும் அதே மாதிரி PLC Fram 3 சைக்கில் வரல்லானா|pielsi ovor aptetaymukum piram etir parkum munu saikil totarntu piram varalana anta tivais seyal enru mark rimota aiyovum ate matiri pielsi fram tre saikil varalana
+16|224.92|235.09|low-coverage-window|எவ்வளவு டேட்டா எல்லாம் அதில் இருக்கும் இன்ச்டால் பண்ணா தியா போட்டல் கேட்டலாகில் வரும். தேட்டா நேரெடியா பில்சி அடித்தில் வரும். சென்சர் இன்புட் ஐ 0 .0|evalavu teta elam atil irukum instal pana tiya potal ketalakil varum teta neretiya pilsi atitil varum sensar input ai zero zero
+17|235.09|244.56|low-coverage-window|DRIVE SPEEDS at point, QW 256 இப்போ, Packing Machine ரிமூட ஐயாவும் DRIVE 'வும் நாங்கள் அப்டேட்ட நிறுவனத்திற்கு|drive speds at point kyudablyu twofiftysix ipo packing machine rimuta aiyavum drive vum nangkal apteta niruvanatirku
+18|267.36|277.56|low-coverage-window|நான் கண் வேற்லையில் ஒரு பிரவினைத்திருக்கிறோம் மாடிவில் போட்டிவிட்ட நான் செய்துவிட்டேன் என்று செய்துவிட்டேன் என்று செய்துவிட்டேன் என்று செ|nan kan verlaiyil oru piravinaitirukirom mativil potivita nan seytuviten enru seytuviten enru seytuviten enru se
+19|300.36|309.92|low-coverage-window|ஆன்சர்… ஓப்ஷன் B ச்டோரில் இருந்து வந்த புதுமாடிவில்கு பில்சி ஐப்பிய தேடல, கன்வேர் ஐோ 1 என்னை நேமத் தேடுகிறது.|ansar opshan bi storil iruntu vanta putumativilku pilsi aipiya tetala kanver ai one enai nemat tetukiratu

@@ -1,0 +1,30 @@
+start|end|sentence|term|script|independent ASR hypothesis|strong matched words (not pronunciation certification)
+11.48|12.62|4|Modbus T C P|Modbus T C P-la|PLC 'ன் மாட்பச் தீசிப்பில பேசுகிறது.|4/4
+16.63|17.59|6|ettu nooru packet|ettu nooru packet-kku|நிமிஷத்திற்கு 800 பக்க்கத்த்திற்கு எத்துனாக்க,|0/3
+30.10|31.46|14|Modbus T C P|Modbus T C P-la,|modbus tcp 'ல, PLC|1/4
+43.61|44.57|20|ten milliseconds|ten milliseconds.|தரவை 10 மிலி சக்கின்ன. இன்னுடு|1/2
+45.38|46.63|21|forty milliseconds|forty milliseconds.|திரவு 40 மிலிச்சக்கன்ற, நேரம்|1/2
+48.14|49.14|23|ettu nooru packet|Ettu nooru packet|நிறுவில்லை. 800 பக்கத்|1/3
+50.52|51.48|23|forty milliseconds|forty milliseconds|சிங்கல் 40 மிலிச்சக்கன்ச்|1/2
+59.50|60.32|26|R J forty five|R J forty five.|அதே ரஜ45,|4/4
+60.78|61.56|27|hundred megabit|hundred megabit.|அதே 100 மேகாபிட்,|2/2
+72.38|74.08|33|conveyor I O one|conveyor I O one.|கன்வேர் ஐோவன் தியை|0/4
+76.98|78.10|35|conveyor I O one|Conveyor I O one-nu|கண் வேர் ஐோ 1 ஒரு|1/4
+82.64|83.59|38|two milliseconds|two milliseconds.|மாடிவில்லும்|0/2
+87.18|88.12|40|conveyor I O one|Conveyor I O one|செனுபோம். Convare IO1 யாரு?|4/4
+98.76|99.46|44|sixteen input|sixteen input|சலாட்டில் 16 இன்புட் காடு,|2/2
+100.78|101.36|45|sixteen output|sixteen output|சலாட்டில் 16 இன்புட் காடு,|1/2
+111.34|112.74|49|two milliseconds|two milliseconds-kkum,|ஒரு 2 மிலிச்சிக்கும் ரிமோட|1/2
+114.01|114.88|49|sixteen input|sixteen input-oda|எல்லா 16 இன்பூட்டோட நிலமையும்|2/2
+118.62|119.93|50|two milliseconds|two milliseconds-kkulla,|அதே 2 மிலி சேக்கண்சிக்குள்ள… PLC|2/2
+156.57|157.61|61|I R T|I R T.|பிராஷினினிட் ஐயார்ட்டி. நட்வாக்கில்|3/3
+192.95|193.66|74|Moonu cycle|Moonu cycle|எதிர்ப்பார்க்கும் 3 சைக்கில்|0/2
+199.86|200.58|76|Moonu cycle|moonu cycle|போன்று|0/2
+221.24|222.00|84|G S D M L|G S D M L|ஒரு GSTML பிள்ளை|0/5
+233.90|234.86|88|I zero point zero|I zero point zero.||0/4
+236.70|238.00|89|Q W two fifty six|Q W two fifty six.|குவ்வ்விட்டு விருவ்டில்லை|0/5
+243.47|244.35|92|two milliseconds|two milliseconds.||0/2
+247.07|248.09|93|two milliseconds|two milliseconds-la|அதிகப்பச்சம் 2 மிலிச்சக்கில் பிள்சிக்கு|1/2
+251.91|252.55|95|ettu nooru packet|ettu nooru packet|நிமிஷத்திற்கு என்னொரு பக்கத் ச்பீட்டிலேயும்|3/3
+307.89|309.04|121|conveyor I O one|Conveyor I O one-nu|ஆன்சர்…|0/4
+318.64|319.86|126|conveyor I O one|conveyor I O one-nu|புரியாத்துவிட்டு|0/4
