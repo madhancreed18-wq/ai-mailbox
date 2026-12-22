@@ -35,6 +35,7 @@ function cable(key,A,B,opt){opt=opt||{};const ya=opt.floor!=null?opt.floor:Math.
  CAB[key]={c,me,m,plugs,A,B,len:c.getLength(),col0:opt.col||'#1f9d55'};if(window.DBG34)console.log(key,'mid',c.getPointAt(.5).toArray().map(v=>v.toFixed(3)).join(','),'n',me.geometry.attributes.position.count,me.geometry.attributes.position.array.slice(3000,3003).join(','),pts.map(p=>p.toArray().map(v=>v.toFixed(3)).join(',')).join(' / '));return CAB[key]}
 function setCableCol(k,col){const c=CAB[k];if(!c)return;c.m.color.set(col);c.plugs.forEach(g=>g.traverse(q=>{if(q.isMesh&&/strain/.test(q.name))q.material.color.set(col)}))}
 /* route: [[cableKey, dir(+1 A->B, -1 B->A)], ...] -> point at fraction u (0..1) */
+function flat(v){const w=v.clone();w.y=0;if(w.lengthSq()<.04)return V(1,0,0);return w.normalize()}
 const PC=new Map();function ptsCurve(r){if(!PC.has(r))PC.set(r,new T.CatmullRomCurve3(r.pts.map(p=>V(...p)),false,'centripetal'));return PC.get(r)}
 function routePt(route,u){if(route.pts)return ptsCurve(route).getPointAt(clamp(u,0,1));const segs=route.map(([k,d])=>({c:CAB[k],d}));const tot=segs.reduce((s,q)=>s+q.c.len,0);let x=clamp(u,0,1)*tot;
  for(const q of segs){if(x<=q.c.len||q===segs[segs.length-1]){const f=clamp(x/q.c.len,0,1);return q.c.c.getPointAt(q.d>0?f:1-f)}x-=q.c.len}}
@@ -139,7 +140,7 @@ function frameLine(t,st){const ls=st.line||{mode:'slow'};const P=LINE[ls.mode===
   if(z<ZP){if(!m){const dt=te-tp;const e=rodPulse(dt);const plateX=-.216+.625*(dt<.3?e:1);x=Math.max(0,Math.min(.461,plateX+.05));z=ZP;if(dt>.16){const fall=dt-.2;if(x>=.46&&fall>0)y=Math.max(.676,.916-4.9*fall*fall)}if(dt>1.6)vis=false}
    else{if(z<-1.25){const f=(-1.25-z)/P.v;y=.916-4.9*f*f;if(y<.3)vis=false}}}
   if(age>travel+5)vis=false;pk.visible=vis&&z<1.2;pk.position.set(x,y,z);if(Math.abs(z-ZS)<.078&&x<.1)blocked=true;n++}
- for(;n<N.pk.length;n++)N.pk[n].visible=false;N.missCount=missed;
+ for(;n<N.pk.length;n++)N.pk[n].visible=false;if(ls.countFrom!=null){missed=0;for(let i=Math.ceil((ls.countFrom-travel)/P.gap);i*P.gap+travel<=t;i++)if(miss(i))missed++}N.missCount=missed;
  if(ls.mode==='stop'&&t>ls.at)ext=0;
  N.rod.position.copy(N.rod0);N.rod.position.x+=.625*ext;if(!N.plateParentIsRod){N.plate.userData.p0=N.plate.userData.p0||N.plate.position.clone();N.plate.position.copy(N.plate.userData.p0);N.plate.position.x+=.625*ext}
  N.beam.material.opacity=blocked?.15:.55;led(N.sLed,blocked?'#f59e0b':null,2.5);
@@ -154,7 +155,7 @@ function frameNet(t,st){const ns=st.net||{};
  let fi={};const F=(kind)=>{fi[kind]=(fi[kind]||0);return fr(kind,fi[kind]++)};
  Object.values(POOL).forEach(g=>g.visible=false);GB.forEach(g=>g&&(g.visible=false));
  (ns.frames||[]).forEach(e=>{let [a,dur,route,kind,o]=e;o=o||{};if(t<a||t>a+dur+.05)return;const u=clamp((t-a)/dur,0,1);const g=F(kind);g.visible=true;const p=routePt(route,o.ease?ease(u):u);g.position.copy(p).add(V(0,.012*(o.s||1),0));
-  const tg=routeTan(route,u);g.quaternion.setFromUnitVectors(V(-1,0,0),tg);const sk=(o.s||1)*clamp(I.cam.position.distanceTo(p)/.45,1,2.6);g.scale.setScalar(sk);g.position.y+=.012*(sk-1);g.userData.tag.visible=!!o.tag;
+  const tg=flat(routeTan(route,u));g.quaternion.setFromUnitVectors(V(-1,0,0),tg);const sk=(o.s||1)*clamp(I.cam.position.distanceTo(p)/.45,1,1.7);g.scale.setScalar(sk);g.position.y+=.012*(sk-1);g.userData.tag.visible=!!o.tag;
   (g.userData.cubes||[]).forEach((c,j)=>c.material.color.set((o.bits||'').charAt(j)==='1'?'#facc15':'#e2e8f0'))});
  // grey traffic
  let gi=0;(ns.traffic||[]).forEach(([a,b,route,step,dur])=>{for(let s=a;s<b;s+=step){if(t<s||t>s+dur)continue;const g=gblock(gi++);if(!g)break;g.visible=true;g.position.copy(routePt(route,(t-s)/dur)).add(V(0,.01,0))}});
@@ -207,7 +208,7 @@ function frameInside(t,st){const ins=st.inside||{};const k=ins.open!=null?clamp(
 function frameChain(t,st){const cs=st.chain||{};CAB.ring.me.visible=CAB.ring.plugs[0].visible=CAB.ring.plugs[1].visible=!!cs.ring&&t>=cs.ring;
  const cut=cs.cut&&t>cs.cut;setCableCol('c2',cut?'#ef4444':'#1f9d55');N.spark.visible=false;if(cs.cut&&t>cs.cut&&t<cs.cut+.8){N.spark.visible=true;N.spark.position.copy(CAB.c2.c.getPointAt(.5)).add(V(0,.01,0));N.spark.scale.setScalar(.05+.05*Math.abs(Math.sin(t*40)))}
  Object.values(POOL).forEach(g=>g.visible=false);let n=0;
- (cs.frames||[]).forEach(([a,dur,route,kind,o])=>{o=o||{};if(t<a||t>a+dur)return;const u=(t-a)/dur;const g=fr(kind||'io',n++);g.visible=true;const pp=routePt(route,u);const sk=(o.s||1)*clamp(I.cam.position.distanceTo(pp)/.45,1,2.6);g.scale.setScalar(sk);g.userData.tag.visible=true;g.position.copy(pp).add(V(0,.012*sk,0));g.quaternion.setFromUnitVectors(V(-1,0,0),routeTan(route,u));(g.userData.cubes||[]).forEach(c=>c.material.color.set('#e2e8f0'))});
+ (cs.frames||[]).forEach(([a,dur,route,kind,o])=>{o=o||{};if(t<a||t>a+dur)return;const u=(t-a)/dur;const g=fr(kind||'io',n++);g.visible=true;const pp=routePt(route,u);const sk=(o.s||1)*clamp(I.cam.position.distanceTo(pp)/.45,1,1.7);g.scale.setScalar(sk);g.userData.tag.visible=true;g.position.copy(pp).add(V(0,.012*sk,0));g.quaternion.setFromUnitVectors(V(-1,0,0),flat(routeTan(route,u)));(g.userData.cubes||[]).forEach(c=>c.material.color.set('#e2e8f0'))});
  ['io1','io2'].forEach(k=>{led(by(D[k],'led_rn'),'#22c55e');led(by(D[k],'led_link_1'),'#22c55e');led(by(D[k],'led_link_2'),'#22c55e')});led(by(D.plcC,'led_run'),'#22c55e');led(by(D.drC,'led_link_1'),'#22c55e');led(by(D.drC,'led_link_2'),'#22c55e');
  N.lab.forEach(l=>l.visible=false);(cs.labels||[]).forEach(([a,b,txt,col,at],j)=>{if(t<a||t>b)return;showLabel(N.lab[j],labelAt(at),txt,col)})}
 /* ---------- main ---------- */
