@@ -1,6 +1,7 @@
 # Pinned comments – long videos (owner rule: relatable experience questions, no quizzes)
 
-Done (posted + pinned, 22 Dec): LMEtMSZYcvs, ZNjX6GPNYYQ, ExaslGZmbgI, nClOQhLQBDI, vBsb5w2B48Y, 2Q1IYhO5P38, NSlFYaJPMIc, RhqmUl_hzqo, lfrP8gdAmOc
+Status 22 Dec: ALL 47 long videos done. Already had a pin (skipped): Mbk8JejCT9k, tU5i3Sxc8zA, VzrZxrLbLrY, g8lh9IRb9xg, otPzhNyq2M4, RY4Ek5Wgs2o, 9nSnO1c1eQE, wL0Ew5YPsbk, MLhp6eyd2DA. Shorts not done yet.
+First batch: LMEtMSZYcvs, ZNjX6GPNYYQ, ExaslGZmbgI, nClOQhLQBDI, vBsb5w2B48Y, 2Q1IYhO5P38, NSlFYaJPMIc, RhqmUl_hzqo, lfrP8gdAmOc
 Note: the browser pane must be visible; YouTube does not load comments while it is hidden.
 
 | id | Video | Comment |
