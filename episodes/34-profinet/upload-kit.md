@@ -40,6 +40,6 @@ Chapters
 profinet tamil, profinet explained, how profinet works, profinet device name, profinet cyclic data, profinet update time, profinet irt, profinet vs modbus tcp, gsdml file, tia portal profinet, industrial communication tamil, plc tamil, siemens plc tamil, factory decode tamil, industrial automation tamil
 
 **Pinned comment**
-Quiz answer enna – A, B, illa C? Unga plant-la remote I/O-vum drive-um endha protocol-la pesudhu – Profinet-aa, Modbus-aa? Comment-la sollunga 👇
+Unga plant-la Profinet device maaththumbodhu device name assign panna maranthu bus fault vandha anubavam irukkaa? Eppadi kandupidicheenga? Comment-la sollunga 👇
 
 **Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout; spec `thumbs/spec-A.json`, images from ChatGPT 209)
