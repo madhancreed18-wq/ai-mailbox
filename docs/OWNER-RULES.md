@@ -39,3 +39,7 @@ Every team member (Claude's agents and ChatGPT) reads this first. If an older do
 - 3D models come from ChatGPT; Claude does not rebuild them.
 - No partial drafts. Render once, after QA passes.
 - Review deliveries fully before the owner sees them. He should not have to find flaws one by one.
+
+## Upload (from 23 Dec 2026)
+- Claude uploads the long video itself in YouTube Studio through the browser, **only after the owner has watched it and said approve**.
+- Industrial communication series titles carry the part number, e.g. "… | Part 5" (Profibus DP = Part 5). Thumbnail chip uses the same part number.
