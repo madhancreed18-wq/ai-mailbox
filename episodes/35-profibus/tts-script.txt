@@ -8,73 +8,95 @@ Cable correct. Power correct. Andha rendu drive-oda address-um maaththala.
 
 Pudhu drive serkkuradhukku munnaadi ellaam nalla odichu.
 
-Indha purple cable dhaan Profibus D P.
+Indha purple cable dhaan Profibus D P. Siemens PLC plant-la, innum romba machine-la, drive, remote I O, valve terminal ellaam indha orey cable-la dhaan PLC-oda pesudhu.
 
-Siemens PLC plant-la, pazhaya machine-la, innum romba idaththula Profibus dhaan odudhu. Drive, remote I O, valve terminal, ellaam indha orey cable-la PLC-oda pesum.
+Cable-ai vetti paarththaa, ulla rendu wire mattum. Green, A line. Red, B line. Adhai suththi foil, braid shield.
 
-Ulla rendu wire mattum dhaan. Green, A line. Red, B line. Mela shield.
+Idhu R S four eight five. Data ovvoru wire-la thaniyaa pogala. A-kkum B-kkum naduvula irukkura voltage difference-la dhaan, one-aa zero-aa-nu decide aagudhu.
 
-Adhu R S four eight five. Rendu wire-kkum naduvula irukkura voltage difference-la dhaan data pogudhu. Adhanaala factory noise-ai thaangum.
+Pakkaththula motor cable noise vandhaa, adhu rendu wire-laiyum orey maadhiri yerum. Difference maaraadhu. Adhanaala data kettu pogaadhu.
 
-Profibus-la PLC dhaan master. Drive, remote I O ellaam slave.
+Profibus-la PLC dhaan master. Drive, remote I O ellaam slave. Slave thaanaa pesaadhu. Master kettaa mattum dhaan reply pannum.
 
-Ovvoru slave-kkum oru address. Udhaaranamaa, drive-la rotary switch-la set pannuvom. Address three, address four, address five.
+Ovvoru slave-kkum oru address. Drive-la rotary switch-la set pannuvom. Address three, four, five.
 
-PLC address three-kitta, unga input data kudu, indha output data vaangikko-nu sollum. Address three reply pannum.
+PLC anuppura ovvoru message-um oru fixed format-la pogum. Idhai telegram-nu solluvaanga.
 
-Apram address four. Apram address five. Kadaisi slave mudinjadhum, thirumba address three.
+Muthalla start byte. Message aarambikkudhu-nu ellaa device-kkum theriyum.
 
-Idhu nikkaama, oru suththu, oru suththa nadandhukitte irukkum. Idhai cyclic polling-nu solluvaanga.
+Apram length. Evvalavu byte varudhu-nu.
 
-Endha address-ukku message pogudho, adhe address irukkura slave mattum reply pannum. Matha ellaarum kekkaama irupaanga.
+Apram destination address. Indha message yaarukku. Address three.
 
-Profibus-la speed-um set pannuvom. Nine point six kilobit-lendhu, twelve megabit varaikkum.
+Apram source address. Yaaru anuppuradhu. Master, address two.
 
-Speed adhigamaa irundhaa, cable neelam kammi aagum. Twelve megabit-la, oru segment-ku hundred meter dhaan. One point five megabit-la, two hundred meter. Low speed-la, thousand meter varaikkum pogalaam.
+Apram function code. Enna velai.
 
-Oru segment-la, PLC-oda serththu, thirty two device varaikkum. Adhukku mela venumna, repeater podanum.
+Apram data. Drive-kku speed setpoint, start command.
+
+Apram checksum. Ella byte-aiyum kootti, kadaisi rendu digit. Drive adhe kanakkai thirumba pottu paakkum. Match aagalaina, andha message-ai thookki podum.
+
+Kadaisiyaa end byte, sixteen hex.
+
+Address three drive reply pannum. Adhe format-la, adhoda actual speed, status, ellaam PLC-kku varum.
+
+Apram PLC address four-kitta. Apram address five. Kadaisi slave mudinjadhum, thirumba address three.
+
+Idhu nikkaama nadandhukitte irukkum. Idhai cyclic data exchange-nu solluvaanga.
+
+Aanaa indha data exchange udane aarambikkaadhu.
+
+PLC on aanadhum, ovvoru slave-kkum muthalla parameter anuppum. Watchdog time evvalavu. Unga ident number enna.
+
+Apram configuration check. Project-la indha slot-la sixteen input, indha slot-la eight output-nu irukku. Unga kitta adhe irukkaa.
+
+Slave check panni, sari-nu sonnaa dhaan, cyclic data exchange aarambikkum. Match aagalaina, slave diagnostic message anuppum. PLC-la andha device red.
+
+Indha ident number, module list ellaam, device company kudukkura G S D file-la irukkum. TIA Portal-la adhai install panni dhaan device-ai serkkurom.
+
+Watchdog-um mukkiyam. Drive-kku master-lendhu watchdog time-kkulla message varalaina, drive thaanaagave output-ai safe state-kku kondu pogum. Cable cut aanaalum motor control illaama odaadhu.
+
+Speed-la oru limit irukku. Nine point six kilobit-lendhu, twelve megabit varaikkum set pannalaam.
+
+Twelve megabit-la, oru bit-kku neram eighty three nanoseconds dhaan. Adhanaala cable neelam kammi. Oru segment hundred meter. One point five megabit-la, two hundred meter. Low speed-la, thousand meter varaikkum.
+
+Oru segment-la, PLC-oda serththu, thirty two device. Adhukku mela, repeater.
 
 Ippo connector.
 
-Profibus connector, nine pin D type. Ovvoru connector-laiyum, cable ulla varudhu, veliya pogudhu. Device-lendhu device-kku line-aa pogum.
+Nine pin D type connector. Ulla cable vara oru pakkam, veliya pogura cable-ukku innoru pakkam. Device-lendhu device-kku line-aa pogum.
 
-Connector mela oru chinna switch irukku. Termination switch. On, Off.
+Connector mela oru switch. Termination. On, Off.
 
-Cable-oda rendu mudivu-la, adhaavadhu muthal device-um, kadaisi device-um, switch On-la irukkanum. Naduvula irukkura ellaa connector-um Off.
+Signal cable kadaisi varaikkum poyi, andha mudivu-la mothi, thirumbi varum. Kannaadi-la light thirumbura maadhiri. Thirumbi vara signal, adutha bit-oda kalandhu, data kozhambidum.
 
-Termination On aanaa, connector-kkulla oru resistor serum. Signal cable mudivu-la mothi, thirumbi vandhu, adutha data-vai kozhappaama, andha resistor adhai absorb pannidum.
+Termination On pannaa, connector-kkulla moonu resistor serum. A, B naduvula oru resistor, signal-ai absorb pannum. Matha rendu, bus summa irukkumbodhu, A, B-ai oru fixed level-la vechirukkum.
 
-Innoru vishayam. Siemens connector-la, switch On pannaa, veliya pogura cable thaanaagave disconnect aagidum.
+Indha resistor-kku device-lendhu five volt venum. Adhanaala termination irukkura device-oda power-ai off pannaa, termination-um vela seiyaadhu.
 
-Adhaavadhu, switch On irukkura connector-dhaan line-oda mudivu. Adhukku apram irukkura cable-ukku signal pogaadhu.
+Cable-oda rendu mudivu-la mattum On. Muthal device, kadaisi device. Naduvula ellaam Off.
+
+Siemens connector-la innoru vishayam. Switch On pannaa, veliya pogura cable thaanaagave disconnect aagidum. Andha connector-dhaan line-oda mudivu.
 
 Ippo bottling line.
 
-Maintenance team puthu drive-kku pudhu connector pottaanga. Store-lendhu vandha connector-la switch On-la irundhuchu. Adhai yaarum Off pannala.
+Pudhu drive-kku maintenance team store-lendhu oru connector eduththaanga. Adhula switch On-la irundhuchu. Yaarum Off pannala.
 
-Adhanaala bus andha connector-oda mudinjiduchu. Naalu, anju drive-kku signal pogala. PLC andha rendu address-ai poll pannumbodhu reply varala. Bus fault.
+Bus andha connector-oda mudinjiduchu. Naalu, anju drive-kku cable irukku, aanaa signal pogala.
+
+PLC address four-kku telegram anuppudhu. Reply varala. Address five-kku. Reply varala. Andha rendu drive-oda watchdog-um mudinjiduchu. Bus fault.
 
 Pudhu drive connector-la switch-ai Off pannanga. Kadaisi drive connector-la mattum On.
 
-Ippo PLC muthal, kadaisi drive varaikkum, orey line. Ellaa drive-um reply pannudhu. Red light poyiduchu.
-
-Profibus-la fault vandhaa, indha order-la check pannunga.
-
-Onnu. Termination. Rendu mudivu mattum On.
-
-Rendu. Address. Orey address rendu device-kku irukka koodaadhu.
-
-Moonu. A, B wire maaridichaa.
-
-Naalu. Speed-kku cable neelam sariyaa.
-
-Anju. Shield rendu pakkamum earth-la irukkaa.
+PLC muthal kadaisi drive varaikkum orey line. Parameter, configuration check, cyclic data, ellaam thirumba nadandhuchu. Red light poyiduchu.
 
 Summary.
 
-Profibus D P, R S four eight five-la, PLC master, ovvoru slave-ai address vechu oru suththu-la poll pannum.
+Profibus D P, R S four eight five-la, A, B voltage difference-la data.
 
-Cable-oda rendu mudivu-la mattum termination On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
+Master ovvoru slave-kkum, address vechu telegram anuppi, reply vaangum. Parameter, configuration check, apram cyclic data exchange.
+
+Termination cable-oda rendu mudivu-la mattum On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
 
 Ungalukku oru problem.
 
