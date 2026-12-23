@@ -1,0 +1,4060 @@
+{
+  "duration": 311.17,
+  "pcm": "24kHz mono PCM16",
+  "sha256": "d3fef8642834097948286803531219e09484223a3d9aa9d02627c0741236f309",
+  "git_sha": "4e5772c1238656e9fab7ada56e5176910984f5ab",
+  "sentences": 134,
+  "paragraphs": 54,
+  "script_words": 727,
+  "recognizer_words": 568,
+  "strong_words": 335,
+  "weak_sentences": [
+    {
+      "sentence": 4,
+      "start": 6.56,
+      "end": 9.97,
+      "text": "Maintenance team moonaavadhu drive pakkaththula, oru pudhu drive-ai cable-la serththaanga.",
+      "strong": 5,
+      "n": 10
+    },
+    {
+      "sentence": 6,
+      "start": 11.68,
+      "end": 14.95,
+      "text": "Aanaa adhukku apram irukkura naalu, anju drive, rendum PLC-la red.",
+      "strong": 5,
+      "n": 10
+    },
+    {
+      "sentence": 7,
+      "start": 15.26,
+      "end": 15.76,
+      "text": "Bus fault.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 8,
+      "start": 16.32,
+      "end": 17.29,
+      "text": "Cable correct.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 9,
+      "start": 17.54,
+      "end": 18.58,
+      "text": "Power correct.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 10,
+      "start": 18.72,
+      "end": 20.55,
+      "text": "Andha rendu drive-oda address-um maaththala.",
+      "strong": 0,
+      "n": 5
+    },
+    {
+      "sentence": 12,
+      "start": 23.69,
+      "end": 25.2,
+      "text": "Indha purple cable dhaan Profibus D P.",
+      "strong": 3,
+      "n": 7
+    },
+    {
+      "sentence": 21,
+      "start": 48.48,
+      "end": 51.28,
+      "text": "Pakkaththula motor cable noise vandhaa, adhu rendu wire-laiyum orey maadhiri yerum.",
+      "strong": 5,
+      "n": 11
+    },
+    {
+      "sentence": 22,
+      "start": 51.73,
+      "end": 52.44,
+      "text": "Difference maaraadhu.",
+      "strong": 1,
+      "n": 2
+    },
+    {
+      "sentence": 27,
+      "start": 60.48,
+      "end": 62.05,
+      "text": "Master kettaa mattum dhaan reply pannum.",
+      "strong": 3,
+      "n": 6
+    },
+    {
+      "sentence": 32,
+      "start": 71.76,
+      "end": 73.43,
+      "text": "Idhai telegram-nu solluvaanga.",
+      "strong": 1,
+      "n": 3
+    },
+    {
+      "sentence": 33,
+      "start": 73.43,
+      "end": 74.67,
+      "text": "Muthalla start byte.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 34,
+      "start": 75.17,
+      "end": 76.89,
+      "text": "Message aarambikkudhu-nu ellaa device-kkum theriyum.",
+      "strong": 0,
+      "n": 5
+    },
+    {
+      "sentence": 35,
+      "start": 77.61,
+      "end": 78.31,
+      "text": "Apram length.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 36,
+      "start": 78.89,
+      "end": 79.79,
+      "text": "Evvalavu byte varudhu-nu.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 37,
+      "start": 80.55,
+      "end": 81.69,
+      "text": "Apram destination address.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 38,
+      "start": 82.21,
+      "end": 83.53,
+      "text": "Indha message yaarukku.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 39,
+      "start": 84.81,
+      "end": 85.07,
+      "text": "Address three.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 40,
+      "start": 85.07,
+      "end": 85.89,
+      "text": "Apram source address.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 41,
+      "start": 86.42,
+      "end": 87.07,
+      "text": "Yaaru anuppuradhu.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 42,
+      "start": 87.73,
+      "end": 88.74,
+      "text": "Master, address two.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 43,
+      "start": 89.65,
+      "end": 90.49,
+      "text": "Apram function code.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 44,
+      "start": 91.11,
+      "end": 91.6,
+      "text": "Enna velai.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 45,
+      "start": 92.45,
+      "end": 93.0,
+      "text": "Apram data.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 46,
+      "start": 93.58,
+      "end": 95.36,
+      "text": "Drive-kku speed setpoint, start command.",
+      "strong": 0,
+      "n": 5
+    },
+    {
+      "sentence": 47,
+      "start": 96.22,
+      "end": 96.82,
+      "text": "Apram checksum.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 48,
+      "start": 97.48,
+      "end": 99.16,
+      "text": "Ella byte-aiyum kootti, kadaisi rendu digit.",
+      "strong": 0,
+      "n": 6
+    },
+    {
+      "sentence": 51,
+      "start": 104.14,
+      "end": 106.42,
+      "text": "Kadaisiyaa end byte, sixteen hex.",
+      "strong": 2,
+      "n": 5
+    },
+    {
+      "sentence": 52,
+      "start": 107.28,
+      "end": 108.4,
+      "text": "Address three drive reply pannum.",
+      "strong": 0,
+      "n": 5
+    },
+    {
+      "sentence": 53,
+      "start": 108.9,
+      "end": 112.13,
+      "text": "Adhe format-la, adhoda actual speed, status, ellaam PLC-kku varum.",
+      "strong": 0,
+      "n": 9
+    },
+    {
+      "sentence": 54,
+      "start": 112.28,
+      "end": 113.86,
+      "text": "Apram PLC address four-kitta.",
+      "strong": 1,
+      "n": 4
+    },
+    {
+      "sentence": 55,
+      "start": 113.98,
+      "end": 115.01,
+      "text": "Apram address five.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 56,
+      "start": 115.12,
+      "end": 117.09,
+      "text": "Kadaisi slave mudinjadhum, thirumba address three.",
+      "strong": 0,
+      "n": 6
+    },
+    {
+      "sentence": 57,
+      "start": 117.09,
+      "end": 118.57,
+      "text": "Idhu nikkaama nadandhukitte irukkum.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 58,
+      "start": 118.77,
+      "end": 120.72,
+      "text": "Idhai cyclic data exchange-nu solluvaanga.",
+      "strong": 1,
+      "n": 5
+    },
+    {
+      "sentence": 59,
+      "start": 121.33,
+      "end": 123.31,
+      "text": "Aanaa indha data exchange udane aarambikkaadhu.",
+      "strong": 0,
+      "n": 6
+    },
+    {
+      "sentence": 63,
+      "start": 129.75,
+      "end": 130.96,
+      "text": "Apram configuration check.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 64,
+      "start": 131.11,
+      "end": 134.7,
+      "text": "Project-la indha slot-la sixteen input, indha slot-la eight output-nu irukku.",
+      "strong": 0,
+      "n": 10
+    },
+    {
+      "sentence": 65,
+      "start": 134.78,
+      "end": 135.97,
+      "text": "Unga kitta adhe irukkaa.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 66,
+      "start": 136.1,
+      "end": 139.32,
+      "text": "Slave check panni, sari-nu sonnaa dhaan, cyclic data exchange aarambikkum.",
+      "strong": 0,
+      "n": 10
+    },
+    {
+      "sentence": 67,
+      "start": 139.47,
+      "end": 141.83,
+      "text": "Match aagalaina, slave diagnostic message anuppum.",
+      "strong": 0,
+      "n": 6
+    },
+    {
+      "sentence": 68,
+      "start": 141.83,
+      "end": 143.12,
+      "text": "PLC-la andha device red.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 69,
+      "start": 143.69,
+      "end": 148.34,
+      "text": "Indha ident number, module list ellaam, device company kudukkura G S D file-la irukkum.",
+      "strong": 6,
+      "n": 14
+    },
+    {
+      "sentence": 70,
+      "start": 148.44,
+      "end": 150.65,
+      "text": "TIA Portal-la adhai install panni dhaan device-ai serkkurom.",
+      "strong": 2,
+      "n": 8
+    },
+    {
+      "sentence": 71,
+      "start": 151.16,
+      "end": 152.04,
+      "text": "Watchdog-um mukkiyam.",
+      "strong": 1,
+      "n": 2
+    },
+    {
+      "sentence": 72,
+      "start": 152.35,
+      "end": 157.82,
+      "text": "Drive-kku master-lendhu watchdog time-kkulla message varalaina, drive thaanaagave output-ai safe state-kku kondu pogum.",
+      "strong": 1,
+      "n": 13
+    },
+    {
+      "sentence": 73,
+      "start": 158.04,
+      "end": 160.93,
+      "text": "Cable cut aanaalum motor control illaama odaadhu.",
+      "strong": 0,
+      "n": 7
+    },
+    {
+      "sentence": 74,
+      "start": 160.93,
+      "end": 162.66,
+      "text": "Speed-la oru limit irukku.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 75,
+      "start": 162.77,
+      "end": 166.11,
+      "text": "Nine point six kilobit-lendhu, twelve megabit varaikkum set pannalaam.",
+      "strong": 0,
+      "n": 9
+    },
+    {
+      "sentence": 78,
+      "start": 171.33,
+      "end": 172.66,
+      "text": "Oru segment hundred meter.",
+      "strong": 2,
+      "n": 4
+    },
+    {
+      "sentence": 80,
+      "start": 175.18,
+      "end": 177.21,
+      "text": "Low speed-la, thousand meter varaikkum.",
+      "strong": 2,
+      "n": 5
+    },
+    {
+      "sentence": 83,
+      "start": 182.52,
+      "end": 183.21,
+      "text": "Ippo connector.",
+      "strong": 1,
+      "n": 2
+    },
+    {
+      "sentence": 86,
+      "start": 188.87,
+      "end": 191.33,
+      "text": "Device-lendhu device-kku line-aa pogum.",
+      "strong": 2,
+      "n": 4
+    },
+    {
+      "sentence": 88,
+      "start": 193.53,
+      "end": 194.17,
+      "text": "Termination.",
+      "strong": 0,
+      "n": 1
+    },
+    {
+      "sentence": 89,
+      "start": 194.39,
+      "end": 195.47,
+      "text": "On, Off.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 91,
+      "start": 199.33,
+      "end": 201.05,
+      "text": "Kannaadi-la light thirumbura maadhiri.",
+      "strong": 2,
+      "n": 4
+    },
+    {
+      "sentence": 95,
+      "start": 210.92,
+      "end": 214.53,
+      "text": "Matha rendu, bus summa irukkumbodhu, A, B-ai oru fixed level-la vechirukkum.",
+      "strong": 1,
+      "n": 11
+    },
+    {
+      "sentence": 97,
+      "start": 218.08,
+      "end": 222.65,
+      "text": "Adhanaala termination irukkura device-oda power-ai off pannaa, termination-um vela seiyaadhu.",
+      "strong": 5,
+      "n": 10
+    },
+    {
+      "sentence": 99,
+      "start": 225.12,
+      "end": 226.82,
+      "text": "Muthal device, kadaisi device.",
+      "strong": 2,
+      "n": 4
+    },
+    {
+      "sentence": 101,
+      "start": 228.62,
+      "end": 230.45,
+      "text": "Siemens connector-la innoru vishayam.",
+      "strong": 2,
+      "n": 4
+    },
+    {
+      "sentence": 102,
+      "start": 230.89,
+      "end": 234.42,
+      "text": "Switch On pannaa, veliya pogura cable thaanaagave disconnect aagidum.",
+      "strong": 1,
+      "n": 9
+    },
+    {
+      "sentence": 103,
+      "start": 234.5,
+      "end": 236.14,
+      "text": "Andha connector-dhaan line-oda mudivu.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 104,
+      "start": 236.55,
+      "end": 238.06,
+      "text": "Ippo bottling line.",
+      "strong": 1,
+      "n": 3
+    },
+    {
+      "sentence": 105,
+      "start": 238.39,
+      "end": 241.7,
+      "text": "Pudhu drive-kku maintenance team store-lendhu oru connector eduththaanga.",
+      "strong": 3,
+      "n": 8
+    },
+    {
+      "sentence": 107,
+      "start": 243.32,
+      "end": 244.15,
+      "text": "Yaarum Off pannala.",
+      "strong": 1,
+      "n": 3
+    },
+    {
+      "sentence": 108,
+      "start": 244.64,
+      "end": 246.36,
+      "text": "Bus andha connector-oda mudinjiduchu.",
+      "strong": 0,
+      "n": 4
+    },
+    {
+      "sentence": 109,
+      "start": 246.46,
+      "end": 250.08,
+      "text": "Naalu, anju drive-kku cable irukku, aanaa signal pogala.",
+      "strong": 0,
+      "n": 8
+    },
+    {
+      "sentence": 110,
+      "start": 250.17,
+      "end": 252.2,
+      "text": "PLC address four-kku telegram anuppudhu.",
+      "strong": 0,
+      "n": 5
+    },
+    {
+      "sentence": 111,
+      "start": 252.37,
+      "end": 253.0,
+      "text": "Reply varala.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 112,
+      "start": 253.37,
+      "end": 254.15,
+      "text": "Address five-kku.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 113,
+      "start": 254.45,
+      "end": 255.04,
+      "text": "Reply varala.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 115,
+      "start": 257.83,
+      "end": 258.91,
+      "text": "Bus fault.",
+      "strong": 0,
+      "n": 2
+    },
+    {
+      "sentence": 116,
+      "start": 259.3,
+      "end": 261.63,
+      "text": "Pudhu drive connector-la switch-ai Off pannanga.",
+      "strong": 2,
+      "n": 6
+    },
+    {
+      "sentence": 119,
+      "start": 266.77,
+      "end": 270.43,
+      "text": "Parameter, configuration check, cyclic data, ellaam thirumba nadandhuchu.",
+      "strong": 3,
+      "n": 8
+    },
+    {
+      "sentence": 120,
+      "start": 270.8,
+      "end": 271.48,
+      "text": "Red light poyiduchu.",
+      "strong": 0,
+      "n": 3
+    },
+    {
+      "sentence": 122,
+      "start": 273.41,
+      "end": 277.85,
+      "text": "Profibus D P, R S four eight five-la, A, B voltage difference-la data.",
+      "strong": 7,
+      "n": 13
+    },
+    {
+      "sentence": 124,
+      "start": 281.9,
+      "end": 285.14,
+      "text": "Parameter, configuration check, apram cyclic data exchange.",
+      "strong": 1,
+      "n": 7
+    },
+    {
+      "sentence": 128,
+      "start": 294.56,
+      "end": 296.91,
+      "text": "Oru plant-la Profibus line nalla odudhu.",
+      "strong": 3,
+      "n": 6
+    },
+    {
+      "sentence": 131,
+      "start": 304.07,
+      "end": 306.34,
+      "text": "Neenga field engineer-naa, muthalla enna check pannuveenga?",
+      "strong": 3,
+      "n": 7
+    },
+    {
+      "sentence": 132,
+      "start": 306.84,
+      "end": 307.51,
+      "text": "Comment-la sollunga.",
+      "strong": 1,
+      "n": 2
+    },
+    {
+      "sentence": 133,
+      "start": 308.33,
+      "end": 311.14,
+      "text": "Video useful-aa irundhaa like, share, subscribe pannunga.",
+      "strong": 3,
+      "n": 7
+    }
+  ],
+  "flags": 399,
+  "first": 0.0,
+  "last": 311.14,
+  "structural_pass": true,
+  "boundary_review": [
+    282,
+    283,
+    284,
+    285
+  ],
+  "boundary_corrections": [
+    {
+      "word": 2,
+      "text": "line.",
+      "raw": [
+        42,
+        100
+      ],
+      "final": [
+        42,
+        64
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 3,
+      "text": "PLC",
+      "raw": [
+        100,
+        140
+      ],
+      "final": [
+        106,
+        140
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 8,
+      "text": "drive.",
+      "raw": [
+        284,
+        326
+      ],
+      "final": [
+        284,
+        312
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 9,
+      "text": "Ellaam",
+      "raw": [
+        326,
+        356
+      ],
+      "final": [
+        328,
+        356
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 13,
+      "text": "serndhirukku.",
+      "raw": [
+        428,
+        516
+      ],
+      "final": [
+        428,
+        486
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 14,
+      "text": "Pudhusaa",
+      "raw": [
+        516,
+        550
+      ],
+      "final": [
+        523,
+        550
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 17,
+      "text": "serkkanum.",
+      "raw": [
+        592,
+        654
+      ],
+      "final": [
+        592,
+        627
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 18,
+      "text": "Maintenance",
+      "raw": [
+        654,
+        698
+      ],
+      "final": [
+        656,
+        698
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 27,
+      "text": "serththaanga.",
+      "raw": [
+        962,
+        1038
+      ],
+      "final": [
+        962,
+        997
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 28,
+      "text": "Pudhu",
+      "raw": [
+        1038,
+        1074
+      ],
+      "final": [
+        1057,
+        1074
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 40,
+      "text": "red.",
+      "raw": [
+        1464,
+        1512
+      ],
+      "final": [
+        1464,
+        1495
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 41,
+      "text": "Bus",
+      "raw": [
+        1512,
+        1544
+      ],
+      "final": [
+        1526,
+        1544
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 42,
+      "text": "fault.",
+      "raw": [
+        1544,
+        1626
+      ],
+      "final": [
+        1544,
+        1576
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 43,
+      "text": "Cable",
+      "raw": [
+        1626,
+        1670
+      ],
+      "final": [
+        1632,
+        1670
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 44,
+      "text": "correct.",
+      "raw": [
+        1670,
+        1746
+      ],
+      "final": [
+        1670,
+        1729
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 45,
+      "text": "Power",
+      "raw": [
+        1746,
+        1766
+      ],
+      "final": [
+        1754,
+        1766
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 46,
+      "text": "correct.",
+      "raw": [
+        1766,
+        1870
+      ],
+      "final": [
+        1766,
+        1858
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 47,
+      "text": "Andha",
+      "raw": [
+        1860,
+        1890
+      ],
+      "final": [
+        1872,
+        1890
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 51,
+      "text": "maaththala.",
+      "raw": [
+        1998,
+        2094
+      ],
+      "final": [
+        1998,
+        2055
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 52,
+      "text": "Pudhu",
+      "raw": [
+        2094,
+        2130
+      ],
+      "final": [
+        2111,
+        2130
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 58,
+      "text": "odichu.",
+      "raw": [
+        2288,
+        2364
+      ],
+      "final": [
+        2288,
+        2325
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 59,
+      "text": "Indha",
+      "raw": [
+        2364,
+        2384
+      ],
+      "final": [
+        2369,
+        2384
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 65,
+      "text": "P.",
+      "raw": [
+        2506,
+        2556
+      ],
+      "final": [
+        2506,
+        2520
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 66,
+      "text": "Siemens",
+      "raw": [
+        2556,
+        2598
+      ],
+      "final": [
+        2567,
+        2598
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 84,
+      "text": "pesudhu.",
+      "raw": [
+        3168,
+        3230
+      ],
+      "final": [
+        3168,
+        3202
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 85,
+      "text": "Cable-ai",
+      "raw": [
+        3230,
+        3302
+      ],
+      "final": [
+        3216,
+        3302
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 91,
+      "text": "mattum.",
+      "raw": [
+        3438,
+        3514
+      ],
+      "final": [
+        3438,
+        3467
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 92,
+      "text": "Green,",
+      "raw": [
+        3515,
+        3561
+      ],
+      "final": [
+        3509,
+        3561
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 94,
+      "text": "line.",
+      "raw": [
+        3575,
+        3635
+      ],
+      "final": [
+        3575,
+        3613
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 95,
+      "text": "Red,",
+      "raw": [
+        3635,
+        3671
+      ],
+      "final": [
+        3630,
+        3671
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 97,
+      "text": "line.",
+      "raw": [
+        3685,
+        3765
+      ],
+      "final": [
+        3685,
+        3703
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 98,
+      "text": "Adhai",
+      "raw": [
+        3765,
+        3781
+      ],
+      "final": [
+        3760,
+        3781
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 102,
+      "text": "shield.",
+      "raw": [
+        3879,
+        3993
+      ],
+      "final": [
+        3879,
+        3926
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 103,
+      "text": "Idhu",
+      "raw": [
+        3993,
+        4015
+      ],
+      "final": [
+        3999,
+        4015
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 108,
+      "text": "five.",
+      "raw": [
+        4079,
+        4157
+      ],
+      "final": [
+        4079,
+        4101
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 109,
+      "text": "Data",
+      "raw": [
+        4157,
+        4187
+      ],
+      "final": [
+        4164,
+        4187
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 113,
+      "text": "pogala.",
+      "raw": [
+        4301,
+        4365
+      ],
+      "final": [
+        4301,
+        4334
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 114,
+      "text": "A-kkum",
+      "raw": [
+        4365,
+        4419
+      ],
+      "final": [
+        4373,
+        4419
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 124,
+      "text": "aagudhu.",
+      "raw": [
+        4743,
+        4833
+      ],
+      "final": [
+        4743,
+        4788
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 125,
+      "text": "Pakkaththula",
+      "raw": [
+        4833,
+        4875
+      ],
+      "final": [
+        4848,
+        4875
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 135,
+      "text": "yerum.",
+      "raw": [
+        5109,
+        5167
+      ],
+      "final": [
+        5109,
+        5128
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 136,
+      "text": "Difference",
+      "raw": [
+        5167,
+        5199
+      ],
+      "final": [
+        5173,
+        5199
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 137,
+      "text": "maaraadhu.",
+      "raw": [
+        5199,
+        5285
+      ],
+      "final": [
+        5199,
+        5244
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 138,
+      "text": "Adhanaala",
+      "raw": [
+        5290,
+        5322
+      ],
+      "final": [
+        5286,
+        5322
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 141,
+      "text": "pogaadhu.",
+      "raw": [
+        5368,
+        5468
+      ],
+      "final": [
+        5368,
+        5404
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 142,
+      "text": "Profibus-la",
+      "raw": [
+        5468,
+        5536
+      ],
+      "final": [
+        5486,
+        5536
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 145,
+      "text": "master.",
+      "raw": [
+        5594,
+        5670
+      ],
+      "final": [
+        5594,
+        5626
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 146,
+      "text": "Drive,",
+      "raw": [
+        5670,
+        5724
+      ],
+      "final": [
+        5675,
+        5724
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 151,
+      "text": "slave.",
+      "raw": [
+        5808,
+        5894
+      ],
+      "final": [
+        5808,
+        5838
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 152,
+      "text": "Slave",
+      "raw": [
+        5894,
+        5920
+      ],
+      "final": [
+        5901,
+        5920
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 154,
+      "text": "pesaadhu.",
+      "raw": [
+        5964,
+        6042
+      ],
+      "final": [
+        5964,
+        5989
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 155,
+      "text": "Master",
+      "raw": [
+        6042,
+        6078
+      ],
+      "final": [
+        6048,
+        6078
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 160,
+      "text": "pannum.",
+      "raw": [
+        6178,
+        6286
+      ],
+      "final": [
+        6178,
+        6205
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 161,
+      "text": "Ovvoru",
+      "raw": [
+        6286,
+        6320
+      ],
+      "final": [
+        6292,
+        6320
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 164,
+      "text": "address.",
+      "raw": [
+        6394,
+        6453
+      ],
+      "final": [
+        6394,
+        6412
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 165,
+      "text": "Drive-la",
+      "raw": [
+        6453,
+        6486
+      ],
+      "final": [
+        6455,
+        6486
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 169,
+      "text": "pannuvom.",
+      "raw": [
+        6558,
+        6622
+      ],
+      "final": [
+        6558,
+        6597
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 170,
+      "text": "Address",
+      "raw": [
+        6622,
+        6654
+      ],
+      "final": [
+        6630,
+        6654
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 173,
+      "text": "five.",
+      "raw": [
+        6742,
+        6831
+      ],
+      "final": [
+        6742,
+        6773
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 174,
+      "text": "PLC",
+      "raw": [
+        6829,
+        6875
+      ],
+      "final": [
+        6844,
+        6875
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 181,
+      "text": "pogum.",
+      "raw": [
+        7095,
+        7167
+      ],
+      "final": [
+        7095,
+        7120
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 182,
+      "text": "Idhai",
+      "raw": [
+        7167,
+        7193
+      ],
+      "final": [
+        7176,
+        7193
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 187,
+      "text": "byte.",
+      "raw": [
+        7433,
+        7517
+      ],
+      "final": [
+        7433,
+        7467
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 192,
+      "text": "theriyum.",
+      "raw": [
+        7665,
+        7745
+      ],
+      "final": [
+        7665,
+        7689
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 193,
+      "text": "Apram",
+      "raw": [
+        7745,
+        7781
+      ],
+      "final": [
+        7761,
+        7781
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 194,
+      "text": "length.",
+      "raw": [
+        7781,
+        7893
+      ],
+      "final": [
+        7781,
+        7831
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 195,
+      "text": "Evvalavu",
+      "raw": [
+        7893,
+        7917
+      ],
+      "final": [
+        7889,
+        7917
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 197,
+      "text": "varudhu-nu.",
+      "raw": [
+        7929,
+        8031
+      ],
+      "final": [
+        7929,
+        7979
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 198,
+      "text": "Apram",
+      "raw": [
+        8031,
+        8077
+      ],
+      "final": [
+        8055,
+        8077
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 200,
+      "text": "address.",
+      "raw": [
+        8103,
+        8221
+      ],
+      "final": [
+        8103,
+        8169
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 204,
+      "text": "Address",
+      "raw": [
+        8481,
+        8505
+      ],
+      "final": [
+        8481,
+        8489
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 205,
+      "text": "three.",
+      "raw": [
+        8505,
+        8505
+      ],
+      "final": [
+        8489,
+        8507
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 206,
+      "text": "Apram",
+      "raw": [
+        8505,
+        8513
+      ],
+      "final": [
+        8507,
+        8513
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 208,
+      "text": "address.",
+      "raw": [
+        8533,
+        8641
+      ],
+      "final": [
+        8533,
+        8589
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 209,
+      "text": "Yaaru",
+      "raw": [
+        8641,
+        8671
+      ],
+      "final": [
+        8642,
+        8671
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 210,
+      "text": "anuppuradhu.",
+      "raw": [
+        8671,
+        8735
+      ],
+      "final": [
+        8671,
+        8707
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 211,
+      "text": "Master,",
+      "raw": [
+        8735,
+        8833
+      ],
+      "final": [
+        8773,
+        8833
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 213,
+      "text": "two.",
+      "raw": [
+        8851,
+        8963
+      ],
+      "final": [
+        8851,
+        8874
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 214,
+      "text": "Apram",
+      "raw": [
+        8963,
+        8987
+      ],
+      "final": [
+        8965,
+        8987
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 216,
+      "text": "code.",
+      "raw": [
+        9009,
+        9105
+      ],
+      "final": [
+        9009,
+        9049
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 217,
+      "text": "Enna",
+      "raw": [
+        9105,
+        9131
+      ],
+      "final": [
+        9111,
+        9131
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 218,
+      "text": "velai.",
+      "raw": [
+        9131,
+        9221
+      ],
+      "final": [
+        9131,
+        9160
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 219,
+      "text": "Apram",
+      "raw": [
+        9221,
+        9267
+      ],
+      "final": [
+        9245,
+        9267
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 220,
+      "text": "data.",
+      "raw": [
+        9267,
+        9353
+      ],
+      "final": [
+        9267,
+        9300
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 221,
+      "text": "Drive-kku",
+      "raw": [
+        9353,
+        9401
+      ],
+      "final": [
+        9358,
+        9401
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 225,
+      "text": "command.",
+      "raw": [
+        9501,
+        9599
+      ],
+      "final": [
+        9501,
+        9536
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 226,
+      "text": "Apram",
+      "raw": [
+        9599,
+        9643
+      ],
+      "final": [
+        9622,
+        9643
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 227,
+      "text": "checksum.",
+      "raw": [
+        9643,
+        9747
+      ],
+      "final": [
+        9643,
+        9682
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 228,
+      "text": "Ella",
+      "raw": [
+        9747,
+        9767
+      ],
+      "final": [
+        9748,
+        9767
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 233,
+      "text": "digit.",
+      "raw": [
+        9889,
+        9965
+      ],
+      "final": [
+        9889,
+        9916
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 234,
+      "text": "Drive",
+      "raw": [
+        9965,
+        10005
+      ],
+      "final": [
+        9986,
+        10005
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 239,
+      "text": "paakkum.",
+      "raw": [
+        10111,
+        10167
+      ],
+      "final": [
+        10111,
+        10137
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 240,
+      "text": "Match",
+      "raw": [
+        10167,
+        10209
+      ],
+      "final": [
+        10191,
+        10209
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 245,
+      "text": "podum.",
+      "raw": [
+        10317,
+        10385
+      ],
+      "final": [
+        10317,
+        10336
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 246,
+      "text": "Kadaisiyaa",
+      "raw": [
+        10415,
+        10463
+      ],
+      "final": [
+        10414,
+        10463
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 250,
+      "text": "hex.",
+      "raw": [
+        10591,
+        10727
+      ],
+      "final": [
+        10591,
+        10642
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 251,
+      "text": "Address",
+      "raw": [
+        10727,
+        10753
+      ],
+      "final": [
+        10728,
+        10753
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 255,
+      "text": "pannum.",
+      "raw": [
+        10811,
+        10883
+      ],
+      "final": [
+        10811,
+        10840
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 256,
+      "text": "Adhe",
+      "raw": [
+        10883,
+        10907
+      ],
+      "final": [
+        10890,
+        10907
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 264,
+      "text": "varum.",
+      "raw": [
+        11193,
+        11235
+      ],
+      "final": [
+        11193,
+        11213
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 265,
+      "text": "Apram",
+      "raw": [
+        11235,
+        11255
+      ],
+      "final": [
+        11228,
+        11255
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 268,
+      "text": "four-kitta.",
+      "raw": [
+        11319,
+        11401
+      ],
+      "final": [
+        11319,
+        11386
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 269,
+      "text": "Apram",
+      "raw": [
+        11401,
+        11417
+      ],
+      "final": [
+        11398,
+        11417
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 271,
+      "text": "five.",
+      "raw": [
+        11435,
+        11509
+      ],
+      "final": [
+        11435,
+        11501
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 272,
+      "text": "Kadaisi",
+      "raw": [
+        11509,
+        11545
+      ],
+      "final": [
+        11512,
+        11545
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 281,
+      "text": "irukkum.",
+      "raw": [
+        11831,
+        11873
+      ],
+      "final": [
+        11831,
+        11857
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 282,
+      "text": "Idhai",
+      "raw": [
+        11974,
+        11974
+      ],
+      "final": [
+        11877,
+        11895
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 283,
+      "text": "cyclic",
+      "raw": [
+        11974,
+        11974
+      ],
+      "final": [
+        11895,
+        11949
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 284,
+      "text": "data",
+      "raw": [
+        11974,
+        11974
+      ],
+      "final": [
+        11949,
+        11976
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 285,
+      "text": "exchange-nu",
+      "raw": [
+        11974,
+        12028
+      ],
+      "final": [
+        11976,
+        12028
+      ],
+      "reason": "local_transition_repair"
+    },
+    {
+      "word": 286,
+      "text": "solluvaanga.",
+      "raw": [
+        12028,
+        12126
+      ],
+      "final": [
+        12028,
+        12072
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 287,
+      "text": "Aanaa",
+      "raw": [
+        12126,
+        12156
+      ],
+      "final": [
+        12133,
+        12156
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 292,
+      "text": "aarambikkaadhu.",
+      "raw": [
+        12272,
+        12336
+      ],
+      "final": [
+        12272,
+        12331
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 293,
+      "text": "PLC",
+      "raw": [
+        12336,
+        12380
+      ],
+      "final": [
+        12341,
+        12380
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 307,
+      "text": "enna.",
+      "raw": [
+        12878,
+        12966
+      ],
+      "final": [
+        12878,
+        12943
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 308,
+      "text": "Apram",
+      "raw": [
+        12966,
+        12998
+      ],
+      "final": [
+        12975,
+        12998
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 310,
+      "text": "check.",
+      "raw": [
+        13042,
+        13108
+      ],
+      "final": [
+        13042,
+        13096
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 320,
+      "text": "irukku.",
+      "raw": [
+        13445,
+        13477
+      ],
+      "final": [
+        13445,
+        13470
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 321,
+      "text": "Unga",
+      "raw": [
+        13477,
+        13495
+      ],
+      "final": [
+        13478,
+        13495
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 324,
+      "text": "irukkaa.",
+      "raw": [
+        13530,
+        13605
+      ],
+      "final": [
+        13530,
+        13597
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 325,
+      "text": "Slave",
+      "raw": [
+        13605,
+        13636
+      ],
+      "final": [
+        13610,
+        13636
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 334,
+      "text": "aarambikkum.",
+      "raw": [
+        13856,
+        13945
+      ],
+      "final": [
+        13856,
+        13932
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 335,
+      "text": "Match",
+      "raw": [
+        13945,
+        13968
+      ],
+      "final": [
+        13947,
+        13968
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 344,
+      "text": "red.",
+      "raw": [
+        14265,
+        14367
+      ],
+      "final": [
+        14265,
+        14312
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 345,
+      "text": "Indha",
+      "raw": [
+        14367,
+        14389
+      ],
+      "final": [
+        14369,
+        14389
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 358,
+      "text": "irukkum.",
+      "raw": [
+        14762,
+        14824
+      ],
+      "final": [
+        14762,
+        14834
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 359,
+      "text": "TIA",
+      "raw": [
+        14826,
+        14868
+      ],
+      "final": [
+        14844,
+        14868
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 366,
+      "text": "serkkurom.",
+      "raw": [
+        15040,
+        15112
+      ],
+      "final": [
+        15040,
+        15065
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 367,
+      "text": "Watchdog-um",
+      "raw": [
+        15112,
+        15176
+      ],
+      "final": [
+        15116,
+        15176
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 368,
+      "text": "mukkiyam.",
+      "raw": [
+        15176,
+        15240
+      ],
+      "final": [
+        15176,
+        15204
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 369,
+      "text": "Drive-kku",
+      "raw": [
+        15239,
+        15279
+      ],
+      "final": [
+        15235,
+        15279
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 381,
+      "text": "pogum.",
+      "raw": [
+        15757,
+        15796
+      ],
+      "final": [
+        15757,
+        15782
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 382,
+      "text": "Cable",
+      "raw": [
+        15796,
+        15835
+      ],
+      "final": [
+        15804,
+        15835
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 392,
+      "text": "irukku.",
+      "raw": [
+        16221,
+        16280
+      ],
+      "final": [
+        16221,
+        16266
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 393,
+      "text": "Nine",
+      "raw": [
+        16280,
+        16299
+      ],
+      "final": [
+        16277,
+        16299
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 401,
+      "text": "pannalaam.",
+      "raw": [
+        16541,
+        16618
+      ],
+      "final": [
+        16541,
+        16611
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 402,
+      "text": "Twelve",
+      "raw": [
+        16618,
+        16652
+      ],
+      "final": [
+        16639,
+        16652
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 410,
+      "text": "dhaan.",
+      "raw": [
+        16920,
+        16967
+      ],
+      "final": [
+        16920,
+        16947
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 411,
+      "text": "Adhanaala",
+      "raw": [
+        16969,
+        16995
+      ],
+      "final": [
+        16956,
+        16995
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 414,
+      "text": "kammi.",
+      "raw": [
+        17061,
+        17131
+      ],
+      "final": [
+        17061,
+        17123
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 415,
+      "text": "Oru",
+      "raw": [
+        17131,
+        17151
+      ],
+      "final": [
+        17133,
+        17151
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 418,
+      "text": "meter.",
+      "raw": [
+        17223,
+        17297
+      ],
+      "final": [
+        17223,
+        17266
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 419,
+      "text": "One",
+      "raw": [
+        17297,
+        17309
+      ],
+      "final": [
+        17293,
+        17309
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 425,
+      "text": "meter.",
+      "raw": [
+        17447,
+        17523
+      ],
+      "final": [
+        17447,
+        17509
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 426,
+      "text": "Low",
+      "raw": [
+        17523,
+        17537
+      ],
+      "final": [
+        17518,
+        17537
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 437,
+      "text": "device.",
+      "raw": [
+        18005,
+        18073
+      ],
+      "final": [
+        18005,
+        18046
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 438,
+      "text": "Adhukku",
+      "raw": [
+        18073,
+        18101
+      ],
+      "final": [
+        18068,
+        18101
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 440,
+      "text": "repeater.",
+      "raw": [
+        18127,
+        18241
+      ],
+      "final": [
+        18127,
+        18170
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 441,
+      "text": "Ippo",
+      "raw": [
+        18241,
+        18273
+      ],
+      "final": [
+        18252,
+        18273
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 442,
+      "text": "connector.",
+      "raw": [
+        18273,
+        18383
+      ],
+      "final": [
+        18273,
+        18321
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 443,
+      "text": "Nine",
+      "raw": [
+        18383,
+        18417
+      ],
+      "final": [
+        18395,
+        18417
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 447,
+      "text": "connector.",
+      "raw": [
+        18485,
+        18563
+      ],
+      "final": [
+        18485,
+        18561
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 448,
+      "text": "Ulla",
+      "raw": [
+        18569,
+        18597
+      ],
+      "final": [
+        18578,
+        18597
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 457,
+      "text": "pakkam.",
+      "raw": [
+        18829,
+        18883
+      ],
+      "final": [
+        18829,
+        18860
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 458,
+      "text": "Device-lendhu",
+      "raw": [
+        18883,
+        18951
+      ],
+      "final": [
+        18887,
+        18951
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 465,
+      "text": "switch.",
+      "raw": [
+        19275,
+        19355
+      ],
+      "final": [
+        19275,
+        19335
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 466,
+      "text": "Termination.",
+      "raw": [
+        19355,
+        19449
+      ],
+      "final": [
+        19353,
+        19417
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 467,
+      "text": "On,",
+      "raw": [
+        19449,
+        19491
+      ],
+      "final": [
+        19439,
+        19491
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 468,
+      "text": "Off.",
+      "raw": [
+        19491,
+        19575
+      ],
+      "final": [
+        19491,
+        19547
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 469,
+      "text": "Signal",
+      "raw": [
+        19575,
+        19605
+      ],
+      "final": [
+        19580,
+        19605
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 478,
+      "text": "varum.",
+      "raw": [
+        19889,
+        19933
+      ],
+      "final": [
+        19889,
+        19907
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 482,
+      "text": "maadhiri.",
+      "raw": [
+        20047,
+        20125
+      ],
+      "final": [
+        20047,
+        20105
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 483,
+      "text": "Thirumbi",
+      "raw": [
+        20110,
+        20156
+      ],
+      "final": [
+        20122,
+        20156
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 490,
+      "text": "kozhambidum.",
+      "raw": [
+        20342,
+        20464
+      ],
+      "final": [
+        20342,
+        20396
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 491,
+      "text": "Termination",
+      "raw": [
+        20464,
+        20524
+      ],
+      "final": [
+        20467,
+        20524
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 497,
+      "text": "serum.",
+      "raw": [
+        20718,
+        20802
+      ],
+      "final": [
+        20718,
+        20793
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 505,
+      "text": "pannum.",
+      "raw": [
+        21014,
+        21086
+      ],
+      "final": [
+        21014,
+        21081
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 506,
+      "text": "Matha",
+      "raw": [
+        21086,
+        21118
+      ],
+      "final": [
+        21092,
+        21118
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 516,
+      "text": "vechirukkum.",
+      "raw": [
+        21390,
+        21476
+      ],
+      "final": [
+        21390,
+        21453
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 517,
+      "text": "Indha",
+      "raw": [
+        21476,
+        21532
+      ],
+      "final": [
+        21506,
+        21532
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 522,
+      "text": "venum.",
+      "raw": [
+        21734,
+        21814
+      ],
+      "final": [
+        21734,
+        21798
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 523,
+      "text": "Adhanaala",
+      "raw": [
+        21819,
+        21855
+      ],
+      "final": [
+        21808,
+        21855
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 532,
+      "text": "seiyaadhu.",
+      "raw": [
+        22173,
+        22269
+      ],
+      "final": [
+        22173,
+        22265
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 533,
+      "text": "Cable-oda",
+      "raw": [
+        22269,
+        22321
+      ],
+      "final": [
+        22273,
+        22321
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 537,
+      "text": "On.",
+      "raw": [
+        22435,
+        22507
+      ],
+      "final": [
+        22435,
+        22474
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 538,
+      "text": "Muthal",
+      "raw": [
+        22507,
+        22539
+      ],
+      "final": [
+        22512,
+        22539
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 541,
+      "text": "device.",
+      "raw": [
+        22643,
+        22723
+      ],
+      "final": [
+        22643,
+        22682
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 542,
+      "text": "Naduvula",
+      "raw": [
+        22723,
+        22761
+      ],
+      "final": [
+        22715,
+        22761
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 544,
+      "text": "Off.",
+      "raw": [
+        22799,
+        22887
+      ],
+      "final": [
+        22799,
+        22824
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 545,
+      "text": "Siemens",
+      "raw": [
+        22887,
+        22937
+      ],
+      "final": [
+        22862,
+        22937
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 548,
+      "text": "vishayam.",
+      "raw": [
+        23011,
+        23089
+      ],
+      "final": [
+        23011,
+        23045
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 557,
+      "text": "aagidum.",
+      "raw": [
+        23363,
+        23449
+      ],
+      "final": [
+        23363,
+        23442
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 561,
+      "text": "mudivu.",
+      "raw": [
+        23568,
+        23690
+      ],
+      "final": [
+        23568,
+        23614
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 562,
+      "text": "Ippo",
+      "raw": [
+        23690,
+        23714
+      ],
+      "final": [
+        23655,
+        23714
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 564,
+      "text": "line.",
+      "raw": [
+        23752,
+        23836
+      ],
+      "final": [
+        23752,
+        23806
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 565,
+      "text": "Pudhu",
+      "raw": [
+        23836,
+        23862
+      ],
+      "final": [
+        23839,
+        23862
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 572,
+      "text": "eduththaanga.",
+      "raw": [
+        24088,
+        24180
+      ],
+      "final": [
+        24088,
+        24170
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 573,
+      "text": "Adhula",
+      "raw": [
+        24180,
+        24204
+      ],
+      "final": [
+        24182,
+        24204
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 576,
+      "text": "irundhuchu.",
+      "raw": [
+        24270,
+        24326
+      ],
+      "final": [
+        24270,
+        24309
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 577,
+      "text": "Yaarum",
+      "raw": [
+        24326,
+        24356
+      ],
+      "final": [
+        24332,
+        24356
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 579,
+      "text": "pannala.",
+      "raw": [
+        24374,
+        24448
+      ],
+      "final": [
+        24374,
+        24415
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 580,
+      "text": "Bus",
+      "raw": [
+        24448,
+        24488
+      ],
+      "final": [
+        24464,
+        24488
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 583,
+      "text": "mudinjiduchu.",
+      "raw": [
+        24568,
+        24684
+      ],
+      "final": [
+        24568,
+        24636
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 584,
+      "text": "Naalu,",
+      "raw": [
+        24684,
+        24730
+      ],
+      "final": [
+        24646,
+        24730
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 591,
+      "text": "pogala.",
+      "raw": [
+        24918,
+        25002
+      ],
+      "final": [
+        24918,
+        25008
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 592,
+      "text": "PLC",
+      "raw": [
+        25002,
+        25060
+      ],
+      "final": [
+        25017,
+        25060
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 596,
+      "text": "anuppudhu.",
+      "raw": [
+        25174,
+        25236
+      ],
+      "final": [
+        25174,
+        25220
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 597,
+      "text": "Reply",
+      "raw": [
+        25238,
+        25262
+      ],
+      "final": [
+        25237,
+        25262
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 598,
+      "text": "varala.",
+      "raw": [
+        25262,
+        25332
+      ],
+      "final": [
+        25262,
+        25300
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 599,
+      "text": "Address",
+      "raw": [
+        25332,
+        25364
+      ],
+      "final": [
+        25337,
+        25364
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 600,
+      "text": "five-kku.",
+      "raw": [
+        25364,
+        25452
+      ],
+      "final": [
+        25364,
+        25415
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 601,
+      "text": "Reply",
+      "raw": [
+        25452,
+        25468
+      ],
+      "final": [
+        25445,
+        25468
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 602,
+      "text": "varala.",
+      "raw": [
+        25468,
+        25544
+      ],
+      "final": [
+        25468,
+        25504
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 603,
+      "text": "Andha",
+      "raw": [
+        25544,
+        25558
+      ],
+      "final": [
+        25534,
+        25558
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 607,
+      "text": "mudinjiduchu.",
+      "raw": [
+        25690,
+        25782
+      ],
+      "final": [
+        25690,
+        25746
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 608,
+      "text": "Bus",
+      "raw": [
+        25782,
+        25794
+      ],
+      "final": [
+        25783,
+        25794
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 609,
+      "text": "fault.",
+      "raw": [
+        25794,
+        25912
+      ],
+      "final": [
+        25794,
+        25891
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 610,
+      "text": "Pudhu",
+      "raw": [
+        25912,
+        25960
+      ],
+      "final": [
+        25930,
+        25960
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 615,
+      "text": "pannanga.",
+      "raw": [
+        26084,
+        26172
+      ],
+      "final": [
+        26084,
+        26163
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 616,
+      "text": "Kadaisi",
+      "raw": [
+        26172,
+        26212
+      ],
+      "final": [
+        26175,
+        26212
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 620,
+      "text": "On.",
+      "raw": [
+        26302,
+        26392
+      ],
+      "final": [
+        26302,
+        26400
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 621,
+      "text": "PLC",
+      "raw": [
+        26392,
+        26452
+      ],
+      "final": [
+        26408,
+        26452
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 627,
+      "text": "line.",
+      "raw": [
+        26602,
+        26682
+      ],
+      "final": [
+        26602,
+        26657
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 628,
+      "text": "Parameter,",
+      "raw": [
+        26683,
+        26759
+      ],
+      "final": [
+        26677,
+        26759
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 635,
+      "text": "nadandhuchu.",
+      "raw": [
+        26991,
+        27081
+      ],
+      "final": [
+        26991,
+        27043
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 636,
+      "text": "Red",
+      "raw": [
+        27081,
+        27095
+      ],
+      "final": [
+        27080,
+        27095
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 638,
+      "text": "poyiduchu.",
+      "raw": [
+        27109,
+        27235
+      ],
+      "final": [
+        27109,
+        27148
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 639,
+      "text": "Summary.",
+      "raw": [
+        27235,
+        27335
+      ],
+      "final": [
+        27233,
+        27322
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 640,
+      "text": "Profibus",
+      "raw": [
+        27335,
+        27383
+      ],
+      "final": [
+        27341,
+        27383
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 652,
+      "text": "data.",
+      "raw": [
+        27705,
+        27787
+      ],
+      "final": [
+        27705,
+        27785
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 653,
+      "text": "Master",
+      "raw": [
+        27787,
+        27833
+      ],
+      "final": [
+        27795,
+        27833
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 661,
+      "text": "vaangum.",
+      "raw": [
+        28097,
+        28175
+      ],
+      "final": [
+        28097,
+        28142
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 662,
+      "text": "Parameter,",
+      "raw": [
+        28170,
+        28268
+      ],
+      "final": [
+        28190,
+        28268
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 668,
+      "text": "exchange.",
+      "raw": [
+        28454,
+        28566
+      ],
+      "final": [
+        28454,
+        28514
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 669,
+      "text": "Termination",
+      "raw": [
+        28566,
+        28636
+      ],
+      "final": [
+        28547,
+        28636
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 674,
+      "text": "On.",
+      "raw": [
+        28814,
+        28892
+      ],
+      "final": [
+        28814,
+        28846
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 685,
+      "text": "poyidum.",
+      "raw": [
+        29184,
+        29300
+      ],
+      "final": [
+        29184,
+        29274
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 686,
+      "text": "Ungalukku",
+      "raw": [
+        29300,
+        29336
+      ],
+      "final": [
+        29306,
+        29336
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 688,
+      "text": "problem.",
+      "raw": [
+        29372,
+        29454
+      ],
+      "final": [
+        29372,
+        29442
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 689,
+      "text": "Oru",
+      "raw": [
+        29454,
+        29468
+      ],
+      "final": [
+        29456,
+        29468
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 694,
+      "text": "odudhu.",
+      "raw": [
+        29640,
+        29734
+      ],
+      "final": [
+        29640,
+        29691
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 695,
+      "text": "Aanaa",
+      "raw": [
+        29730,
+        29776
+      ],
+      "final": [
+        29733,
+        29776
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 705,
+      "text": "aagudhu.",
+      "raw": [
+        30070,
+        30146
+      ],
+      "final": [
+        30070,
+        30149
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 706,
+      "text": "Konja",
+      "raw": [
+        30146,
+        30188
+      ],
+      "final": [
+        30161,
+        30188
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 710,
+      "text": "aagidudhu.",
+      "raw": [
+        30298,
+        30400
+      ],
+      "final": [
+        30298,
+        30348
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 711,
+      "text": "Neenga",
+      "raw": [
+        30400,
+        30424
+      ],
+      "final": [
+        30407,
+        30424
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 717,
+      "text": "pannuveenga?",
+      "raw": [
+        30584,
+        30676
+      ],
+      "final": [
+        30584,
+        30634
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 718,
+      "text": "Comment-la",
+      "raw": [
+        30676,
+        30716
+      ],
+      "final": [
+        30684,
+        30716
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 719,
+      "text": "sollunga.",
+      "raw": [
+        30716,
+        30824
+      ],
+      "final": [
+        30716,
+        30751
+      ],
+      "reason": "measured_silence"
+    },
+    {
+      "word": 720,
+      "text": "Video",
+      "raw": [
+        30824,
+        30856
+      ],
+      "final": [
+        30833,
+        30856
+      ],
+      "reason": "measured_silence"
+    }
+  ],
+  "anchors": [
+    {
+      "anchor": "Indha purple cable dhaan Profibus",
+      "sentence": 12,
+      "start": 23.69,
+      "end": 25.2,
+      "independent_asr": "இந்த பிர்ப்பில் கேவில்தான் பிராஷி புரிப்பு டிப்பி."
+    },
+    {
+      "anchor": "Idhu R S four eight five",
+      "sentence": 18,
+      "start": 39.99,
+      "end": 41.01,
+      "independent_asr": "இதை Rs 485"
+    },
+    {
+      "anchor": "Profibus-la PLC dhaan master",
+      "sentence": 24,
+      "start": 54.86,
+      "end": 56.26,
+      "independent_asr": "பிராஅப்புச்ல பில்சி தான்மாஸ்ட்டிருந்து"
+    },
+    {
+      "anchor": "PLC anuppura ovvoru message-um",
+      "sentence": 31,
+      "start": 68.44,
+      "end": 71.2,
+      "independent_asr": "PLC என்ப்புறம் ஒவ்வொரு மசேஜும் ஒரு டிக்செட் பார்மெட்டில் போகும்."
+    },
+    {
+      "anchor": "Aanaa indha data exchange udane",
+      "sentence": 59,
+      "start": 121.33,
+      "end": 123.31,
+      "independent_asr": "டேடா டேடா டேடா டேடா டேடா பில்சி"
+    },
+    {
+      "anchor": "Indha ident number",
+      "sentence": 69,
+      "start": 143.69,
+      "end": 148.34,
+      "independent_asr": "இந்த இடந்த நம்பர் மோடிலிஸ்ட் எல்லாம் குழுத்திருக்கும்"
+    },
+    {
+      "anchor": "Watchdog-um mukkiyam",
+      "sentence": 71,
+      "start": 151.16,
+      "end": 152.04,
+      "independent_asr": "வாஜ்டாகு முக்கியம்"
+    },
+    {
+      "anchor": "Speed-la oru limit",
+      "sentence": 74,
+      "start": 160.93,
+      "end": 162.66,
+      "independent_asr": "தானாக"
+    },
+    {
+      "anchor": "Ippo connector",
+      "sentence": 83,
+      "start": 182.52,
+      "end": 183.21,
+      "independent_asr": "ரிபீட்டார். இப்போ கணக்டார்"
+    },
+    {
+      "anchor": "Signal cable kadaisi varaikkum",
+      "sentence": 90,
+      "start": 195.8,
+      "end": 199.07,
+      "independent_asr": "அவ்வ. சிக்னல் கேட்பில் கடசி வரைக்கும் போய், அந்த முடிவில்ல மோதி திரும்பி"
+    },
+    {
+      "anchor": "Termination On pannaa",
+      "sentence": 93,
+      "start": 204.67,
+      "end": 207.93,
+      "independent_asr": "குழம்பிடும். திரும்பின்னையை அன்பான்னா கண்ணைக்குள் மூன்று ரேசிஸ்ட்டர் சேரம்"
+    },
+    {
+      "anchor": "Siemens connector-la innoru vishayam",
+      "sentence": 101,
+      "start": 228.62,
+      "end": 230.45,
+      "independent_asr": "சீமன்னில் கண்ணைக்கிற்றில் இன்னொரு விஷயம்."
+    },
+    {
+      "anchor": "Ippo bottling line",
+      "sentence": 104,
+      "start": 236.55,
+      "end": 238.06,
+      "independent_asr": "இப்போ பாடலின் குழுவில்லையில் புதுவிட்டு"
+    },
+    {
+      "anchor": "Summary",
+      "sentence": 121,
+      "start": 272.33,
+      "end": 273.22,
+      "independent_asr": "சமரி,"
+    },
+    {
+      "anchor": "Ungalukku oru problem",
+      "sentence": 127,
+      "start": 293.06,
+      "end": 294.42,
+      "independent_asr": "உங்களுக்கு ஒரு பிராவலம்"
+    },
+    {
+      "anchor": "Video useful-aa",
+      "sentence": 133,
+      "start": 308.33,
+      "end": 311.14,
+      "independent_asr": "வீடியோ யுச்வுளார்ந்தால் லைக் ஷேர் சிர்க்கிரைப் பண்ணுங்க"
+    }
+  ],
+  "technical": [
+    {
+      "term": "Profibus D P",
+      "start": 24.52,
+      "end": 25.2,
+      "sentence": 12,
+      "script": "Profibus D P.",
+      "independent_asr": "கேவில்தான் பிராஷி புரிப்பு டிப்பி. சீமன்ஸ்",
+      "strong_match_words": 2,
+      "word_count": 3
+    },
+    {
+      "term": "R S four eight five",
+      "start": 40.15,
+      "end": 41.01,
+      "sentence": 18,
+      "script": "R S four eight five.",
+      "independent_asr": "இதை Rs 485",
+      "strong_match_words": 5,
+      "word_count": 5
+    },
+    {
+      "term": "sixteen hex",
+      "start": 105.57,
+      "end": 106.42,
+      "sentence": 51,
+      "script": "sixteen hex.",
+      "independent_asr": "16 ஹெக்ஸ்",
+      "strong_match_words": 1,
+      "word_count": 2
+    },
+    {
+      "term": "sixteen input",
+      "start": 132.27,
+      "end": 133.12,
+      "sentence": 64,
+      "script": "sixteen input,",
+      "independent_asr": "பிறகு பிறகு பிறகு பிறகு",
+      "strong_match_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "eight output",
+      "start": 133.73,
+      "end": 134.45,
+      "sentence": 64,
+      "script": "eight output-nu",
+      "independent_asr": "பிறகு பிறகு",
+      "strong_match_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "G S D",
+      "start": 146.71,
+      "end": 147.27,
+      "sentence": 69,
+      "script": "G S D",
+      "independent_asr": "குழுத்திருக்கும் பிரித்திருக்கும்",
+      "strong_match_words": 0,
+      "word_count": 3
+    },
+    {
+      "term": "nine point six kilobit",
+      "start": 162.77,
+      "end": 164.41,
+      "sentence": 75,
+      "script": "Nine point six kilobit-lendhu,",
+      "independent_asr": "தானாக யார் அவ்வுடைய சேவ்",
+      "strong_match_words": 0,
+      "word_count": 4
+    },
+    {
+      "term": "twelve megabit",
+      "start": 164.41,
+      "end": 165.02,
+      "sentence": 75,
+      "script": "twelve megabit",
+      "independent_asr": "அவ்வுடைய சேவ் செய்த்துக்கொண்டு",
+      "strong_match_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "twelve megabit",
+      "start": 166.39,
+      "end": 167.3,
+      "sentence": 76,
+      "script": "Twelve megabit-la,",
+      "independent_asr": "12 megabit 'ல, ஒரு",
+      "strong_match_words": 2,
+      "word_count": 2
+    },
+    {
+      "term": "eighty three nanoseconds",
+      "start": 168.17,
+      "end": 169.2,
+      "sentence": 76,
+      "script": "eighty three nanoseconds",
+      "independent_asr": "நேரம் 83 nanosecondsத்தான்",
+      "strong_match_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "one point five megabit",
+      "start": 172.93,
+      "end": 174.13,
+      "sentence": 79,
+      "script": "One point five megabit-la,",
+      "independent_asr": "1 .5 megabit 'ல 200m",
+      "strong_match_words": 3,
+      "word_count": 4
+    },
+    {
+      "term": "thirty two device",
+      "start": 179.67,
+      "end": 180.46,
+      "sentence": 81,
+      "script": "thirty two device.",
+      "independent_asr": "சேத்து 32 வைச் அதற்கு",
+      "strong_match_words": 2,
+      "word_count": 3
+    },
+    {
+      "term": "five volt",
+      "start": 216.74,
+      "end": 217.34,
+      "sentence": 96,
+      "script": "five volt",
+      "independent_asr": "டிவைச்லியிலிருந்து 5 ஓல்ட் வேண்டும்.",
+      "strong_match_words": 2,
+      "word_count": 2
+    },
+    {
+      "term": "Profibus D P",
+      "start": 273.41,
+      "end": 274.43,
+      "sentence": 122,
+      "script": "Profibus D P,",
+      "independent_asr": "பிரோஷிபச் டிப்பி, ராரச்",
+      "strong_match_words": 2,
+      "word_count": 3
+    },
+    {
+      "term": "R S four eight five",
+      "start": 274.43,
+      "end": 275.77,
+      "sentence": 122,
+      "script": "R S four eight five-la,",
+      "independent_asr": "ராரச் 485ல் ab,",
+      "strong_match_words": 3,
+      "word_count": 5
+    }
+  ],
+  "method": "Independent full Tamil ASR with word timestamps; overlapping forced acoustic alignment against exact script; waveform-silence trimming and time-aware lexical reconciliation. No text-length estimates delivered as final times."
+}

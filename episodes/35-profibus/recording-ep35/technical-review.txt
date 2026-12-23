@@ -1,0 +1,16 @@
+start|end|sentence|term|script|independent ASR hypothesis|strong matched words (not pronunciation certification)
+24.52|25.20|12|Profibus D P|Profibus D P.|கேவில்தான் பிராஷி புரிப்பு டிப்பி. சீமன்ஸ்|2/3
+40.15|41.01|18|R S four eight five|R S four eight five.|இதை Rs 485|5/5
+105.57|106.42|51|sixteen hex|sixteen hex.|16 ஹெக்ஸ்|1/2
+132.27|133.12|64|sixteen input|sixteen input,|பிறகு பிறகு பிறகு பிறகு|0/2
+133.73|134.45|64|eight output|eight output-nu|பிறகு பிறகு|0/2
+146.71|147.27|69|G S D|G S D|குழுத்திருக்கும் பிரித்திருக்கும்|0/3
+162.77|164.41|75|nine point six kilobit|Nine point six kilobit-lendhu,|தானாக யார் அவ்வுடைய சேவ்|0/4
+164.41|165.02|75|twelve megabit|twelve megabit|அவ்வுடைய சேவ் செய்த்துக்கொண்டு|0/2
+166.39|167.30|76|twelve megabit|Twelve megabit-la,|12 megabit 'ல, ஒரு|2/2
+168.17|169.20|76|eighty three nanoseconds|eighty three nanoseconds|நேரம் 83 nanosecondsத்தான்|3/3
+172.93|174.13|79|one point five megabit|One point five megabit-la,|1 .5 megabit 'ல 200m|3/4
+179.67|180.46|81|thirty two device|thirty two device.|சேத்து 32 வைச் அதற்கு|2/3
+216.74|217.34|96|five volt|five volt|டிவைச்லியிலிருந்து 5 ஓல்ட் வேண்டும்.|2/2
+273.41|274.43|122|Profibus D P|Profibus D P,|பிரோஷிபச் டிப்பி, ராரச்|2/3
+274.43|275.77|122|R S four eight five|R S four eight five-la,|ராரச் 485ல் ab,|3/5

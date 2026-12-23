@@ -1,0 +1,400 @@
+start|end|sentence|candidate status (not verified deviations)|expected script|independent ASR|similarity
+2.62|2.78|1|candidate_addition||5|0.000
+2.60|2.84|1|candidate_omission_or_ASR_miss|anju||0.000
+2.84|3.12|1|candidate_substitution_or_ASR_miss|drive.|டிரைப்|0.587
+3.88|4.28|2|candidate_substitution_or_ASR_miss|cable-la|கேபில்|0.503
+5.60|5.92|3|candidate_substitution_or_ASR_miss|conveyor|கண்வேர்|0.587
+6.56|7.14|4|candidate_substitution_or_ASR_miss|Maintenance team|மேண்டின்னின்ஸ்டி|0.704
+8.64|8.94|4|candidate_substitution_or_ASR_miss|pudhu|புதூர்|0.704
+8.94|9.22|4|candidate_substitution_or_ASR_miss|drive-ai|டிவை|0.704
+9.22|9.62|4|candidate_substitution_or_ASR_miss|cable-la|கேபில்|0.503
+13.32|13.98|6|candidate_substitution_or_ASR_miss|anju drive,|ஐஜ் டி|0.503
+13.67|13.71|6|candidate_addition||டி|0.000
+13.71|13.81|6|candidate_addition||டி|0.000
+13.81|14.01|6|candidate_addition||டி|0.000
+14.01|14.51|6|candidate_addition||டி|0.000
+14.51|14.61|6|candidate_addition||டி|0.000
+14.61|14.75|6|candidate_addition||டி|0.000
+14.75|14.81|6|candidate_addition||டி|0.000
+14.81|15.05|6|candidate_addition||டி|0.000
+15.05|15.29|6|candidate_addition||டி|0.000
+15.29|15.85|6|candidate_addition||டி|0.000
+15.85|15.87|6|candidate_addition||டி|0.000
+15.87|16.37|6|candidate_addition||டி|0.000
+16.37|17.21|6|candidate_addition||டி|0.000
+13.98|14.16|6|candidate_omission_or_ASR_miss|rendum||0.000
+14.16|14.64|6|candidate_omission_or_ASR_miss|PLC-la||0.000
+14.64|14.95|6|candidate_omission_or_ASR_miss|red.||0.000
+15.26|15.44|7|candidate_omission_or_ASR_miss|Bus||0.000
+15.44|15.76|7|candidate_omission_or_ASR_miss|fault.||0.000
+16.32|16.70|8|candidate_omission_or_ASR_miss|Cable||0.000
+16.70|17.29|8|candidate_omission_or_ASR_miss|correct.||0.000
+17.54|17.66|9|candidate_omission_or_ASR_miss|Power||0.000
+17.66|18.58|9|candidate_omission_or_ASR_miss|correct.||0.000
+18.72|19.20|10|candidate_substitution_or_ASR_miss|Andha rendu|டி டி|0.503
+19.20|19.50|10|candidate_substitution_or_ASR_miss|drive-oda|டி டி|0.587
+19.50|19.98|10|candidate_omission_or_ASR_miss|address-um||0.000
+19.98|20.55|10|candidate_omission_or_ASR_miss|maaththala.||0.000
+21.90|22.30|11|candidate_substitution_or_ASR_miss|munnaadi|முன்னால்|0.727
+22.88|23.84|11|candidate_substitution_or_ASR_miss|odichu. Indha|உடித்து. இந்த|0.660
+24.08|24.52|12|candidate_substitution_or_ASR_miss|cable dhaan|கேவில்தான்|0.528
+24.52|24.92|12|candidate_substitution_or_ASR_miss|Profibus|பிராஷி|0.660
+24.82|24.91|12|candidate_addition||புரிப்பு|0.000
+28.18|28.70|13|candidate_substitution_or_ASR_miss|drive,|டிரிய்,|0.587
+29.54|29.61|13|candidate_addition||விர்வி|0.000
+30.64|31.20|13|candidate_substitution_or_ASR_miss|cable-la dhaan|கேவில்லதான்|0.500
+31.68|32.02|13|candidate_substitution_or_ASR_miss|pesudhu.|பேசுகிறது.|0.660
+32.16|33.02|14|candidate_substitution_or_ASR_miss|Cable-ai|கேபில்|0.587
+33.72|33.90|14|candidate_substitution_or_ASR_miss|ulla|உள்ளே|0.667
+34.22|34.38|14|candidate_substitution_or_ASR_miss|wire|வயர்|0.704
+36.65|36.84|16|candidate_addition||ரெட்|0.000
+38.01|38.63|17|candidate_substitution_or_ASR_miss|foil,|Foyle,|0.704
+45.29|46.31|20|candidate_substitution_or_ASR_miss|difference-la dhaan,|விருந்திலாதான்|0.587
+47.27|47.88|20|candidate_substitution_or_ASR_miss|decide aagudhu.|ஹ்டி செய்தாகிறது.|0.541
+48.75|48.97|21|candidate_substitution_or_ASR_miss|motor|மோட்டிக்|0.600
+48.97|49.17|21|candidate_substitution_or_ASR_miss|cable|கேப்பில்|0.587
+49.17|49.39|21|candidate_substitution_or_ASR_miss|noise|நோய்ச்|0.704
+49.77|49.93|21|candidate_substitution_or_ASR_miss|adhu|அது|0.571
+50.79|51.99|21|candidate_substitution_or_ASR_miss|maadhiri yerum. Difference|மாறியிரும் திரும்பார்த்து|0.560
+53.22|53.34|23|candidate_substitution_or_ASR_miss|data|தேட்டாக்|0.704
+61.16|61.78|27|candidate_substitution_or_ASR_miss|mattum dhaan reply|மட்டுனார்|0.571
+64.55|64.86|29|candidate_substitution_or_ASR_miss|Drive-la|ராய்வில்|0.660
+66.54|67.00|30|candidate_omission_or_ASR_miss|three,||0.000
+69.39|69.81|31|candidate_substitution_or_ASR_miss|message-um|மசேஜும்|0.667
+70.17|70.95|31|candidate_substitution_or_ASR_miss|fixed format-la|டிக்செட் பார்மெட்டில்|0.518
+71.93|73.43|32|candidate_substitution_or_ASR_miss|telegram-nu solluvaanga.|முதல்லாக முதல்லாக|0.556
+73.43|74.67|33|candidate_substitution_or_ASR_miss|Muthalla start byte.|முதல்லாக|0.609
+74.97|75.11|34|candidate_addition||முதல்லாக|0.000
+75.17|75.37|34|candidate_substitution_or_ASR_miss|Message|முதல்லாக|0.503
+75.49|75.59|34|candidate_addition||முதல்லாக|0.000
+75.37|76.35|34|candidate_substitution_or_ASR_miss|aarambikkudhu-nu ellaa|முதல்லாக|0.480
+76.35|76.89|34|candidate_substitution_or_ASR_miss|device-kkum theriyum.|முதல்லாக முதல்லாக ம|0.489
+77.61|77.81|35|candidate_omission_or_ASR_miss|Apram||0.000
+77.81|78.31|35|candidate_omission_or_ASR_miss|length.||0.000
+78.89|79.17|36|candidate_omission_or_ASR_miss|Evvalavu||0.000
+79.17|79.29|36|candidate_omission_or_ASR_miss|byte||0.000
+79.29|79.79|36|candidate_omission_or_ASR_miss|varudhu-nu.||0.000
+80.55|80.77|37|candidate_omission_or_ASR_miss|Apram||0.000
+80.77|81.03|37|candidate_omission_or_ASR_miss|destination||0.000
+81.03|81.69|37|candidate_omission_or_ASR_miss|address.||0.000
+82.21|82.35|38|candidate_substitution_or_ASR_miss|Indha|நான் ஏதோ|0.704
+87.75|88.07|38|candidate_addition||நின்று,|0.000
+89.11|89.15|38|candidate_addition||எவ்வளவு|0.000
+89.15|89.17|38|candidate_addition||என்று|0.000
+82.35|82.49|38|candidate_omission_or_ASR_miss|message||0.000
+82.49|83.53|38|candidate_omission_or_ASR_miss|yaarukku.||0.000
+84.81|84.89|39|candidate_omission_or_ASR_miss|Address||0.000
+84.89|85.07|39|candidate_omission_or_ASR_miss|three.||0.000
+85.07|85.13|40|candidate_omission_or_ASR_miss|Apram||0.000
+85.13|85.33|40|candidate_omission_or_ASR_miss|source||0.000
+85.33|85.89|40|candidate_omission_or_ASR_miss|address.||0.000
+86.42|86.71|41|candidate_omission_or_ASR_miss|Yaaru||0.000
+86.71|87.07|41|candidate_omission_or_ASR_miss|anuppuradhu.||0.000
+87.73|88.33|42|candidate_omission_or_ASR_miss|Master,||0.000
+88.33|88.51|42|candidate_omission_or_ASR_miss|address||0.000
+88.51|88.74|42|candidate_omission_or_ASR_miss|two.||0.000
+89.65|89.87|43|candidate_substitution_or_ASR_miss|Apram|பிறகு,|0.587
+89.90|90.52|43|candidate_addition||பிறகு,|0.000
+89.87|90.09|43|candidate_omission_or_ASR_miss|function||0.000
+90.09|90.49|43|candidate_omission_or_ASR_miss|code.||0.000
+91.11|91.31|44|candidate_omission_or_ASR_miss|Enna||0.000
+91.31|91.60|44|candidate_omission_or_ASR_miss|velai.||0.000
+92.45|92.67|45|candidate_substitution_or_ASR_miss|Apram|பிறகு,|0.587
+92.67|93.00|45|candidate_omission_or_ASR_miss|data.||0.000
+93.58|94.01|46|candidate_substitution_or_ASR_miss|Drive-kku|பிறகு,|0.503
+94.06|94.38|46|candidate_addition||பிறகு,|0.000
+94.46|95.18|46|candidate_addition||பிறகு,|0.000
+95.24|95.50|46|candidate_addition||பிறகு,|0.000
+94.01|94.23|46|candidate_omission_or_ASR_miss|speed||0.000
+94.23|94.87|46|candidate_omission_or_ASR_miss|setpoint,||0.000
+94.87|95.01|46|candidate_omission_or_ASR_miss|start||0.000
+95.01|95.36|46|candidate_omission_or_ASR_miss|command.||0.000
+96.22|96.82|47|candidate_substitution_or_ASR_miss|Apram checksum.|பிறகு, பிறகு,|0.480
+98.10|98.72|48|candidate_addition||பிறகு,|0.000
+97.48|97.67|48|candidate_omission_or_ASR_miss|Ella||0.000
+97.67|98.07|48|candidate_omission_or_ASR_miss|byte-aiyum||0.000
+98.07|98.39|48|candidate_omission_or_ASR_miss|kootti,||0.000
+98.39|98.71|48|candidate_omission_or_ASR_miss|kadaisi||0.000
+98.71|100.05|48|candidate_substitution_or_ASR_miss|rendu digit. Drive|பிறகு, டிர்வ்|0.587
+100.05|100.35|49|candidate_substitution_or_ASR_miss|adhe|அதே|0.571
+101.91|102.09|50|candidate_substitution_or_ASR_miss|Match|மாத்தாக|0.587
+102.09|102.53|50|candidate_substitution_or_ASR_miss|aagalaina,|ஆகலையில்லைனான்|0.636
+104.63|105.57|51|candidate_substitution_or_ASR_miss|end byte,|ந்பைட்ட,|0.660
+105.91|106.42|51|candidate_substitution_or_ASR_miss|hex.|ஹெக்ஸ்|0.571
+107.28|107.53|52|candidate_omission_or_ASR_miss|Address||0.000
+107.53|107.69|52|candidate_omission_or_ASR_miss|three||0.000
+107.69|107.87|52|candidate_omission_or_ASR_miss|drive||0.000
+107.87|108.11|52|candidate_omission_or_ASR_miss|reply||0.000
+108.11|108.40|52|candidate_substitution_or_ASR_miss|pannum.|அன்று|0.667
+108.90|109.07|53|candidate_omission_or_ASR_miss|Adhe||0.000
+109.07|109.75|53|candidate_omission_or_ASR_miss|format-la,||0.000
+109.75|109.99|53|candidate_omission_or_ASR_miss|adhoda||0.000
+109.99|110.21|53|candidate_omission_or_ASR_miss|actual||0.000
+110.21|110.75|53|candidate_omission_or_ASR_miss|speed,||0.000
+110.75|111.33|53|candidate_omission_or_ASR_miss|status,||0.000
+111.33|111.55|53|candidate_omission_or_ASR_miss|ellaam||0.000
+111.55|111.93|53|candidate_omission_or_ASR_miss|PLC-kku||0.000
+111.93|112.13|53|candidate_omission_or_ASR_miss|varum.||0.000
+112.28|112.55|54|candidate_omission_or_ASR_miss|Apram||0.000
+112.55|112.93|54|candidate_omission_or_ASR_miss|PLC||0.000
+113.19|113.86|54|candidate_omission_or_ASR_miss|four-kitta.||0.000
+113.98|114.17|55|candidate_omission_or_ASR_miss|Apram||0.000
+114.17|114.35|55|candidate_omission_or_ASR_miss|address||0.000
+114.35|115.01|55|candidate_omission_or_ASR_miss|five.||0.000
+115.12|115.45|56|candidate_omission_or_ASR_miss|Kadaisi||0.000
+115.45|115.69|56|candidate_omission_or_ASR_miss|slave||0.000
+115.69|116.29|56|candidate_omission_or_ASR_miss|mudinjadhum,||0.000
+116.29|116.49|56|candidate_omission_or_ASR_miss|thirumba||0.000
+116.49|117.23|56|candidate_substitution_or_ASR_miss|address three. Idhu|டிர்ஹ ரிவ்|0.480
+118.10|118.38|57|candidate_addition||ரிப்ப்|0.000
+117.23|117.83|57|candidate_substitution_or_ASR_miss|nikkaama|பண்ணோம்.|0.587
+117.83|118.31|57|candidate_omission_or_ASR_miss|nadandhukitte||0.000
+118.31|118.57|57|candidate_omission_or_ASR_miss|irukkum.||0.000
+118.77|118.95|58|candidate_substitution_or_ASR_miss|Idhai|இதை|0.667
+118.94|119.48|58|candidate_addition||சைக்கிளிக்|0.000
+118.95|119.49|58|candidate_omission_or_ASR_miss|cyclic||0.000
+119.77|119.86|58|candidate_addition||டேடா|0.000
+119.86|120.11|58|candidate_addition||டேடா|0.000
+120.11|120.20|58|candidate_addition||டேடா|0.000
+120.20|120.27|58|candidate_addition||டேடா|0.000
+120.27|120.58|58|candidate_addition||டேடா|0.000
+120.58|120.61|58|candidate_addition||டேடா|0.000
+120.61|121.41|58|candidate_addition||டேடா|0.000
+119.76|120.28|58|candidate_omission_or_ASR_miss|exchange-nu||0.000
+120.28|120.72|58|candidate_omission_or_ASR_miss|solluvaanga.||0.000
+121.33|121.92|59|candidate_substitution_or_ASR_miss|Aanaa indha data|டேடா டேடா|0.587
+122.05|122.42|59|candidate_addition||டேடா|0.000
+121.92|122.30|59|candidate_omission_or_ASR_miss|exchange||0.000
+122.30|123.80|59|candidate_substitution_or_ASR_miss|udane aarambikkaadhu. PLC|டேடா பில்சி|0.587
+128.12|128.42|62|candidate_substitution_or_ASR_miss|ident|உண்டு|0.704
+129.75|129.98|63|candidate_substitution_or_ASR_miss|Apram|பிறகு|0.587
+130.03|130.61|63|candidate_addition||குழுவி|0.000
+130.61|130.93|63|candidate_addition||செய்து,|0.000
+131.03|131.63|63|candidate_addition||பிறகு|0.000
+131.63|132.01|63|candidate_addition||பிறகு|0.000
+132.01|132.23|63|candidate_addition||பிறகு|0.000
+132.23|132.61|63|candidate_addition||பிறகு|0.000
+132.61|133.01|63|candidate_addition||பிறகு|0.000
+133.01|133.79|63|candidate_addition||பிறகு|0.000
+129.98|130.42|63|candidate_omission_or_ASR_miss|configuration||0.000
+130.42|130.96|63|candidate_omission_or_ASR_miss|check.||0.000
+131.11|131.62|64|candidate_omission_or_ASR_miss|Project-la||0.000
+131.62|131.89|64|candidate_omission_or_ASR_miss|indha||0.000
+131.89|132.27|64|candidate_omission_or_ASR_miss|slot-la||0.000
+132.27|132.51|64|candidate_omission_or_ASR_miss|sixteen||0.000
+132.51|133.12|64|candidate_omission_or_ASR_miss|input,||0.000
+133.12|133.30|64|candidate_omission_or_ASR_miss|indha||0.000
+133.30|133.73|64|candidate_omission_or_ASR_miss|slot-la||0.000
+133.73|133.96|64|candidate_omission_or_ASR_miss|eight||0.000
+133.96|134.70|64|candidate_substitution_or_ASR_miss|output-nu irukku.|பிறகு|0.587
+134.78|134.95|65|candidate_omission_or_ASR_miss|Unga||0.000
+134.95|135.97|65|candidate_substitution_or_ASR_miss|kitta adhe irukkaa.|பிறகு பிறகு|0.480
+136.10|136.36|66|candidate_omission_or_ASR_miss|Slave||0.000
+136.36|136.56|66|candidate_omission_or_ASR_miss|check||0.000
+136.56|137.24|66|candidate_substitution_or_ASR_miss|panni, sari-nu|பிறகு|0.500
+137.24|137.61|66|candidate_omission_or_ASR_miss|sonnaa||0.000
+137.61|137.74|66|candidate_omission_or_ASR_miss|dhaan,||0.000
+137.74|138.02|66|candidate_omission_or_ASR_miss|cyclic||0.000
+138.02|138.21|66|candidate_omission_or_ASR_miss|data||0.000
+138.21|138.56|66|candidate_omission_or_ASR_miss|exchange||0.000
+138.56|139.32|66|candidate_substitution_or_ASR_miss|aarambikkum.|பிறகு|0.533
+139.17|139.29|67|candidate_addition||செய்துகொள்ளுங்கள்.|0.000
+139.47|140.23|67|candidate_substitution_or_ASR_miss|Match aagalaina,|மாற்ற ஆகல்லானால்|0.640
+140.23|140.40|67|candidate_substitution_or_ASR_miss|slave|சிலேயில்|0.503
+140.50|141.01|67|candidate_addition||திரும்ப்பு|0.000
+141.01|143.01|67|candidate_addition||விட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்|0.000
+140.40|140.77|67|candidate_omission_or_ASR_miss|diagnostic||0.000
+140.77|141.18|67|candidate_omission_or_ASR_miss|message||0.000
+141.18|141.83|67|candidate_omission_or_ASR_miss|anuppum.||0.000
+141.83|142.34|68|candidate_omission_or_ASR_miss|PLC-la||0.000
+142.34|142.49|68|candidate_omission_or_ASR_miss|andha||0.000
+142.49|142.65|68|candidate_omission_or_ASR_miss|device||0.000
+142.65|143.12|68|candidate_omission_or_ASR_miss|red.||0.000
+145.74|145.95|69|candidate_omission_or_ASR_miss|device||0.000
+145.95|146.29|69|candidate_omission_or_ASR_miss|company||0.000
+146.29|146.71|69|candidate_substitution_or_ASR_miss|kudukkura|குழுத்திருக்கும்|0.528
+146.71|148.34|69|candidate_substitution_or_ASR_miss|G S D file-la irukkum.|பிரித்திருக்கும்|0.552
+149.10|149.30|70|candidate_substitution_or_ASR_miss|adhai|அதை|0.667
+149.30|149.58|70|candidate_substitution_or_ASR_miss|install|இன்னுடைய|0.571
+149.58|150.00|70|candidate_substitution_or_ASR_miss|panni dhaan|இன்னுடைய|0.503
+150.00|150.40|70|candidate_substitution_or_ASR_miss|device-ai|விளைகள்|0.500
+150.40|150.65|70|candidate_substitution_or_ASR_miss|serkkurom.|சேரம்|0.660
+151.16|151.76|71|candidate_substitution_or_ASR_miss|Watchdog-um|வாஜ்டாகு|0.528
+152.79|153.45|72|candidate_substitution_or_ASR_miss|master-lendhu|மாஸ்ட்டாக்|0.480
+153.45|153.85|72|candidate_omission_or_ASR_miss|watchdog||0.000
+153.85|154.24|72|candidate_substitution_or_ASR_miss|time-kkulla|தான்குள்ள|0.667
+154.24|154.51|72|candidate_substitution_or_ASR_miss|message|மேசை|0.727
+154.51|155.61|72|candidate_substitution_or_ASR_miss|varalaina, drive|வரவில்லைனா ராய்|0.714
+162.41|163.47|72|candidate_addition||தானாக|0.000
+155.61|156.24|72|candidate_omission_or_ASR_miss|thaanaagave||0.000
+156.24|156.77|72|candidate_omission_or_ASR_miss|output-ai||0.000
+156.77|157.01|72|candidate_omission_or_ASR_miss|safe||0.000
+157.01|157.49|72|candidate_omission_or_ASR_miss|state-kku||0.000
+157.49|157.57|72|candidate_omission_or_ASR_miss|kondu||0.000
+157.57|157.82|72|candidate_omission_or_ASR_miss|pogum.||0.000
+158.04|158.35|73|candidate_omission_or_ASR_miss|Cable||0.000
+158.35|158.57|73|candidate_omission_or_ASR_miss|cut||0.000
+158.57|158.89|73|candidate_omission_or_ASR_miss|aanaalum||0.000
+158.89|159.17|73|candidate_omission_or_ASR_miss|motor||0.000
+159.17|159.45|73|candidate_omission_or_ASR_miss|control||0.000
+159.45|159.80|73|candidate_omission_or_ASR_miss|illaama||0.000
+159.80|160.93|73|candidate_omission_or_ASR_miss|odaadhu.||0.000
+160.93|161.93|74|candidate_omission_or_ASR_miss|Speed-la||0.000
+161.93|162.08|74|candidate_omission_or_ASR_miss|oru||0.000
+162.08|162.21|74|candidate_omission_or_ASR_miss|limit||0.000
+162.21|162.66|74|candidate_omission_or_ASR_miss|irukku.||0.000
+162.77|162.99|75|candidate_omission_or_ASR_miss|Nine||0.000
+162.99|163.24|75|candidate_omission_or_ASR_miss|point||0.000
+163.24|163.47|75|candidate_omission_or_ASR_miss|six||0.000
+163.47|164.41|75|candidate_omission_or_ASR_miss|kilobit-lendhu,||0.000
+164.41|164.60|75|candidate_omission_or_ASR_miss|twelve||0.000
+164.60|165.02|75|candidate_omission_or_ASR_miss|megabit||0.000
+165.02|165.41|75|candidate_substitution_or_ASR_miss|varaikkum set|யார் அவ்வுடைய சேவ்|0.480
+164.65|165.66|75|candidate_addition||செய்த்துக்கொண்டு|0.000
+165.41|166.11|75|candidate_substitution_or_ASR_miss|pannalaam.|போகும்|0.503
+170.01|170.34|77|candidate_addition||கேبل்|0.000
+169.95|170.23|77|candidate_omission_or_ASR_miss|cable||0.000
+171.77|172.66|78|candidate_substitution_or_ASR_miss|hundred meter.|100m,|0.704
+173.09|173.29|79|candidate_omission_or_ASR_miss|point||0.000
+175.18|175.37|80|candidate_substitution_or_ASR_miss|Low|லோச்|0.667
+176.25|177.21|80|candidate_substitution_or_ASR_miss|meter varaikkum.|மிறைக்கும்|0.667
+180.05|181.01|81|candidate_substitution_or_ASR_miss|device. Adhukku|வைச் அதற்கு|0.528
+182.73|183.21|83|candidate_substitution_or_ASR_miss|connector.|கணக்டார்|0.528
+186.00|186.30|85|candidate_addition||கேள்|0.000
+185.97|186.17|85|candidate_omission_or_ASR_miss|cable||0.000
+187.67|188.07|85|candidate_substitution_or_ASR_miss|cable-ukku|கேள்கு|0.503
+188.07|188.29|85|candidate_substitution_or_ASR_miss|innoru|இன்னும்|0.667
+188.87|189.51|86|candidate_substitution_or_ASR_miss|Device-lendhu|திவைசிலிலிருந்து|0.629
+189.51|189.97|86|candidate_substitution_or_ASR_miss|device-kku|திவைசிக்கல்|0.587
+191.33|192.33|87|candidate_substitution_or_ASR_miss|Connector|கணக்டர்|0.528
+193.53|194.17|88|candidate_substitution_or_ASR_miss|Termination.|காட்டினியாட்டு,|0.480
+194.39|194.91|89|candidate_substitution_or_ASR_miss|On,|அன்|0.500
+194.91|196.05|89|candidate_substitution_or_ASR_miss|Off. Signal|அவ்வ. சிக்னல்|0.704
+196.05|196.37|90|candidate_substitution_or_ASR_miss|cable|கேட்பில்|0.503
+199.87|200.09|91|candidate_substitution_or_ASR_miss|light|லை்ட்|0.667
+200.47|201.05|91|candidate_substitution_or_ASR_miss|maadhiri.|மாறி,|0.727
+204.67|205.24|93|candidate_substitution_or_ASR_miss|Termination|திரும்பின்னையை|0.587
+206.00|206.50|93|candidate_substitution_or_ASR_miss|connector-kkulla|கண்ணைக்குள்|0.480
+206.50|206.86|93|candidate_substitution_or_ASR_miss|moonu|மூன்று|0.704
+209.50|209.90|94|candidate_substitution_or_ASR_miss|signal-ai|சிங்கலால்|0.706
+210.92|211.18|95|candidate_substitution_or_ASR_miss|Matha|மற்றி|0.500
+211.18|211.56|95|candidate_substitution_or_ASR_miss|rendu,|இருப்பது|0.587
+211.56|211.64|95|candidate_omission_or_ASR_miss|bus||0.000
+211.64|212.88|95|candidate_substitution_or_ASR_miss|summa irukkumbodhu, A,|மாத்திர் இருக்கும்போது|0.704
+212.88|213.04|95|candidate_substitution_or_ASR_miss|B-ai|ABA|0.571
+213.26|213.90|95|candidate_substitution_or_ASR_miss|fixed level-la|டிக்ஸ் விளை வெள்ள|0.541
+213.90|214.53|95|candidate_substitution_or_ASR_miss|vechirukkum.|வைத்திருக்கும்|0.704
+215.92|216.74|96|candidate_substitution_or_ASR_miss|device-lendhu|டிவைச்லியிலிருந்து|0.587
+218.55|219.09|97|candidate_substitution_or_ASR_miss|termination|தர்மினேஷ்னின்|0.677
+219.39|219.87|97|candidate_substitution_or_ASR_miss|device-oda|திவைச்சின்னுடைய|0.528
+220.33|220.47|97|candidate_omission_or_ASR_miss|off||0.000
+220.47|220.87|97|candidate_substitution_or_ASR_miss|pannaa,|அவ்வார்|0.500
+220.54|220.80|97|candidate_addition||செய்தால்|0.000
+220.87|221.47|97|candidate_substitution_or_ASR_miss|termination-um|தர்மினேஷ்ன|0.677
+222.73|223.21|98|candidate_substitution_or_ASR_miss|Cable-oda|கேபுள்டு|0.660
+224.35|224.74|98|candidate_substitution_or_ASR_miss|On.|ஆன்|0.500
+225.44|226.03|99|candidate_addition||ரிவைச்|0.000
+225.39|226.05|99|candidate_omission_or_ASR_miss|device,||0.000
+226.43|226.82|99|candidate_substitution_or_ASR_miss|device.|டிவைச்|0.587
+227.99|229.37|100|candidate_substitution_or_ASR_miss|Off. Siemens|அவ்வ்வ. சீமன்னில்|0.528
+229.37|229.85|101|candidate_substitution_or_ASR_miss|connector-la|கண்ணைக்கிற்றில்|0.480
+230.89|231.09|102|candidate_omission_or_ASR_miss|Switch||0.000
+231.09|232.23|102|candidate_substitution_or_ASR_miss|On pannaa, veliya|விளியைப்|0.528
+232.23|232.49|102|candidate_substitution_or_ASR_miss|pogura|போடக்கும்|0.503
+232.49|232.69|102|candidate_omission_or_ASR_miss|cable||0.000
+233.37|233.63|102|candidate_omission_or_ASR_miss|disconnect||0.000
+233.63|234.42|102|candidate_substitution_or_ASR_miss|aagidum.|விட்டும்|0.587
+234.50|234.72|103|candidate_omission_or_ASR_miss|Andha||0.000
+234.72|235.28|103|candidate_omission_or_ASR_miss|connector-dhaan||0.000
+235.28|235.68|103|candidate_omission_or_ASR_miss|line-oda||0.000
+235.68|236.14|103|candidate_omission_or_ASR_miss|mudivu.||0.000
+237.14|238.06|104|candidate_substitution_or_ASR_miss|bottling line.|பாடலின் குழுவில்லையில்|0.621
+238.39|238.62|105|candidate_substitution_or_ASR_miss|Pudhu|புதுவிட்டு|0.587
+239.06|239.82|105|candidate_substitution_or_ASR_miss|maintenance team|மேண்டனன் ச்டின்|0.660
+239.82|240.48|105|candidate_substitution_or_ASR_miss|store-lendhu|ச்டூரிலியில் ஏன்|0.677
+240.62|240.88|105|candidate_substitution_or_ASR_miss|connector|கணைக்கட்டிர்|0.528
+243.56|244.15|107|candidate_substitution_or_ASR_miss|Off pannala.|அவ்பானல்லை.|0.706
+253.59|254.99|108|candidate_addition||புரிந்து|0.000
+254.99|255.21|108|candidate_addition||முடிந்துவிட்டு|0.000
+244.64|244.88|108|candidate_omission_or_ASR_miss|Bus||0.000
+244.88|245.26|108|candidate_omission_or_ASR_miss|andha||0.000
+245.26|245.68|108|candidate_omission_or_ASR_miss|connector-oda||0.000
+245.68|246.36|108|candidate_omission_or_ASR_miss|mudinjiduchu.||0.000
+246.46|247.30|109|candidate_omission_or_ASR_miss|Naalu,||0.000
+247.30|247.52|109|candidate_omission_or_ASR_miss|anju||0.000
+247.52|247.96|109|candidate_omission_or_ASR_miss|drive-kku||0.000
+247.96|248.26|109|candidate_omission_or_ASR_miss|cable||0.000
+248.26|248.78|109|candidate_omission_or_ASR_miss|irukku,||0.000
+248.78|249.00|109|candidate_omission_or_ASR_miss|aanaa||0.000
+249.00|249.18|109|candidate_omission_or_ASR_miss|signal||0.000
+249.18|250.08|109|candidate_omission_or_ASR_miss|pogala.||0.000
+250.17|250.60|110|candidate_omission_or_ASR_miss|PLC||0.000
+250.60|250.84|110|candidate_omission_or_ASR_miss|address||0.000
+250.84|251.44|110|candidate_omission_or_ASR_miss|four-kku||0.000
+251.44|251.74|110|candidate_omission_or_ASR_miss|telegram||0.000
+251.74|252.20|110|candidate_omission_or_ASR_miss|anuppudhu.||0.000
+252.37|252.62|111|candidate_omission_or_ASR_miss|Reply||0.000
+252.62|253.00|111|candidate_omission_or_ASR_miss|varala.||0.000
+253.37|253.64|112|candidate_omission_or_ASR_miss|Address||0.000
+253.64|254.15|112|candidate_omission_or_ASR_miss|five-kku.||0.000
+254.45|254.68|113|candidate_omission_or_ASR_miss|Reply||0.000
+254.68|255.04|113|candidate_omission_or_ASR_miss|varala.||0.000
+256.90|257.46|114|candidate_substitution_or_ASR_miss|mudinjiduchu.|முடிந்துவிட்டு,|0.587
+257.83|257.94|115|candidate_omission_or_ASR_miss|Bus||0.000
+257.94|258.91|115|candidate_omission_or_ASR_miss|fault.||0.000
+259.80|260.30|116|candidate_substitution_or_ASR_miss|connector-la|கண்ணைக்க்கிற்றில்|0.480
+260.30|260.64|116|candidate_substitution_or_ASR_miss|switch-ai|சுற்று அவ்வு|0.503
+260.87|261.61|116|candidate_addition||செய்துவிட்டார்கள்.|0.000
+260.64|260.84|116|candidate_omission_or_ASR_miss|Off||0.000
+260.84|261.63|116|candidate_omission_or_ASR_miss|pannanga.||0.000
+262.26|262.78|117|candidate_substitution_or_ASR_miss|connector-la|கணைக்கட்டர்ல|0.587
+267.56|268.18|119|candidate_addition||குண்பிக்குரையைச்|0.000
+268.18|268.38|119|candidate_addition||செய்து,|0.000
+267.59|267.87|119|candidate_omission_or_ASR_miss|configuration||0.000
+267.87|268.53|119|candidate_substitution_or_ASR_miss|check,|சைக்கிலிக்|0.503
+268.92|269.22|119|candidate_addition||குண்ணியை,|0.000
+268.53|268.87|119|candidate_omission_or_ASR_miss|cyclic||0.000
+268.87|269.41|119|candidate_omission_or_ASR_miss|data,||0.000
+269.91|270.43|119|candidate_substitution_or_ASR_miss|nadandhuchu.|அடந்தது.|0.587
+270.80|271.09|120|candidate_substitution_or_ASR_miss|Red light|ரெடலிட்|0.704
+271.09|271.48|120|candidate_substitution_or_ASR_miss|poyiduchu.|போடித்து,|0.533
+273.41|273.83|122|candidate_substitution_or_ASR_miss|Profibus|பிரோஷிபச்|0.704
+274.43|274.75|122|candidate_substitution_or_ASR_miss|R S|ராரச்|0.704
+276.03|276.13|122|candidate_substitution_or_ASR_miss|B|ab,|0.500
+276.13|277.05|122|candidate_substitution_or_ASR_miss|voltage difference-la|வோல்ட்ஜிருக்குத் திரும்புகள்|0.536
+279.77|280.43|123|candidate_substitution_or_ASR_miss|vechu telegram|வைத்தியில் திலக்ராமல்|0.621
+280.83|280.97|123|candidate_omission_or_ASR_miss|reply||0.000
+282.63|283.33|124|candidate_addition||கண்விக்ரையைச்|0.000
+283.33|283.67|124|candidate_addition||செய்து,|0.000
+282.68|282.96|124|candidate_omission_or_ASR_miss|configuration||0.000
+282.96|283.86|124|candidate_omission_or_ASR_miss|check,||0.000
+283.86|284.08|124|candidate_substitution_or_ASR_miss|apram|பிறகு|0.587
+284.11|284.45|124|candidate_addition||சைக்கிலிக்|0.000
+284.45|284.79|124|candidate_addition||கண்டிப்|0.000
+284.79|285.57|124|candidate_addition||பிறகு|0.000
+284.08|284.38|124|candidate_omission_or_ASR_miss|cyclic||0.000
+284.38|284.54|124|candidate_omission_or_ASR_miss|data||0.000
+284.54|285.14|124|candidate_omission_or_ASR_miss|exchange.||0.000
+285.47|287.06|125|candidate_substitution_or_ASR_miss|Termination cable-oda|திரும்பியில் கேப்புள்ளோடர்|0.503
+290.06|290.28|126|candidate_substitution_or_ASR_miss|adhukku|அதற்கு|0.704
+290.81|290.85|126|candidate_addition||இருக்கும்|0.000
+290.85|291.17|126|candidate_addition||பிரியசை|0.000
+290.76|291.06|126|candidate_omission_or_ASR_miss|device||0.000
+291.64|291.84|126|candidate_substitution_or_ASR_miss|irundhu|எந்து|0.704
+293.72|294.42|127|candidate_substitution_or_ASR_miss|problem.|பிராவலம்|0.704
+294.68|295.14|128|candidate_substitution_or_ASR_miss|plant-la|பிள்ளையில்|0.587
+295.14|295.98|128|candidate_substitution_or_ASR_miss|Profibus line|பிரோஷிபச் சிலை|0.629
+300.00|300.24|129|candidate_addition||ஹடி|0.000
+300.04|301.49|129|candidate_substitution_or_ASR_miss|drive bus fault aagudhu.|வச்வால்ட்டாகுது|0.621
+302.74|303.48|130|candidate_substitution_or_ASR_miss|sari aagidudhu.|சரியாகிறது.|0.640
+304.07|304.44|131|candidate_substitution_or_ASR_miss|Neenga field|நீங்கள்|0.640
+304.27|304.54|131|candidate_addition||குழுவையில்|0.000
+304.44|305.18|131|candidate_substitution_or_ASR_miss|engineer-naa,|நியர்ந்தால்|0.556
+305.70|305.84|131|candidate_substitution_or_ASR_miss|check|செய்க்கப்|0.503
+306.84|307.16|132|candidate_substitution_or_ASR_miss|Comment-la|கம்பெட்டில்|0.528
+307.81|307.86|133|candidate_addition||நான்|0.000
+307.86|307.88|133|candidate_addition||காத்திருக்கிறேன்|0.000
+307.88|307.89|133|candidate_addition||கூறினாய்|0.000
+308.33|308.56|133|candidate_substitution_or_ASR_miss|Video|வீடியோ|0.704
+308.56|309.32|133|candidate_substitution_or_ASR_miss|useful-aa irundhaa|யுச்வுளார்ந்தால்|0.629
+310.48|310.68|133|candidate_substitution_or_ASR_miss|subscribe|சிர்க்கிரைப்|0.480

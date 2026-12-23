@@ -1,0 +1,16 @@
+12|23.69|Indha purple cable dhaan Profibus|இந்த பிர்ப்பில் கேவில்தான் பிராஷி புரிப்பு டிப்பி.
+18|39.99|Idhu R S four eight five|இதை Rs 485
+24|54.86|Profibus-la PLC dhaan master|பிராஅப்புச்ல பில்சி தான்மாஸ்ட்டிருந்து
+31|68.44|PLC anuppura ovvoru message-um|PLC என்ப்புறம் ஒவ்வொரு மசேஜும் ஒரு டிக்செட் பார்மெட்டில் போகும்.
+59|121.33|Aanaa indha data exchange udane|டேடா டேடா டேடா டேடா டேடா பில்சி
+69|143.69|Indha ident number|இந்த இடந்த நம்பர் மோடிலிஸ்ட் எல்லாம் குழுத்திருக்கும்
+71|151.16|Watchdog-um mukkiyam|வாஜ்டாகு முக்கியம்
+74|160.93|Speed-la oru limit|தானாக
+83|182.52|Ippo connector|ரிபீட்டார். இப்போ கணக்டார்
+90|195.80|Signal cable kadaisi varaikkum|அவ்வ. சிக்னல் கேட்பில் கடசி வரைக்கும் போய், அந்த முடிவில்ல மோதி திரும்பி
+93|204.67|Termination On pannaa|குழம்பிடும். திரும்பின்னையை அன்பான்னா கண்ணைக்குள் மூன்று ரேசிஸ்ட்டர் சேரம்
+101|228.62|Siemens connector-la innoru vishayam|சீமன்னில் கண்ணைக்கிற்றில் இன்னொரு விஷயம்.
+104|236.55|Ippo bottling line|இப்போ பாடலின் குழுவில்லையில் புதுவிட்டு
+121|272.33|Summary|சமரி,
+127|293.06|Ungalukku oru problem|உங்களுக்கு ஒரு பிராவலம்
+133|308.33|Video useful-aa|வீடியோ யுச்வுளார்ந்தால் லைக் ஷேர் சிர்க்கிரைப் பண்ணுங்க

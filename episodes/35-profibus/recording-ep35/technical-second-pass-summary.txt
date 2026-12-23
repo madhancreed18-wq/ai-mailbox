@@ -1,0 +1,8 @@
+window|start|end|term(s)|independent beam-3 Tamil/English transcript|normalized phonetic approximation
+0|23.27|26.45|Profibus D P|இந்த பிர்ப்பில் கேவல்தான் பிராப்பிப் பிராப்பிப் பிராப்பிப் பிராப்ப நான் செய்துவிட்டேன் என்று செய்துவிட்டேன் என்று செய்துவிட்டேன் என்று செ|inta pirpil kevaltan pirapip pirapip pirapip pirapa nan seytuviten enru seytuviten enru seytuviten enru se
+1|38.90|42.26|R S four eight five|இதை ராஸ் 485, டேடா ஊப்பு|itai ras foureightyfive teta upu
+2|104.32|107.67|sixteen hex|பாய்சியா N -Bite 16 Hex|paysiya en bite sixten hex
+3|145.46|148.52|G S D|அனைத்துக்கொண்டுக்கொண்டுக்கொண்டுக்கொண்டுக்கொண்டுக்கொண்டுக்கொண திட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டு திருஷ்ஹ்ஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹஹ திட்டுக்குச் சென்றுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டுவிட்டு|anaitukontukontukontukontukontukontukona tituvituvituvituvituvituvituvituvituvitu tirushahahahahahahahahahahahahahahahahahahahahahahahaha titukus senruvituvituvituvituvituvituvitu
+4|163.16|170.45|twelve megabit, twelve megabit, eighty three nanoseconds|12 .6 கிளோபிட்டிலிருந்து 12 மேகாபிட்டு வரைக்கும் செய்துவிட்டும் செய்ய|twelve six kilopitiliruntu twelve mekapitu varaikum seytuvitum seya
+5|272.16|277.02|Profibus D P, R S four eight five|சமரி. பிரோஹிபச் டிப்பி, ராஸ் 485ல் ஏப்பி, ஓல்டியஜ் திருஞ்சில்|samari pirohipas tipi ras foureightyfivel epi oltiyaj tirunjsil
+6|117.70|123.50|low-coverage-window|நடந்துகொண்டு இருக்கும். இதைச் சைக்கிளிக் தேட்டாகச் செய்யுங்கள் என்று சொ|natantukontu irukum itais saikilik tetakas seyungkal enru so
