@@ -1,0 +1,5731 @@
+{
+  "schema_version": 1,
+  "repository_episode": "35-profibus",
+  "coordinate_system": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "bottom centre of mesh bounds",
+    "pivot_values": "mm in glTF coordinate system",
+    "camera_guides": "Suggested cameras, not embedded. Proof images use independently fitted close or full framing."
+  },
+  "reference_policy": "Original unbranded educational industrial models. Manufacturer manuals/reference families consulted for topology and approximate envelope; not proprietary CAD or certified electrical drawings.",
+  "assets": {
+    "pb-cable": {
+      "file": "pb-cable.glb",
+      "size_bytes": 1032852,
+      "sha256": "1021d7131d150c004fbfb1cf969850f971059428b6e2098aa9a1c26870d0de21",
+      "dimensions_mm": [
+        1000.5692,
+        12.515,
+        12.3309
+      ],
+      "triangles": 68464,
+      "requirements": {
+        "cable_length_mm": 1000,
+        "jacket_od_mm": 8,
+        "jacket_linear_rgb": [
+          0.19,
+          0.012,
+          0.34
+        ],
+        "pair_count": 1,
+        "pair_pitch_mm": 26,
+        "conductor_count": 2,
+        "wire_map": {
+          "A": "green",
+          "B": "red"
+        },
+        "path_children": 201,
+        "cutaway_parts": [
+          "jacket_left",
+          "jacket_right",
+          "foil_left",
+          "foil_right"
+        ],
+        "cutaway": "Jacket -> braided shield -> foil -> green/red twisted pair; peeled foil. Illustrative section length."
+      },
+      "nodes": {
+        "jacket_left": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "PROFIBUS violet jacket"
+          ],
+          "dimensions_mm": [
+            374,
+            8,
+            8
+          ],
+          "gltf_node_index": 258,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "jacket_right": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "PROFIBUS violet jacket"
+          ],
+          "dimensions_mm": [
+            374,
+            8,
+            8
+          ],
+          "gltf_node_index": 259,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "foil_left": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "aluminium foil shield"
+          ],
+          "dimensions_mm": [
+            455,
+            6.34,
+            6.34
+          ],
+          "gltf_node_index": 254,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "foil_right": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "aluminium foil shield"
+          ],
+          "dimensions_mm": [
+            455,
+            6.34,
+            6.34
+          ],
+          "gltf_node_index": 257,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "core_A_green": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "A green insulation / highlighted A trace"
+          ],
+          "dimensions_mm": [
+            1000.569,
+            4.442,
+            4.46
+          ],
+          "gltf_node_index": 252,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "core_B_red": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "MESH",
+          "parent": "pb-cable",
+          "children": 0,
+          "material_names": [
+            "B red insulation / highlighted B trace"
+          ],
+          "dimensions_mm": [
+            1000.569,
+            4.442,
+            4.46
+          ],
+          "gltf_node_index": 253,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_path": {
+          "pivot_mm": [
+            0.00042,
+            2.25748,
+            2.16545
+          ],
+          "type": "EMPTY",
+          "parent": "pb-cable",
+          "children": 201,
+          "gltf_node_index": 201,
+          "local_translation_m": [
+            0,
+            0.0022574777249246836,
+            0.002165450481697917
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/pb-cable-close.jpg",
+        "proof/pb-cable-cutaway.jpg",
+        "proof/pb-cable-proof.jpg"
+      ],
+      "editable_source": "source/pb-cable.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.1400004,
+            0.2422575,
+            0.4221655
+          ],
+          "target_m": [
+            4e-7,
+            0.0062575,
+            0.0021655
+          ],
+          "ortho_scale_m": 1.04
+        },
+        {
+          "location_m": [
+            0.0250004,
+            0.0942575,
+            0.1421655
+          ],
+          "target_m": [
+            4e-7,
+            0.0062575,
+            0.0021655
+          ],
+          "ortho_scale_m": 0.305
+        },
+        {
+          "location_m": [
+            0.0250004,
+            0.0622575,
+            0.0971655
+          ],
+          "target_m": [
+            -0.0279996,
+            0.0062575,
+            0.0021655
+          ],
+          "ortho_scale_m": 0.17
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 68464,
+        "dimensions_mm": [
+          1000.5692,
+          12.515,
+          12.3309
+        ],
+        "min_mm": [
+          -500.285,
+          0,
+          6.1655
+        ],
+        "max_mm": [
+          500.2842,
+          12.515,
+          -6.1655
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "port_contact_counts": {},
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "path_children": 201,
+        "jacket_od_mm": 8,
+        "purple_linear_rgb": [
+          0.1899999976158142,
+          0.012000000104308128,
+          0.3400000035762787
+        ],
+        "cores_present": [
+          true,
+          true
+        ],
+        "braid_strands": 48,
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 68464,
+        "gltf_mesh_count": 58,
+        "gltf_node_count": 261,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 100,
+          "messages": []
+        }
+      },
+      "reference_families": [
+        "https://www.profibus.com/download/profibus-installation-guidelines",
+        "https://cache.industry.siemens.com/dl/files/591/35222591/att_105793/v1/mn_pbnets_76.pdf"
+      ]
+    },
+    "pb-connector": {
+      "file": "pb-connector.glb",
+      "size_bytes": 392344,
+      "sha256": "4dd175be59b01e37facf8aca6ac6d7f9615bd3db8466297c90566a72863d4744",
+      "dimensions_mm": [
+        48,
+        76.6556,
+        36.0419
+      ],
+      "triangles": 10472,
+      "requirements": {
+        "outlet_angle_degrees": 35,
+        "outlet_axis_native": [
+          0,
+          0.573576,
+          -0.819152
+        ],
+        "cutaway_parts": [
+          "lid"
+        ],
+        "pin_count": 9,
+        "plug_gender": "male",
+        "pin_assignments": {
+          "3": "B red",
+          "5": "GND",
+          "6": "+5 V",
+          "8": "A green"
+        },
+        "termination_network": "+5V -- 390 ohm -- B -- 220 ohm -- A -- 390 ohm -- GND",
+        "switch": {
+          "default": "OFF",
+          "term_switch_local_translation_on_m": [
+            0.009,
+            0,
+            0
+          ],
+          "sw_contact_out_local_translation_on_m": [
+            0,
+            0.0045,
+            0.0015
+          ],
+          "sw_contact_term_local_translation_on_m": [
+            -0.0045,
+            0,
+            -0.00325
+          ],
+          "OFF": "OUT A/B bridges touching; termination tap bridges parked beside pads",
+          "ON": "OUT A/B bridges move up 4.5 mm and forward 1.5 mm to reveal open pads; termination tap bridges slide left 4.5 mm and back 3.25 mm into contact",
+          "animation_note": "Apply all 3 translations together; return to exported transforms for OFF. Exaggerated mechanical movement educational; not vendor PCB layout."
+        },
+        "terminal_anchors": [
+          "a_A1",
+          "a_B1",
+          "a_A2",
+          "a_B2"
+        ],
+        "entry_mapping": {
+          "IN": [
+            "A1",
+            "B1"
+          ],
+          "OUT": [
+            "A2",
+            "B2"
+          ]
+        }
+      },
+      "nodes": {
+        "case_side_-1": {
+          "pivot_mm": [
+            -22.5,
+            43.6556,
+            -2.87906
+          ],
+          "type": "MESH",
+          "parent": "pb-connector",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            3,
+            61,
+            20.2
+          ],
+          "gltf_node_index": 29,
+          "local_translation_m": [
+            -0.02250000089406967,
+            0.043655600398778915,
+            -0.0028790608048439026
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "case_side_1": {
+          "pivot_mm": [
+            22.5,
+            43.6556,
+            -2.87906
+          ],
+          "type": "MESH",
+          "parent": "pb-connector",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            3,
+            61,
+            20.2
+          ],
+          "gltf_node_index": 28,
+          "local_translation_m": [
+            0.02250000089406967,
+            0.043655600398778915,
+            -0.0028790608048439026
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "termination_pcb": {
+          "pivot_mm": [
+            0,
+            39.6556,
+            -0.57906
+          ],
+          "type": "MESH",
+          "parent": "pb-connector",
+          "children": 0,
+          "material_names": [
+            "dark green termination PCB"
+          ],
+          "dimensions_mm": [
+            43,
+            49,
+            1.5
+          ],
+          "gltf_node_index": 130,
+          "local_translation_m": [
+            0,
+            0.03965559974312782,
+            -0.0005790606373921037
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "lid": {
+          "pivot_mm": [
+            0,
+            37.6556,
+            8.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 15,
+          "gltf_node_index": 49,
+          "local_translation_m": [
+            0,
+            0.03765559941530228,
+            0.008620940148830414
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_IN": {
+          "pivot_mm": [
+            -12,
+            6.0545,
+            -11.40161
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 0,
+          "gltf_node_index": 0,
+          "local_translation_m": [
+            -0.012000000104308128,
+            0.006054502911865711,
+            -0.011401613242924213
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -0.3007057309150696,
+            0.9537169933319092,
+            1.3144266119979875e-8
+          ]
+        },
+        "strain_relief_IN": {
+          "pivot_mm": [
+            0,
+            8.6556,
+            -2.37906
+          ],
+          "type": "MESH",
+          "parent": "pb-connector",
+          "children": 0,
+          "material_names": [
+            "dark polymer seam"
+          ],
+          "dimensions_mm": [
+            11.4,
+            9.324,
+            11.288
+          ],
+          "gltf_node_index": 84,
+          "local_translation_m": [
+            0,
+            0.008655599318444729,
+            -0.002379060722887516
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_OUT": {
+          "pivot_mm": [
+            12,
+            6.0545,
+            -11.40161
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 0,
+          "gltf_node_index": 1,
+          "local_translation_m": [
+            0.012000000104308128,
+            0.006054502911865711,
+            -0.011401613242924213
+          ],
+          "local_rotation_xyzw": [
+            0,
+            -0.3007057309150696,
+            0.9537169933319092,
+            1.3144266119979875e-8
+          ]
+        },
+        "strain_relief_OUT": {
+          "pivot_mm": [
+            0,
+            8.6556,
+            -2.37906
+          ],
+          "type": "MESH",
+          "parent": "pb-connector",
+          "children": 0,
+          "material_names": [
+            "dark polymer seam"
+          ],
+          "dimensions_mm": [
+            11.4,
+            9.324,
+            11.288
+          ],
+          "gltf_node_index": 85,
+          "local_translation_m": [
+            0,
+            0.008655599318444729,
+            -0.002379060722887516
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_plug_tip": {
+          "pivot_mm": [
+            0,
+            63.6556,
+            15.92094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 21,
+          "gltf_node_index": 23,
+          "local_translation_m": [
+            0,
+            0.06365559995174408,
+            0.015920940786600113
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "term_switch": {
+          "pivot_mm": [
+            -4.5,
+            72.7556,
+            9.92094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 4,
+          "gltf_node_index": 103,
+          "local_translation_m": [
+            -0.004500000271946192,
+            0.0727556049823761,
+            0.009920939803123474
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "terminal_A1": {
+          "pivot_mm": [
+            -17,
+            24.6556,
+            2.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 5,
+          "gltf_node_index": 111,
+          "local_translation_m": [
+            -0.017000000923871994,
+            0.024655599147081375,
+            0.0026209396310150623
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_A1": {
+          "pivot_mm": [
+            -17,
+            23.5556,
+            5.62094
+          ],
+          "type": "EMPTY",
+          "parent": "terminal_A1",
+          "children": 0,
+          "gltf_node_index": 110,
+          "local_translation_m": [
+            0,
+            -0.0010999999940395355,
+            0.003000000026077032
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "terminal_B1": {
+          "pivot_mm": [
+            -17,
+            34.6556,
+            2.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 5,
+          "gltf_node_index": 123,
+          "local_translation_m": [
+            -0.017000000923871994,
+            0.034655600786209106,
+            0.0026209396310150623
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_B1": {
+          "pivot_mm": [
+            -17,
+            33.5556,
+            5.62094
+          ],
+          "type": "EMPTY",
+          "parent": "terminal_B1",
+          "children": 0,
+          "gltf_node_index": 118,
+          "local_translation_m": [
+            0,
+            -0.0010999999940395355,
+            0.003000000026077032
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "terminal_A2": {
+          "pivot_mm": [
+            17,
+            24.6556,
+            2.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 5,
+          "gltf_node_index": 117,
+          "local_translation_m": [
+            0.017000000923871994,
+            0.024655599147081375,
+            0.0026209396310150623
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_A2": {
+          "pivot_mm": [
+            17,
+            23.5556,
+            5.62094
+          ],
+          "type": "EMPTY",
+          "parent": "terminal_A2",
+          "children": 0,
+          "gltf_node_index": 116,
+          "local_translation_m": [
+            0,
+            -0.0010999999940395355,
+            0.003000000026077032
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "terminal_B2": {
+          "pivot_mm": [
+            17,
+            34.6556,
+            2.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 5,
+          "gltf_node_index": 129,
+          "local_translation_m": [
+            0.017000000923871994,
+            0.034655600786209106,
+            0.0026209396310150623
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_B2": {
+          "pivot_mm": [
+            17,
+            33.5556,
+            5.62094
+          ],
+          "type": "EMPTY",
+          "parent": "terminal_B2",
+          "children": 0,
+          "gltf_node_index": 124,
+          "local_translation_m": [
+            0,
+            -0.0010999999940395355,
+            0.003000000026077032
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "sw_contact_out": {
+          "pivot_mm": [
+            0,
+            29.6556,
+            2.67094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 2,
+          "gltf_node_index": 90,
+          "local_translation_m": [
+            0,
+            0.02965560182929039,
+            0.0026709395460784435
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "r_390_top": {
+          "pivot_mm": [
+            -12.6,
+            52.1556,
+            2.17094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 6,
+          "gltf_node_index": 82,
+          "local_translation_m": [
+            -0.012600000947713852,
+            0.05215560272336006,
+            0.002170939464122057
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "r_220": {
+          "pivot_mm": [
+            0,
+            52.1556,
+            2.17094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 6,
+          "gltf_node_index": 66,
+          "local_translation_m": [
+            0,
+            0.05215560272336006,
+            0.002170939464122057
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "r_390_bot": {
+          "pivot_mm": [
+            12.6,
+            52.1556,
+            2.17094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 6,
+          "gltf_node_index": 74,
+          "local_translation_m": [
+            0.012600000947713852,
+            0.05215560272336006,
+            0.002170939464122057
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "sw_contact_term": {
+          "pivot_mm": [
+            4.5,
+            44.6556,
+            5.62094
+          ],
+          "type": "EMPTY",
+          "parent": "pb-connector",
+          "children": 2,
+          "gltf_node_index": 93,
+          "local_translation_m": [
+            0.004500000271946192,
+            0.04465560242533684,
+            0.005620939657092094
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/pb-connector-close.jpg",
+        "proof/pb-connector-cutaway-OFF.jpg",
+        "proof/pb-connector-cutaway-ON.jpg",
+        "proof/pb-connector-outlets.jpg",
+        "proof/pb-connector-pins.jpg",
+        "proof/pb-connector-proof.jpg",
+        "proof/pb-connector-switch-detail-OFF.jpg",
+        "proof/pb-connector-switch-detail-ON.jpg"
+      ],
+      "editable_source": "source/pb-connector.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.09,
+            0.0996556,
+            0.1176209
+          ],
+          "target_m": [
+            0,
+            0.0396556,
+            -0.0013791
+          ],
+          "ortho_scale_m": 0.099
+        },
+        {
+          "location_m": [
+            0,
+            0.0546556,
+            0.1176209
+          ],
+          "target_m": [
+            0,
+            0.0436556,
+            0.0066209
+          ],
+          "ortho_scale_m": 0.077
+        },
+        {
+          "location_m": [
+            0.04,
+            0.0736556,
+            0.1156209
+          ],
+          "target_m": [
+            0,
+            0.0406556,
+            0.0016209
+          ],
+          "ortho_scale_m": 0.07
+        },
+        {
+          "location_m": [
+            -0.04,
+            0.0736556,
+            0.1156209
+          ],
+          "target_m": [
+            0,
+            0.0406556,
+            0.0016209
+          ],
+          "ortho_scale_m": 0.07
+        },
+        {
+          "location_m": [
+            0.014,
+            0.0946556,
+            0.0956209
+          ],
+          "target_m": [
+            0,
+            0.0636556,
+            0.0146209
+          ],
+          "ortho_scale_m": 0.047
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 10472,
+        "dimensions_mm": [
+          48,
+          76.6556,
+          36.0419
+        ],
+        "min_mm": [
+          -24,
+          0,
+          18.0209
+        ],
+        "max_mm": [
+          24,
+          76.6556,
+          -18.0209
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "port_contact_counts": {},
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "pin_count": 9,
+        "terminals": 4,
+        "resistors": 3,
+        "off_state": {
+          "out_A": true,
+          "out_B": true,
+          "term_A": false,
+          "term_B": false
+        },
+        "on_state": {
+          "out_A": false,
+          "out_B": false,
+          "term_A": true,
+          "term_B": true
+        },
+        "switch_travel_mm": 9,
+        "labels_present": true,
+        "angle_deg": 35,
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 10472,
+        "gltf_mesh_count": 122,
+        "gltf_node_count": 141,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 25,
+          "messages": []
+        }
+      },
+      "reference_families": [
+        "https://sieportal.siemens.com/en-sg/products-services/detail/6ES7972-0BA42-0XA0",
+        "https://cache.industry.siemens.com/dl/files/857/109793857/att_1055387/v1/profibus_connector_manual_en-US_en-US.pdf",
+        "https://cache.industry.siemens.com/dl/files/591/35222591/att_105793/v1/mn_pbnets_76.pdf"
+      ]
+    },
+    "pb-drive": {
+      "file": "pb-drive.glb",
+      "size_bytes": 1268272,
+      "sha256": "606a6607073854ff9bd5b0619a48403e70a76e9889181b40e67467cb8d220204",
+      "dimensions_mm": [
+        118.75,
+        214,
+        176.7
+      ],
+      "triangles": 35473,
+      "requirements": {
+        "dimensions_requested_mm": [
+          118,
+          214,
+          170
+        ],
+        "port_gender": "female",
+        "port_normal_gltf": [
+          0,
+          0,
+          1
+        ],
+        "rotary": {
+          "rot_x10": "tens",
+          "rot_x1": "ones",
+          "default_digit": 0,
+          "digit_step_deg": 36,
+          "axis_gltf": [
+            0,
+            0,
+            1
+          ],
+          "clockwise_viewed_from_front_deg": -36
+        },
+        "cutaway_parts": [
+          "drive_housing_left",
+          "drive_housing_right",
+          "drive_housing_back",
+          "drive_housing_top",
+          "drive_housing_bottom",
+          "drive_housing_front",
+          "option_face"
+        ],
+        "cutaway_note": "Hide front, option_face and selected housing sides; separate option and power/control electronics are illustrative. No proprietary dimensions claimed."
+      },
+      "nodes": {
+        "drive_housing_left": {
+          "pivot_mm": [
+            -57.7,
+            107.00001,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 19,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            214,
+            170
+          ],
+          "gltf_node_index": 129,
+          "local_translation_m": [
+            -0.05770000442862511,
+            0.10700000822544098,
+            -0.0033500008285045624
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_housing_right": {
+          "pivot_mm": [
+            57.7,
+            107.00001,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 19,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            214,
+            170
+          ],
+          "gltf_node_index": 149,
+          "local_translation_m": [
+            0.05770000442862511,
+            0.10700000822544098,
+            -0.0033500008285045624
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_housing_back": {
+          "pivot_mm": [
+            0,
+            107.00001,
+            -87.05001
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            112.8,
+            214,
+            2.6
+          ],
+          "gltf_node_index": 88,
+          "local_translation_m": [
+            0,
+            0.10700000822544098,
+            -0.08705000579357147
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_housing_top": {
+          "pivot_mm": [
+            0,
+            212.70001,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            112.8,
+            2.6,
+            170
+          ],
+          "gltf_node_index": 150,
+          "local_translation_m": [
+            0,
+            0.2127000093460083,
+            -0.0033500008285045624
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_housing_bottom": {
+          "pivot_mm": [
+            0,
+            1.3,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            112.8,
+            2.6,
+            170
+          ],
+          "gltf_node_index": 89,
+          "local_translation_m": [
+            0,
+            0.0013000000035390258,
+            -0.0033500008285045624
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_housing_front": {
+          "pivot_mm": [
+            0,
+            107.00001,
+            81.65
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 19,
+          "gltf_node_index": 109,
+          "local_translation_m": [
+            0,
+            0.10700000822544098,
+            0.08165000379085541
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "disp": {
+          "pivot_mm": [
+            0,
+            174.00001,
+            85.03
+          ],
+          "type": "MESH",
+          "parent": "drive_housing_front",
+          "children": 0,
+          "material_names": [
+            "blank blue black glass"
+          ],
+          "dimensions_mm": [
+            53,
+            25,
+            0
+          ],
+          "gltf_node_index": 90,
+          "local_translation_m": [
+            0,
+            0.06700000166893005,
+            0.003380000591278076
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "name_plate": {
+          "pivot_mm": [
+            0,
+            116,
+            83.55001
+          ],
+          "type": "MESH",
+          "parent": "drive_housing_front",
+          "children": 0,
+          "material_names": [
+            "blank blue black glass"
+          ],
+          "dimensions_mm": [
+            96,
+            11,
+            0
+          ],
+          "gltf_node_index": 107,
+          "local_translation_m": [
+            0,
+            0.00899999588727951,
+            0.001900002360343933
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "profibus_option_card": {
+          "pivot_mm": [
+            0,
+            62,
+            81.65
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 112,
+          "gltf_node_index": 373,
+          "local_translation_m": [
+            0,
+            0.06200000271201134,
+            0.08165000379085541
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "option_face": {
+          "pivot_mm": [
+            0,
+            62,
+            81.65
+          ],
+          "type": "EMPTY",
+          "parent": "profibus_option_card",
+          "children": 34,
+          "gltf_node_index": 342,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_dp": {
+          "pivot_mm": [
+            0,
+            42,
+            81.89
+          ],
+          "type": "EMPTY",
+          "parent": "profibus_option_card",
+          "children": 28,
+          "gltf_node_index": 372,
+          "local_translation_m": [
+            0,
+            -0.019999999552965164,
+            0.00023999810218811035
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "rot_x10": {
+          "pivot_mm": [
+            -29,
+            68,
+            82.90001
+          ],
+          "type": "EMPTY",
+          "parent": "option_face",
+          "children": 2,
+          "gltf_node_index": 330,
+          "local_translation_m": [
+            -0.029000001028180122,
+            0.006000000983476639,
+            0.0012500062584877014
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "rot_x1": {
+          "pivot_mm": [
+            0,
+            68,
+            82.90001
+          ],
+          "type": "EMPTY",
+          "parent": "option_face",
+          "children": 2,
+          "gltf_node_index": 316,
+          "local_translation_m": [
+            0,
+            0.006000000983476639,
+            0.0012500062584877014
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_bf": {
+          "pivot_mm": [
+            32,
+            77.00001,
+            83.05001
+          ],
+          "type": "MESH",
+          "parent": "option_face",
+          "children": 0,
+          "material_names": [
+            "led_bf_unique_material"
+          ],
+          "dimensions_mm": [
+            4.2,
+            3.4,
+            1.4
+          ],
+          "gltf_node_index": 307,
+          "local_translation_m": [
+            0.03200000151991844,
+            0.015000004321336746,
+            0.001400001347064972
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_sf": {
+          "pivot_mm": [
+            32,
+            67,
+            83.05001
+          ],
+          "type": "MESH",
+          "parent": "option_face",
+          "children": 0,
+          "material_names": [
+            "led_sf_unique_material"
+          ],
+          "dimensions_mm": [
+            4.2,
+            3.4,
+            1.4
+          ],
+          "gltf_node_index": 311,
+          "local_translation_m": [
+            0.03200000151991844,
+            0.004999998956918716,
+            0.001400001347064972
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_run": {
+          "pivot_mm": [
+            32,
+            57,
+            83.05001
+          ],
+          "type": "MESH",
+          "parent": "option_face",
+          "children": 0,
+          "material_names": [
+            "led_run_unique_material"
+          ],
+          "dimensions_mm": [
+            4.2,
+            3.4,
+            1.4
+          ],
+          "gltf_node_index": 309,
+          "local_translation_m": [
+            0.03200000151991844,
+            -0.004999998956918716,
+            0.001400001347064972
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "option_pcb": {
+          "pivot_mm": [
+            0,
+            62,
+            72.65001
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "green PCB solder mask"
+          ],
+          "dimensions_mm": [
+            102,
+            59,
+            1.65
+          ],
+          "gltf_node_index": 343,
+          "local_translation_m": [
+            0,
+            0,
+            -0.00899999588727951
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_transceiver": {
+          "pivot_mm": [
+            12,
+            52,
+            74.85
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            13,
+            12,
+            2.8
+          ],
+          "gltf_node_index": 266,
+          "local_translation_m": [
+            0.012000000104308128,
+            -0.010000001639127731,
+            -0.006800003349781036
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_controller": {
+          "pivot_mm": [
+            -18,
+            75,
+            74.85
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            18,
+            14,
+            2.8
+          ],
+          "gltf_node_index": 199,
+          "local_translation_m": [
+            -0.018000001087784767,
+            0.013000000268220901,
+            -0.006800003349781036
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_port_trace_0": {
+          "pivot_mm": [
+            0,
+            0,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            10.28,
+            4.242,
+            0.56
+          ],
+          "gltf_node_index": 237,
+          "local_translation_m": [
+            0,
+            -0.06200000271201134,
+            -0.08500000089406967
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_port_trace_1": {
+          "pivot_mm": [
+            0,
+            0,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            8.309,
+            5.191,
+            0.56
+          ],
+          "gltf_node_index": 238,
+          "local_translation_m": [
+            0,
+            -0.06200000271201134,
+            -0.08500000089406967
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_port_trace_2": {
+          "pivot_mm": [
+            0,
+            0,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            6.353,
+            6.131,
+            0.56
+          ],
+          "gltf_node_index": 239,
+          "local_translation_m": [
+            0,
+            -0.06200000271201134,
+            -0.08500000089406967
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_port_trace_3": {
+          "pivot_mm": [
+            0,
+            0,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            4.421,
+            7.047,
+            0.56
+          ],
+          "gltf_node_index": 240,
+          "local_translation_m": [
+            0,
+            -0.06200000271201134,
+            -0.08500000089406967
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_port_trace_4": {
+          "pivot_mm": [
+            0,
+            0,
+            -3.35
+          ],
+          "type": "MESH",
+          "parent": "profibus_option_card",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            2.495,
+            7.913,
+            0.56
+          ],
+          "gltf_node_index": 241,
+          "local_translation_m": [
+            0,
+            -0.06200000271201134,
+            -0.08500000089406967
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "power_terminals": {
+          "pivot_mm": [
+            0,
+            16,
+            75.65001
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 24,
+          "gltf_node_index": 194,
+          "local_translation_m": [
+            0,
+            0.01600000075995922,
+            0.07565000653266907
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "control_board": {
+          "pivot_mm": [
+            0,
+            135.00001,
+            54.65
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 67,
+          "gltf_node_index": 87,
+          "local_translation_m": [
+            0,
+            0.13500000536441803,
+            0.05465000122785568
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "control_pcb": {
+          "pivot_mm": [
+            0,
+            130.00001,
+            57.65
+          ],
+          "type": "MESH",
+          "parent": "control_board",
+          "children": 0,
+          "material_names": [
+            "green PCB solder mask"
+          ],
+          "dimensions_mm": [
+            103,
+            130,
+            1.65
+          ],
+          "gltf_node_index": 20,
+          "local_translation_m": [
+            0,
+            -0.004999995231628418,
+            0.0030000023543834686
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_cpu": {
+          "pivot_mm": [
+            0,
+            151.00001,
+            60.15
+          ],
+          "type": "MESH",
+          "parent": "control_board",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            20,
+            18,
+            2.8
+          ],
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            0,
+            0.01600000262260437,
+            0.005499999970197678
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "heat_sink": {
+          "pivot_mm": [
+            0,
+            107.00001,
+            -71.35001
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 16,
+          "gltf_node_index": 167,
+          "local_translation_m": [
+            0,
+            0.10700000822544098,
+            -0.07135000824928284
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "igbt_module": {
+          "pivot_mm": [
+            0,
+            110.00001,
+            -54.35
+          ],
+          "type": "MESH",
+          "parent": "pb-drive",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            92,
+            60,
+            14
+          ],
+          "gltf_node_index": 168,
+          "local_translation_m": [
+            0,
+            0.11000000685453415,
+            -0.054350003600120544
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "capacitor_0": {
+          "pivot_mm": [
+            -26,
+            101,
+            -10.35
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 4,
+          "gltf_node_index": 4,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.10100000351667404,
+            -0.0103500010445714
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "capacitor_1": {
+          "pivot_mm": [
+            26,
+            101,
+            -10.35
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 4,
+          "gltf_node_index": 9,
+          "local_translation_m": [
+            0.026000000536441803,
+            0.10100000351667404,
+            -0.0103500010445714
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "capacitor_2": {
+          "pivot_mm": [
+            -26,
+            101,
+            23.65
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 4,
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            -0.026000000536441803,
+            0.10100000351667404,
+            0.023649999871850014
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "capacitor_3": {
+          "pivot_mm": [
+            26,
+            101,
+            23.65
+          ],
+          "type": "EMPTY",
+          "parent": "pb-drive",
+          "children": 4,
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            0.026000000536441803,
+            0.10100000351667404,
+            0.023649999871850014
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/pb-drive-close.jpg",
+        "proof/pb-drive-cutaway.jpg",
+        "proof/pb-drive-proof.jpg"
+      ],
+      "editable_source": "source/pb-drive.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.315,
+            0.325,
+            0.39665
+          ],
+          "target_m": [
+            0,
+            0.107,
+            -0.00335
+          ],
+          "ortho_scale_m": 0.263
+        },
+        {
+          "location_m": [
+            0,
+            0.076,
+            0.32165
+          ],
+          "target_m": [
+            0,
+            0.061,
+            0.08165
+          ],
+          "ortho_scale_m": 0.122
+        },
+        {
+          "location_m": [
+            0.325,
+            0.25,
+            0.29665
+          ],
+          "target_m": [
+            0,
+            0.107,
+            -0.00335
+          ],
+          "ortho_scale_m": 0.253
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 35473,
+        "dimensions_mm": [
+          118.75,
+          214,
+          176.7
+        ],
+        "min_mm": [
+          -59.375,
+          0,
+          88.35
+        ],
+        "max_mm": [
+          59.375,
+          214,
+          -88.35
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 3,
+        "led_materials_unique": true,
+        "port_contact_counts": {
+          "port_dp": 9
+        },
+        "screen_uv": {
+          "disp": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              53,
+              0,
+              25
+            ],
+            "mapping_max_error": 0
+          },
+          "name_plate": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              96,
+              0,
+              11
+            ],
+            "mapping_max_error": 0
+          }
+        },
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "rotary_numbers": {
+          "rot_x10": 10,
+          "rot_x1": 10
+        },
+        "rotary_pointers": [
+          true,
+          true
+        ],
+        "rotary_clockwise_digits": {
+          "rot_x10": true,
+          "rot_x1": true
+        },
+        "bf_red": true,
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 35473,
+        "gltf_mesh_count": 361,
+        "gltf_node_count": 375,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 46,
+          "messages": []
+        }
+      },
+      "reference_families": [
+        "https://library.e.abb.com/public/61d1c17bd80c47a5819a85752ec9ebcc/EN_FPBA_01_UM_H_A4.pdf"
+      ]
+    },
+    "pb-plc": {
+      "file": "pb-plc.glb",
+      "size_bytes": 1139188,
+      "sha256": "1c6532b05bba42b52da6fcb9daf12695f826e01c8f6562d9cff88a6f29ec0ead",
+      "dimensions_mm": [
+        280,
+        147,
+        138.5
+      ],
+      "triangles": 31022,
+      "requirements": {
+        "cpu_dimensions_mm": [
+          70,
+          147,
+          129
+        ],
+        "derived_from": "205 pn-plc design widened for 1516-style third DP interface; generic design",
+        "rail_length_mm": 280,
+        "port_labels": [
+          "X1 P1 R",
+          "X1 P2 R",
+          "X2 P1",
+          "X3 DP"
+        ],
+        "port_gender": "female",
+        "port_normal_gltf": [
+          0,
+          0,
+          1
+        ],
+        "flap_hinge_axis_gltf": [
+          1,
+          0,
+          0
+        ],
+        "flap_open_angle_degrees": -110,
+        "cutaway_parts": [
+          "flap",
+          "cpu_housing_front",
+          "cpu_housing_left",
+          "cpu_housing_right",
+          "cpu_housing_back",
+          "cpu_housing_top",
+          "cpu_housing_bottom"
+        ]
+      },
+      "nodes": {
+        "rail": {
+          "pivot_mm": [
+            0,
+            65.00001,
+            -67.85
+          ],
+          "type": "EMPTY",
+          "parent": "pb-plc",
+          "children": 10,
+          "gltf_node_index": 322,
+          "local_translation_m": [
+            0,
+            0.0650000050663948,
+            -0.06785000115633011
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "EMPTY",
+          "parent": "pb-plc",
+          "children": 146,
+          "gltf_node_index": 263,
+          "local_translation_m": [
+            0,
+            0,
+            -0.00034999847412109375
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_left": {
+          "pivot_mm": [
+            -33.7,
+            73.5,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            147,
+            129
+          ],
+          "gltf_node_index": 24,
+          "local_translation_m": [
+            -0.03370000422000885,
+            0.07349999994039536,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_right": {
+          "pivot_mm": [
+            33.7,
+            73.5,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            147,
+            129
+          ],
+          "gltf_node_index": 25,
+          "local_translation_m": [
+            0.03370000422000885,
+            0.07349999994039536,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_back": {
+          "pivot_mm": [
+            0,
+            73.5,
+            -63.55
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            64.8,
+            147,
+            2.6
+          ],
+          "gltf_node_index": 0,
+          "local_translation_m": [
+            0,
+            0.07349999994039536,
+            -0.06320000439882278
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_top": {
+          "pivot_mm": [
+            0,
+            145.70001,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            64.8,
+            2.6,
+            129
+          ],
+          "gltf_node_index": 26,
+          "local_translation_m": [
+            0,
+            0.14570000767707825,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_bottom": {
+          "pivot_mm": [
+            0,
+            1.3,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            64.8,
+            2.6,
+            129
+          ],
+          "gltf_node_index": 1,
+          "local_translation_m": [
+            0,
+            0.0013000000035390258,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_housing_front": {
+          "pivot_mm": [
+            0,
+            111.00001,
+            64.15001
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 21,
+          "gltf_node_index": 23,
+          "local_translation_m": [
+            0,
+            0.11100000888109207,
+            0.06450000405311584
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_run": {
+          "pivot_mm": [
+            -21,
+            131.00001,
+            65.25
+          ],
+          "type": "MESH",
+          "parent": "cpu_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_run_unique_material"
+          ],
+          "dimensions_mm": [
+            4.4,
+            2.8,
+            1
+          ],
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            -0.021000001579523087,
+            0.020000003278255463,
+            0.001099996268749237
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_error": {
+          "pivot_mm": [
+            0,
+            131.00001,
+            65.25
+          ],
+          "type": "MESH",
+          "parent": "cpu_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_error_unique_material"
+          ],
+          "dimensions_mm": [
+            4.4,
+            2.8,
+            1
+          ],
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            0,
+            0.020000003278255463,
+            0.001099996268749237
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_maint": {
+          "pivot_mm": [
+            21,
+            131.00001,
+            65.25
+          ],
+          "type": "MESH",
+          "parent": "cpu_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_maint_unique_material"
+          ],
+          "dimensions_mm": [
+            4.4,
+            2.8,
+            1
+          ],
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            0.021000001579523087,
+            0.020000003278255463,
+            0.001099996268749237
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "disp": {
+          "pivot_mm": [
+            0,
+            108,
+            66.51001
+          ],
+          "type": "MESH",
+          "parent": "cpu_housing_front",
+          "children": 0,
+          "material_names": [
+            "blank blue black glass"
+          ],
+          "dimensions_mm": [
+            30,
+            24,
+            0
+          ],
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            0,
+            -0.003000006079673767,
+            0.0023600012063980103
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x1p1": {
+          "pivot_mm": [
+            -19,
+            52,
+            61.35001
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 21,
+          "gltf_node_index": 212,
+          "local_translation_m": [
+            -0.01900000125169754,
+            0.052000001072883606,
+            0.0617000050842762
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x1p1_link": {
+          "pivot_mm": [
+            -8.8,
+            55,
+            62.45001
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "port_x1p1_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.4,
+            1.8,
+            0.7
+          ],
+          "gltf_node_index": 213,
+          "local_translation_m": [
+            -0.008800000883638859,
+            0.055000003427267075,
+            0.06280000507831573
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x1p2": {
+          "pivot_mm": [
+            -19,
+            28,
+            61.35001
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 21,
+          "gltf_node_index": 236,
+          "local_translation_m": [
+            -0.01900000125169754,
+            0.02800000086426735,
+            0.0617000050842762
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x1p2_link": {
+          "pivot_mm": [
+            -8.8,
+            31,
+            62.45001
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "port_x1p2_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.4,
+            1.8,
+            0.7
+          ],
+          "gltf_node_index": 237,
+          "local_translation_m": [
+            -0.008800000883638859,
+            0.03100000135600567,
+            0.06280000507831573
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x2p1": {
+          "pivot_mm": [
+            13,
+            52,
+            61.35001
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 21,
+          "gltf_node_index": 260,
+          "local_translation_m": [
+            0.013000000268220901,
+            0.052000001072883606,
+            0.0617000050842762
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_x2p1_link": {
+          "pivot_mm": [
+            23.2,
+            55,
+            62.45001
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "port_x2p1_link_unique_material"
+          ],
+          "dimensions_mm": [
+            2.4,
+            1.8,
+            0.7
+          ],
+          "gltf_node_index": 261,
+          "local_translation_m": [
+            0.023200001567602158,
+            0.055000003427267075,
+            0.06280000507831573
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_dp": {
+          "pivot_mm": [
+            13,
+            24,
+            61.5
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 28,
+          "gltf_node_index": 190,
+          "local_translation_m": [
+            0.013000000268220901,
+            0.024000000208616257,
+            0.06185000017285347
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "flap": {
+          "pivot_mm": [
+            0,
+            74,
+            65.75
+          ],
+          "type": "EMPTY",
+          "parent": "cpu",
+          "children": 5,
+          "gltf_node_index": 122,
+          "local_translation_m": [
+            0,
+            0.07400000095367432,
+            0.06610000133514404
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_pcb": {
+          "pivot_mm": [
+            0,
+            73.00001,
+            39.65
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "green PCB solder mask"
+          ],
+          "dimensions_mm": [
+            63,
+            134,
+            1.5
+          ],
+          "gltf_node_index": 66,
+          "local_translation_m": [
+            0,
+            0.07300000637769699,
+            0.04000000283122063
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cpu_main_ic": {
+          "pivot_mm": [
+            0,
+            106.00001,
+            41.65
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            19,
+            18,
+            2.8
+          ],
+          "gltf_node_index": 28,
+          "local_translation_m": [
+            0,
+            0.10600000619888306,
+            0.04200000315904617
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_phy": {
+          "pivot_mm": [
+            17,
+            40,
+            41.65
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            12,
+            12,
+            2.8
+          ],
+          "gltf_node_index": 73,
+          "local_translation_m": [
+            0.017000000923871994,
+            0.04000000283122063,
+            0.04200000315904617
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pn_switch": {
+          "pivot_mm": [
+            -18,
+            59,
+            41.65
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            14,
+            14,
+            2.8
+          ],
+          "gltf_node_index": 124,
+          "local_translation_m": [
+            -0.018000001087784767,
+            0.05900000408291817,
+            0.04200000315904617
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_trace_0": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            5.28,
+            8.242,
+            0.56
+          ],
+          "gltf_node_index": 112,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_trace_1": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            3.328,
+            8.838,
+            0.56
+          ],
+          "gltf_node_index": 113,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_trace_2": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            1.466,
+            9.355,
+            0.56
+          ],
+          "gltf_node_index": 114,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_trace_3": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            1.492,
+            9.918,
+            0.56
+          ],
+          "gltf_node_index": 115,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_trace_4": {
+          "pivot_mm": [
+            0,
+            0,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "cpu",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            3.431,
+            10.589,
+            0.56
+          ],
+          "gltf_node_index": 116,
+          "local_translation_m": [
+            0,
+            0,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "power_supply_module": {
+          "pivot_mm": [
+            -61,
+            0,
+            -0.35
+          ],
+          "type": "EMPTY",
+          "parent": "pb-plc",
+          "children": 29,
+          "gltf_node_index": 311,
+          "local_translation_m": [
+            -0.06100000441074371,
+            0,
+            -0.00034999847412109375
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_housing_left": {
+          "pivot_mm": [
+            -84.7,
+            73.5,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            147,
+            129
+          ],
+          "gltf_node_index": 269,
+          "local_translation_m": [
+            -0.02369999885559082,
+            0.07349999994039536,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_housing_right": {
+          "pivot_mm": [
+            -37.3,
+            73.5,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            147,
+            129
+          ],
+          "gltf_node_index": 270,
+          "local_translation_m": [
+            0.02370000258088112,
+            0.07349999994039536,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_housing_back": {
+          "pivot_mm": [
+            -61,
+            73.5,
+            -63.55
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            44.8,
+            147,
+            2.6
+          ],
+          "gltf_node_index": 267,
+          "local_translation_m": [
+            0,
+            0.07349999994039536,
+            -0.06320000439882278
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_housing_top": {
+          "pivot_mm": [
+            -61,
+            145.70001,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            44.8,
+            2.6,
+            129
+          ],
+          "gltf_node_index": 271,
+          "local_translation_m": [
+            0,
+            0.14570000767707825,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_housing_bottom": {
+          "pivot_mm": [
+            -61,
+            1.3,
+            -0.35
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            44.8,
+            2.6,
+            129
+          ],
+          "gltf_node_index": 268,
+          "local_translation_m": [
+            0,
+            0.0013000000035390258,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_psu_ok": {
+          "pivot_mm": [
+            -76.00001,
+            126,
+            65.15001
+          ],
+          "type": "MESH",
+          "parent": "power_supply_module",
+          "children": 0,
+          "material_names": [
+            "led_psu_ok_unique_material"
+          ],
+          "dimensions_mm": [
+            2.6,
+            1.6,
+            0.85
+          ],
+          "gltf_node_index": 264,
+          "local_translation_m": [
+            -0.015000000596046448,
+            0.12600000202655792,
+            0.06550000607967377
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_terminal_0": {
+          "pivot_mm": [
+            -74,
+            13,
+            65.3
+          ],
+          "type": "EMPTY",
+          "parent": "power_supply_module",
+          "children": 6,
+          "gltf_node_index": 283,
+          "local_translation_m": [
+            -0.012999996542930603,
+            0.013000000268220901,
+            0.06565000116825104
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_terminal_1": {
+          "pivot_mm": [
+            -61,
+            13,
+            65.3
+          ],
+          "type": "EMPTY",
+          "parent": "power_supply_module",
+          "children": 6,
+          "gltf_node_index": 290,
+          "local_translation_m": [
+            0,
+            0.013000000268220901,
+            0.06565000116825104
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "psu_terminal_2": {
+          "pivot_mm": [
+            -48,
+            13,
+            65.3
+          ],
+          "type": "EMPTY",
+          "parent": "power_supply_module",
+          "children": 6,
+          "gltf_node_index": 297,
+          "local_translation_m": [
+            0.0130000039935112,
+            0.013000000268220901,
+            0.06565000116825104
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/pb-plc-close.jpg",
+        "proof/pb-plc-cutaway.jpg",
+        "proof/pb-plc-proof.jpg"
+      ],
+      "editable_source": "source/pb-plc.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.33,
+            0.275,
+            0.43965
+          ],
+          "target_m": [
+            -0.018,
+            0.074,
+            -0.00035
+          ],
+          "ortho_scale_m": 0.32
+        },
+        {
+          "location_m": [
+            0,
+            0.07,
+            0.20965
+          ],
+          "target_m": [
+            0,
+            0.036,
+            0.06415
+          ],
+          "ortho_scale_m": 0.1
+        },
+        {
+          "location_m": [
+            0.22,
+            0.18,
+            0.24465
+          ],
+          "target_m": [
+            0,
+            0.075,
+            -0.00035
+          ],
+          "ortho_scale_m": 0.22
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 31022,
+        "dimensions_mm": [
+          280,
+          147,
+          138.5
+        ],
+        "min_mm": [
+          -140,
+          0,
+          69.25
+        ],
+        "max_mm": [
+          140,
+          147,
+          -69.25
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 4,
+        "led_materials_unique": true,
+        "port_contact_counts": {
+          "port_x1p1": 8,
+          "port_x1p2": 8,
+          "port_x2p1": 8,
+          "port_dp": 9
+        },
+        "screen_uv": {
+          "disp": {
+            "pass": true,
+            "uv_bounds": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "local_span_mm": [
+              30,
+              0,
+              24
+            ],
+            "mapping_max_error": 0
+          }
+        },
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "dp_label": true,
+        "flap_pivot_at_top": true,
+        "dp_sockets": 9,
+        "pn_contacts": {
+          "port_x1p1": 8,
+          "port_x1p2": 8,
+          "port_x2p1": 8
+        },
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 31022,
+        "gltf_mesh_count": 311,
+        "gltf_node_count": 324,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 24,
+          "messages": []
+        }
+      },
+      "reference_families": [
+        "https://cache.industry.siemens.com/dl/files/914/59191914/att_86487/v1/s71500_cpu1516_3_pn_dp_manual_en-US_en-US.pdf"
+      ]
+    },
+    "bottling-line": {
+      "file": "bottling-line.glb",
+      "size_bytes": 3705108,
+      "sha256": "564d09b95141a94ed09665193f7ad78647988e5c310c81860f887b797bcb0ca8",
+      "dimensions_mm": [
+        6400.0001,
+        2862.0002,
+        2900.0001
+      ],
+      "triangles": 242860,
+      "requirements": {
+        "conveyor_length_mm": 6000,
+        "bottle_count": 20,
+        "drive_count": 5,
+        "drive_instances": [
+          "drive_1",
+          "drive_2",
+          "drive_3",
+          "drive_4",
+          "drive_5"
+        ],
+        "drive_port_anchors": [
+          "a_drive_1_port",
+          "a_drive_2_port",
+          "a_drive_3_port",
+          "a_drive_4_port",
+          "a_drive_5_port"
+        ],
+        "empty_slot_between": [
+          3,
+          4
+        ],
+        "slot_anchor": "a_slot_new",
+        "plc_anchor": "a_plc",
+        "panel_construction": "Open-front IP54-style grey enclosure; mount plate; transverse DIN rail and bottom wire duct; 5 independent pb-drive instance roots sharing identical static geometry with independently editable LED/display materials. No certification claimed.",
+        "triangles_limit": 400000
+      },
+      "nodes": {
+        "gear_motor": {
+          "pivot_mm": [
+            2820.00017,
+            861.99999,
+            130.00003
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 11,
+          "gltf_node_index": 2590,
+          "local_translation_m": [
+            2.820000171661377,
+            0.8619999885559082,
+            0.1300000250339508
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_0": {
+          "pivot_mm": [
+            -2760.00023,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            -2.760000228881836,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_1": {
+          "pivot_mm": [
+            -2469.47384,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 35,
+          "local_translation_m": [
+            -2.4694738388061523,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_2": {
+          "pivot_mm": [
+            -2178.94745,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 53,
+          "local_translation_m": [
+            -2.1789474487304688,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_3": {
+          "pivot_mm": [
+            -1888.42106,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 71,
+          "local_translation_m": [
+            -1.8884210586547852,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_4": {
+          "pivot_mm": [
+            -1597.89491,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 89,
+          "local_translation_m": [
+            -1.5978949069976807,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_5": {
+          "pivot_mm": [
+            -1307.36852,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 107,
+          "local_translation_m": [
+            -1.307368516921997,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_6": {
+          "pivot_mm": [
+            -1016.84213,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 125,
+          "local_translation_m": [
+            -1.0168421268463135,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_7": {
+          "pivot_mm": [
+            -726.31586,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 143,
+          "local_translation_m": [
+            -0.7263158559799194,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_8": {
+          "pivot_mm": [
+            -435.78947,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 161,
+          "local_translation_m": [
+            -0.43578946590423584,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_9": {
+          "pivot_mm": [
+            -145.26317,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 179,
+          "local_translation_m": [
+            -0.1452631652355194,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_10": {
+          "pivot_mm": [
+            145.26317,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 197,
+          "local_translation_m": [
+            0.1452631652355194,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_11": {
+          "pivot_mm": [
+            435.78947,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 215,
+          "local_translation_m": [
+            0.43578946590423584,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_12": {
+          "pivot_mm": [
+            726.31586,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 233,
+          "local_translation_m": [
+            0.7263158559799194,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_13": {
+          "pivot_mm": [
+            1016.84213,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 251,
+          "local_translation_m": [
+            1.0168421268463135,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_14": {
+          "pivot_mm": [
+            1307.36852,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 269,
+          "local_translation_m": [
+            1.307368516921997,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_15": {
+          "pivot_mm": [
+            1597.89491,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 287,
+          "local_translation_m": [
+            1.5978949069976807,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_16": {
+          "pivot_mm": [
+            1888.42106,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 305,
+          "local_translation_m": [
+            1.8884210586547852,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_17": {
+          "pivot_mm": [
+            2178.94745,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 323,
+          "local_translation_m": [
+            2.1789474487304688,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_18": {
+          "pivot_mm": [
+            2469.47384,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 341,
+          "local_translation_m": [
+            2.4694738388061523,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bottle_19": {
+          "pivot_mm": [
+            2760.00023,
+            971.00002,
+            450.00005
+          ],
+          "type": "MESH",
+          "parent": "bottling-line",
+          "children": 17,
+          "material_names": [
+            "green bottle translucent polymer"
+          ],
+          "dimensions_mm": [
+            70,
+            243,
+            70
+          ],
+          "gltf_node_index": 359,
+          "local_translation_m": [
+            2.760000228881836,
+            0.9710000157356262,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "filler": {
+          "pivot_mm": [
+            -900.00004,
+            62,
+            450.00005
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 23,
+          "gltf_node_index": 2565,
+          "local_translation_m": [
+            -0.9000000357627869,
+            0.06200000271201134,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "capper": {
+          "pivot_mm": [
+            850.00002,
+            62,
+            450.00005
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 13,
+          "gltf_node_index": 373,
+          "local_translation_m": [
+            0.8500000238418579,
+            0.06200000271201134,
+            0.4500000476837158
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_panel": {
+          "pivot_mm": [
+            0,
+            1532.00006,
+            -1029.99997
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 96,
+          "gltf_node_index": 2541,
+          "local_translation_m": [
+            0,
+            1.5320000648498535,
+            -1.0299999713897705
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "panel_drive_din_rail": {
+          "pivot_mm": [
+            0,
+            1547.00005,
+            -1118.00003
+          ],
+          "type": "EMPTY",
+          "parent": "drive_panel",
+          "children": 48,
+          "gltf_node_index": 2534,
+          "local_translation_m": [
+            0,
+            0.014999985694885254,
+            -0.08800005912780762
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_1": {
+          "pivot_mm": [
+            -650.00004,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 17,
+          "gltf_node_index": 892,
+          "local_translation_m": [
+            -0.6500000357627869,
+            1.440000057220459,
+            -1.0264999866485596
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_drive_1_port": {
+          "pivot_mm": [
+            -650.0001,
+            1482.00023,
+            -944.61012
+          ],
+          "type": "EMPTY",
+          "parent": "drive_1",
+          "children": 0,
+          "gltf_node_index": 517,
+          "local_translation_m": [
+            0,
+            0.0420001745223999,
+            0.08188986778259277
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_2": {
+          "pivot_mm": [
+            -350.00002,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 17,
+          "gltf_node_index": 1268,
+          "local_translation_m": [
+            -0.3500000238418579,
+            1.440000057220459,
+            -1.0264999866485596
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_drive_2_port": {
+          "pivot_mm": [
+            -350.00005,
+            1482.00023,
+            -944.61012
+          ],
+          "type": "EMPTY",
+          "parent": "drive_2",
+          "children": 0,
+          "gltf_node_index": 893,
+          "local_translation_m": [
+            0,
+            0.0420001745223999,
+            0.08188986778259277
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_3": {
+          "pivot_mm": [
+            -50,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 17,
+          "gltf_node_index": 1644,
+          "local_translation_m": [
+            -0.05000000074505806,
+            1.440000057220459,
+            -1.0264999866485596
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_drive_3_port": {
+          "pivot_mm": [
+            -50,
+            1482.00023,
+            -944.61012
+          ],
+          "type": "EMPTY",
+          "parent": "drive_3",
+          "children": 0,
+          "gltf_node_index": 1269,
+          "local_translation_m": [
+            0,
+            0.0420001745223999,
+            0.08188986778259277
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_4": {
+          "pivot_mm": [
+            550.00001,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 17,
+          "gltf_node_index": 2020,
+          "local_translation_m": [
+            0.550000011920929,
+            1.440000057220459,
+            -1.0264999866485596
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_drive_4_port": {
+          "pivot_mm": [
+            550.00001,
+            1482.00023,
+            -944.61012
+          ],
+          "type": "EMPTY",
+          "parent": "drive_4",
+          "children": 0,
+          "gltf_node_index": 1645,
+          "local_translation_m": [
+            0,
+            0.0420001745223999,
+            0.08188986778259277
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "drive_5": {
+          "pivot_mm": [
+            850.00002,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "bottling-line",
+          "children": 17,
+          "gltf_node_index": 2396,
+          "local_translation_m": [
+            0.8500000238418579,
+            1.440000057220459,
+            -1.0264999866485596
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_drive_5_port": {
+          "pivot_mm": [
+            850.00002,
+            1482.00023,
+            -944.61012
+          ],
+          "type": "EMPTY",
+          "parent": "drive_5",
+          "children": 0,
+          "gltf_node_index": 2021,
+          "local_translation_m": [
+            0,
+            0.0420001745223999,
+            0.08188986778259277
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_slot_new": {
+          "pivot_mm": [
+            250,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "drive_panel",
+          "children": 0,
+          "gltf_node_index": 2398,
+          "local_translation_m": [
+            0.25,
+            -0.09200000762939453,
+            0.0034999847412109375
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_plc": {
+          "pivot_mm": [
+            -1040.00008,
+            1440.00006,
+            -1026.49999
+          ],
+          "type": "EMPTY",
+          "parent": "drive_panel",
+          "children": 0,
+          "gltf_node_index": 2397,
+          "local_translation_m": [
+            -1.040000081062317,
+            -0.09200000762939453,
+            0.0034999847412109375
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "drive_instances": [
+        {
+          "root": "drive_1",
+          "root_node_index": 892,
+          "port_anchor": "a_drive_1_port",
+          "nodes": {
+            "port_dp": {
+              "name": "port_dp",
+              "index": 890
+            },
+            "rot_x10": {
+              "name": "rot_x10",
+              "index": 848
+            },
+            "rot_x1": {
+              "name": "rot_x1",
+              "index": 834
+            },
+            "led_bf": {
+              "name": "led_bf",
+              "index": 825
+            },
+            "led_sf": {
+              "name": "led_sf",
+              "index": 829
+            },
+            "led_run": {
+              "name": "led_run",
+              "index": 827
+            },
+            "disp": {
+              "name": "disp",
+              "index": 608
+            },
+            "name_plate": {
+              "name": "name_plate",
+              "index": 625
+            }
+          }
+        },
+        {
+          "root": "drive_2",
+          "root_node_index": 1268,
+          "port_anchor": "a_drive_2_port",
+          "nodes": {
+            "port_dp": {
+              "name": "port_dp.001",
+              "index": 1266
+            },
+            "rot_x10": {
+              "name": "rot_x10.001",
+              "index": 1224
+            },
+            "rot_x1": {
+              "name": "rot_x1.001",
+              "index": 1210
+            },
+            "led_bf": {
+              "name": "led_bf.001",
+              "index": 1201
+            },
+            "led_sf": {
+              "name": "led_sf.001",
+              "index": 1205
+            },
+            "led_run": {
+              "name": "led_run.001",
+              "index": 1203
+            },
+            "disp": {
+              "name": "disp.001",
+              "index": 984
+            },
+            "name_plate": {
+              "name": "name_plate.001",
+              "index": 1001
+            }
+          }
+        },
+        {
+          "root": "drive_3",
+          "root_node_index": 1644,
+          "port_anchor": "a_drive_3_port",
+          "nodes": {
+            "port_dp": {
+              "name": "port_dp.002",
+              "index": 1642
+            },
+            "rot_x10": {
+              "name": "rot_x10.002",
+              "index": 1600
+            },
+            "rot_x1": {
+              "name": "rot_x1.002",
+              "index": 1586
+            },
+            "led_bf": {
+              "name": "led_bf.002",
+              "index": 1577
+            },
+            "led_sf": {
+              "name": "led_sf.002",
+              "index": 1581
+            },
+            "led_run": {
+              "name": "led_run.002",
+              "index": 1579
+            },
+            "disp": {
+              "name": "disp.002",
+              "index": 1360
+            },
+            "name_plate": {
+              "name": "name_plate.002",
+              "index": 1377
+            }
+          }
+        },
+        {
+          "root": "drive_4",
+          "root_node_index": 2020,
+          "port_anchor": "a_drive_4_port",
+          "nodes": {
+            "port_dp": {
+              "name": "port_dp.003",
+              "index": 2018
+            },
+            "rot_x10": {
+              "name": "rot_x10.003",
+              "index": 1976
+            },
+            "rot_x1": {
+              "name": "rot_x1.003",
+              "index": 1962
+            },
+            "led_bf": {
+              "name": "led_bf.003",
+              "index": 1953
+            },
+            "led_sf": {
+              "name": "led_sf.003",
+              "index": 1957
+            },
+            "led_run": {
+              "name": "led_run.003",
+              "index": 1955
+            },
+            "disp": {
+              "name": "disp.003",
+              "index": 1736
+            },
+            "name_plate": {
+              "name": "name_plate.003",
+              "index": 1753
+            }
+          }
+        },
+        {
+          "root": "drive_5",
+          "root_node_index": 2396,
+          "port_anchor": "a_drive_5_port",
+          "nodes": {
+            "port_dp": {
+              "name": "port_dp.004",
+              "index": 2394
+            },
+            "rot_x10": {
+              "name": "rot_x10.004",
+              "index": 2352
+            },
+            "rot_x1": {
+              "name": "rot_x1.004",
+              "index": 2338
+            },
+            "led_bf": {
+              "name": "led_bf.004",
+              "index": 2329
+            },
+            "led_sf": {
+              "name": "led_sf.004",
+              "index": 2333
+            },
+            "led_run": {
+              "name": "led_run.004",
+              "index": 2331
+            },
+            "disp": {
+              "name": "disp.004",
+              "index": 2112
+            },
+            "name_plate": {
+              "name": "name_plate.004",
+              "index": 2129
+            }
+          }
+        }
+      ],
+      "proofs": [
+        "proof/bottling-line-machines.jpg",
+        "proof/bottling-line-panel.jpg",
+        "proof/bottling-line-proof.jpg"
+      ],
+      "editable_source": "source/bottling-line.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            6.4000001,
+            5.2620001,
+            7.8500004
+          ],
+          "target_m": [
+            0,
+            1.2620001,
+            -0.13
+          ],
+          "ortho_scale_m": 7.6
+        },
+        {
+          "location_m": [
+            0,
+            2.3620002,
+            4.4499998
+          ],
+          "target_m": [
+            0,
+            1.5320001,
+            -1.03
+          ],
+          "ortho_scale_m": 2.85
+        },
+        {
+          "location_m": [
+            -2.4000001,
+            2.1620002,
+            2.95
+          ],
+          "target_m": [
+            -0.12,
+            1.1620001,
+            0.45
+          ],
+          "ortho_scale_m": 2.9
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 242860,
+        "dimensions_mm": [
+          6400.0001,
+          2862.0002,
+          2900.0001
+        ],
+        "min_mm": [
+          -3200,
+          0,
+          1450
+        ],
+        "max_mm": [
+          3200,
+          2862.0002,
+          -1450
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 0,
+        "led_materials_unique": true,
+        "port_contact_counts": {},
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "bottles": 20,
+        "drive_count": 5,
+        "drive_mesh_counts": [
+          361,
+          361,
+          361,
+          361,
+          361
+        ],
+        "drive_descendant_counts": [
+          375,
+          375,
+          375,
+          375,
+          375
+        ],
+        "drive_port_anchor_offsets_mm": [
+          0.00017,
+          0.00017,
+          0.00017,
+          0.00017,
+          0.00017
+        ],
+        "slot_between_3_and_4": true,
+        "plc_left": true,
+        "bottle_belt_gaps_mm": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "conveyor_length_mm": 6000,
+        "independent_drive_led_materials": true,
+        "drive_display_material_count": 9,
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 242860,
+        "gltf_mesh_count": 1148,
+        "gltf_node_count": 2655,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 64,
+          "messages": []
+        }
+      },
+      "reference_families": []
+    },
+    "pb-repeater": {
+      "file": "pb-repeater.glb",
+      "size_bytes": 780768,
+      "sha256": "f18a99b053855e45c2c30cda7d65e57bc3c37a891cce3dbda53e798cea85eaf4",
+      "dimensions_mm": [
+        95,
+        120,
+        71.25
+      ],
+      "triangles": 23578,
+      "requirements": {
+        "dimensions_requested_mm": [
+          47,
+          120,
+          65
+        ],
+        "port_count": 2,
+        "port_normal_gltf": [
+          0,
+          0,
+          1
+        ],
+        "port_gender": "female",
+        "cutaway_parts": [
+          "repeater_housing_left",
+          "repeater_housing_right",
+          "repeater_housing_back",
+          "repeater_housing_top",
+          "repeater_housing_bottom",
+          "repeater_housing_front"
+        ],
+        "note": "Generic DB9 two-segment repeater, not a Siemens-specific terminal-block product."
+      },
+      "nodes": {
+        "repeater_housing_left": {
+          "pivot_mm": [
+            -22.2,
+            60,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            120,
+            65
+          ],
+          "gltf_node_index": 212,
+          "local_translation_m": [
+            -0.022200001403689384,
+            0.06000000238418579,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_housing_right": {
+          "pivot_mm": [
+            22.2,
+            60,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            2.6,
+            120,
+            65
+          ],
+          "gltf_node_index": 213,
+          "local_translation_m": [
+            0.022200001403689384,
+            0.06000000238418579,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_housing_back": {
+          "pivot_mm": [
+            0,
+            60,
+            -29.925
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            41.8,
+            120,
+            2.6
+          ],
+          "gltf_node_index": 180,
+          "local_translation_m": [
+            0,
+            0.06000000238418579,
+            -0.02992500364780426
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_housing_top": {
+          "pivot_mm": [
+            0,
+            118.70001,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            41.8,
+            2.6,
+            65
+          ],
+          "gltf_node_index": 214,
+          "local_translation_m": [
+            0,
+            0.11870000511407852,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_housing_bottom": {
+          "pivot_mm": [
+            0,
+            1.3,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "medium light grey molded housing"
+          ],
+          "dimensions_mm": [
+            41.8,
+            2.6,
+            65
+          ],
+          "gltf_node_index": 181,
+          "local_translation_m": [
+            0,
+            0.0013000000035390258,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_housing_front": {
+          "pivot_mm": [
+            0,
+            60,
+            33.775
+          ],
+          "type": "EMPTY",
+          "parent": "pb-repeater",
+          "children": 17,
+          "gltf_node_index": 211,
+          "local_translation_m": [
+            0,
+            0.06000000238418579,
+            0.033775001764297485
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "din_rail": {
+          "pivot_mm": [
+            0,
+            60,
+            -34.225
+          ],
+          "type": "EMPTY",
+          "parent": "pb-repeater",
+          "children": 7,
+          "gltf_node_index": 7,
+          "local_translation_m": [
+            0,
+            0.06000000238418579,
+            -0.03422500193119049
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_seg1": {
+          "pivot_mm": [
+            0,
+            76.00001,
+            33.975
+          ],
+          "type": "EMPTY",
+          "parent": "pb-repeater",
+          "children": 28,
+          "gltf_node_index": 150,
+          "local_translation_m": [
+            0,
+            0.07600000500679016,
+            0.03397500142455101
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_seg1_rx": {
+          "pivot_mm": [
+            -9,
+            65.00001,
+            35.075
+          ],
+          "type": "MESH",
+          "parent": "repeater_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_seg1_rx_unique_material"
+          ],
+          "dimensions_mm": [
+            3.6,
+            2.8,
+            1.1
+          ],
+          "gltf_node_index": 183,
+          "local_translation_m": [
+            -0.009000000543892384,
+            0.005000002682209015,
+            0.0012999996542930603
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_seg1_fault": {
+          "pivot_mm": [
+            9,
+            65.00001,
+            35.075
+          ],
+          "type": "MESH",
+          "parent": "repeater_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_seg1_fault_unique_material"
+          ],
+          "dimensions_mm": [
+            3.6,
+            2.8,
+            1.1
+          ],
+          "gltf_node_index": 182,
+          "local_translation_m": [
+            0.009000000543892384,
+            0.005000002682209015,
+            0.0012999996542930603
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "port_seg2": {
+          "pivot_mm": [
+            0,
+            37,
+            33.975
+          ],
+          "type": "EMPTY",
+          "parent": "pb-repeater",
+          "children": 28,
+          "gltf_node_index": 179,
+          "local_translation_m": [
+            0,
+            0.03700000047683716,
+            0.03397500142455101
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_seg2_rx": {
+          "pivot_mm": [
+            -9,
+            26,
+            35.075
+          ],
+          "type": "MESH",
+          "parent": "repeater_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_seg2_rx_unique_material"
+          ],
+          "dimensions_mm": [
+            3.6,
+            2.8,
+            1.1
+          ],
+          "gltf_node_index": 185,
+          "local_translation_m": [
+            -0.009000000543892384,
+            -0.03400000184774399,
+            0.0012999996542930603
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_seg2_fault": {
+          "pivot_mm": [
+            9,
+            26,
+            35.075
+          ],
+          "type": "MESH",
+          "parent": "repeater_housing_front",
+          "children": 0,
+          "material_names": [
+            "led_seg2_fault_unique_material"
+          ],
+          "dimensions_mm": [
+            3.6,
+            2.8,
+            1.1
+          ],
+          "gltf_node_index": 184,
+          "local_translation_m": [
+            0.009000000543892384,
+            -0.03400000184774399,
+            0.0012999996542930603
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pwr_L+": {
+          "pivot_mm": [
+            -9,
+            9,
+            35.025
+          ],
+          "type": "EMPTY",
+          "parent": "repeater_housing_front",
+          "children": 6,
+          "gltf_node_index": 192,
+          "local_translation_m": [
+            -0.009000000543892384,
+            -0.05100000277161598,
+            0.0012499988079071045
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pwr_M": {
+          "pivot_mm": [
+            9,
+            9,
+            35.025
+          ],
+          "type": "EMPTY",
+          "parent": "repeater_housing_front",
+          "children": 6,
+          "gltf_node_index": 199,
+          "local_translation_m": [
+            0.009000000543892384,
+            -0.05100000277161598,
+            0.0012499988079071045
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "repeater_pcb": {
+          "pivot_mm": [
+            0,
+            60,
+            16.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "green PCB solder mask"
+          ],
+          "dimensions_mm": [
+            40,
+            110,
+            1.55
+          ],
+          "gltf_node_index": 215,
+          "local_translation_m": [
+            0,
+            0.06000000238418579,
+            0.01627499982714653
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "phy_seg1": {
+          "pivot_mm": [
+            0,
+            85,
+            18.775
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            13,
+            12,
+            2.8
+          ],
+          "gltf_node_index": 46,
+          "local_translation_m": [
+            0,
+            0.08500000089406967,
+            0.01877499930560589
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "phy_seg2": {
+          "pivot_mm": [
+            0,
+            45,
+            18.775
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            13,
+            12,
+            2.8
+          ],
+          "gltf_node_index": 84,
+          "local_translation_m": [
+            0,
+            0.04500000178813934,
+            0.01877499930560589
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "isolation_bridge": {
+          "pivot_mm": [
+            0,
+            65.00001,
+            18.775
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "black epoxy IC"
+          ],
+          "dimensions_mm": [
+            12,
+            8,
+            2.8
+          ],
+          "gltf_node_index": 8,
+          "local_translation_m": [
+            0,
+            0.0650000050663948,
+            0.01877499930560589
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg1_trace_0": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 216,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg2_trace_0": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 220,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg1_trace_1": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 217,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg2_trace_1": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 221,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg1_trace_2": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 218,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg2_trace_2": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 222,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg1_trace_3": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 219,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg2_trace_3": {
+          "pivot_mm": [
+            0,
+            0,
+            1.275
+          ],
+          "type": "MESH",
+          "parent": "pb-repeater",
+          "children": 0,
+          "material_names": [
+            "illustrative copper-gold highlighted PCB trace"
+          ],
+          "dimensions_mm": [
+            0.6,
+            8,
+            0.52
+          ],
+          "gltf_node_index": 223,
+          "local_translation_m": [
+            0,
+            0,
+            0.0012749992311000824
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "proofs": [
+        "proof/pb-repeater-close.jpg",
+        "proof/pb-repeater-cutaway.jpg",
+        "proof/pb-repeater-proof.jpg"
+      ],
+      "editable_source": "source/pb-repeater.blend",
+      "camera_guides": [
+        {
+          "location_m": [
+            0.155,
+            0.185,
+            0.211275
+          ],
+          "target_m": [
+            0,
+            0.06,
+            0.001275
+          ],
+          "ortho_scale_m": 0.153
+        },
+        {
+          "location_m": [
+            0,
+            0.065,
+            0.191275
+          ],
+          "target_m": [
+            0,
+            0.06,
+            0.033775
+          ],
+          "ortho_scale_m": 0.132
+        },
+        {
+          "location_m": [
+            0.135,
+            0.155,
+            0.171275
+          ],
+          "target_m": [
+            0,
+            0.06,
+            0.001275
+          ],
+          "ortho_scale_m": 0.145
+        }
+      ],
+      "qa": {
+        "reimport": true,
+        "triangles": 23578,
+        "dimensions_mm": [
+          95,
+          120,
+          71.25
+        ],
+        "min_mm": [
+          -47.5,
+          0,
+          35.625
+        ],
+        "max_mm": [
+          47.5,
+          120,
+          -35.625
+        ],
+        "origin_bottom_center": true,
+        "missing_nodes": [],
+        "led_count": 4,
+        "led_materials_unique": true,
+        "port_contact_counts": {
+          "port_seg1": 9,
+          "port_seg2": 9
+        },
+        "screen_uv": {},
+        "no_lights_cameras_animations": true,
+        "common_pass": true,
+        "specific_pass": true,
+        "pass": true,
+        "missing_required_nodes": [],
+        "embedded_textures": true,
+        "glb_counted_instance_triangles": 23578,
+        "gltf_mesh_count": 218,
+        "gltf_node_count": 225,
+        "embedded_cameras_lights_animations": false,
+        "gltf_validator": {
+          "errors": 0,
+          "warnings": 0,
+          "infos": 12,
+          "messages": []
+        }
+      },
+      "reference_families": [
+        "https://sieportal.siemens.com/en-gb/products-services/10008350"
+      ]
+    }
+  },
+  "connector_mating": {
+    "male_shell_extent_mm": [
+      15.13,
+      6.232,
+      5.4
+    ],
+    "female_shell_extent_mm": [
+      17.8,
+      8.2,
+      5.4
+    ],
+    "approx_female_inner_width_height_mm": [
+      15.842,
+      6.56
+    ],
+    "smaller_male_shell_envelope": true,
+    "plug_mating_anchor": "a_plug_tip",
+    "female_anchor": "port_dp",
+    "align": "Both anchors front +Z. Face them toward each other by a 180° +Y turn of the plug. Align anchors at socket entrance, then advance 2–3 mm along inward normal; illustrative fit, not tolerance-certified CAD."
+  },
+  "all_pass": true,
+  "notes": [
+    "GLBs are production models; the native .blend files are editable. Proof cameras/lights are not embedded.",
+    "Termination is explicitly modeled as an educational ganged mechanism, not actual vendor PCB or safety certification. Apply the 3 listed ON local transform deltas simultaneously; default all OFF. ON contacts reconnect resistor taps to A/B and visibly disconnect OUT from incoming A/B.",
+    "PROFIBUS A green = pin 8, B red = pin 3, VP +5 V = pin 6, DGND = pin 5; resistor network +5V–390Ω–B–220Ω–A–390Ω–DGND.",
+    "Rotary 0 at 12 o’clock, digits increase clockwise on face: angle −36° × digit around local glTF +Z.",
+    "Bottling scene contains five source-equivalent drive roots with shared static geometry; LED and screen material variations remain independent. a_slot_new is between drive_3 and drive_4; a_plc is left of drive_1.",
+    "Model proportions and layouts are original and approximate; teaching asset only, not physical wiring/installation instructions."
+  ]
+}
