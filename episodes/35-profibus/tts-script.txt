@@ -76,6 +76,10 @@ Profibus D P, R S four eight five-la, PLC master, ovvoru slave-ai address vechu 
 
 Cable-oda rendu mudivu-la mattum termination On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
 
-Profibus-la neenga adhigamaa paatha fault edhu? Termination-aa, address-aa, illa cable-aa? Comment-la sollunga.
+Ungalukku oru problem.
+
+Oru plant-la Profibus line nalla odudhu. Aanaa periya motor start aagumbodhu mattum, sila drive bus fault aagudhu. Konja neraththula thaanaagave sari aagidudhu.
+
+Neenga field engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
 
 Video useful-aa irundhaa like, share, subscribe pannunga.
