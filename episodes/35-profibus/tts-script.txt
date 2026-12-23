@@ -76,6 +76,6 @@ Profibus D P, R S four eight five-la, PLC master, ovvoru slave-ai address vechu 
 
 Cable-oda rendu mudivu-la mattum termination On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
 
-Unga plant-la innum Profibus odudhaa? Termination switch-aala neenga maattikitta anubavam irundhaa comment-la sollunga.
+Unga plant-la PLC-um drive-um endha communication-la pesudhu? Profibus-aa, Profinet-aa, Modbus-aa? Comment-la sollunga.
 
 Video useful-aa irundhaa like, share, subscribe pannunga.

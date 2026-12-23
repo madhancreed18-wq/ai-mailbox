@@ -11,7 +11,7 @@ Every team member (Claude's agents and ChatGPT) reads this first. If an older do
 - One connected story. No jumping between topics, no question answered in the next breath.
 - Real-life examples are explained and connected to the concept, not just mentioned.
 - Each episode stands alone. Don't tease or depend on the next topic.
-- One quiz per long video: a **different scenario** from the main lesson, all options plausible, no hint earlier, answered after the summary. The video closes with a question viewers will want to answer in the comments, then one short like/share/subscribe line and a 5 s end-screen hold.
+- Default (from 23 Dec 2026): **no quiz** – after the summary, one generalized question for the comments. A quiz only for a really tough topic; then it is a **different scenario** from the main lesson, all options plausible, no hint earlier, answered after the summary. The video closes with a question viewers will want to answer in the comments, then one short like/share/subscribe line and a 5 s end-screen hold.
 - Never talk about the thumbnail.
 - Length 6–8 min unless the topic truly needs more.
 - Shorts: hook + problem + "full video in the link below". No answer, no guess question, no like/share/subscribe line.
