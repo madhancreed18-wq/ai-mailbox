@@ -62,7 +62,7 @@ Profibus-la fault vandhaa, indha order-la check pannunga.
 
 Onnu. Termination. Rendu mudivu mattum On.
 
-Rendu. Address. Orey address rendu device-kku irukka koodaadhu.
+Rendu. Connector-la cable ulla, veliya, sariyaana pakkam-la irukkaa.
 
 Moonu. A, B wire maaridichaa.
 
@@ -83,8 +83,6 @@ Oru mixing plant. Profibus-la PLC, oru remote I O, moonu drive.
 Address four drive burn aayiduchu. Store-la irundha oru spare drive eduththu maaththunaanga. Adhu munnaadi vera machine-la odunadhu. Connector, termination, ellaam pazhaya maadhiriye.
 
 Spare drive pottadhum, adhuvum varala. Address six drive-um, sila neram varudhu, sila neram fault aagudhu.
-
-Spare drive-la address rotary switch-ai yaarum thodala.
 
 Enna prachanai?
 
