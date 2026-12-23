@@ -1,0 +1,111 @@
+Oru bottling line. PLC panel-lendhu, line muzhukka anju drive. Ellaam oru purple cable-la serndhirukku.
+
+Pudhusaa oru conveyor serkkanum. Maintenance team moonaavadhu drive pakkaththula, oru pudhu drive-ai cable-la serththaanga.
+
+Pudhu drive odudhu. Aanaa adhukku apram irukkura naalu, anju drive, rendum PLC-la red. Bus fault.
+
+Cable correct. Power correct. Andha rendu drive-oda address-um maaththala.
+
+Pudhu drive serkkuradhukku munnaadi ellaam nalla odichu.
+
+Indha purple cable dhaan Profibus D P.
+
+Siemens PLC plant-la, pazhaya machine-la, innum romba idaththula Profibus dhaan odudhu. Drive, remote I O, valve terminal, ellaam indha orey cable-la PLC-oda pesum.
+
+Ulla rendu wire mattum dhaan. Green, A line. Red, B line. Mela shield.
+
+Adhu R S four eight five. Rendu wire-kkum naduvula irukkura voltage difference-la dhaan data pogudhu. Adhanaala factory noise-ai thaangum.
+
+Profibus-la PLC dhaan master. Drive, remote I O ellaam slave.
+
+Ovvoru slave-kkum oru address. Udhaaranamaa, drive-la rotary switch-la set pannuvom. Address three, address four, address five.
+
+PLC address three-kitta, unga input data kudu, indha output data vaangikko-nu sollum. Address three reply pannum.
+
+Apram address four. Apram address five. Kadaisi slave mudinjadhum, thirumba address three.
+
+Idhu nikkaama, oru suththu, oru suththa nadandhukitte irukkum. Idhai cyclic polling-nu solluvaanga.
+
+Endha address-ukku message pogudho, adhe address irukkura slave mattum reply pannum. Matha ellaarum kekkaama irupaanga.
+
+Profibus-la speed-um set pannuvom. Nine point six kilobit-lendhu, twelve megabit varaikkum.
+
+Speed adhigamaa irundhaa, cable neelam kammi aagum. Twelve megabit-la, oru segment-ku hundred meter dhaan. One point five megabit-la, two hundred meter. Low speed-la, thousand meter varaikkum pogalaam.
+
+Oru segment-la, PLC-oda serththu, thirty two device varaikkum. Adhukku mela venumna, repeater podanum.
+
+Ippo connector.
+
+Profibus connector, nine pin D type. Ovvoru connector-laiyum, cable ulla varudhu, veliya pogudhu. Device-lendhu device-kku line-aa pogum.
+
+Connector mela oru chinna switch irukku. Termination switch. On, Off.
+
+Cable-oda rendu mudivu-la, adhaavadhu muthal device-um, kadaisi device-um, switch On-la irukkanum. Naduvula irukkura ellaa connector-um Off.
+
+Termination On aanaa, connector-kkulla oru resistor serum. Signal cable mudivu-la mothi, thirumbi vandhu, adutha data-vai kozhappaama, andha resistor adhai absorb pannidum.
+
+Innoru vishayam. Siemens connector-la, switch On pannaa, veliya pogura cable thaanaagave disconnect aagidum.
+
+Adhaavadhu, switch On irukkura connector-dhaan line-oda mudivu. Adhukku apram irukkura cable-ukku signal pogaadhu.
+
+Ippo bottling line.
+
+Maintenance team puthu drive-kku pudhu connector pottaanga. Store-lendhu vandha connector-la switch On-la irundhuchu. Adhai yaarum Off pannala.
+
+Adhanaala bus andha connector-oda mudinjiduchu. Naalu, anju drive-kku signal pogala. PLC andha rendu address-ai poll pannumbodhu reply varala. Bus fault.
+
+Pudhu drive connector-la switch-ai Off pannanga. Kadaisi drive connector-la mattum On.
+
+Ippo PLC muthal, kadaisi drive varaikkum, orey line. Ellaa drive-um reply pannudhu. Red light poyiduchu.
+
+Profibus-la fault vandhaa, indha order-la check pannunga.
+
+Onnu. Termination. Rendu mudivu mattum On.
+
+Rendu. Address. Orey address rendu device-kku irukka koodaadhu.
+
+Moonu. A, B wire maaridichaa.
+
+Naalu. Speed-kku cable neelam sariyaa.
+
+Anju. Shield rendu pakkamum earth-la irukkaa.
+
+Summary.
+
+Profibus D P, R S four eight five-la, PLC master, ovvoru slave-ai address vechu oru suththu-la poll pannum.
+
+Cable-oda rendu mudivu-la mattum termination On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
+
+Ippo ungalukku oru kelvi.
+
+Oru mixing plant. Profibus-la PLC, oru remote I O, moonu drive.
+
+Address four drive burn aayiduchu. Store-la irundha oru spare drive eduththu maaththunaanga. Adhu munnaadi vera machine-la odunadhu. Connector, termination, ellaam pazhaya maadhiriye.
+
+Spare drive pottadhum, adhuvum varala. Address six drive-um, sila neram varudhu, sila neram fault aagudhu.
+
+Spare drive-la address rotary switch-ai yaarum thodala.
+
+Enna prachanai?
+
+Option A. Spare drive-kkulla termination resistor irukku.
+
+Option B. Spare drive address six-la set aagi irukku.
+
+Option C. Spare drive-oda baud rate thappu.
+
+Answer, option B.
+
+Spare drive munnaadi odina machine-la, adhoda address six. Rotary switch innum six-la dhaan irukku. Indha network-la address six already irukku.
+
+PLC address six-kitta kekkumbodhu, rendu drive-um orey neraththula reply pannuchu. Data mothi kozhambiduchu. Adhanaala address six drive-um sila neram fault.
+
+Address four-kitta kekkumbodhu yaarum reply pannala. Adhanaala address four bus fault.
+
+Spare drive rotary switch-ai four-ku maaththi, power off on pannaa, rendu drive-um correct-aa varum.
+
+Baud rate Profibus-la master set pannum, slave thaanaagave kandupidichukkum. Termination-um connector-la pazhaya maadhiriye dhaan irukku.
+
+Unga plant-la innum Profibus odudhaa? Termination switch-aala neenga maattikitta anubavam irundhaa comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
