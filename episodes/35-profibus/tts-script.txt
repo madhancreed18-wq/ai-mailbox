@@ -62,7 +62,7 @@ Profibus-la fault vandhaa, indha order-la check pannunga.
 
 Onnu. Termination. Rendu mudivu mattum On.
 
-Rendu. Connector-la cable ulla, veliya, sariyaana pakkam-la irukkaa.
+Rendu. Address. Orey address rendu device-kku irukka koodaadhu.
 
 Moonu. A, B wire maaridichaa.
 
