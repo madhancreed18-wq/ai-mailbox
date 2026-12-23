@@ -76,34 +76,6 @@ Profibus D P, R S four eight five-la, PLC master, ovvoru slave-ai address vechu 
 
 Cable-oda rendu mudivu-la mattum termination On. Naduvula On pannaa, adhukku apram irukkura device ellaam bus-la irundhu poyidum.
 
-Ippo ungalukku oru kelvi.
-
-Oru mixing plant. Profibus-la PLC, oru remote I O, moonu drive.
-
-Address four drive burn aayiduchu. Store-la irundha oru spare drive eduththu maaththunaanga. Adhu munnaadi vera machine-la odunadhu. Connector, termination, ellaam pazhaya maadhiriye.
-
-Spare drive pottadhum, adhuvum varala. Address six drive-um, sila neram varudhu, sila neram fault aagudhu.
-
-Enna prachanai?
-
-Option A. Spare drive-kkulla termination resistor irukku.
-
-Option B. Spare drive address six-la set aagi irukku.
-
-Option C. Spare drive-oda baud rate thappu.
-
-Answer, option B.
-
-Spare drive munnaadi odina machine-la, adhoda address six. Rotary switch innum six-la dhaan irukku. Indha network-la address six already irukku.
-
-PLC address six-kitta kekkumbodhu, rendu drive-um orey neraththula reply pannuchu. Data mothi kozhambiduchu. Adhanaala address six drive-um sila neram fault.
-
-Address four-kitta kekkumbodhu yaarum reply pannala. Adhanaala address four bus fault.
-
-Spare drive rotary switch-ai four-ku maaththi, power off on pannaa, rendu drive-um correct-aa varum.
-
-Baud rate Profibus-la master set pannum, slave thaanaagave kandupidichukkum. Termination-um connector-la pazhaya maadhiriye dhaan irukku.
-
 Unga plant-la innum Profibus odudhaa? Termination switch-aala neenga maattikitta anubavam irundhaa comment-la sollunga.
 
 Video useful-aa irundhaa like, share, subscribe pannunga.
