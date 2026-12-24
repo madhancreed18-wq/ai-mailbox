@@ -4,7 +4,7 @@
 Profibus DP Explained in Tamil | RS485, Telegram, Termination | Industrial Communication Part 5
 
 **Description**
-Bottling line-la pudhu drive serththadhum, adhukku apram irukkura rendu drive bus fault aagudhu. Cable correct, power correct, address-um maaththala. Prachanai enga? Indha video-la Profibus DP eppadi vela seiyudhu-nu 3D animation-la paakkalaam: purple cable-kulla A/B wire, RS-485 voltage difference, master–slave address, telegram byte by byte (SD, LE, DA, SA, FC, DATA, FCS, ED), polling, startup (parameter → config check → data exchange), GSD file, watchdog, speed vs cable length, repeater, connector termination switch, 220 Ω / 390 Ω network and where to switch it ON.
+Bottling line-la pudhu drive serththadhum, adhukku apram irukkura rendu drive bus fault aagudhu. Cable correct, power correct, address-um maaththala. Prachanai enga? Indha video-la Profibus DP eppadi vela seiyudhu-nu 3D animation-la paakkalaam: purple cable-kulla A/B wire, RS-485 voltage difference, master–slave address, telegram byte by byte (SD, LE, DA, SA, FC, DATA, FCS, ED), polling, startup (parameter → config check → data exchange), GSD file, watchdog (communication fault), speed vs cable length, repeater, connector termination switch, 220 Ω / 390 Ω network and where to switch it ON.
 
 Indha video-la:
 • Purple cable – A (green), B (red), shield
@@ -13,12 +13,10 @@ Indha video-la:
 • Telegram byte by byte + FCS check
 • Polling & cyclic data exchange
 • Parameter → Config check → Data exchange, GSD file
-• Watchdog → outputs safe state
+• Watchdog → communication fault → drive fault response
 • Baud rate vs segment length, 32 devices, repeater
 • Connector termination switch, reflection, 220/390 Ω, 5 V
 • Bottling line fault – solved
-
-Industrial Communication series: Part 1 RS-485 · Part 2 Modbus RTU · Part 3 Modbus TCP · Part 4 Profinet · Part 5 Profibus DP
 
 Chapters
 0:00 Bottling line bus fault
@@ -30,7 +28,7 @@ Chapters
 1:53 Polling – cyclic data
 2:07 Startup: parameter & config check
 2:29 GSD file
-2:37 Watchdog & safe state
+2:37 Watchdog & communication fault
 2:44 Speed vs cable length
 3:00 32 devices & repeater
 3:05 Connector & termination switch
@@ -52,3 +50,5 @@ Unga plant-la Profibus bus fault vandhappo, kadaisiya enna problem-nu kandupidic
 **Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout, chip "PART 5"; spec `thumbs/spec-A.json`, images from ChatGPT 216)
 
 Final file: EP-profibus-final.mp4 (5:18) – 6 s intro at 23.45 s; watchdog line 'Cable cut aanaalum…' cut out (2.9 s), chapters adjusted.
+
+**Published** 2026-12-24 17:37 (Asia/Bangkok), public: https://youtu.be/MbInjD1n6Fg – playlist Industrial communication.
