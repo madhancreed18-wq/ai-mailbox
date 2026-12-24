@@ -1,0 +1,2 @@
+{"headline": "PROFIBUS DP \u2022 HOW IT WORKS", "chip": "INDUSTRIAL COMMUNICATION \u2022 PART 5", "board_title": "PROFIBUS?", "board_lines": ["A / B WIRE?", "TERMINATION?", "BUS FAULT?"],
+ "devices": [{"png": "cable-cut-crop.png", "box": [590, 258, 1265, 318], "label": "", "label_xy": [0, 0]}, {"png": "profibus-cluster-crop.png", "box": [575, 322, 1275, 712], "label": "", "label_xy": [0, 0]}]}

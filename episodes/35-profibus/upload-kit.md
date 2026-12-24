@@ -49,6 +49,6 @@ profibus dp tamil, profibus explained, how profibus works, profibus termination 
 **Pinned comment**
 Unga plant-la Profibus bus fault vandhappo, kadaisiya enna problem-nu kandupidicheenga – termination switch, connector, cable, illa address? Unga anubavatha comment-la sollunga 👇
 
-**Thumbnail**: `thumbs/thumb-A.png` (house layout, chip "PART 5") – to be made.
+**Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout, chip "PART 5"; spec `thumbs/spec-A.json`, images from ChatGPT 216)
 
 Note: chapter times assume the 6 s intro inserted at 23.45 s; check against the final file before upload.
