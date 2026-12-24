@@ -1,7 +1,7 @@
 # Profibus DP episode (Industrial Communication Part 5) – upload kit
 
 **Title** (≤100 chars)
-Profibus DP Explained in Tamil | RS485, Telegram, GSD, Termination Resistor | Part 5
+Profibus DP Explained in Tamil | RS485, Telegram, Termination | Industrial Communication Part 5
 
 **Description**
 Bottling line-la pudhu drive serththadhum, adhukku apram irukkura rendu drive bus fault aagudhu. Cable correct, power correct, address-um maaththala. Prachanai enga? Indha video-la Profibus DP eppadi vela seiyudhu-nu 3D animation-la paakkalaam: purple cable-kulla A/B wire, RS-485 voltage difference, master–slave address, telegram byte by byte (SD, LE, DA, SA, FC, DATA, FCS, ED), polling, startup (parameter → config check → data exchange), GSD file, watchdog, speed vs cable length, repeater, connector termination switch, 220 Ω / 390 Ω network and where to switch it ON.
@@ -31,15 +31,15 @@ Chapters
 2:07 Startup: parameter & config check
 2:29 GSD file
 2:37 Watchdog & safe state
-2:46 Speed vs cable length
-3:03 32 devices & repeater
-3:08 Connector & termination switch
-3:21 Reflection
-3:30 220 Ω / 390 Ω & 5 V
-3:48 Where to switch ON
-4:02 Bottling line solved
-4:38 Summary
-4:59 Your problem to solve
+2:44 Speed vs cable length
+3:00 32 devices & repeater
+3:05 Connector & termination switch
+3:18 Reflection
+3:27 220 Ω / 390 Ω & 5 V
+3:45 Where to switch ON
+3:59 Bottling line solved
+4:35 Summary
+4:56 Your problem to solve
 
 #profibus #plctamil #industrialautomation #siemens #factorydecodetamil
 
@@ -51,4 +51,4 @@ Unga plant-la Profibus bus fault vandhappo, kadaisiya enna problem-nu kandupidic
 
 **Thumbnail**: `thumbs/thumb-A.png` (1280×720, house layout, chip "PART 5"; spec `thumbs/spec-A.json`, images from ChatGPT 216)
 
-Note: chapter times assume the 6 s intro inserted at 23.45 s; check against the final file before upload.
+Final file: EP-profibus-final.mp4 (5:18) – 6 s intro at 23.45 s; watchdog line 'Cable cut aanaalum…' cut out (2.9 s), chapters adjusted.
