@@ -356,19 +356,19 @@
     },
     "pb-connector": {
       "file": "pb-connector.glb",
-      "size_bytes": 392344,
-      "sha256": "4dd175be59b01e37facf8aca6ac6d7f9615bd3db8466297c90566a72863d4744",
+      "size_bytes": 400412,
+      "sha256": "a3ed25c3b022768a7f0d46058faa5e4e566cd9e1b4cadd238016a6909b98fee1",
       "dimensions_mm": [
         48,
         76.6556,
-        36.0419
+        32.7
       ],
-      "triangles": 10472,
+      "triangles": 10688,
       "requirements": {
         "outlet_angle_degrees": 35,
         "outlet_axis_native": [
           0,
-          0.573576,
+          -0.573576,
           -0.819152
         ],
         "cutaway_parts": [
@@ -419,14 +419,42 @@
             "A2",
             "B2"
           ]
-        }
+        },
+        "plug_normal_gltf": [
+          0,
+          0,
+          -1
+        ],
+        "front_normal_gltf": [
+          0,
+          0,
+          1
+        ],
+        "outlet_axis_gltf": [
+          0,
+          -0.819152,
+          0.573576
+        ],
+        "plug_mount_back_y_native_mm": 11,
+        "plug_tip_y_native_mm": 16.4,
+        "rear_lower_clearance_relief_mm": 1.85,
+        "outlet_anchor_local_axis_gltf": [
+          0,
+          1,
+          0
+        ],
+        "plug_anchor_local_forward_axis_gltf": [
+          0,
+          0,
+          1
+        ]
       },
       "nodes": {
         "case_side_-1": {
           "pivot_mm": [
             -22.5,
             43.6556,
-            -2.87906
+            1.65
           ],
           "type": "MESH",
           "parent": "pb-connector",
@@ -443,7 +471,7 @@
           "local_translation_m": [
             -0.02250000089406967,
             0.043655600398778915,
-            -0.0028790608048439026
+            0.001650000922381878
           ],
           "local_rotation_xyzw": [
             0,
@@ -456,7 +484,7 @@
           "pivot_mm": [
             22.5,
             43.6556,
-            -2.87906
+            1.65
           ],
           "type": "MESH",
           "parent": "pb-connector",
@@ -473,7 +501,7 @@
           "local_translation_m": [
             0.02250000089406967,
             0.043655600398778915,
-            -0.0028790608048439026
+            0.001650000922381878
           ],
           "local_rotation_xyzw": [
             0,
@@ -486,7 +514,7 @@
           "pivot_mm": [
             0,
             39.6556,
-            -0.57906
+            3.95
           ],
           "type": "MESH",
           "parent": "pb-connector",
@@ -499,11 +527,11 @@
             49,
             1.5
           ],
-          "gltf_node_index": 130,
+          "gltf_node_index": 132,
           "local_translation_m": [
             0,
             0.03965559974312782,
-            -0.0005790606373921037
+            0.003950001206248999
           ],
           "local_rotation_xyzw": [
             0,
@@ -516,16 +544,16 @@
           "pivot_mm": [
             0,
             37.6556,
-            8.62094
+            13.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
-          "children": 15,
-          "gltf_node_index": 49,
+          "children": 16,
+          "gltf_node_index": 51,
           "local_translation_m": [
             0,
             0.03765559941530228,
-            0.008620940148830414
+            0.013150001876056194
           ],
           "local_rotation_xyzw": [
             0,
@@ -538,7 +566,7 @@
           "pivot_mm": [
             -12,
             6.0545,
-            -11.40161
+            5.17255
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
@@ -547,20 +575,20 @@
           "local_translation_m": [
             -0.012000000104308128,
             0.006054502911865711,
-            -0.011401613242924213
+            0.005172553472220898
           ],
           "local_rotation_xyzw": [
+            0.9537169337272644,
             0,
-            -0.3007057309150696,
-            0.9537169933319092,
-            1.3144266119979875e-8
+            0,
+            0.30070582032203674
           ]
         },
         "strain_relief_IN": {
           "pivot_mm": [
             0,
             8.6556,
-            -2.37906
+            2.15
           ],
           "type": "MESH",
           "parent": "pb-connector",
@@ -573,11 +601,11 @@
             9.324,
             11.288
           ],
-          "gltf_node_index": 84,
+          "gltf_node_index": 86,
           "local_translation_m": [
             0,
             0.008655599318444729,
-            -0.002379060722887516
+            0.0021500010043382645
           ],
           "local_rotation_xyzw": [
             0,
@@ -590,7 +618,7 @@
           "pivot_mm": [
             12,
             6.0545,
-            -11.40161
+            5.17255
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
@@ -599,20 +627,20 @@
           "local_translation_m": [
             0.012000000104308128,
             0.006054502911865711,
-            -0.011401613242924213
+            0.005172553472220898
           ],
           "local_rotation_xyzw": [
+            0.9537169337272644,
             0,
-            -0.3007057309150696,
-            0.9537169933319092,
-            1.3144266119979875e-8
+            0,
+            0.30070582032203674
           ]
         },
         "strain_relief_OUT": {
           "pivot_mm": [
             0,
             8.6556,
-            -2.37906
+            2.15
           ],
           "type": "MESH",
           "parent": "pb-connector",
@@ -625,11 +653,11 @@
             9.324,
             11.288
           ],
-          "gltf_node_index": 85,
+          "gltf_node_index": 87,
           "local_translation_m": [
             0,
             0.008655599318444729,
-            -0.002379060722887516
+            0.0021500010043382645
           ],
           "local_rotation_xyzw": [
             0,
@@ -642,7 +670,7 @@
           "pivot_mm": [
             0,
             63.6556,
-            15.92094
+            -14.25
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
@@ -651,29 +679,29 @@
           "local_translation_m": [
             0,
             0.06365559995174408,
-            0.015920940786600113
+            -0.014249999076128006
           ],
           "local_rotation_xyzw": [
             0,
+            -1,
             0,
-            0,
-            1
+            4.371138828673793e-8
           ]
         },
         "term_switch": {
           "pivot_mm": [
             -4.5,
             72.7556,
-            9.92094
+            14.45
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 4,
-          "gltf_node_index": 103,
+          "gltf_node_index": 105,
           "local_translation_m": [
             -0.004500000271946192,
             0.0727556049823761,
-            0.009920939803123474
+            0.014450001530349255
           ],
           "local_rotation_xyzw": [
             0,
@@ -686,16 +714,16 @@
           "pivot_mm": [
             -17,
             24.6556,
-            2.62094
+            7.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 5,
-          "gltf_node_index": 111,
+          "gltf_node_index": 113,
           "local_translation_m": [
             -0.017000000923871994,
             0.024655599147081375,
-            0.0026209396310150623
+            0.007150001358240843
           ],
           "local_rotation_xyzw": [
             0,
@@ -708,12 +736,12 @@
           "pivot_mm": [
             -17,
             23.5556,
-            5.62094
+            10.15
           ],
           "type": "EMPTY",
           "parent": "terminal_A1",
           "children": 0,
-          "gltf_node_index": 110,
+          "gltf_node_index": 112,
           "local_translation_m": [
             0,
             -0.0010999999940395355,
@@ -730,16 +758,16 @@
           "pivot_mm": [
             -17,
             34.6556,
-            2.62094
+            7.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 5,
-          "gltf_node_index": 123,
+          "gltf_node_index": 125,
           "local_translation_m": [
             -0.017000000923871994,
             0.034655600786209106,
-            0.0026209396310150623
+            0.007150001358240843
           ],
           "local_rotation_xyzw": [
             0,
@@ -752,12 +780,12 @@
           "pivot_mm": [
             -17,
             33.5556,
-            5.62094
+            10.15
           ],
           "type": "EMPTY",
           "parent": "terminal_B1",
           "children": 0,
-          "gltf_node_index": 118,
+          "gltf_node_index": 120,
           "local_translation_m": [
             0,
             -0.0010999999940395355,
@@ -774,16 +802,16 @@
           "pivot_mm": [
             17,
             24.6556,
-            2.62094
+            7.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 5,
-          "gltf_node_index": 117,
+          "gltf_node_index": 119,
           "local_translation_m": [
             0.017000000923871994,
             0.024655599147081375,
-            0.0026209396310150623
+            0.007150001358240843
           ],
           "local_rotation_xyzw": [
             0,
@@ -796,12 +824,12 @@
           "pivot_mm": [
             17,
             23.5556,
-            5.62094
+            10.15
           ],
           "type": "EMPTY",
           "parent": "terminal_A2",
           "children": 0,
-          "gltf_node_index": 116,
+          "gltf_node_index": 118,
           "local_translation_m": [
             0,
             -0.0010999999940395355,
@@ -818,16 +846,16 @@
           "pivot_mm": [
             17,
             34.6556,
-            2.62094
+            7.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 5,
-          "gltf_node_index": 129,
+          "gltf_node_index": 131,
           "local_translation_m": [
             0.017000000923871994,
             0.034655600786209106,
-            0.0026209396310150623
+            0.007150001358240843
           ],
           "local_rotation_xyzw": [
             0,
@@ -840,12 +868,12 @@
           "pivot_mm": [
             17,
             33.5556,
-            5.62094
+            10.15
           ],
           "type": "EMPTY",
           "parent": "terminal_B2",
           "children": 0,
-          "gltf_node_index": 124,
+          "gltf_node_index": 126,
           "local_translation_m": [
             0,
             -0.0010999999940395355,
@@ -862,16 +890,16 @@
           "pivot_mm": [
             0,
             29.6556,
-            2.67094
+            7.2
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 2,
-          "gltf_node_index": 90,
+          "gltf_node_index": 92,
           "local_translation_m": [
             0,
             0.02965560182929039,
-            0.0026709395460784435
+            0.007200001273304224
           ],
           "local_rotation_xyzw": [
             0,
@@ -884,16 +912,16 @@
           "pivot_mm": [
             -12.6,
             52.1556,
-            2.17094
+            6.7
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 6,
-          "gltf_node_index": 82,
+          "gltf_node_index": 84,
           "local_translation_m": [
             -0.012600000947713852,
             0.05215560272336006,
-            0.002170939464122057
+            0.0067000011913478374
           ],
           "local_rotation_xyzw": [
             0,
@@ -906,16 +934,16 @@
           "pivot_mm": [
             0,
             52.1556,
-            2.17094
+            6.7
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 6,
-          "gltf_node_index": 66,
+          "gltf_node_index": 68,
           "local_translation_m": [
             0,
             0.05215560272336006,
-            0.002170939464122057
+            0.0067000011913478374
           ],
           "local_rotation_xyzw": [
             0,
@@ -928,16 +956,16 @@
           "pivot_mm": [
             12.6,
             52.1556,
-            2.17094
+            6.7
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 6,
-          "gltf_node_index": 74,
+          "gltf_node_index": 76,
           "local_translation_m": [
             0.012600000947713852,
             0.05215560272336006,
-            0.002170939464122057
+            0.0067000011913478374
           ],
           "local_rotation_xyzw": [
             0,
@@ -950,16 +978,16 @@
           "pivot_mm": [
             4.5,
             44.6556,
-            5.62094
+            10.15
           ],
           "type": "EMPTY",
           "parent": "pb-connector",
           "children": 2,
-          "gltf_node_index": 93,
+          "gltf_node_index": 95,
           "local_translation_m": [
             0.004500000271946192,
             0.04465560242533684,
-            0.005620939657092094
+            0.010150001384317875
           ],
           "local_rotation_xyzw": [
             0,
@@ -975,7 +1003,9 @@
         "proof/pb-connector-cutaway-ON.jpg",
         "proof/pb-connector-outlets.jpg",
         "proof/pb-connector-pins.jpg",
+        "proof/pb-connector-plugged.jpg",
         "proof/pb-connector-proof.jpg",
+        "proof/pb-connector-side.jpg",
         "proof/pb-connector-switch-detail-OFF.jpg",
         "proof/pb-connector-switch-detail-ON.jpg"
       ],
@@ -985,12 +1015,12 @@
           "location_m": [
             0.09,
             0.0996556,
-            0.1176209
+            0.12215
           ],
           "target_m": [
             0,
             0.0396556,
-            -0.0013791
+            0.00315
           ],
           "ortho_scale_m": 0.099
         },
@@ -998,12 +1028,12 @@
           "location_m": [
             0,
             0.0546556,
-            0.1176209
+            0.12215
           ],
           "target_m": [
             0,
             0.0436556,
-            0.0066209
+            0.01115
           ],
           "ortho_scale_m": 0.077
         },
@@ -1011,12 +1041,12 @@
           "location_m": [
             0.04,
             0.0736556,
-            0.1156209
+            0.12015
           ],
           "target_m": [
             0,
             0.0406556,
-            0.0016209
+            0.00615
           ],
           "ortho_scale_m": 0.07
         },
@@ -1024,46 +1054,46 @@
           "location_m": [
             -0.04,
             0.0736556,
-            0.1156209
+            0.12015
           ],
           "target_m": [
             0,
             0.0406556,
-            0.0016209
+            0.00615
           ],
           "ortho_scale_m": 0.07
         },
         {
           "location_m": [
-            0.014,
+            -0.014,
             0.0946556,
-            0.0956209
+            -0.09585
           ],
           "target_m": [
             0,
             0.0636556,
-            0.0146209
+            -0.01425
           ],
           "ortho_scale_m": 0.047
         }
       ],
       "qa": {
         "reimport": true,
-        "triangles": 10472,
+        "triangles": 10688,
         "dimensions_mm": [
           48,
           76.6556,
-          36.0419
+          32.7
         ],
         "min_mm": [
           -24,
           0,
-          18.0209
+          16.35
         ],
         "max_mm": [
           24,
           76.6556,
-          -18.0209
+          -16.35
         ],
         "origin_bottom_center": true,
         "missing_nodes": [],
@@ -1093,11 +1123,117 @@
         "angle_deg": 35,
         "specific_pass": true,
         "pass": true,
+        "mailbox_213": {
+          "plug_normal_gltf": [
+            -1e-7,
+            0,
+            -1
+          ],
+          "plug_tip_mm": [
+            0,
+            63.6556,
+            -14.25
+          ],
+          "pin_count": 9,
+          "back_shell_mount_gap_mm": -0.000001,
+          "outlet_normals_gltf": [
+            [
+              0,
+              -0.8191521,
+              0.5735765
+            ],
+            [
+              0,
+              -0.8191521,
+              0.5735765
+            ]
+          ],
+          "outlet_angles_from_down_deg": [
+            35,
+            35
+          ],
+          "front_positions_m": {
+            "term_switch": [
+              -0.0045,
+              0.0727556,
+              0.01445
+            ],
+            "switch_OFF": [
+              -0.015,
+              0.0727556,
+              0.01435
+            ],
+            "switch_ON": [
+              0.015,
+              0.0727556,
+              0.01435
+            ],
+            "lid_recess": [
+              0,
+              0.0376556,
+              0.01525
+            ],
+            "lid_title": [
+              0,
+              0.0476556,
+              0.01585
+            ],
+            "entry_label_IN": [
+              -0.012,
+              0.0226556,
+              0.01585
+            ],
+            "entry_label_OUT": [
+              0.012,
+              0.0226556,
+              0.01585
+            ],
+            "termination_pcb": [
+              0,
+              0.0396556,
+              0.00395
+            ]
+          },
+          "protected": {
+            "protected_nodes": 111,
+            "missing": [],
+            "changed": [],
+            "max_component_delta": 9.313225746154785e-10,
+            "pass_": true
+          },
+          "orientation_pass": true,
+          "mating": {
+            "root_rotation_deg": 0,
+            "translation_gltf_m": [
+              0,
+              -0.0216556,
+              0.09614
+            ],
+            "port_normal_gltf": [
+              0,
+              0,
+              1
+            ],
+            "anchor_error_mm": 0,
+            "body_clearance_from_port_plane_mm": 5.400002,
+            "candidate_mesh_pairs": 8,
+            "intersecting_mesh_pairs": [],
+            "front_label_distance_mm": {
+              "switch_OFF": 28.6,
+              "switch_ON": 28.6,
+              "lid_title": 30.1,
+              "entry_label_IN": 30.1,
+              "entry_label_OUT": 30.1
+            },
+            "pass": true
+          },
+          "pass": true
+        },
         "missing_required_nodes": [],
         "embedded_textures": true,
-        "glb_counted_instance_triangles": 10472,
-        "gltf_mesh_count": 122,
-        "gltf_node_count": 141,
+        "glb_counted_instance_triangles": 10688,
+        "gltf_mesh_count": 124,
+        "gltf_node_count": 143,
         "embedded_cameras_lights_animations": false,
         "gltf_validator": {
           "errors": 0,
@@ -5717,7 +5853,42 @@
     "smaller_male_shell_envelope": true,
     "plug_mating_anchor": "a_plug_tip",
     "female_anchor": "port_dp",
-    "align": "Both anchors front +Z. Face them toward each other by a 180° +Y turn of the plug. Align anchors at socket entrance, then advance 2–3 mm along inward normal; illustrative fit, not tolerance-certified CAD."
+    "plug_normal_gltf": [
+      0,
+      0,
+      -1
+    ],
+    "female_normal_gltf": [
+      0,
+      0,
+      1
+    ],
+    "align": "Mailbox 213: both asset roots retain identity rotation. connector.position = drive.port_dp.worldPosition - connector.a_plug_tip.worldPosition (for untransformed connector root), with no extra insertion travel. Plug normal -Z faces socket normal +Z; front switch/labels remain +Z. Illustrative fit, not tolerance-certified CAD.",
+    "validation": {
+      "root_rotation_deg": 0,
+      "translation_gltf_m": [
+        0,
+        -0.0216556,
+        0.09614
+      ],
+      "port_normal_gltf": [
+        0,
+        0,
+        1
+      ],
+      "anchor_error_mm": 0,
+      "body_clearance_from_port_plane_mm": 5.400002,
+      "candidate_mesh_pairs": 8,
+      "intersecting_mesh_pairs": [],
+      "front_label_distance_mm": {
+        "switch_OFF": 28.6,
+        "switch_ON": 28.6,
+        "lid_title": 30.1,
+        "entry_label_IN": 30.1,
+        "entry_label_OUT": 30.1
+      },
+      "pass": true
+    }
   },
   "all_pass": true,
   "notes": [

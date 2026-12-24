@@ -60,8 +60,9 @@ def db9(n,x,y,z,parent=None,male=False):
     for s in [-1,1]:
         px=x+s*12.3
         if male:
-            cyl(n+'_screw_lock',(px,y+1.2,z),1.55,6.6,STEEL,g,(0,1,0),16);cyl(n+'_thumb_screw',(px,y+6.4,z),2.65,4.3,STEEL,g,(0,1,0),16)
-            box(n+'_screw_slot',(px,y+8.62,z),(3.7,.14,.5),EDGE,.045,g)
+            # Slim illustrative insertion shafts fit the existing socket's thread bores.
+            cyl(n+'_screw_lock',(px,y+1.2,z),.75,6.6,STEEL,g,(0,1,0),16);cyl(n+'_thumb_screw',(px,y+4.25,z),2.65,4.3,STEEL,g,(0,1,0),16)
+            box(n+'_screw_slot',(px,y+2.06,z),(3.7,.14,.5),EDGE,.045,g)
         else:
             ring(n+'_jackpost_'+str(s),px,y+.30,z,2.63,1.17,4.7,STEEL,g,6);ring(n+'_thread_'+str(s),px,y+.32,z,1.19,.84,3.9,ALU,g,16)
     return g
@@ -92,8 +93,11 @@ def cable():
     return [((140,-420,240),(0,0,4),1040),((25,-140,92),(0,0,4),305),((25,-95,60),(-28,0,4),170)]
 def connector():
     setup('pb-connector');g=h.R;w,d,H=48,24,68
-    # Thin, separate case surfaces around the PCB, front cover below male port.
-    box('connector_back',(0,9,35),(w,4,62),SHELL,1.5,g)
+    # Thin, separate case surfaces around the PCB; male plug is on the rear.
+    # Keep the mating shoulder flush at native y=11 around the D-sub. Recess
+    # only the lower rear wall by 1.85 mm to clear the drive's terminal dividers.
+    box('connector_back',(0,9,54),(w,4,24),SHELL,1.3,g)
+    box('connector_back_lower_relief',(0,7.15,23),(w,4,38.1),SHELL,1.1,g)
     for s in [-1,1]:req(box('case_side_'+str(s),(s*22.5,.5,35),(3,20.2,61),SHELL,1.2,g))
     box('connector_upper',(0,-1,64),(48,18,8),SHELL,1.3,g)
     box('connector_bottom_frame',(0,3,6),(48,13,8),SHELL,1.1,g)
@@ -101,6 +105,8 @@ def connector():
     lid=E('lid',(0,-11,29),g);box('lid_cover',(0,-11,28),(46,3.7,47),SHELL,1.3,lid)
     for s in [-1,1]:box('lid_top_shoulder',(s*20,-11,55.5),(7.9,3.7,9),SHELL,.9,lid)
     box('lid_top_bridge',(0,-11,60.2),(46,3.7,1.8),SHELL,.35,lid)
+    # The old front-facing D-sub aperture is closed, without changing lid/switch/labels.
+    box('lid_top_infill',(0,-11,55.45),(32.2,3.7,7.9),SHELL,.6,lid)
     box('lid_recess',(0,-13.1,29),(42,1,36),FRONT,1,lid)
     label('lid_title','PROFIBUS DP',(0,-13.7,39),4.1,lid)
     label('lid_subtitle','RS-485',(0,-13.7,34),3.0,lid)
@@ -108,8 +114,8 @@ def connector():
         label('entry_label_'+t,t,(s*12,-13.7,14),4.6,lid)
         label('entry_term_print_'+t,'A1 / B1' if s<0 else 'A2 / B2',(s*12,-13.7,9.5),2.35,lid)
         h.screw('lid_screw_'+t,(s*19,-13.35,46),1.3,lid)
-    # Cable ports angle EXACTLY 35 degrees from downward vertical, away from face.
-    v=V((0,sin(math.radians(35)),-cos(math.radians(35))))
+    # 35 degrees downward and toward the technician (+Z glTF / -Y Blender).
+    v=V((0,-sin(math.radians(35)),-cos(math.radians(35))))
     for s,t in [(-1,'IN'),(1,'OUT')]:
         pp=V((s*12,3,6));end=pp+v*10.5;rod('angled_outlet_'+t,pp,end,5.7,SHELL,g,32)
         # Ring geometry on axis: hollow cable entrance, not a solid cylinder.
@@ -120,7 +126,11 @@ def connector():
         for k in range(N):
             j=(k+1)%N;ff.extend([(k,j,N+j,N+k),(2*N+k,3*N+k,3*N+j,2*N+j),(k,2*N+k,2*N+j,j),(N+k,N+j,3*N+j,3*N+k)])
         req(mesh('strain_relief_'+t,vv,ff,EDGE,g,smooth=True))
-    db9('a_plug_tip',0,-18.3,55,g,True)
+    # Build face in the helper's forward direction, rotate the complete keyed plug
+    # through 180 degrees about Blender +Z, then seat its flange at rear y=+11 mm.
+    # The plane of the tip is rear y=+16.4 mm; shell depth 5.4 mm.
+    plug=db9('a_plug_tip',0,-16.4,55,g,True)
+    plug.rotation_mode='XYZ';plug.rotation_euler[2]=pi;plug.location.y=.0164
     # Switch visible with lid either present or hidden.
     box('switch_recess',(0,-11.2,64.1),(22,1.2,5.3),EDGE,.6,g)
     label('switch_OFF','OFF',(-15,-12.2,64.1),3.3,g,BLACK);label('switch_ON','ON',(15,-12.2,64.1),3.5,g,BLACK)
@@ -166,7 +176,8 @@ def connector():
     # The powered ladder is always connected to +5/GND; the taps connect to bus only ON.
     for x,n in [(-18.9,'VP_6'),(18.9,'DGND_5')]:tube('supply_trace_'+n,[(x,ty,43.5),(x,ty,50),(x*.55,ty,53)],.38,TRACE,g,sides=8)
     h.SPECS.update(outlet_angle_degrees=35,outlet_axis_native=[0,round(v.y,6),round(v.z,6)],cutaway_parts=['lid'],pin_count=9,plug_gender='male',pin_assignments={'3':'B red','8':'A green','6':'+5 V','5':'GND'},termination_network='+5V -- 390 ohm -- B -- 220 ohm -- A -- 390 ohm -- GND',switch={'default':'OFF','term_switch_local_translation_on_m':[.009,0,0],'sw_contact_out_local_translation_on_m':[0,.0045,.0015],'sw_contact_term_local_translation_on_m':[-.0045,0,-.00325],'OFF':'OUT A/B bridges touching; termination tap bridges parked beside pads','ON':'OUT A/B bridges move up 4.5 mm and forward 1.5 mm to reveal open pads; termination tap bridges slide left 4.5 mm and back 3.25 mm into contact','animation_note':'Apply all 3 translations together; return to exported transforms for OFF. Exaggerated mechanical movement educational; not vendor PCB layout.'},terminal_anchors=['a_A1','a_B1','a_A2','a_B2'],entry_mapping={'IN':['A1','B1'],'OUT':['A2','B2']})
-    return [((90,-120,91),(0,-1,31),99),((0,-120,46),(0,-9,35),77),((40,-118,65),(0,-4,32),70),((-40,-118,65),(0,-4,32),70),((14,-98,86),(0,-17,55),47)]
+    h.SPECS.update(plug_normal_gltf=[0,0,-1],front_normal_gltf=[0,0,1],outlet_axis_gltf=[0,round(v.z,6),round(-v.y,6)],plug_mount_back_y_native_mm=11.0,plug_tip_y_native_mm=16.4,rear_lower_clearance_relief_mm=1.85)
+    return [((90,-120,91),(0,-1,31),99),((0,-120,46),(0,-9,35),77),((40,-118,65),(0,-4,32),70),((-40,-118,65),(0,-4,32),70),((-14,98,86),(0,16.4,55),47)]
 
 def dial(n,x,y,z,parent):
     # Knob's local pivot at exact centre, printed surrounding non-rotating 0–9 scale.
