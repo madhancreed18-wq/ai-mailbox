@@ -89,4 +89,4 @@ window.SHOTS35=function(){const K=(t,v,f,d)=>[t,...v[0],...v[1],f||34,d||1.4];co
  const cap=[[15.4,18.4,'Bus fault — drives 4 & 5',Rd],[43.8,47.9,'Data = B − A',Y],[48.6,54.5,'Noise hits both wires → B − A unchanged',G],[118.8,121.2,'Cyclic data exchange',G],
   [156.5,160.8,'Watchdog → outputs safe',Y],[199.3,204.5,'Reflection → data mixed',Rd],[223,228.4,'Termination: both ends ON, middle OFF',Y],[230.9,236.4,'Switch ON → OUT cable cut',Rd]];
  const all={cam,state:L1,cap};const seg=(t0,t1)=>Object.assign({},all,{t0,t1});
- const S={};const cuts=[0,23.69,54.86,68.44,107.28,121.33,151.16,182.52,204.67,236.55,272.33,315.2];for(let i=0;i<cuts.length-1;i++)S['s'+i]=seg(cuts[i],cuts[i+1]);S.test=seg(0,315.2);return S};
+ const S={};const cuts=[0,23.69,54.86,68.44,107.28,121.33,151.16,182.52,204.67,236.55,272.33,311.2].map(c=>Math.round(c*30)/30);for(let i=0;i<cuts.length-1;i++)S['s'+i]=seg(cuts[i],cuts[i+1]);S.test=seg(0,311.2);return S};
