@@ -1,0 +1,63 @@
+Oru packaging line. Oru PLC, aaru remote I/O, naalu drive. Ellaam oru Ethernet switch-la connect aagi, maasakkanakkaa nalla odudhu.
+
+Pudhusaa rendu drive-um, oru camera-vum serththaanga. Adhukku apram dhaan prachanai. Sila neram, oru remote I/O-la connection fault varudhu. Line nikkudhu. Konja neraththula thaanaagave sari aagidudhu. HMI-yum slow-aa irukku.
+
+Cable maaththi paathaanga. Switch port maaththi paathaanga. IP address ellaam correct. Aanaalum fault varudhu.
+
+EtherNet/IP-la irukkura IP, Internet Protocol illa. Industrial Protocol. Ethernet cable, switch, IP address ellaam, office network-la irukkura adhe dhaan. Aanaa adhu mela, PLC-um device-um pesura mozhi C I P. Common Industrial Protocol.
+
+Cable sadharana Ethernet cable dhaan. RJ45 connector, ulla naalu pair wire. Factory-la shield irukkura cable, illa M12 connector use pannuvaanga. Vibration, noise irukkura edaththula idhu dhaan nilaikkum.
+
+Ovvoru device-kkum oru IP address venum. Remote I/O adapter mela moonu rotary switch irukkum. Adhula set panra number dhaan, address-oda kadaisi number. Udhaaranama one-nine-two dot one-six-eight dot one dot twenty. Illana BOOTP, DHCP server vechchu address kudukkalaam. Rendu device-kku ore address irundhaa, rendume communication-la vilagidum.
+
+PLC-ku scanner-nu peru. Drive, remote I/O ellaam adapter. Studio 5000-la oru device-ai serkka, adhoda E D S file venum. Andha file-la, device evvalavu data anuppum, evvalavu vaangum, enna parameter ellaam irukkum-nu irukkum.
+
+PLC on aanadhum, ovvoru adapter-kkum Forward Open-nu oru request anuppum. Idhu connection open panra request. Evvalavu byte, evvalavu neraththukku oru thadavai anuppanum-nu ellaam adhulaye irukkum. Adapter okay sonna dhaan, data odum.
+
+EtherNet/IP-la rendu vidha message irukku.
+
+Muthal vagai, explicit message. Idhu kelvi-badhil maadhiri. PLC oru parameter-ai padikkanum, illa maaththanum-naa request anuppum. Device badhil sollum. Idhu TCP port four four eight one eight-la poagum. Avasaram illaadha data-kku idhu podhum.
+
+Rendaavadhu vagai, implicit message. Idhu dhaan I/O data. Sensor input, motor speed, start command ellaam idhula dhaan poagum. Yaarum kekkaama, set panna neraththukku oru thadavai, thaanaagave anuppikitte irukkum. Idhu UDP port two two two two-la poagum.
+
+Andha neraththukku R P I-nu peru. Requested Packet Interval. R P I ten millisecond-naa, PLC ovvoru ten millisecond-kkum output anuppum. Adapter-um ovvoru ten millisecond-kkum input anuppum.
+
+Connection-ku oru timeout-um irukku. R P I-ai timeout multiplier-aala perukkuna neram. Andha neraththukkulla oru packet-um varalaina, connection fault. Studio 5000-la andha module mela manjal triangle varum. Output enna aaganum-nu, module configuration-la set panni vechchadhu dhaan nadakkum.
+
+Adapter anuppura input data-va, pala PLC vaangalaam. Idhukku producer, consumer model-nu peru. Adhukku multicast use pannuvaanga. Oru packet, group-la irukkura ellaarukkum poagum.
+
+Aanaa unmanaged switch-kku andha group theriyaadhu. Adhu multicast packet-ai, ovvoru port-kkum anuppidum. Camera, HMI, laptop, ellaa port-kkum. Device kooda kooda, ovvoru port-la-um traffic koodikitte poagum.
+
+Managed switch-la IGMP snooping on-la irundhaa, andha packet kekkura port-kku mattum dhaan poagum. Illana Studio 5000-la connection-ai unicast-aa maaththalaam. Appo input data, andha PLC-kku mattum dhaan poagum.
+
+Ippo andha packaging line.
+
+Ellaa remote I/O-vum, multicast connection-la, ten millisecond R P I-la odudhu. Switch unmanaged. Pudhu rendu drive vandhadhum, multicast traffic innum koodiduchu. Camera-vum adhe switch-la video anuppudhu.
+
+Switch-oda buffer niraiyudhu. Sila packet drop aagudhu. Oru remote I/O-oda packet, timeout neraththukkulla PLC-kku varala. Connection fault. Line nikkudhu. PLC thirumba Forward Open anuppi, connection-ai open pannudhu. Adhanaala dhaan thaanaagave sari aagudhu.
+
+Fix pannadhu rendu vishayam. I/O connection ellaam unicast-aa maaththunaanga. Camera-vai thani network-ku maaththunaanga. Adhukku apram line nalla odudhu.
+
+Summary.
+
+EtherNet/IP-la IP-naa Industrial Protocol. Ulla pesura mozhi C I P.
+
+Ovvoru device-kkum IP address. Rotary switch, illa BOOTP, DHCP.
+
+PLC scanner, device adapter. Device-ai serkka E D S file.
+
+Forward Open-la connection open aagum.
+
+Explicit message kelvi-badhil, TCP. Implicit message I/O data, UDP, R P I neraththukku oru thadavai.
+
+Timeout-kkulla packet varalaina connection fault.
+
+Multicast traffic-ai control panna, unicast, illa IGMP snooping irukkura managed switch.
+
+Ungalukku oru problem.
+
+Oru machine-la, PLC-yum oru drive-um EtherNet/IP-la nalla odudhu. Aanaa maintenance team, adhe switch-la oru laptop connect pannumbodhu mattum, drive connection fault aagudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
