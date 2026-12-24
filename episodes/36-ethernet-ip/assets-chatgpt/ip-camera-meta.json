@@ -1,0 +1,636 @@
+{
+  "asset": "ip-camera",
+  "dimensions_mm": [
+    42.0,
+    50.0,
+    92.0
+  ],
+  "required_nodes": {
+    "camera_body": "node",
+    "m12_socket": "port",
+    "a_cable": "anchor",
+    "led_status": "led",
+    "a_mount": "anchor"
+  },
+  "nodes": {
+    "camera_body": {
+      "type": "EMPTY",
+      "parent": "ip-camera",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -5.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.023000002,
+        -0.005000003
+      ],
+      "required_kind": "node"
+    },
+    "a_mount": {
+      "type": "EMPTY",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        50.000001,
+        -15.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.026999999,
+        -0.010000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "camera_front": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        27.649999
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.032650001000000005
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "camera_housing": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -5.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "material_names": [
+        "shell"
+      ]
+    },
+    "camera_mount_lug": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        48.0,
+        -15.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.024999999,
+        -0.010000001
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "camera_screw_-17_41": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        -17.000001,
+        41.000001,
+        28.450001
+      ],
+      "local_translation_m": [
+        -0.017000001,
+        0.017999999,
+        0.033450004
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "camera_screw_-17_41_slot": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        -17.000001,
+        41.000001,
+        28.790001
+      ],
+      "local_translation_m": [
+        -0.017000001,
+        0.017999999,
+        0.033790004000000005
+      ],
+      "material_names": [
+        "inkdark"
+      ]
+    },
+    "camera_screw_-17_5": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        -17.000001,
+        5.000001,
+        28.450001
+      ],
+      "local_translation_m": [
+        -0.017000001,
+        -0.018000001,
+        0.033450004
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "camera_screw_-17_5_slot": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        -17.000001,
+        5.000001,
+        28.790001
+      ],
+      "local_translation_m": [
+        -0.017000001,
+        -0.018000001,
+        0.033790004000000005
+      ],
+      "material_names": [
+        "inkdark"
+      ]
+    },
+    "camera_screw_17_41": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        17.000001,
+        41.000001,
+        28.450001
+      ],
+      "local_translation_m": [
+        0.017000001,
+        0.017999999,
+        0.033450004
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "camera_screw_17_41_slot": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        17.000001,
+        41.000001,
+        28.790001
+      ],
+      "local_translation_m": [
+        0.017000001,
+        0.017999999,
+        0.033790004000000005
+      ],
+      "material_names": [
+        "inkdark"
+      ]
+    },
+    "camera_screw_17_5": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        17.000001,
+        5.000001,
+        28.450001
+      ],
+      "local_translation_m": [
+        0.017000001,
+        -0.018000001,
+        0.033450004
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "camera_screw_17_5_slot": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        17.000001,
+        5.000001,
+        28.790001
+      ],
+      "local_translation_m": [
+        0.017000001,
+        -0.018000001,
+        0.033790004000000005
+      ],
+      "material_names": [
+        "inkdark"
+      ]
+    },
+    "focus_knurl_0": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        33.0
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.038000003
+      ],
+      "material_names": [
+        "black"
+      ]
+    },
+    "focus_knurl_1": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        35.599999
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.040600002
+      ],
+      "material_names": [
+        "black"
+      ]
+    },
+    "focus_knurl_2": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        38.199998
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.043200001
+      ],
+      "material_names": [
+        "black"
+      ]
+    },
+    "focus_knurl_3": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        40.799998
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0458
+      ],
+      "material_names": [
+        "black"
+      ]
+    },
+    "focus_knurl_4": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        43.400001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.048400003
+      ],
+      "material_names": [
+        "black"
+      ]
+    },
+    "led_status": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        -13.0,
+        37.0,
+        -37.900005
+      ],
+      "local_translation_m": [
+        -0.013,
+        0.013999999,
+        -0.032900002
+      ],
+      "required_kind": "led",
+      "material_names": [
+        "led_status_independent"
+      ]
+    },
+    "lens_barrel": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        37.999999
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.043000000999999996
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "lens_mount": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        30.200001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.035200004
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "m12_socket": {
+      "type": "EMPTY",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -38.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.033
+      ],
+      "required_kind": "port"
+    },
+    "a_cable": {
+      "type": "EMPTY",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -38.100004
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.000100002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "socket_collar": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -42.000003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.004000001
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "socket_contact_1": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        1.449569,
+        24.44957,
+        -39.700005
+      ],
+      "local_translation_m": [
+        0.0014495690000000002,
+        0.001449568,
+        -0.0017000029999999998
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "socket_contact_2": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        -1.449569,
+        24.44957,
+        -39.700005
+      ],
+      "local_translation_m": [
+        -0.0014495690000000002,
+        0.001449568,
+        -0.0017000029999999998
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "socket_contact_3": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        -1.449569,
+        21.550432,
+        -39.700005
+      ],
+      "local_translation_m": [
+        -0.0014495690000000002,
+        -0.00144957,
+        -0.0017000029999999998
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "socket_contact_4": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        1.449569,
+        21.550432,
+        -39.700005
+      ],
+      "local_translation_m": [
+        0.0014495690000000002,
+        -0.00144957,
+        -0.0017000029999999998
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "socket_insert": {
+      "type": "MESH",
+      "parent": "m12_socket",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -38.600001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0005999989999999999
+      ],
+      "material_names": [
+        "dark"
+      ]
+    },
+    "optical_retainer": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        44.799998
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.049800001
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "outer_glass": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        44.400003
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.049400005
+      ],
+      "material_names": [
+        "lens"
+      ]
+    },
+    "rear_plate": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        23.000002,
+        -37.550002
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.032549999999999996
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "vision_label": {
+      "type": "MESH",
+      "parent": "camera_body",
+      "pivot_mm": [
+        0.0,
+        3.800001,
+        28.499998
+      ],
+      "local_translation_m": [
+        0.0,
+        -0.019200001,
+        0.033500000999999995
+      ],
+      "material_names": [
+        "white"
+      ]
+    }
+  },
+  "ports": {},
+  "requirements": {
+    "lens_facing_gltf": [
+      0,
+      0,
+      1
+    ],
+    "cable_exit": "rear M12 D-coded female",
+    "socket_anchor": "a_cable",
+    "socket_axis_gltf": [
+      0,
+      0,
+      1
+    ]
+  },
+  "camera_guides": [
+    {
+      "tag": "front",
+      "direction": [
+        0,
+        -1,
+        0.04
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "threequarter",
+      "direction": [
+        0.5,
+        -1,
+        0.3
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "rear",
+      "direction": [
+        0.28,
+        1,
+        0.23
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    }
+  ],
+  "source": "source/ip-camera.blend",
+  "mount_native_mm": [
+    0.0,
+    15.000003390014172,
+    50.00000074505806
+  ],
+  "sha256": "89ce72c176c05225ceb1b9d234781e65f1a74366eaa328bd2e855880a0154d01",
+  "size_bytes": 92872
+}

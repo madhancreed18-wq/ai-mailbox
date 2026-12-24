@@ -1,0 +1,224 @@
+{
+  "pass": true,
+  "count": 35,
+  "source": "Blender 4.3.2 Cycles reimported final GLBs, Intel OIDN render noise filtering",
+  "visual_review": {
+    "front_and_threequarter": "reviewed all nine assets; coherent generic hardware shapes, visible front details",
+    "rotary": "000 and 020 pointers readable; printed ring fixed",
+    "ports": "socket cavities and actual RJ45/M12 seated plug proof reviewed",
+    "cable": "four colored pairs, white partners and foil visible; fine stripe detail best viewed close up",
+    "panel": "empty and populated views reviewed; four existing drives mounted, two expansion slots empty; exact mounting verified numerically"
+  },
+  "proofs": {
+    "proof/eip-adapter-front.jpg": {
+      "size_bytes": 238816,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "f6e11509e730512255a98fc8081fa5e5a82c033e1658cdfe0b4d65a3683555a3"
+    },
+    "proof/eip-adapter-ports.jpg": {
+      "size_bytes": 119483,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "bddada018848281b3343c8e07e6e9d5fcf1990eb30421bd80fb905e2080c993e"
+    },
+    "proof/eip-adapter-rotary-020.jpg": {
+      "size_bytes": 168828,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "c93fba1da7e183fd91641b0b1cf4093661fe53beec8ca1cfc1e930416f48680c"
+    },
+    "proof/eip-adapter-rotary.jpg": {
+      "size_bytes": 168225,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "a59131481b984c3ff7ceb4c1b8299b2f24dee0bf8d6dc16f04440d447e829a4d"
+    },
+    "proof/eip-adapter-threequarter.jpg": {
+      "size_bytes": 178637,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "d6fba8817af3ab4ee8e901d9a428a2492e6727f1103a754d1069b6db7baf96fc"
+    },
+    "proof/eip-drive-front.jpg": {
+      "size_bytes": 140436,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "7525345736b89d83836ee179b3811abb183020461adf06cc093fdfc051f695ba"
+    },
+    "proof/eip-drive-port.jpg": {
+      "size_bytes": 115067,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "be4d08f56e2f577bcd5f16eab2dea04fd747301b4c95a1551682e832710bf242"
+    },
+    "proof/eip-drive-threequarter.jpg": {
+      "size_bytes": 125355,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "5c9f399ddc634a4e7cbdaf7cae31d4a3376f6416836028d5dac15841af8023a0"
+    },
+    "proof/eip-plc-front.jpg": {
+      "size_bytes": 169305,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "3860826db8d5d5dabf682cc5674252219b2842d727040ca82239dcce3fc4e466"
+    },
+    "proof/eip-plc-ports.jpg": {
+      "size_bytes": 135882,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "0d87a6e81c44b3ec88364bd05523a164cca84d06a27cdfff642b7f82a2873948"
+    },
+    "proof/eip-plc-threequarter.jpg": {
+      "size_bytes": 169261,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "5190a00930c4779e28491d88d582f48a713624c251dc79cf0d84fde44a1fe7a2"
+    },
+    "proof/eth-cable-cutaway.jpg": {
+      "size_bytes": 87220,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "ba7d181a0441aef8d30954fe0b489cef5d1d7bb49a73b059884e1ae40ab6d2fc"
+    },
+    "proof/eth-cable-front.jpg": {
+      "size_bytes": 67121,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "52fd62517967dbb9c23c3c203563f800a85765fcabf70754dbd48dee2aa29b42"
+    },
+    "proof/eth-cable-rj45-close.jpg": {
+      "size_bytes": 100452,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "81327702c9a101d4bb6de3acaa6d1c208d6adf37c54fe93d9d11c1c0b890f1c3"
+    },
+    "proof/eth-cable-threequarter.jpg": {
+      "size_bytes": 68671,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "a13bb464f926af1fb0541f4e11c3ddba9775c5313c4eaa3c4cdad0ae578d3f92"
+    },
+    "proof/ip-camera-front.jpg": {
+      "size_bytes": 184036,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "7a6aa2b72bc31032ffcb4a226807b8c287018832f5986d379761731307e55763"
+    },
+    "proof/ip-camera-m12-mated.jpg": {
+      "size_bytes": 111392,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "a3e6a7a21d0504bb6fa2709b634c393ee7ebf9e77bd7c3c881d9efacea943f9d"
+    },
+    "proof/ip-camera-rear.jpg": {
+      "size_bytes": 92513,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "e819e641013a0b66c0e0d667210e7b4ec4c6d827a357b9ef6721936b165ebeab"
+    },
+    "proof/ip-camera-threequarter.jpg": {
+      "size_bytes": 126135,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "86952ba5513192da66a605d7c67211a8de281cef46b01cd85eb069538927f473"
+    },
+    "proof/m12-plug-front.jpg": {
+      "size_bytes": 163289,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "920e698da5f7334561c470249f59e544e74eb314bb54e819712e82a763e2fcfe"
+    },
+    "proof/m12-plug-pin-close.jpg": {
+      "size_bytes": 166313,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "a5d0e79ad6582116b393cd1631457d90d43b406d0168c9f2d0953041c32bb9f8"
+    },
+    "proof/m12-plug-threequarter.jpg": {
+      "size_bytes": 140055,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "40e24a04dcb772fb43c88ee4a1d0f0370a7d98562683f908922e615c3bc218d8"
+    },
+    "proof/packaging-line-front.jpg": {
+      "size_bytes": 193665,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "adc584fab831cb0d97941ba4a015f556adfbd5f9508207c4c925ee19d82bcd40"
+    },
+    "proof/packaging-line-panel-populated.jpg": {
+      "size_bytes": 222791,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "007eb3a050ebffb8cfa56dbe8514b53f4dfde77ccf3a9acdf41bc36f4072cbd3"
+    },
+    "proof/packaging-line-panel-slots.jpg": {
+      "size_bytes": 199042,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "f82b2d1c1046826e2d55e4c08f2cca869250cb0e9067d59c417f8eedf4588643"
+    },
+    "proof/packaging-line-panel.jpg": {
+      "size_bytes": 218419,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "9e35c979cb37116348adff4a9f56a31b24e362ff9fed9940e8c99fd8a0d49e8e"
+    },
+    "proof/packaging-line-sealer.jpg": {
+      "size_bytes": 202697,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "389b3077ec71ec7acf9e5a9e46ccaa6c47c7d207b357f9095f64186a1a1f6af7"
+    },
+    "proof/packaging-line-threequarter.jpg": {
+      "size_bytes": 186832,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "cea45e2dfbe0a5bf60e10d78594b0b3b4e9d90b6cc33a67c885208cbd1132d88"
+    },
+    "proof/switch-managed-front.jpg": {
+      "size_bytes": 142387,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "97e4b9eeca30aa5625e7897197c7fde79b76d527a622108850344c466acef2e4"
+    },
+    "proof/switch-managed-ports.jpg": {
+      "size_bytes": 220100,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "8ab0cc6a452eb5a8a627b687625f258819eb6a6f997bc466d58062abd72034ab"
+    },
+    "proof/switch-managed-threequarter.jpg": {
+      "size_bytes": 188521,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "c0e71268a6be26e2f632a0777251432cfeb1adb1c4ccf80358d929686150af23"
+    },
+    "proof/switch-unmanaged-front.jpg": {
+      "size_bytes": 134943,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "cd76060dda0afcb4b24e7421fce0b3fdd9463b9588b6a4e352fd511c33e48aed"
+    },
+    "proof/switch-unmanaged-ports.jpg": {
+      "size_bytes": 187111,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "ff1b2dc93676bd2da639c04350a952210ef331ac528f3c0feab4275df38687e3"
+    },
+    "proof/switch-unmanaged-rj45-mated.jpg": {
+      "size_bytes": 177766,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "7ea7a4ee6d17ead9a29f30c8c9cf911ee512429c56268aaad6b2f1d050962648"
+    },
+    "proof/switch-unmanaged-threequarter.jpg": {
+      "size_bytes": 180830,
+      "width_px": 1920,
+      "height_px": 1080,
+      "sha256": "e3463a592bfecad28e79a4d7973c46943e8c9a5a9223c300fa3e6348408de09f"
+    }
+  }
+}

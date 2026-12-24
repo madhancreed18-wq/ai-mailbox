@@ -1,0 +1,2594 @@
+{
+  "asset": "eth-cable",
+  "dimensions_mm": [
+    13.792,
+    13.4,
+    431.0876
+  ],
+  "required_nodes": {
+    "rj45_plug": "node",
+    "a_plug_tip": "anchor",
+    "cable_segment": "node",
+    "jacket": "cutaway",
+    "foil_shield": "cutaway",
+    "pair_orange": "node",
+    "pair_green": "node",
+    "pair_blue": "node",
+    "pair_brown": "node",
+    "a_path": "node",
+    "path_000": "anchor",
+    "path_001": "anchor",
+    "path_002": "anchor",
+    "path_003": "anchor",
+    "path_004": "anchor",
+    "path_005": "anchor",
+    "path_006": "anchor",
+    "path_007": "anchor",
+    "path_008": "anchor",
+    "path_009": "anchor",
+    "path_010": "anchor",
+    "path_011": "anchor",
+    "path_012": "anchor",
+    "path_013": "anchor",
+    "path_014": "anchor",
+    "path_015": "anchor",
+    "path_016": "anchor",
+    "path_017": "anchor",
+    "path_018": "anchor",
+    "path_019": "anchor",
+    "path_020": "anchor",
+    "path_021": "anchor",
+    "path_022": "anchor",
+    "path_023": "anchor",
+    "path_024": "anchor",
+    "path_025": "anchor",
+    "path_026": "anchor",
+    "path_027": "anchor",
+    "path_028": "anchor",
+    "path_029": "anchor",
+    "path_030": "anchor",
+    "path_031": "anchor",
+    "path_032": "anchor",
+    "path_033": "anchor",
+    "path_034": "anchor",
+    "path_035": "anchor",
+    "path_036": "anchor",
+    "path_037": "anchor",
+    "path_038": "anchor",
+    "path_039": "anchor",
+    "path_040": "anchor",
+    "path_041": "anchor",
+    "path_042": "anchor",
+    "path_043": "anchor",
+    "path_044": "anchor",
+    "path_045": "anchor",
+    "path_046": "anchor",
+    "path_047": "anchor",
+    "path_048": "anchor",
+    "path_049": "anchor",
+    "path_050": "anchor",
+    "path_051": "anchor",
+    "path_052": "anchor",
+    "path_053": "anchor",
+    "path_054": "anchor",
+    "path_055": "anchor",
+    "path_056": "anchor",
+    "path_057": "anchor",
+    "path_058": "anchor",
+    "path_059": "anchor",
+    "path_060": "anchor",
+    "path_061": "anchor",
+    "path_062": "anchor",
+    "path_063": "anchor",
+    "path_064": "anchor",
+    "path_065": "anchor",
+    "path_066": "anchor",
+    "path_067": "anchor",
+    "path_068": "anchor",
+    "path_069": "anchor",
+    "path_070": "anchor",
+    "path_071": "anchor",
+    "path_072": "anchor",
+    "path_073": "anchor",
+    "path_074": "anchor",
+    "path_075": "anchor",
+    "path_076": "anchor",
+    "path_077": "anchor",
+    "path_078": "anchor",
+    "path_079": "anchor",
+    "path_080": "anchor",
+    "a_cable": "anchor"
+  },
+  "nodes": {
+    "cable_segment": {
+      "type": "EMPTY",
+      "parent": "eth-cable",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -184.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.00545,
+        -0.18454378800000001
+      ],
+      "required_kind": "node"
+    },
+    "a_cable": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        215.456247
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.400000036
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "a_path": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -184.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "required_kind": "node"
+    },
+    "path_000": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -184.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_001": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -179.543793
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0050000010000000004
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_002": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -174.543783
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.01
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_003": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -169.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.015000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_004": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -164.543793
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.020000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_005": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -159.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.025
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_006": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -154.543787
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.030000003
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_007": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -149.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.034999996000000005
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_008": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -144.543797
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.039999999
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_009": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -139.543787
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.045000002000000004
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_010": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -134.543791
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.049999997
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_011": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -129.543781
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.055
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_012": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -124.543786
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.060000002000000004
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_013": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -119.543791
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.064999998
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_014": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -114.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.07
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_015": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -109.543785
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.07500000300000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_016": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -104.543783
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.080000006
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_017": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -99.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.08500000099999999
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_018": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -94.543785
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.09000000400000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_019": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -89.54379
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.094999999
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_020": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -84.543779
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.100000009
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_021": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -79.543784
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.10500000400000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_022": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -74.543789
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.109999999
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_023": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -69.543779
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.11500001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_024": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -64.543784
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.120000005
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_025": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -59.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.125
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_026": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -54.543778
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.13000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_027": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -49.543783
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.13500000499999998
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_028": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -44.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.14000000099999999
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_029": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -39.543778
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.145000011
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_030": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -34.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.15000000600000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_031": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -29.543787
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.155000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_032": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -24.543777
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.160000011
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_033": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -19.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.165000007
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_034": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -14.543787
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.17000000199999998
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_035": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -9.543777
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.175000012
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_036": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -4.543781
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.18000000700000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_037": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        0.456214
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.185000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_038": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        5.456224
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.190000013
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_039": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        10.456219
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.195000008
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_040": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        15.456215
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.20000000299999998
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_041": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        20.456225
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.205000013
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_042": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        25.45622
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.21000000800000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_043": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        30.456215
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.215000004
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_044": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        35.456225
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.220000014
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_045": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        40.456221
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.225000009
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_046": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        45.456216
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.23000000399999998
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_047": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        50.456211
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.23499999900000001
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_048": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        55.456236
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.240000024
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_049": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        60.456231
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.24500002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_050": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        65.456241
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.25000003
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_051": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        70.456237
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.255000025
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_052": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        75.456232
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.26000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_053": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        80.456227
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.26500001500000003
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_054": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        85.456252
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.270000041
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_055": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        90.456247
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.275000036
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_056": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        95.456243
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.280000031
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_057": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        100.456238
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.285000026
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_058": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        105.456233
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.290000021
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_059": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        110.456228
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.295000017
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_060": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        115.456253
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.300000042
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_061": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        120.456249
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.305000037
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_062": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        125.456244
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.310000032
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_063": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        130.456239
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.315000027
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_064": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        135.456234
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.320000023
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_065": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        140.456229
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.325000018
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_066": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        145.456254
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.330000043
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_067": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        150.45625
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.335000038
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_068": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        155.456245
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.340000033
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_069": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        160.45624
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.345000029
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_070": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        165.456235
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.350000024
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_071": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        170.456231
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.355000019
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_072": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        175.456256
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.360000044
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_073": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        180.456251
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.365000039
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_074": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        185.456246
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.370000035
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_075": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        190.456241
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.37500003
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_076": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        195.456237
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.380000025
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_077": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        200.456232
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.38500002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_078": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        205.456257
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.390000045
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_079": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        210.456252
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.395000041
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "path_080": {
+      "type": "EMPTY",
+      "parent": "a_path",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        215.456247
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.400000036
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "foil_shield": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -184.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "required_kind": "cutaway"
+    },
+    "foil_far": {
+      "type": "MESH",
+      "parent": "foil_shield",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        108.456224
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.293000013
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "foil_near": {
+      "type": "MESH",
+      "parent": "foil_shield",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -130.543798
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.053999998
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "foil_peeled": {
+      "type": "MESH",
+      "parent": "foil_shield",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.031000001000000003
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "jacket": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -184.543788
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "required_kind": "cutaway"
+    },
+    "jacket_far": {
+      "type": "MESH",
+      "parent": "jacket",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        115.456253
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.300000042
+      ],
+      "material_names": [
+        "cable"
+      ]
+    },
+    "jacket_near": {
+      "type": "MESH",
+      "parent": "jacket",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -149.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.034999996000000005
+      ],
+      "material_names": [
+        "cable"
+      ]
+    },
+    "pair_blue": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -34.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.15000000600000002
+      ],
+      "required_kind": "node"
+    },
+    "wire_blue_solid": {
+      "type": "MESH",
+      "parent": "pair_blue",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "wire_blue"
+      ]
+    },
+    "wire_blue_white_stripe": {
+      "type": "MESH",
+      "parent": "pair_blue",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "white",
+        "wire_blue"
+      ]
+    },
+    "pair_brown": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -34.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.15000000600000002
+      ],
+      "required_kind": "node"
+    },
+    "wire_brown_solid": {
+      "type": "MESH",
+      "parent": "pair_brown",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "wire_brown"
+      ]
+    },
+    "wire_brown_white_stripe": {
+      "type": "MESH",
+      "parent": "pair_brown",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "white",
+        "wire_brown"
+      ]
+    },
+    "pair_green": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -34.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.15000000600000002
+      ],
+      "required_kind": "node"
+    },
+    "wire_green_solid": {
+      "type": "MESH",
+      "parent": "pair_green",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "wire_green"
+      ]
+    },
+    "wire_green_white_stripe": {
+      "type": "MESH",
+      "parent": "pair_green",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "white",
+        "wire_green"
+      ]
+    },
+    "pair_orange": {
+      "type": "EMPTY",
+      "parent": "cable_segment",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -34.543782
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.15000000600000002
+      ],
+      "required_kind": "node"
+    },
+    "wire_orange_solid": {
+      "type": "MESH",
+      "parent": "pair_orange",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "wire_orange"
+      ]
+    },
+    "wire_orange_white_stripe": {
+      "type": "MESH",
+      "parent": "pair_orange",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.18100000900000002
+      ],
+      "material_names": [
+        "white",
+        "wire_orange"
+      ]
+    },
+    "rj45_plug": {
+      "type": "EMPTY",
+      "parent": "eth-cable",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.00545,
+        -0.21554379199999998
+      ],
+      "required_kind": "node"
+    },
+    "a_plug_tip": {
+      "type": "EMPTY",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        1e-07,
+        -1e-07,
+        -1.0
+      ]
+    },
+    "boot_block": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -194.543794
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.021000001999999997
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "boot_rib_0": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -190.543786
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.025
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "boot_rib_1": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -188.793793
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.026750002
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "boot_rib_2": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -187.043786
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.028500002
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "boot_rib_3": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -185.293794
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.030250001999999998
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "boot_rib_4": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -183.543786
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.032000002
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "plug_contact_1": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        -3.64,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        -0.00364,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_2": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        -2.6,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        -0.0026,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_3": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        -1.56,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        -0.00156,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_4": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        -0.52,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        -0.0005200000000000001,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_5": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.52,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        0.0005200000000000001,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_6": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        1.56,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        0.00156,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_7": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        2.6,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        0.0026,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_contact_8": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        3.64,
+        9.77,
+        -211.743787
+      ],
+      "local_translation_m": [
+        0.00364,
+        0.00432,
+        0.0038
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "plug_floor": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        1.55,
+        -209.543794
+      ],
+      "local_translation_m": [
+        0.0,
+        -0.0039,
+        0.006
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_latch": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -215.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_latch_base": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        0.8,
+        -208.243787
+      ],
+      "local_translation_m": [
+        0.0,
+        -0.0046500000000000005,
+        0.0073000009999999995
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_tip_dielectric": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -214.493796
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0010500000000000002
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_tip_top_support": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        9.39,
+        -214.393795
+      ],
+      "local_translation_m": [
+        0.0,
+        0.00394,
+        0.00115
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_top_shell": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        9.05,
+        -208.543792
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0036,
+        0.007
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_wall_-1": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        -5.35,
+        5.45,
+        -209.543794
+      ],
+      "local_translation_m": [
+        -0.00535,
+        0.0,
+        0.006
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "plug_wall_1": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        5.35,
+        5.45,
+        -209.543794
+      ],
+      "local_translation_m": [
+        0.00535,
+        0.0,
+        0.006
+      ],
+      "material_names": [
+        "glass"
+      ]
+    },
+    "shielded_plug_shell": {
+      "type": "MESH",
+      "parent": "rj45_plug",
+      "pivot_mm": [
+        0.0,
+        5.45,
+        -199.543789
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.016000001
+      ],
+      "material_names": [
+        "silver"
+      ]
+    }
+  },
+  "ports": {},
+  "requirements": {
+    "cable_length_mm": 400,
+    "outer_diameter_mm": 7.3,
+    "pair_count": 4,
+    "wire_count": 8,
+    "striped_wire_count": 4,
+    "plug": "shielded male RJ45",
+    "mating_tip": "a_plug_tip",
+    "mating_tip_axis_gltf": [
+      0,
+      0,
+      -1
+    ],
+    "cutaway_parts": [
+      "jacket",
+      "foil_shield"
+    ],
+    "note": "Staged shield/jacket reveal, not an exact manufacturer wiring color order at contact blades."
+  },
+  "camera_guides": [
+    {
+      "tag": "front",
+      "direction": [
+        1,
+        -0.1,
+        0.2
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "threequarter",
+      "direction": [
+        1,
+        -0.3,
+        0.48
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "cutaway",
+      "direction": [
+        1,
+        -0.12,
+        0.46
+      ],
+      "target_native_mm": [
+        0.0,
+        56.54378,
+        5.45
+      ],
+      "frame_mm": [
+        152,
+        28
+      ]
+    },
+    {
+      "tag": "rj45-close",
+      "direction": [
+        1,
+        0.6,
+        0.52
+      ],
+      "target_native_mm": [
+        0.0,
+        201.54379,
+        5.45
+      ],
+      "frame_mm": [
+        46,
+        31
+      ]
+    }
+  ],
+  "source": "source/eth-cable.blend",
+  "sha256": "2a494cfcd85cec90ab5733c9f984c10726aaed3158f9dfcae4deaf814d959fa1",
+  "size_bytes": 1061392
+}

@@ -1,0 +1,38 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    42.0,
+    50.0,
+    92.0
+  ],
+  "triangles": 5499,
+  "origin_bottom_center": true,
+  "missing_nodes": [],
+  "led_count": 1,
+  "unique_led_materials": true,
+  "anchor_axes": {
+    "a_mount": [
+      0.0,
+      1.0,
+      -1.3e-07
+    ],
+    "a_cable": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "axes_mismatch": [],
+  "display_uv": {},
+  "no_animation_lights_cameras": true,
+  "common_pass": true,
+  "specific_pass": true,
+  "m12_mating": {
+    "anchor_error_mm": 0.0,
+    "axis_dot": 1.0,
+    "mesh_intersections": [],
+    "zero_rotation_deg": 0,
+    "broadphase": 23
+  },
+  "pass": true
+}

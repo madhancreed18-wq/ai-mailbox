@@ -1,0 +1,72 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    164.0,
+    144.1,
+    150.69
+  ],
+  "triangles": 18160,
+  "origin_bottom_center": true,
+  "missing_nodes": [],
+  "led_count": 26,
+  "unique_led_materials": true,
+  "anchor_axes": {
+    "a_mount": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_port_a1": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_port_a2": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ]
+  },
+  "axes_mismatch": [],
+  "display_uv": {
+    "disp": true
+  },
+  "no_animation_lights_cameras": true,
+  "common_pass": true,
+  "ports": {
+    "port_a1": {
+      "anchor": "a_port_a1",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 7.5e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "port_a2": {
+      "anchor": "a_port_a2",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 7.5e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    }
+  },
+  "specific_pass": true,
+  "pass": true
+}

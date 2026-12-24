@@ -1,0 +1,32 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    16.65,
+    16.65,
+    58.5
+  ],
+  "triangles": 7564,
+  "origin_bottom_center": true,
+  "missing_nodes": [],
+  "led_count": 0,
+  "unique_led_materials": true,
+  "anchor_axes": {
+    "a_cable": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_plug_tip": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "axes_mismatch": [],
+  "display_uv": {},
+  "no_animation_lights_cameras": true,
+  "common_pass": true,
+  "specific_pass": true,
+  "pin_count": 4,
+  "pass": true
+}

@@ -1,0 +1,212 @@
+{
+  "reimport": true,
+  "dimensions_mm": [
+    80.0,
+    148.29,
+    118.15
+  ],
+  "triangles": 24398,
+  "origin_bottom_center": true,
+  "missing_nodes": [],
+  "led_count": 20,
+  "unique_led_materials": true,
+  "anchor_axes": {
+    "a_mount": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_console_port": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p1": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p2": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p3": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p4": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p5": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p6": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p7": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ],
+    "a_p8": [
+      6e-08,
+      -6e-08,
+      -1.0
+    ]
+  },
+  "axes_mismatch": [],
+  "display_uv": {},
+  "no_animation_lights_cameras": true,
+  "common_pass": true,
+  "ports": {
+    "p1": {
+      "anchor": "a_p1",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p2": {
+      "anchor": "a_p2",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p3": {
+      "anchor": "a_p3",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p4": {
+      "anchor": "a_p4",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p5": {
+      "anchor": "a_p5",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 5.3e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p6": {
+      "anchor": "a_p6",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p7": {
+      "anchor": "a_p7",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "p8": {
+      "anchor": "a_p8",
+      "contacts": 8,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "seat_depth_error_mm": 1e-06,
+      "anchor_error_mm": 3.7e-06,
+      "zero_rotation_deg": 0,
+      "plug_axis_dot": 1.0,
+      "broadphase_pairs": 0,
+      "mesh_intersections": [],
+      "pass_": true
+    },
+    "console_port": {
+      "anchor": "a_console_port",
+      "contacts": 10,
+      "direction_gltf": [
+        6e-08,
+        -6e-08,
+        -1.0
+      ],
+      "pass_": true,
+      "notes": "Console only; not a data RJ45 mating target"
+    }
+  },
+  "specific_pass": true,
+  "pass": true
+}

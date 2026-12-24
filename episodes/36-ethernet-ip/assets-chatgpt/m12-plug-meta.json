@@ -1,0 +1,922 @@
+{
+  "asset": "m12-plug",
+  "dimensions_mm": [
+    16.65,
+    16.65,
+    58.5
+  ],
+  "required_nodes": {
+    "m12_connector": "node",
+    "a_plug_tip": "anchor",
+    "a_cable": "anchor"
+  },
+  "nodes": {
+    "m12_connector": {
+      "type": "EMPTY",
+      "parent": "m12-plug",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        10.25
+      ],
+      "local_translation_m": [
+        0.0,
+        0.008324999999999999,
+        0.01025
+      ],
+      "required_kind": "node"
+    },
+    "a_cable": {
+      "type": "EMPTY",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -29.250002
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.039500002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        1e-07,
+        -1e-07,
+        -1.0
+      ]
+    },
+    "a_plug_tip": {
+      "type": "EMPTY",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        29.250002
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.019000001000000002
+      ],
+      "required_kind": "anchor",
+      "axis_gltf": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "cable_stub": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -18.750001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.029000001
+      ],
+      "material_names": [
+        "cable"
+      ]
+    },
+    "coupling_nut": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        15.250001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.005
+      ],
+      "material_names": [
+        "silver"
+      ]
+    },
+    "d_key": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        11.325,
+        26.050001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.003,
+        0.015800001
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "d_pin_1": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        1.449569,
+        9.774569,
+        27.500002
+      ],
+      "local_translation_m": [
+        0.0014495690000000002,
+        0.0014495690000000002,
+        0.017250001
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "d_pin_2": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -1.449569,
+        9.774569,
+        27.500002
+      ],
+      "local_translation_m": [
+        -0.0014495690000000002,
+        0.0014495690000000002,
+        0.017250001
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "d_pin_3": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -1.449569,
+        6.875431,
+        27.500002
+      ],
+      "local_translation_m": [
+        -0.0014495690000000002,
+        -0.0014495690000000002,
+        0.017250001
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "d_pin_4": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        1.449569,
+        6.875431,
+        27.500002
+      ],
+      "local_translation_m": [
+        0.0014495690000000002,
+        -0.0014495690000000002,
+        0.017250001
+      ],
+      "material_names": [
+        "gold"
+      ]
+    },
+    "dielectric_insert": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        23.949999
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.013699999999999999
+      ],
+      "material_names": [
+        "dark"
+      ]
+    },
+    "dielectric_retainer": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        21.35
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.011100001
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "inner_carrier": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        15.250001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.005
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "knurl_0": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        8.0,
+        8.325,
+        13.05
+      ],
+      "local_translation_m": [
+        0.008,
+        0.0,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_1": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        7.727407,
+        10.395553,
+        13.05
+      ],
+      "local_translation_m": [
+        0.007727407,
+        0.0020705520000000002,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_10": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -6.928204,
+        12.325,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.006928204,
+        0.004,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_11": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -7.727407,
+        10.395553,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.007727407,
+        0.0020705520000000002,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_12": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -8.0,
+        8.325,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.008,
+        0.0,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_13": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -7.727407,
+        6.254448,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.007727407,
+        -0.0020705520000000002,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_14": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -6.928204,
+        4.325,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.006928204,
+        -0.004,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_15": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -5.656854,
+        2.668146,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.005656854,
+        -0.005656854,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_16": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -4.0,
+        1.396797,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.004,
+        -0.006928204,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_17": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -2.070552,
+        0.597593,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.0020705520000000002,
+        -0.007727407,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_18": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -0.0,
+        0.325,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.0,
+        -0.008,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_19": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        2.070552,
+        0.597593,
+        13.05
+      ],
+      "local_translation_m": [
+        0.0020705520000000002,
+        -0.007727407,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_2": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        6.928204,
+        12.325,
+        13.05
+      ],
+      "local_translation_m": [
+        0.006928204,
+        0.004,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_20": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        4.0,
+        1.396797,
+        13.05
+      ],
+      "local_translation_m": [
+        0.004,
+        -0.006928204,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_21": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        5.656854,
+        2.668146,
+        13.05
+      ],
+      "local_translation_m": [
+        0.005656854,
+        -0.005656854,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_22": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        6.928204,
+        4.325,
+        13.05
+      ],
+      "local_translation_m": [
+        0.006928204,
+        -0.004,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_23": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        7.727407,
+        6.254448,
+        13.05
+      ],
+      "local_translation_m": [
+        0.007727407,
+        -0.0020705520000000002,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_3": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        5.656854,
+        13.981855,
+        13.05
+      ],
+      "local_translation_m": [
+        0.005656854,
+        0.005656854,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_4": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        4.0,
+        15.253204,
+        13.05
+      ],
+      "local_translation_m": [
+        0.004,
+        0.006928204,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_5": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        2.070552,
+        16.052406,
+        13.05
+      ],
+      "local_translation_m": [
+        0.0020705520000000002,
+        0.007727407,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_6": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        16.325001,
+        13.05
+      ],
+      "local_translation_m": [
+        0.0,
+        0.008,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_7": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -2.070552,
+        16.052406,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.0020705520000000002,
+        0.007727407,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_8": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -4.0,
+        15.253204,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.004,
+        0.006928204,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "knurl_9": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        -5.656854,
+        13.981855,
+        13.05
+      ],
+      "local_translation_m": [
+        -0.005656854,
+        0.005656854,
+        0.0028
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "plug_body": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        5.25
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.005
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_0": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -1.75
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.012
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_1": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -3.350001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.013600001
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_2": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -4.95
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0152
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_3": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -6.549999
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.016799999
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_4": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -8.15
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.0184
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "relief_rib_5": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        -9.750001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        -0.020000001
+      ],
+      "material_names": [
+        "edge"
+      ]
+    },
+    "thread_ring_0": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        21.450002
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.011200001000000001
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "thread_ring_1": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        19.650001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0094
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "thread_ring_2": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        17.85
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0076
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "thread_ring_3": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        16.05
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.0058
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "thread_ring_4": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        14.250001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.004
+      ],
+      "material_names": [
+        "steel"
+      ]
+    },
+    "tip_shell": {
+      "type": "MESH",
+      "parent": "m12_connector",
+      "pivot_mm": [
+        0.0,
+        8.325,
+        23.250001
+      ],
+      "local_translation_m": [
+        0.0,
+        0.0,
+        0.013
+      ],
+      "material_names": [
+        "silver"
+      ]
+    }
+  },
+  "ports": {},
+  "requirements": {
+    "coding": "M12 D-coded male educational connector",
+    "pin_count": 4,
+    "thread_nominal_mm": 12,
+    "tip_axis_gltf": [
+      0,
+      0,
+      1
+    ]
+  },
+  "camera_guides": [
+    {
+      "tag": "front",
+      "direction": [
+        0,
+        -1,
+        0.08
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "threequarter",
+      "direction": [
+        0.55,
+        -1,
+        0.4
+      ],
+      "target_native_mm": null,
+      "frame_mm": null
+    },
+    {
+      "tag": "pin-close",
+      "direction": [
+        0.08,
+        -1,
+        0.06
+      ],
+      "target_native_mm": [
+        0.0,
+        -25.25,
+        8.325
+      ],
+      "frame_mm": [
+        22,
+        20
+      ]
+    }
+  ],
+  "source": "source/m12-plug.blend",
+  "sha256": "1873c4cd41f236dc2641305147c8afd03c4ca499f943a5150a548c911c047f43",
+  "size_bytes": 86356
+}

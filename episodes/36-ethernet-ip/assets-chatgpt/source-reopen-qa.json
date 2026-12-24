@@ -1,0 +1,65 @@
+{
+  "eip-adapter": {
+    "root_present": true,
+    "mesh_count": 279,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "eip-drive": {
+    "root_present": true,
+    "mesh_count": 131,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "eip-plc": {
+    "root_present": true,
+    "mesh_count": 250,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "eth-cable": {
+    "root_present": true,
+    "mesh_count": 36,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "ip-camera": {
+    "root_present": true,
+    "mesh_count": 29,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "m12-plug": {
+    "root_present": true,
+    "mesh_count": 47,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "packaging-line": {
+    "root_present": true,
+    "mesh_count": 1236,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "switch-managed": {
+    "root_present": true,
+    "mesh_count": 290,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  },
+  "switch-unmanaged": {
+    "root_present": true,
+    "mesh_count": 241,
+    "external_images": [],
+    "scene_count": 1,
+    "pass": true
+  }
+}
