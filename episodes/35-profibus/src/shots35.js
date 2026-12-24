@@ -40,8 +40,8 @@ window.SHOTS35=function(){const K=(t,v,f,d)=>[t,...v[0],...v[1],f||34,d||1.4];co
  st(143.69,{tia:{mode:'gsd',dialog:1},tiaFull:1});st(146.3,{tia:{mode:'gsd',dialog:1,installed:1},tiaFull:1});st(148.44,{tia:{mode:'gsd',catalog:1,gsdNew:1},tiaFull:1});
  /* watchdog */
  st(151.16,{bench:{pulses:allP(151.2,152.6,.7,1)}});
- st(152.35,{bench:{unplug:{k:'b3',t:153.0},labels:[[153.4,157.8,'no message …',Rd,'b3:led_bf:.035'],[154.4,157.8,'watchdog 100 ms ⏱',Y,'b3:led_bf:.06']]}});
- st(155.6,{bench:{unplug:{k:'b3',t:153.0},bad:['b3'],stop:['b3'],labels:[[155.6,160.9,'outputs OFF → motor stops',Y,'b3:led_bf:.035']]}});
+ st(152.35,{bench:{unplug:{k:'b3',t:153.0},labels:[[153.4,155.9,'no message …',Rd,'b3:led_bf:.035'],[154.3,155.9,'watchdog 100 ms ⏱',Y,'b3:led_bf:.06']]}});
+ st(155.9,{bench:{unplug:{k:'b3',t:153.0},bad:['b3'],labels:[[155.9,160.9,'communication fault',Rd,'b3:led_bf:.035'],[157.2,160.9,'→ fault response set in drive',Y,'b3:led_bf:.06']]}});
  /* speed */
  st(160.93,{table:1,bench:{pulses:allP(161,177,1.2,3)}});
  st(166.39,{table:1,bench:{labels:[[166.4,169.5,'1 bit = 83 ns',Y,'b4::.03']]}});
@@ -87,6 +87,6 @@ window.SHOTS35=function(){const K=(t,v,f,d)=>[t,...v[0],...v[1],f||34,d||1.4];co
   K(272.33,P.L_WIDE,44,C),K(273.41,P.C_CUT,32,C),K(277.95,P.B_TRAIN,36,C),K(281.9,P.B_WIDE,42,C),K(288.92,P.L_PANEL,44,C),
   K(293.06,P.L_WIDE,44,C),K(297.33,P.L_PANEL,44,C),K(304.07,P.L_WIDE,44,C),K(308.33,P.L_BOT,38,C),K(310,P.L_WIDE,44,3)];
  const cap=[[15.4,18.4,'Bus fault — drives 4 & 5',Rd],[43.8,47.9,'Data = B − A',Y],[48.6,54.5,'Noise hits both wires → B − A unchanged',G],[118.8,121.2,'Cyclic data exchange',G],
-  [156.5,160.8,'Watchdog → outputs safe',Y],[199.3,204.5,'Reflection → data mixed',Rd],[223,228.4,'Termination: both ends ON, middle OFF',Y],[230.9,236.4,'Switch ON → OUT cable cut',Rd]];
+  [158.6,160.8,'Watchdog → comm fault → drive response (not E-stop)',Y],[199.3,204.5,'Reflection → data mixed',Rd],[223,228.4,'Termination: both ends ON, middle OFF',Y],[230.9,236.4,'Switch ON → OUT cable cut',Rd]];
  const all={cam,state:L1,cap};const seg=(t0,t1)=>Object.assign({},all,{t0,t1});
  const S={};const cuts=[0,23.69,54.86,68.44,107.28,121.33,151.16,182.52,204.67,236.55,272.33,311.2].map(c=>Math.round(c*30)/30);for(let i=0;i<cuts.length-1;i++)S['s'+i]=seg(cuts[i],cuts[i+1]);S.test=seg(0,311.2);return S};

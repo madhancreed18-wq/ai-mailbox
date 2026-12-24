@@ -54,7 +54,7 @@ Slave check panni, sari-nu sonnaa dhaan, cyclic data exchange aarambikkum. Match
 
 Indha ident number, module list ellaam, device company kudukkura G S D file-la irukkum. TIA Portal-la adhai install panni dhaan device-ai serkkurom.
 
-Watchdog-um mukkiyam. Drive-kku master-lendhu watchdog time-kkulla message varalaina, drive thaanaagave output-ai safe state-kku kondu pogum. Cable cut aanaalum motor control illaama odaadhu.
+Watchdog-um mukkiyam. Watchdog time-kkulla master-lendhu message varalaina, drive adhai communication fault-aa eduththukkum. Apram drive-la set panna fault response-padi dhaan nadakkum. Idhu emergency stop illa.
 
 Speed-la oru limit irukku. Nine point six kilobit-lendhu, twelve megabit varaikkum set pannalaam.
 
