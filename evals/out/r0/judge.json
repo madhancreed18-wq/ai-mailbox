@@ -1,0 +1,2 @@
+{"modbus-rtu":{"hook":10,"pacing":10,"clarity":10},"profinet":{"hook":1,"pacing":7,"clarity":9},"vfd-basics":{"hook":9,"pacing":9,"clarity":10},"modbus-tcp":{"hook":9,"pacing":10,"clarity":10},
+ "io-link":{"hook":9,"pacing":10,"clarity":9},"cc-link-ie":{"hook":1,"pacing":6,"clarity":9}}

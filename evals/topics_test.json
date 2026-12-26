@@ -1,0 +1,4 @@
+[
+ {"id":"io-link","topic":"IO-Link (point-to-point sensor communication, IO-Link master, IODD file, process data vs parameters)"},
+ {"id":"cc-link-ie","topic":"CC-Link IE Field (Mitsubishi, station numbers, cyclic link devices RX/RY/RWr/RWw, ring topology)"}
+]

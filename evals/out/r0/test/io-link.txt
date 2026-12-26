@@ -1,0 +1,29 @@
+Oru bottle filling machine. Level sensor-oda setting maaththanum-naa, technician ladder yeri, sensor-la button amukki set pannanum. Shift-ukku moonu thadavai.
+
+Oru naal, sensor maaththunaanga. Pudhu sensor-la pazhaya setting illa. Machine overfill aagudhu.
+
+IO-Link-la, sensor-um master-um oru sadharana moonu wire cable-la pesum. Twenty four volt, zero volt, data. Adhe M12 cable.
+
+IO-Link master oru gateway maadhiri. Oru pakkam sensor-gal. Innoru pakkam Profinet illa EtherNet I P-la PLC.
+
+Ovvoru sensor-kkum oru I O D D file irukkum. Adhula sensor-oda ellaa parameter-um, process data format-um irukkum.
+
+Process data cyclic-aa poagum. Level value, switch status. Parameter acyclic. Setting padikka, ezhudha.
+
+Master-la data storage-nu onnu irukku. Sensor setting-ai master-um vechchikkum. Pudhu sensor pottaa, master adhe setting-ai thaanaagave ezhudhum.
+
+Andha bottle machine-la data storage off-la irundhuchu. On pannaanga. Adutha thadavai sensor maaththunappo, setting thaanaagave vandhuduchu.
+
+Summary.
+
+IO-Link moonu wire, point to point.
+Master gateway.
+I O D D file.
+Process data cyclic, parameter acyclic.
+Data storage sensor maaththumbodhu setting thirumba ezhudhum.
+
+Ungalukku oru problem.
+
+Oru IO-Link sensor, cable neelam koottunadhukku apram sila neram communication drop aagudhu. Enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

@@ -1,0 +1,29 @@
+Profinet oru industrial Ethernet protocol. Siemens PLC-la idhu dhaan adhigamaa use aagudhu. Inniki Profinet eppadi vela seiyudhu-nu paakkalaam.
+
+Oru packing line-la, oru drive maaththunaanga. Pudhu drive-ai potta udane, PLC-la red light. Line odala.
+
+Profinet-la ovvoru device-kkum oru device name irukku. IP address illa, name dhaan mukkiyam. PLC start aagumbodhu, network-la andha name-ai thedum. Name match aana device-kku, PLC IP address kudukkum.
+
+Pudhu drive-kku name-e illa. Adhanaala PLC adha kandupidikka mudiyala.
+
+Profinet-la data cyclic-aa poagum. Update time-nu onnu irukku. Udhaaranama four millisecond. Ovvoru four millisecond-kkum, PLC output anuppum, device input anuppum.
+
+Sila application-ku idhuvum podhaadhu. Motion control-la, ellaa axis-um ore neraththula move aaganum. Adhukku I R T. Isochronous Real Time. Idhula switch-um time schedule-padi packet anuppum.
+
+Diagnostics-um Profinet-la nalla irukku. Oru module-la wire break aanaa, PLC-kku exact channel number-oda alarm varum. TIA Portal-la adha paakkalaam.
+
+Pudhu drive-kku TIA Portal-la "Assign device name" panni, palaya name-ai kuduththaanga. PLC thirumba connect aagiduchu. Line odudhu.
+
+Summary.
+
+Profinet-la device name mukkiyam.
+PLC name-ai vechchu IP kudukkum.
+Cyclic data, update time.
+Motion-ku I R T.
+Diagnostics channel varaikkum.
+
+Ungalukku oru problem.
+
+Oru line-la, rendu drive-kkum thappaa ore name kuduththutaanga. Enna nadakkum? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

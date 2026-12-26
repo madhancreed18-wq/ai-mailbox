@@ -1,0 +1,30 @@
+Oru boiler house. SCADA PC, oru PLC, oru gateway, adhukku pinnaala aaru energy meter. Ellaam nalla odudhu.
+
+IT team network switch maaththunaanga. Adhukku apram, SCADA-la PLC data varudhu. Aanaa meter data mattum ellaam zero.
+
+Modbus TCP-la, Modbus message Ethernet mela poagum. Port five zero two. Client kekkum, server badhil sollum. SCADA client. PLC, gateway ellaam server.
+
+Modbus RTU-la irundha C R C inga illa. Ethernet-e error check pannidum. Adhukku badhila, message munnaadi M B A P header-nu oru header irukkum. Transaction I D, protocol I D, length, unit I D.
+
+Transaction I D, endha kelvikku endha badhil-nu match panna. Length, message evvalavu periyadhu-nu sollum.
+
+Unit I D dhaan mukkiyam. Neraa PLC-kku pesumbodhu, unit I D perusaa use aagaadhu. Aanaa gateway-kku pesumbodhu, unit I D dhaan andha RS four eight five line-la irukkura slave I D.
+
+Gateway oru translator. Ethernet-la Modbus TCP vaangum. Unit I D-ai paarththu, RS four eight five-la Modbus RTU message anuppum. Badhil vandhadhum, thirumba TCP-aa maaththi anuppum.
+
+Ippo andha boiler house. Pudhu switch-la, gateway-oda IP-ku firewall rule irundhuchu. Port five zero two block. PLC-kku vera port allowed. Adhanaala PLC data vandhuchu, meter data varala.
+
+IT team port five zero two-ai allow pannaanga. Meter data vandhuduchu.
+
+Summary.
+
+Modbus TCP port five zero two.
+Client kekkum, server badhil sollum.
+M B A P header-la unit I D.
+Gateway unit I D-ai slave I D-aa maaththum.
+
+Ungalukku oru problem.
+
+Oru SCADA-la, ore gateway pinnaala irukkura rendu meter-um ore value kaattudhu. Enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

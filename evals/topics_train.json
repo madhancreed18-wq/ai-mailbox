@@ -1,0 +1,6 @@
+[
+ {"id":"modbus-rtu","topic":"Modbus RTU (RS-485, slave ID, function codes 03/06, CRC, 40001 register addressing)"},
+ {"id":"profinet","topic":"Profinet IO (device name vs IP, cyclic data, update time, IRT, diagnostics)"},
+ {"id":"vfd-basics","topic":"VFD basics: how a VFD changes motor speed (rectifier, DC bus, IGBT inverter, V/f, accel/decel)"},
+ {"id":"modbus-tcp","topic":"Modbus TCP (port 502, MBAP header, unit ID, client/server, gateway to RTU)"}
+]

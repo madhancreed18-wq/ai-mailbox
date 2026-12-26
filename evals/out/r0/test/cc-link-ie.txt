@@ -1,0 +1,25 @@
+CC-Link IE Field Mitsubishi-oda Ethernet network. Gigabit speed. Indha video-la adhu eppadi vela seiyudhu-nu paappom.
+
+Oru assembly line-la, oru remote I O station maaththunaanga. Adhukku apram, PLC-la network error. Line nikkudhu.
+
+CC-Link IE-la ovvoru station-kkum oru station number. Master station zero. Matha station one-la irundhu.
+
+Data link device-la poagum. R X, R Y bit data. R W r, R W w word data. PLC program-la idhu link device-aa map aagum.
+
+Network ring-aa podalaam. Oru cable cut aanaalum, innoru pakkamaa data poagum.
+
+Pudhu station-oda station number thappaa, already irukkura station-oda number. Rendu station ore number. Network error.
+
+Station number sari pannaanga. Line odudhu.
+
+Summary.
+
+Station number.
+R X, R Y, R W r, R W w.
+Ring topology.
+
+Ungalukku oru problem.
+
+Ring network-la oru cable cut aanaalum line odudhu. Aanaa adhu eppadi theriyum? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

@@ -1,0 +1,44 @@
+Oru water treatment plant. Oru PLC, moonu flow meter, oru energy meter. Ellaam oru RS four eight five cable-la.
+
+Pudhusaa oru flow meter maaththunaanga. Adhukku apram, energy meter reading mattum varala. PLC-la value zero-vaa nikkudhu.
+
+Cable correct. Power correct. Meter display-la reading irukku. Aanaa PLC-kku varala.
+
+Modbus RTU-la, oru master dhaan pesum. PLC master. Meter ellaam slave. Slave thaanaagave pesaadhu. Master kekkumbodhu mattum dhaan badhil sollum.
+
+Ovvoru slave-kkum oru slave I D irukkum. One-la irundhu two forty seven varaikkum. Master oru message anuppumbodhu, mudhal byte andha slave I D. Andha I D irukkura slave mattum dhaan badhil sollum. Matha ellaarum andha message-ai vittudum.
+
+Rendaavadhu byte function code. Zero three-naa, register padikkanum. Zero six-naa, oru register-la ezhudhanum.
+
+Adhukku apram register address. Meter manual-la forty thousand one-nu irukkum. Aanaa message-la zero dhaan poagum. Forty thousand one-naa, holding register, address zero. Idha thappaa pottaa, oru register thalli padikkum. Value thappaa varum.
+
+Kadaisi rendu byte C R C. Message-la irukkura ellaa byte-ai vechchu calculate panna oru number. Slave adha thirumba calculate pannum. Match aagalaina, message-ai thookki pottudum. Badhil-e sollaadhu.
+
+RS four eight five-la rendu wire. A, B. Rendukkum naduvula irukkura voltage difference dhaan data. Noise rendu wire-laiyum ore maadhiri vizhum. Difference maaraadhu. Adhanaala neelamaana cable-laiyum vela seiyum.
+
+Speed-um format-um ellaa device-laiyum ore maadhiri irukkanum. Nine thousand six hundred baud, eight bit, no parity, one stop bit. Oru device mattum vera maadhiri irundhaa, adhu sollura badhil kuppai maadhiri irukkum.
+
+Ippo andha water plant.
+
+Pudhu flow meter-oda slave I D factory default one. Energy meter-oda slave I D-um one. Rendu slave-kkum ore I D.
+
+PLC energy meter-ai kekkumbodhu, rendu meter-um ore neraththula badhil sollura. Rendu signal-um line-la mothikkudhu. C R C match aagala. PLC andha badhil-ai thookki pottududhu. Value zero.
+
+Pudhu meter-oda slave I D-ai four-aa maaththunaanga. PLC program-la-um four. Ellaa reading-um vandhuduchu.
+
+Summary.
+
+Modbus RTU-la oru master, pala slave.
+Ovvoru slave-kkum thani slave I D.
+Function code zero three padikka, zero six ezhudha.
+Forty thousand one-naa address zero.
+C R C thappaa irundhaa badhil illa.
+Baud rate, parity ellaa device-laiyum ore maadhiri.
+
+Ungalukku oru problem.
+
+Oru panel-la, PLC moonu meter-ai Modbus RTU-la padikkudhu. Kaalai-la ellaam nalla varudhu. Madhiyam welding machine on aanadhum, sila neram ellaa meter-um timeout aagudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

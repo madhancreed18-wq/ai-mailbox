@@ -1,0 +1,35 @@
+Oru conveyor. Motor full speed-la odudhu. Product ellaam keezha vizhudhu. Speed kammi pannanum.
+
+Mechanical-aa pulley maaththalaam. Aanaa ovvoru product-kkum vera speed venum. Adhukku dhaan VFD.
+
+Motor speed, supply frequency-ai vechchu dhaan varum. Fifty hertz-la, four pole motor sumaar one four fifty R P M. Frequency kammi pannaa, speed kammi aagum.
+
+VFD-kkulla moonu paguthi.
+
+Muthal paguthi rectifier. Three phase A C-ai, D C-aa maaththum. Diode bridge dhaan.
+
+Rendaavadhu D C bus. Periya capacitor irukkum. D C-ai smooth-aa vechchikkum. Three phase four fifteen volt supply-ku, D C bus sumaar five sixty volt.
+
+Moonaavadhu inverter. I G B T-nu switch irukkum. Idhu romba vegamaa on off aagum. Andha on off-ai vechchu, pudhu A C wave uruvaakkum. Endha frequency venumnaalum.
+
+Aanaa frequency mattum kammi pannaa podhaadhu. Voltage-um kammi pannanum. Illaina motor winding-la current adhigam aagi, soodaagum. Idhukku V by f. Fifty hertz-ku four fifteen volt-naa, twenty five hertz-ku sumaar two oh seven volt.
+
+Accel time, decel time-um mukkiyam. Motor-ai udane full speed-ku kondu poanaa, current romba adhigam. Drive overcurrent trip aagum. Accel time ten second-naa, mella mella speed yerum.
+
+Decel-la vera prachanai. Load periya inertia-vaa irundhaa, motor generator maadhiri vela seiyum. Energy D C bus-ku thirumba varum. Bus voltage yerum. Overvoltage trip. Adhukku decel time koottanum, illa braking resistor podanum.
+
+Ippo andha conveyor. Drive-la speed reference thirty hertz. Accel five second. Product ellaam nalla poagudhu.
+
+Summary.
+
+Speed frequency-ai vechchu maarum.
+Rectifier, D C bus, inverter.
+V by f, voltage-um frequency-oda kammi aaganum.
+Accel kammi-naa overcurrent.
+Decel kammi-naa overvoltage.
+
+Ungalukku oru problem.
+
+Oru fan drive, stop pannumbodhu mattum overvoltage trip aagudhu. Start-la prachanai illa. Neenga enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
