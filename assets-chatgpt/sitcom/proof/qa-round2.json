@@ -1,0 +1,1036 @@
+{
+  "round": 235,
+  "method": "independent decoded GLB, 60Hz samples, conservative OBB",
+  "officialValidator": "not run on round 2",
+  "characters": [
+    {
+      "name": "karthik",
+      "errors": [],
+      "missing": [],
+      "nodes": 111,
+      "rigBones": 38,
+      "restHeight_m": 1.3588,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "duration_s": 4,
+          "tracks": 5,
+          "meshMove_m": 0.0277,
+          "seam": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "duration_s": 3,
+          "tracks": 18,
+          "meshMove_m": 0.5985,
+          "seam": 0
+        },
+        {
+          "clip": "point_forward",
+          "duration_s": 1.3,
+          "tracks": 15,
+          "meshMove_m": 0.6923,
+          "seam": 0
+        },
+        {
+          "clip": "shrug",
+          "duration_s": 1.2,
+          "tracks": 28,
+          "meshMove_m": 0.5682,
+          "seam": 0
+        },
+        {
+          "clip": "facepalm",
+          "duration_s": 1.6,
+          "tracks": 15,
+          "meshMove_m": 0.8987,
+          "seam": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "duration_s": 1.8,
+          "tracks": 27,
+          "meshMove_m": 0.6123,
+          "seam": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "duration_s": 1.4,
+          "tracks": 7,
+          "meshMove_m": 0.1741,
+          "seam": 0
+        },
+        {
+          "clip": "nod",
+          "duration_s": 0.8,
+          "tracks": 2,
+          "meshMove_m": 0.1286,
+          "seam": 0
+        },
+        {
+          "clip": "head_shake",
+          "duration_s": 1,
+          "tracks": 2,
+          "meshMove_m": 0.1685,
+          "seam": 0
+        },
+        {
+          "clip": "lean_in",
+          "duration_s": 1.4,
+          "tracks": 3,
+          "meshMove_m": 0.1849,
+          "seam": 0
+        },
+        {
+          "clip": "shock_jump",
+          "duration_s": 1,
+          "tracks": 33,
+          "meshMove_m": 0.961,
+          "seam": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "duration_s": 1,
+          "tracks": 12,
+          "meshMove_m": 0.2375,
+          "seam": 0
+        },
+        {
+          "clip": "type_laptop",
+          "duration_s": 2.4,
+          "tracks": 27,
+          "meshMove_m": 0.4803,
+          "seam": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "duration_s": 1.8,
+          "tracks": 15,
+          "meshMove_m": 0.9002,
+          "seam": 0
+        },
+        {
+          "clip": "head_tilt_confused",
+          "duration_s": 1.4,
+          "tracks": 2,
+          "meshMove_m": 0.0943,
+          "seam": 0
+        },
+        {
+          "clip": "laugh",
+          "duration_s": 2,
+          "tracks": 4,
+          "meshMove_m": 0.1321,
+          "seam": 0
+        },
+        {
+          "clip": "hand_relaxed",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0,
+          "seam": 0
+        },
+        {
+          "clip": "hand_fist",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_open_palm",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0161,
+          "seam": 0
+        },
+        {
+          "clip": "hand_point",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_thumbs_up",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.074,
+          "seam": 0
+        },
+        {
+          "clip": "hand_grip",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0383,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_1",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_2",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0557,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_3",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0455,
+          "seam": 0
+        }
+      ],
+      "loopErrors": 0,
+      "gripPenetration_mm": 0,
+      "gripNearestClearance_mm": 2.89,
+      "propPairs": [],
+      "crossGap_mm": 74.27,
+      "crossPen_mm": 0,
+      "jumpClearance_mm": 180.4,
+      "squat_mm": 45.8,
+      "walkBob_mm": 20.5,
+      "headExtreme": [
+        {
+          "pose": "YAW +70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "YAW -70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH +35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH -35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL +20",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL -20",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "shoulder": [
+        {
+          "angle": 0,
+          "cap_to_arm_separation_mm": -63
+        },
+        {
+          "angle": 45,
+          "cap_to_arm_separation_mm": -94.66
+        },
+        {
+          "angle": 90,
+          "cap_to_arm_separation_mm": -73.5
+        },
+        {
+          "angle": 120,
+          "cap_to_arm_separation_mm": -94.51
+        },
+        {
+          "angle": 150,
+          "cap_to_arm_separation_mm": -90.15
+        }
+      ],
+      "atlasKeysEqual": true,
+      "facepalmPen_mm": 0,
+      "facepalmClosest_mm": 5.99,
+      "crossFullClipPen_mm": 0
+    },
+    {
+      "name": "murugan",
+      "errors": [],
+      "missing": [],
+      "nodes": 119,
+      "rigBones": 38,
+      "restHeight_m": 1.3369,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "duration_s": 4,
+          "tracks": 5,
+          "meshMove_m": 0.028,
+          "seam": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "duration_s": 3,
+          "tracks": 18,
+          "meshMove_m": 0.5985,
+          "seam": 0
+        },
+        {
+          "clip": "point_forward",
+          "duration_s": 1.3,
+          "tracks": 15,
+          "meshMove_m": 0.6923,
+          "seam": 0
+        },
+        {
+          "clip": "shrug",
+          "duration_s": 1.2,
+          "tracks": 28,
+          "meshMove_m": 0.5682,
+          "seam": 0
+        },
+        {
+          "clip": "facepalm",
+          "duration_s": 1.6,
+          "tracks": 15,
+          "meshMove_m": 0.8987,
+          "seam": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "duration_s": 1.8,
+          "tracks": 27,
+          "meshMove_m": 0.6123,
+          "seam": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "duration_s": 1.4,
+          "tracks": 7,
+          "meshMove_m": 0.1741,
+          "seam": 0
+        },
+        {
+          "clip": "nod",
+          "duration_s": 0.8,
+          "tracks": 2,
+          "meshMove_m": 0.1325,
+          "seam": 0
+        },
+        {
+          "clip": "head_shake",
+          "duration_s": 1,
+          "tracks": 2,
+          "meshMove_m": 0.1685,
+          "seam": 0
+        },
+        {
+          "clip": "lean_in",
+          "duration_s": 1.4,
+          "tracks": 3,
+          "meshMove_m": 0.185,
+          "seam": 0
+        },
+        {
+          "clip": "shock_jump",
+          "duration_s": 1,
+          "tracks": 33,
+          "meshMove_m": 0.961,
+          "seam": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "duration_s": 1,
+          "tracks": 12,
+          "meshMove_m": 0.2375,
+          "seam": 0
+        },
+        {
+          "clip": "type_laptop",
+          "duration_s": 2.4,
+          "tracks": 27,
+          "meshMove_m": 0.4803,
+          "seam": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "duration_s": 1.8,
+          "tracks": 15,
+          "meshMove_m": 0.8438,
+          "seam": 0
+        },
+        {
+          "clip": "head_tilt_confused",
+          "duration_s": 1.4,
+          "tracks": 2,
+          "meshMove_m": 0.0943,
+          "seam": 0
+        },
+        {
+          "clip": "laugh",
+          "duration_s": 2,
+          "tracks": 4,
+          "meshMove_m": 0.1359,
+          "seam": 0
+        },
+        {
+          "clip": "hand_relaxed",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0,
+          "seam": 0
+        },
+        {
+          "clip": "hand_fist",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_open_palm",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0161,
+          "seam": 0
+        },
+        {
+          "clip": "hand_point",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_thumbs_up",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.074,
+          "seam": 0
+        },
+        {
+          "clip": "hand_grip",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0383,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_1",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_2",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0557,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_3",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0455,
+          "seam": 0
+        }
+      ],
+      "loopErrors": 0,
+      "gripPenetration_mm": 0,
+      "gripNearestClearance_mm": 0.89,
+      "propPairs": [],
+      "crossGap_mm": 74.27,
+      "crossPen_mm": 0,
+      "jumpClearance_mm": 180.4,
+      "squat_mm": 45.8,
+      "walkBob_mm": 20.5,
+      "headExtreme": [
+        {
+          "pose": "YAW +70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "YAW -70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH +35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH -35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL +20",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL -20",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "shoulder": [
+        {
+          "angle": 0,
+          "cap_to_arm_separation_mm": -63
+        },
+        {
+          "angle": 45,
+          "cap_to_arm_separation_mm": -94.66
+        },
+        {
+          "angle": 90,
+          "cap_to_arm_separation_mm": -73.5
+        },
+        {
+          "angle": 120,
+          "cap_to_arm_separation_mm": -94.51
+        },
+        {
+          "angle": 150,
+          "cap_to_arm_separation_mm": -90.15
+        }
+      ],
+      "atlasKeysEqual": true,
+      "facepalmPen_mm": 0,
+      "facepalmClosest_mm": 5.99,
+      "crossFullClipPen_mm": 0
+    },
+    {
+      "name": "selvi",
+      "errors": [],
+      "missing": [],
+      "nodes": 121,
+      "rigBones": 38,
+      "restHeight_m": 1.27,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "duration_s": 4,
+          "tracks": 5,
+          "meshMove_m": 0.0254,
+          "seam": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "duration_s": 3,
+          "tracks": 19,
+          "meshMove_m": 0.5498,
+          "seam": 0
+        },
+        {
+          "clip": "point_forward",
+          "duration_s": 1.3,
+          "tracks": 15,
+          "meshMove_m": 0.636,
+          "seam": 0
+        },
+        {
+          "clip": "shrug",
+          "duration_s": 1.2,
+          "tracks": 29,
+          "meshMove_m": 0.5196,
+          "seam": 0
+        },
+        {
+          "clip": "facepalm",
+          "duration_s": 1.6,
+          "tracks": 15,
+          "meshMove_m": 0.8255,
+          "seam": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "duration_s": 1.8,
+          "tracks": 28,
+          "meshMove_m": 0.5624,
+          "seam": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "duration_s": 1.4,
+          "tracks": 18,
+          "meshMove_m": 0.1599,
+          "seam": 0
+        },
+        {
+          "clip": "nod",
+          "duration_s": 0.8,
+          "tracks": 1,
+          "meshMove_m": 0.1181,
+          "seam": 0
+        },
+        {
+          "clip": "head_shake",
+          "duration_s": 1,
+          "tracks": 1,
+          "meshMove_m": 0.1586,
+          "seam": 0
+        },
+        {
+          "clip": "lean_in",
+          "duration_s": 1.4,
+          "tracks": 3,
+          "meshMove_m": 0.1698,
+          "seam": 0
+        },
+        {
+          "clip": "shock_jump",
+          "duration_s": 1,
+          "tracks": 34,
+          "meshMove_m": 0.8828,
+          "seam": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "duration_s": 1,
+          "tracks": 12,
+          "meshMove_m": 0.2182,
+          "seam": 0
+        },
+        {
+          "clip": "type_laptop",
+          "duration_s": 2.4,
+          "tracks": 28,
+          "meshMove_m": 0.4412,
+          "seam": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "duration_s": 1.8,
+          "tracks": 5,
+          "meshMove_m": 0.6566,
+          "seam": 0
+        },
+        {
+          "clip": "head_tilt_confused",
+          "duration_s": 1.4,
+          "tracks": 1,
+          "meshMove_m": 0.0866,
+          "seam": 0
+        },
+        {
+          "clip": "laugh",
+          "duration_s": 2,
+          "tracks": 5,
+          "meshMove_m": 0.1214,
+          "seam": 0
+        },
+        {
+          "clip": "hand_relaxed",
+          "duration_s": 0.4,
+          "tracks": 20,
+          "meshMove_m": 0.0352,
+          "seam": 0
+        },
+        {
+          "clip": "hand_fist",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.056,
+          "seam": 0
+        },
+        {
+          "clip": "hand_open_palm",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0475,
+          "seam": 0
+        },
+        {
+          "clip": "hand_point",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.056,
+          "seam": 0
+        },
+        {
+          "clip": "hand_thumbs_up",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0679,
+          "seam": 0
+        },
+        {
+          "clip": "hand_grip",
+          "duration_s": 0.4,
+          "tracks": 20,
+          "meshMove_m": 0.0352,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_1",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.056,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_2",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0512,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_3",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0477,
+          "seam": 0
+        }
+      ],
+      "loopErrors": 0,
+      "gripPenetration_mm": 0,
+      "gripNearestClearance_mm": 4.82,
+      "propPairs": [],
+      "crossGap_mm": 68.23,
+      "crossPen_mm": 0,
+      "jumpClearance_mm": 165.7,
+      "squat_mm": 42,
+      "walkBob_mm": 18.9,
+      "headExtreme": [
+        {
+          "pose": "YAW +70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "YAW -70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH +35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH -35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL +20",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL -20",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "shoulder": [
+        {
+          "angle": 0,
+          "cap_to_arm_separation_mm": -57.87
+        },
+        {
+          "angle": 45,
+          "cap_to_arm_separation_mm": -86.95
+        },
+        {
+          "angle": 90,
+          "cap_to_arm_separation_mm": -67.52
+        },
+        {
+          "angle": 120,
+          "cap_to_arm_separation_mm": -86.81
+        },
+        {
+          "angle": 150,
+          "cap_to_arm_separation_mm": -82.81
+        }
+      ],
+      "atlasKeysEqual": true,
+      "facepalmPen_mm": 0,
+      "facepalmClosest_mm": 5.5,
+      "crossFullClipPen_mm": 0
+    },
+    {
+      "name": "raju",
+      "errors": [],
+      "missing": [],
+      "nodes": 120,
+      "rigBones": 38,
+      "restHeight_m": 1.3312,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "duration_s": 4,
+          "tracks": 5,
+          "meshMove_m": 0.0275,
+          "seam": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "duration_s": 3,
+          "tracks": 19,
+          "meshMove_m": 0.5641,
+          "seam": 0
+        },
+        {
+          "clip": "point_forward",
+          "duration_s": 1.3,
+          "tracks": 16,
+          "meshMove_m": 0.6612,
+          "seam": 0
+        },
+        {
+          "clip": "shrug",
+          "duration_s": 1.2,
+          "tracks": 29,
+          "meshMove_m": 0.5682,
+          "seam": 0
+        },
+        {
+          "clip": "facepalm",
+          "duration_s": 1.6,
+          "tracks": 16,
+          "meshMove_m": 0.8628,
+          "seam": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "duration_s": 1.8,
+          "tracks": 28,
+          "meshMove_m": 0.597,
+          "seam": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "duration_s": 1.4,
+          "tracks": 18,
+          "meshMove_m": 0.1741,
+          "seam": 0
+        },
+        {
+          "clip": "nod",
+          "duration_s": 0.8,
+          "tracks": 1,
+          "meshMove_m": 0.1286,
+          "seam": 0
+        },
+        {
+          "clip": "head_shake",
+          "duration_s": 1,
+          "tracks": 1,
+          "meshMove_m": 0.1685,
+          "seam": 0
+        },
+        {
+          "clip": "lean_in",
+          "duration_s": 1.4,
+          "tracks": 3,
+          "meshMove_m": 0.1844,
+          "seam": 0
+        },
+        {
+          "clip": "shock_jump",
+          "duration_s": 1,
+          "tracks": 34,
+          "meshMove_m": 0.9573,
+          "seam": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "duration_s": 1,
+          "tracks": 12,
+          "meshMove_m": 0.2375,
+          "seam": 0
+        },
+        {
+          "clip": "type_laptop",
+          "duration_s": 2.4,
+          "tracks": 28,
+          "meshMove_m": 0.4722,
+          "seam": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "duration_s": 1.8,
+          "tracks": 5,
+          "meshMove_m": 0.7147,
+          "seam": 0
+        },
+        {
+          "clip": "head_tilt_confused",
+          "duration_s": 1.4,
+          "tracks": 1,
+          "meshMove_m": 0.0943,
+          "seam": 0
+        },
+        {
+          "clip": "laugh",
+          "duration_s": 2,
+          "tracks": 5,
+          "meshMove_m": 0.131,
+          "seam": 0
+        },
+        {
+          "clip": "hand_relaxed",
+          "duration_s": 0.4,
+          "tracks": 20,
+          "meshMove_m": 0.0383,
+          "seam": 0
+        },
+        {
+          "clip": "hand_fist",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_open_palm",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0521,
+          "seam": 0
+        },
+        {
+          "clip": "hand_point",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_thumbs_up",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0734,
+          "seam": 0
+        },
+        {
+          "clip": "hand_grip",
+          "duration_s": 0.4,
+          "tracks": 20,
+          "meshMove_m": 0.0383,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_1",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.061,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_2",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0557,
+          "seam": 0
+        },
+        {
+          "clip": "hand_count_3",
+          "duration_s": 0.4,
+          "tracks": 21,
+          "meshMove_m": 0.0519,
+          "seam": 0
+        }
+      ],
+      "loopErrors": 0,
+      "gripPenetration_mm": 0,
+      "gripNearestClearance_mm": 4.17,
+      "propPairs": [],
+      "crossGap_mm": 74.27,
+      "crossPen_mm": 0,
+      "jumpClearance_mm": 180.4,
+      "squat_mm": 45.8,
+      "walkBob_mm": 20.5,
+      "headExtreme": [
+        {
+          "pose": "YAW +70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "YAW -70",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH +35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "PITCH -35",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL +20",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "ROLL -20",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "shoulder": [
+        {
+          "angle": 0,
+          "cap_to_arm_separation_mm": -63
+        },
+        {
+          "angle": 45,
+          "cap_to_arm_separation_mm": -94.66
+        },
+        {
+          "angle": 90,
+          "cap_to_arm_separation_mm": -73.5
+        },
+        {
+          "angle": 120,
+          "cap_to_arm_separation_mm": -94.51
+        },
+        {
+          "angle": 150,
+          "cap_to_arm_separation_mm": -90.15
+        }
+      ],
+      "atlasKeysEqual": true,
+      "facepalmPen_mm": 0,
+      "facepalmClosest_mm": 5.99,
+      "crossFullClipPen_mm": 0
+    }
+  ],
+  "gifs": [
+    {
+      "path": "proof/karthik-motion-30fps.gif",
+      "width": 240,
+      "height": 426,
+      "frames": 333,
+      "duration_ms": 11100,
+      "unique_frames": 308
+    },
+    {
+      "path": "proof/murugan-motion-30fps.gif",
+      "width": 240,
+      "height": 426,
+      "frames": 333,
+      "duration_ms": 11100,
+      "unique_frames": 308
+    },
+    {
+      "path": "proof/selvi-motion-30fps.gif",
+      "width": 240,
+      "height": 426,
+      "frames": 333,
+      "duration_ms": 11100,
+      "unique_frames": 308
+    },
+    {
+      "path": "proof/raju-motion-30fps.gif",
+      "width": 240,
+      "height": 426,
+      "frames": 333,
+      "duration_ms": 11100,
+      "unique_frames": 308
+    }
+  ],
+  "set": {
+    "nodes": 524,
+    "vertexColorMeshes": 508,
+    "missingOldNodes": 0,
+    "parserErrors": 0
+  },
+  "props": {
+    "nodes": 111,
+    "missingOldNodes": 0,
+    "parserErrors": 0
+  }
+}

@@ -1,0 +1,4 @@
+Round 2 validation — 235 + addenda
+Prior 234 official result (Claude reported in 235): Khronos glTF Validator all six GLBs 0 errors / 0 warnings. This is NOT fresh output for the current binaries.
+New six GLBs: independent in-memory GLB decoder, accessors/index bounds, PNG CRC decode, rig hierarchy, atlas key comparison, CUBICSPLINE playback at 60Hz; zero parser errors. 4x25 clips sampled. All prior names preserved. Detailed proof/qa-round2.json.
+OFFICIAL KHRONOS VALIDATOR: NOT RUN on the new artifacts; Blender/command execution blocked. No forged validator transcript or official error count. Run npm gltf-validator independently before sign-off.
