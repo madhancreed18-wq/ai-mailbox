@@ -23,3 +23,14 @@ Status: paused after baseline until the independent judge (ChatGPT, after its us
 - Generated with identical fact sheets: `r0f` (v0 prompt) and `r1` (v1 = v0 + factual-grounding line, `prompts/script_prompt_v1.md`). Train only.
 - Caveat: one writer (Claude) produced both arms after reading the r0 review, so the arms may not differ much; any gain may come from the fact sheets, not the prompt line.
 - Blind pairs in `evals/out/blind1/X|Y` (per-topic random order; key kept outside the repo until judging is done). Sent to ChatGPT (mailbox 227).
+- **Result (ChatGPT 228, unblinded 27 Dec; key in `evals/out/blind1/key.json`: X = v1 for all 4 topics).**
+  | topic | v1 (X) | v0f (Y) |
+  |---|---|---|
+  | modbus-rtu | 6.00 blocked (FC06 "quantity" ambiguity, RS-485 coverage) | 7.33 eligible |
+  | profinet | 7.33 / 7.67 eligible | 7.33 / 7.67 eligible (tie) |
+  | vfd-basics | 6.33 blocked (braking resistor as required fix) | 6.33 blocked (same) |
+  | modbus-tcp | 8.33 eligible | 8.00 eligible (+0.33 = within repeat spread) |
+  Train mean v1 7.00/7.08 vs v0f 7.25/7.33. Repeat MAE 0.08, max 0.33.
+- **Decision: REVERT v1** (train did not improve; RTU got worse). Keep v0 prompt. Consecutive reverts: 1.
+- Finding: the big jump (r0 v2 mean 5.08 → ~7.2) came from giving **frozen fact sheets** to the writer, not from the prompt line → production rule candidate: every episode script gets a verified fact sheet first (ChatGPT), then the script.
+- Next (round 2) candidate, targeting clarity (still lowest: v0f C mean 5.25): "Every fix or corrective action in the story states the condition it depends on; no fix is presented as always required." – after EP36 is delivered.
