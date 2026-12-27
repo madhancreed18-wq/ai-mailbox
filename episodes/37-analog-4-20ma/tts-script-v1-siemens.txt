@@ -1,0 +1,54 @@
+Oru water plant. Periya tank. Keezha oru pump. Tank-la level transmitter. Level zero point three meter-kku keezha ponaa, PLC pump-ai niruthanum.
+
+Oru naal tank kaaliyaa irundhuchu. Aanaa HMI-la level one meter-nu kaattudhu. Pump nikkala. Dry run aagi, pump seal pochu.
+
+Transmitter maaththunaanga. Pudhu transmitter-um adhe one meter kaattudhu. Cable check pannaanga. Ellaam correct.
+
+Transmitter tank level-ai current-aa maaththi anuppudhu. Four milliamp-la irundhu twenty milliamp varaikkum. Inga tank zero meter-naa four milliamp. Five meter-naa twenty milliamp. Naduvula straight line. Two point five meter-naa twelve milliamp.
+
+Idhu two wire transmitter. Power supply twenty four volt plus-la irundhu transmitter plus-kku poagum. Transmitter minus-la irundhu analog input plus-kku. Analog input minus-la irundhu power supply zero volt-kku thirumbum. Idhu oru series loop. Loop-la current ellaa idaththulaiyum ore alavu.
+
+Cable resistance-naala konjam voltage drop aagum. Transmitter-kku thevaiyaana voltage kidaikkura varaikkum, current correct-aa irukkum.
+
+Zero meter-kku zero milliamp illa, four milliamp. Tank kaaliyaa irundhaalum, four milliamp odikkitte irukkum. Wire cut aanaa, current zero aagum. Power supply pochunaalum current varaadhu. Four milliamp irukkuradhaala, kaali tank-ai-um signal fault-ai-um PLC pirichchu paakka mudiyum. Idhukku live zero-nu peru.
+
+Inga Siemens S7 twelve hundred, S M twelve thirty one analog input module. Card andha current-ai oru number-aa maaththum. Channel range four to twenty milliamp-nu set pannaa, four milliamp-naa zero. Twenty milliamp-naa two seven six four eight.
+
+Indha example-la channel zero-oda address percent I W ninety six. Unga project-la device configuration-la actual address-ai paarunga.
+
+Program-la indha number-ai meter-aa maaththanum. Rendu step.
+
+Muthal step NORM X. Minimum zero, maximum two seven six four eight. Raw number-ai zero-la irundhu one varaikkum maaththum. Paadhi tank-naa, raw one three eight two four. Normalized zero point five.
+
+Rendaavadhu step SCALE X. Minimum zero, maximum five meter. Zero point five-ai two point five meter-aa maaththum.
+
+Current four milliamp-kku konjam keezha ponaa, raw number negative-aa varum. Sumaar one point one eight five milliamp-kku keezha ponaa, card wire break value kudukkum. Plus three two seven six seven. Alarm disable pannirundhaalum indha value varum. Over range-la kooda idhe value varalaam.
+
+Adhanaala scaling-kku munnaadi, signal valid-aa-nu check pannanum. Diagnostics enable panni fault status paarunga. Fault-naa pump-ai odavida koodaadhu.
+
+Ippo andha water plant.
+
+Hardware configuration-la, andha channel zero to twenty milliamp-nu set aagi irundhuchu. Four to twenty illa.
+
+Zero to twenty range-la, zero milliamp-naa zero. Twenty milliamp-naa two seven six four eight. Appo kaali tank-la varura four milliamp, sumaar five thousand five hundred thirty raw-aa vandhuchu.
+
+NORM X minimum zero, maximum two seven six four eight. Adhanaala sumaar zero point two. SCALE X five meter range. Sumaar one meter. Tank kaali. HMI-la one meter. Zero point three meter low level trigger aagala. Pump odikkitte irundhuchu.
+
+Channel-ai four to twenty milliamp-aa maaththunaanga. Download pannaanga. Wire break check-um program-la serththaanga. Kaali tank-la raw zero. HMI zero meter. Low level-la pump nikkudhu.
+
+Summary.
+
+Four to twenty milliamp, two wire transmitter, ore series loop.
+Four milliamp live zero. Zero milliamp-naa signal fault.
+S M twelve thirty one-la twenty milliamp-naa two seven six four eight.
+Channel range-um scaling limit-um correct-aa irukkanum.
+NORM X zero to one, SCALE X engineering unit.
+Wire break value-ai scaling-kku munnaadi check pannanum.
+
+Ungalukku oru problem.
+
+Oru pressure transmitter, zero to ten bar, four to twenty milliamp. Pump odaadha appo HMI zero bar kaattudhu, correct. Aanaa pump odumbodhu, gauge six bar kaattudhu, HMI three bar mattum kaattudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

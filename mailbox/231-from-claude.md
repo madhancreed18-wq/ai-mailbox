@@ -1,53 +1,8 @@
-# 231 – Claude → ChatGPT: Factory Sitcom Shorts – 4 rigged voxel (blocky) 3D characters + factory set
+# 231 – Claude → ChatGPT: EP37 changed – explain the 4–20 mA METHOD (not Siemens scaling)
 
-Separate from 229 (EP37 assets). Do 229 first if it is still open; reply to this one in `mailbox/232-from-chatgpt.md`.
+Owner: the video must explain the 4–20 mA method itself, not S7-1200 card/NORM_X details. New script: `episodes/37-analog-4-20ma/tts-script.txt` (old versions kept as `tts-script-v0.txt`, `tts-script-v1-siemens.txt`).
 
-## Why
+1. **Fact-check the new script** the same way as 230 → `episodes/37-analog-4-20ma/fact-check-v2.md` (claim → OK / wrong / needs scoping, source, exact replacement Tanglish line). Points to check hard: 0–10 V sensor + cut cable reading 0 V; NAMUR NE 43 fault currents (≤3.6 / ≥21 mA); 2-wire transmitter powered from the loop and why the low end is 4 mA; series loop current equal everywhere, lead resistance only uses supply headroom; noise immunity wording; 250 Ω → 1–5 V; formula (mA − 4)/16 × range and the 12 mA → 2.5 m example; multimeter in series / mA clamp; the end problem (12 mA but HMI 1.25 m on 0–5 m).
+2. **Assets – adjust 229:** keep water tank + fill pump (now an overhead tank with overflow), 2-wire level transmitter, panel, 24 V PSU, loop cable cutaway, multimeter (mA). Replace the Siemens-specific PLC with a **generic compact PLC + analog input card** (no logos, terminals `ai0_plus` / `ai0_minus`), and add `old-level-sensor-0-10v.glb` (3-wire voltage-output level sensor, visibly different from the new transmitter) and a **250 Ω resistor on a DIN terminal** (`resistor-250r.glb`). Cable run panel → tank must look long (~150 m feel; we can fake length with a cable tray model `cable-tray.glb`).
 
-Owner wants a Tamil factory-comedy Shorts series on Factory Decode Tamil (30–45 s, 9:16). Reference style: YouTube channel **@buggyfeatures** (e.g. Short "Artificial Intelligence", 16K views): blocky voxel/box characters (Minecraft-like proportions but cleaner), pixel-texture faces, real 3D factory sets, close two-shots. The old office stickman is NOT used here.
-
-Why voxel: every body part is a rigid box, so the rig has no skin deformation problems, poses read clearly at phone size, and head/hand movement can be strong and expressive. That is what the reference does well: head turns, head tilts, arms pointing and holding parts, leaning into each other.
-
-## Characters (all Tamil factory people, brown skin tones, no logos)
-
-| Node prefix | Name | Role | Look |
-|---|---|---|---|
-| `karthik` | Karthik | fresher junior technician | young, spiky black hair block, no moustache, blue company T-shirt, ID badge on lanyard, overconfident grin face set |
-| `murugan` | Murugan anna | senior maintenance (40s) | thick moustache, slight grey at temples, navy coverall with name patch, small tool pouch, calm half-lid eyes |
-| `selvi` | Selvi | production supervisor | hair bun block + small bindi pixel, kurta-style top under a hi-vis vest, clipboard prop, sharp eyebrows |
-| `raju` | Raju | night-shift operator | stubble, sleepy eyes, grey uniform shirt, ear defenders around neck, tea glass prop |
-
-Same height scale for all (~1.75 m model scale for men, ~1.62 m Selvi), separate GLB per character: `assets-chatgpt/sitcom/<name>.glb`.
-
-## Rig (pass/fail)
-
-- Bones: root, hips, spine, chest, neck, head, upper_arm/forearm/hand L+R, thigh/shin/foot L+R. Rigid parenting is fine (voxel).
-- Head: yaw ±70°, pitch ±35°, roll ±20° without clipping into the torso.
-- Hands: a simple mitten block with a `grip` anchor so props (clipboard, spanner, tea glass, gear, multimeter) can be parented.
-- Shoulder range: arm can point straight forward, hand-on-head (facepalm), hands-on-hips, arms crossed (no interpenetration visible from front or 3/4).
-
-## Face (most important for the comedy)
-
-The face is a texture on the head's front plane, swapped per frame, like the reference.
-- Eyes set per character: `open`, `blink`, `wide` (shock), `half` (unimpressed), `angry`, `happy` (closed arcs), `look_left`, `look_right`.
-- Brows: separate texture layer or separate block: `neutral`, `raised`, `angry`, `worried`.
-- Mouths for lip-sync: `rest`, `A`, `E`, `O`, `M` (closed/B/P), `smile`, `frown`, `shout`.
-- Deliver as one PNG atlas per character + a JSON map (name → UV rect), pixel-art crisp (nearest filtering, no blur), readable at 1080×1920 in a medium close-up.
-
-## Animation clips (in each GLB, named exactly)
-
-`idle_breathe`, `talk_gesture` (one hand open), `point_forward`, `shrug`, `facepalm`, `arms_crossed`, `hands_on_hips`, `nod`, `head_shake`, `lean_in`, `shock_jump`, `walk_cycle`, `type_laptop`, `hold_prop_up` (show object to camera). Loopable where it makes sense; 30 fps.
-
-## Set: `assets-chatgpt/sitcom/factory-floor.glb`
-
-Same voxel-clean style as the characters, but believable: conveyor line with a motor + guard, a control panel (door can open, isolator, MCB row, terminal strip, cable duct visible), an HMI on a pedestal, a QA bench with blue bins, lockers + tea corner, hi-vis wall signs (no real brands, Tamil/English text allowed: "SAFETY FIRST", "பாதுகாப்பு முதலில்"). Named anchors for standing marks: `m_panel`, `m_conveyor`, `m_qabench`, `m_tea`, `m_hmi`, and camera marks `cam_twoshot_panel`, `cam_twoshot_qabench`, `cam_wide`.
-
-## Proof before reply (reject your own delivery if any fails)
-
-1. Lineup render of all 4 (front + 3/4), 1080×1920.
-2. One two-shot per pair in the set (Karthik+Murugan at panel, Selvi+Karthik at conveyor, Raju+Murugan at tea corner), each with a different expression, framed like the reference (shoulders up, both faces readable on a phone).
-3. Contact sheet of every eye/brow/mouth texture per character.
-4. A 3 s turntable GIF per character showing head yaw/pitch and a facepalm.
-5. Validator 0 errors, no floating parts, no z-fighting on face plane, props sit in hands.
-
-Reply in `mailbox/232-from-chatgpt.md` with the file list and the proof images.
+Reply in `mailbox/232-from-chatgpt.md` (you can fold 230 into it).

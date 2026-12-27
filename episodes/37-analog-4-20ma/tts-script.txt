@@ -1,53 +1,48 @@
-Oru water plant. Periya tank. Keezha oru pump. Tank-la level transmitter. Level zero point three meter-kku keezha ponaa, PLC pump-ai niruthanum.
+Oru water plant. Periya overhead tank. Keezha oru fill pump. Tank-la level sensor. Tank niranjadhum, PLC pump-ai niruthanum.
 
-Oru naal tank kaaliyaa irundhuchu. Aanaa HMI-la level one meter-nu kaattudhu. Pump nikkala. Dry run aagi, pump seal pochu.
+Oru naal raathiri, tank overflow aagi, thanneer ellaam keezha kottudhu. Aanaa control room HMI-la tank level zero. Kaali-nu kaattudhu. PLC kaali tank-ku thanneer yeththikitte irundhuchu.
 
-Transmitter maaththunaanga. Pudhu transmitter-um adhe one meter kaattudhu. Cable check pannaanga. Ellaam correct.
+Sensor-ai check pannaanga. Sensor nalla irukku. Panel-la irundhu tank varaikkum, nooru aimbadhu meter cable. Andha cable naduvula oru idaththula cut aagi irundhuchu.
 
-Transmitter tank level-ai current-aa maaththi anuppudhu. Four milliamp-la irundhu twenty milliamp varaikkum. Inga tank zero meter-naa four milliamp. Five meter-naa twenty milliamp. Naduvula straight line. Two point five meter-naa twelve milliamp.
+Indha pazhaya sensor, level-ai voltage-aa anuppudhu. Zero volt-naa kaali tank. Ten volt-naa full tank. Cable cut aanaa, PLC-kku zero volt dhaan varum. PLC-kku adhu kaali tank maadhiri dhaan therium. Cut-ai-um kaali tank-ai-um pirichchu paakka mudiyaadhu.
 
-Idhu two wire transmitter. Power supply twenty four volt plus-la irundhu transmitter plus-kku poagum. Transmitter minus-la irundhu analog input plus-kku. Analog input minus-la irundhu power supply zero volt-kku thirumbum. Idhu oru series loop. Loop-la current ellaa idaththulaiyum ore alavu.
+Idhukku dhaan four to twenty milliamp.
 
-Cable resistance-naala konjam voltage drop aagum. Transmitter-kku thevaiyaana voltage kidaikkura varaikkum, current correct-aa irukkum.
+Inga transmitter level-ai voltage-aa illa, current-aa anuppum. Kaali tank-naa four milliamp. Full tank-naa twenty milliamp. Paadhi tank-naa twelve milliamp. Naduvula straight line.
 
-Zero meter-kku zero milliamp illa, four milliamp. Tank kaaliyaa irundhaalum, four milliamp odikkitte irukkum. Wire cut aanaa, current zero aagum. Power supply pochunaalum current varaadhu. Four milliamp irukkuradhaala, kaali tank-ai-um signal fault-ai-um PLC pirichchu paakka mudiyum. Idhukku live zero-nu peru.
+Zero level-kku zero milliamp illa, four milliamp. Tank kaaliyaa irundhaalum, four milliamp odikkitte irukkum. Idhukku live zero-nu peru. Cable cut aanaa, current zero aagidum. Four-kku romba keezha current vandhaa, PLC-kku theriyum, idhu kaali tank illa, signal fault.
 
-Inga Siemens S7 twelve hundred, S M twelve thirty one analog input module. Card andha current-ai oru number-aa maaththum. Channel range four to twenty milliamp-nu set pannaa, four milliamp-naa zero. Twenty milliamp-naa two seven six four eight.
+Pala transmitter, fault vandhaa thaane current-ai three point six milliamp-kku keezha, illa twenty one milliamp-kku mela kondu pogum. Idhu NAMUR N E forty three standard. Appo PLC fault-ai thaniyaa kandupidikkalaam.
 
-Indha example-la channel zero-oda address percent I W ninety six. Unga project-la device configuration-la actual address-ai paarunga.
+Four milliamp-kku innoru kaaranam-um irukku. Idhu two wire transmitter. Thani power cable illa. Andha rendu wire-la varura current-la dhaan, transmitter thannoda circuit-ai odavaikkum. Current four milliamp-kku keezha pogaadhadhaala, transmitter-kku eppavum power kidaikkum.
 
-Program-la indha number-ai meter-aa maaththanum. Rendu step.
+Ippo loop. Panel power supply twenty four volt plus, transmitter plus-kku pogum. Transmitter minus, PLC analog input-kku pogum. Analog input vazhiya, power supply zero volt-kku thirumbum. Ellaam oru series loop.
 
-Muthal step NORM X. Minimum zero, maximum two seven six four eight. Raw number-ai zero-la irundhu one varaikkum maaththum. Paadhi tank-naa, raw one three eight two four. Normalized zero point five.
+Series loop-la current ellaa idaththulaiyum ore alavu. Cable neelamaa irundhaalum, cable resistance-la voltage dhaan kammi aagum. Current maaraadhu. Supply voltage podhumaana alavu irukkanum, avvalavu dhaan. Motor cable pakkaththula pogura noise-um current signal-ai easy-aa maaththaadhu.
 
-Rendaavadhu step SCALE X. Minimum zero, maximum five meter. Zero point five-ai two point five meter-aa maaththum.
+Sila analog card current-ai neraa alakkum. Sila card two fifty ohm resistor vazhiya voltage-aa alakkum. Four milliamp two fifty ohm-la one volt. Twenty milliamp five volt.
 
-Current four milliamp-kku konjam keezha ponaa, raw number negative-aa varum. Sumaar one point one eight five milliamp-kku keezha ponaa, card wire break value kudukkum. Plus three two seven six seven. Alarm disable pannirundhaalum indha value varum. Over range-la kooda idhe value varalaam.
+PLC-la milliamp-ai level-aa maaththa oru formula. Current-la irundhu four kazhichchu, padhinaaru-aala vagukkanum. Adha full range-aala perukkanum. Tank five meter-naa, twelve milliamp. Twelve minus four, eight. Eight vagu padhinaaru, zero point five. Into five, two point five meter.
 
-Adhanaala scaling-kku munnaadi, signal valid-aa-nu check pannanum. Diagnostics enable panni fault status paarunga. Fault-naa pump-ai odavida koodaadhu.
+Loop-ai check panna, multimeter-ai milliamp-la vechchu, loop-la series-aa podanum. Illana milliamp clamp meter.
 
 Ippo andha water plant.
 
-Hardware configuration-la, andha channel zero to twenty milliamp-nu set aagi irundhuchu. Four to twenty illa.
+Pazhaya voltage sensor-ai eduththu, four to twenty milliamp two wire level transmitter pottaanga. PLC-la, current three point six milliamp-kku keezha vandhaa, signal fault alarm. Fault-naa pump nirkkum.
 
-Zero to twenty range-la, zero milliamp-naa zero. Twenty milliamp-naa two seven six four eight. Appo kaali tank-la varura four milliamp, sumaar five thousand five hundred thirty raw-aa vandhuchu.
-
-NORM X minimum zero, maximum two seven six four eight. Adhanaala sumaar zero point two. SCALE X five meter range. Sumaar one meter. Tank kaali. HMI-la one meter. Zero point three meter low level trigger aagala. Pump odikkitte irundhuchu.
-
-Channel-ai four to twenty milliamp-aa maaththunaanga. Download pannaanga. Wire break check-um program-la serththaanga. Kaali tank-la raw zero. HMI zero meter. Low level-la pump nikkudhu.
+Adutha thadavai cable damage aanappo, HMI-la level zero illa. Sensor fault alarm vandhuchu. Pump nichuchu. Tank overflow aagala.
 
 Summary.
 
-Four to twenty milliamp, two wire transmitter, ore series loop.
-Four milliamp live zero. Zero milliamp-naa signal fault.
-S M twelve thirty one-la twenty milliamp-naa two seven six four eight.
-Channel range-um scaling limit-um correct-aa irukkanum.
-NORM X zero to one, SCALE X engineering unit.
-Wire break value-ai scaling-kku munnaadi check pannanum.
+Four to twenty milliamp, current signal.
+Four milliamp live zero. Zero-kku pakkam vandhaa fault.
+Two wire transmitter, ore loop-la power-um signal-um.
+Series loop-la current ellaa idaththulaiyum ore alavu.
+Level equals current minus four, vagu padhinaaru, into range.
 
 Ungalukku oru problem.
 
-Oru pressure transmitter, zero to ten bar, four to twenty milliamp. Pump odaadha appo HMI zero bar kaattudhu, correct. Aanaa pump odumbodhu, gauge six bar kaattudhu, HMI three bar mattum kaattudhu.
+Oru tank level transmitter, zero to five meter, four to twenty milliamp. Multimeter loop-la twelve milliamp kaattudhu. Aanaa HMI-la one point two five meter mattum kaattudhu.
 
 Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
 
