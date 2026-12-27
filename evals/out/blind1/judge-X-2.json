@@ -1,0 +1,70 @@
+{
+  "vfd-basics": {
+    "hook": 10,
+    "pacing": 8,
+    "clarity": 1,
+    "material_errors": [
+      "X/vfd-basics.txt L19: “Vegamaa nikkanum-naa, andha drive support panna braking resistor venum.” Not every fast stop requires a resistor even with drive support. Check load energy/duty, stopping requirement, manual and compatible rated braking chopper/resistor or supported regenerative alternative; ramp extension may suffice. VFD-11/12; ABB ACS580 firmware Rev G parameters 23.13/28.73, Rev E p.137."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 named moving bottle conveyor; +2 falling bottles and speed consequence before w25; +1 pulley substitution/product-change constraint.",
+      "pacing": "+1 spoken sequence, +1 meaningful VFD/speed/accel fix and recovery, +1 recap/comment; no +2 all beats advance opening because decel example is adjacent concept not opening cause; no unrelated-topic deduction.",
+      "clarity": "+1 50 Hz/1500 rpm and 415/207 V examples; −3 mandatory fast-stop resistor; −1 undefined magnetic flux/IGBT; −1 cluster new pole/hertz/RPM (L5); no accuracy bonus. X's nameplate limits, boost, smoother current nuance are useful.",
+      "gates": "Required concepts covered. Material brake sizing/compatibility/remedy claim blocks. Otherwise owner story, text TTS and visual grounding pass."
+    }
+  },
+  "profinet": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 operating packing line; red diagnosis/stopped line after w25; +1 cable and correct project IP attempted.",
+      "pacing": "+1 natural spoken progression, +1 name diagnosis/assignment/line recovery, +1 concise recap/distinct comment. IRT and module diagnostics are required related applications, not unrelated tangents; no +2 every beat directly advances original name issue.",
+      "clarity": "+2 accurate facts PN-02–11 including compatible replacement, supported IRT/config and diagnostic enable; +1 explicit device name and 4 ms example; −1 unglossed MAC/watchdog/bandwidth; no full first-use explanation bonus.",
+      "gates": "Device name versus IP, cyclic updates, IRT and diagnostics all substantively explained. Correct owner story, text TTS and physical diagnostic scenes."
+    }
+  },
+  "modbus-tcp": {
+    "hook": 8,
+    "pacing": 10,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 named operating boiler house; bad quality shown after w25; +1 actual cable/power/display check.",
+      "pacing": "+2 all body beats explain endpoint/payload/routing or restoration; +1 natural speech, +1 causal fix and recovery, +1 distinct comment after recap.",
+      "clarity": "+2 accurate MBAP fields incl. length/stream, no CRC, explicitly access-rule rather than switch alone; +1 unit ID four→meter four and separate endpoint; −1 unexplained bad quality/CRC/RTU; no first-use all-concepts bonus.",
+      "gates": "Full topic coverage and explicit cause not generic switch blame. Owner story/text TTS and visual grounding pass."
+    }
+  },
+  "modbus-rtu": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 2,
+    "material_errors": [
+      "X/modbus-rtu.txt L11–13: “Zero six-naa oru register-la ezhudha. ... Moonaavadhu data. Endha register-la irundhu, evvalavu register-nu.” After FC03 and FC06 this teaches an unqualified start/quantity data field; FC03 request is start offset + quantity, FC06 is holding-register offset + 16-bit value. The read context does not explicitly distinguish the write request. RTU-03/04/05; Modbus Application Protocol V1.1b3 §§6.3, 6.6."
+    ],
+    "coverage_ok": false,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 concrete working plant; stale display/timeout after w25; +1 cable/power/display attempts.",
+      "pacing": "+1 natural speech +1 diagnosis/address fix/returned readings +1 recap and distinct welding comment. Serial settings are relevant but not direct steps in duplicate address chain; no +2.",
+      "clarity": "+1 40001 vs offset 0 with software boundary; −3 consequential generic request data after both function codes; −1 baud/parity unglossed. No accuracy bonus; same cap. Clearly states app holds stale value; CRC discard accurate.",
+      "gates": "RS-485 named but no physical-layer explanation, differential pair or bus behavior/termination beyond serial settings: required RS-485 coverage not substantive. FC06 data ambiguity also blocks. Story, text TTS and visualization pass."
+    }
+  }
+}

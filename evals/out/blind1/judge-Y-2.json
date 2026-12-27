@@ -1,0 +1,68 @@
+{
+  "modbus-tcp": {
+    "hook": 7,
+    "pacing": 10,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 concrete boiler house with operating SCADA/meter chain; failure/consequence after w25; no independent attempted check (+0).",
+      "pacing": "+2 client→header→gateway→blocked endpoint→recovery all explain one chain; +1 natural speech, +1 cause/fix/recovery, +1 recap/comment.",
+      "clarity": "+2 accurate TCP-01–10; +1 shared gateway IP/6 meters; −1 unexplained bad quality/CRC/RTU prerequisites; no +2 first-use plain language across all concepts; no three-new-unexplained concept cluster.",
+      "gates": "All five topic concepts explained, one causal story and distinct duplicated reading comment question; text-level speech and visualizable network. MBAP expansion helpful; no actual TTS/shot validation."
+    }
+  },
+  "modbus-rtu": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 6,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 concrete live water plant; stale value/timeout consequence only after w25; +1 cable/power/display checks.",
+      "pacing": "+1 natural, +1 duplicate address verification/change and readings return, +1 recap and distinct welding comment; no +2 because serial/physical details are supporting concepts beyond duplicate ID chain.",
+      "clarity": "+2 correct framing/FC03/06/CRC/serial settings and plausible duplicate ID example; +1 40001→offset0; −1 unglossed parity; −1 L19 cluster of serial framing terms. Noise rejection L17 is explicitly for common-mode noise; qualify receiver limits and signal common as polish; wrong offset can also cause exception (L13).",
+      "gates": "RS-485 differential mechanism and termination substantively explained plus ID, functions, CRC, offset. Owner story/text TTS/visual grounding pass."
+    }
+  },
+  "vfd-basics": {
+    "hook": 10,
+    "pacing": 8,
+    "clarity": 1,
+    "material_errors": [
+      "Y/vfd-basics.txt L19: “Decel time koottanum, illa drive support panna braking resistor podanum.” This gives a mandatory resistor as the alternative to a longer ramp; merely supporting braking is insufficient. Determine braking energy/duty and stop requirements; use a properly rated compatible chopper/resistor or supported regenerative solution only where needed, per hardware manual. VFD-11/12; ABB ACS580 firmware Rev G parameters 23.13/28.73, Rev E p.137."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 named running conveyor, +2 observable bottle falls and speed problem in first 25 words, +1 pulley/product-change constraint.",
+      "pacing": "+1 natural, +1 VFD speed/accel remedy and recovery, +1 recap/distinct fan issue. Decel is required adjacent concept and not opening diagnosis, so no +2; no separate unrelated tangent penalty.",
+      "clarity": "+1 frequency/voltage and motor rpm examples; −3 mandatory resistor alternative; −1 unglossed magnetic flux/IGBT; −1 pole/hertz/RPM cluster L5; no accuracy bonus.",
+      "gates": "Full coverage of drive components, speed and ramps; material braking claim blocks. Story, TTS text and physical visualization pass."
+    }
+  },
+  "profinet": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "+2 operating packing line; line-stop consequence beyond w25; +1 cable and IP check.",
+      "pacing": "+1 natural, +1 name cause and commissioning/recovery, +1 recap plus distinct duplicate-name comment. Required IRT and diagnosis examples broadly support the topic but not original fault; no +2 nor unrelated tangent penalty.",
+      "clarity": "+2 compatible replacement, name/IP, 4 ms example not asserted default, IRT requiring synchronized hardware and reservation, diagnostic support/enable; +1 drive-one and I/O examples; −1 unexplained MAC/watchdog/bandwidth. Recommend explicitly say IRT configuration and distinguish update from scan time (X does); not material failures in this story.",
+      "gates": "All requested concepts explained; story/text TTS/visualization pass. Production QA still required."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "modbus-rtu": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 2,
+    "material_errors": [
+      "L13: “Moonaavadhu data. Endha register-la irundhu, evvalavu register-nu.” After L11 introduces both FC03 and FC06 this describes the data field generically as start/count. That is FC03; FC06 data contains one holding-register address and value, not a register quantity. The read-meter example does not explicitly scope the field explanation to FC03, leaving a consequential write-frame ambiguity. RTU-04/05; Modbus Application Protocol V1.1b3 §§6.3/6.6."
+    ],
+    "coverage_ok": false,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 actual plant/meter beat +1 cable/power/display checks L5 fail; absent update completes w33, stale display w37, after w25.",
+      "pacing": "5+1 conversational cause/explanation +1 duplicate address discovered and corrected/recovery L21–25 +1 six-line recap plus different welding prompt. No +2 every beat advances diagnosis: serial settings L17 isolated from actual check path, but relevant to communications, not an unrelated tangent.",
+      "clarity": "5+1 concrete 40001→0 example with software caveat L13 −3 unresolved read vs write data-field claim L13 after FC03/06 −1 RS-485/baud not explained at first use =2. No +2 factual or term coverage; L17 properly conditions parity and both stop-bit modes; L23 explicitly stale application logic, collision example not universal. Scope FC03 count vs FC06 value.",
+      "gates": "RS-485 only named L1, with no explanation of balanced signaling/physical bus mechanism. Required topic coverage fails independently of write-frame ambiguity. Other concepts present. One plant story, recovery, distinct unanswered welding prompt, CTA; text speakable, physical devices/frames/ID change showable. TTS/model production untested."
+    }
+  },
+  "modbus-tcp": {
+    "hook": 8,
+    "pacing": 10,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 boiler house connected operating PLC/meters +1 cable/power/display checked but no SCADA data. Bad quality and missing meter values complete w42, beyond w25.",
+      "pacing": "5+2 SCADA/client connection→header fields→gateway routing→specific access rule→observable data recovery; every beat follows data path +1 conversational rhythm +1 cause/fix/recovery +1 recap/other meter same-value comment scenario.",
+      "clarity": "5+2 correct conventional port, MBAP fields L9–17, CRC distinction L19 and gateway/ACL L21–25 +1 502 and Unit ID 4 in context −1 first-use bad-quality status/IP/CRC prerequisites not glossed in plain words (gateway later clarified). No +2 for all terms. No material false claim: access rule separately established from switch, separate IP endpoints.",
+      "gates": "All required fields/roles/gateway covered. Proper differing comment scenario, no answer/options, one CTA. Speakable identifiers flagged only, real devices/data path/port rule and quality status feasible to visualize; audio and models not checked."
+    }
+  },
+  "profinet": {
+    "hook": 8,
+    "pacing": 7,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 packing-line/drive action +1 cable swap and same IP test fail. Red mark completed w30 and line stopped w33; w16 generic drive fail not specific observable symptom by w25.",
+      "pacing": "5+1 clear spoken causal progression +1 name assignment clears red mark and starts line +1 five recap lines and separate duplicate-name scenario −1 IRT motion example L17 tangent from replacement check. No +2 all beats advance diagnosis; cyclic/watchdog and diagnosis related, no extra dump.",
+      "clarity": "5+2 correct project name/IP mapping, cyclic examples and scan-time distinction, supported/configured IRT, conditional diagnostics +1 4 ms example −1 unglossed MAC/watchdog/bandwidth. L26 'dhaan' understood as this project startup, not claim IP impossible by other methods; make scope explicit in recap. No material error.",
+      "gates": "All required topic concepts substantially covered; single replacement story, failed checks, cause/recovery, separate unanswered duplicate-name prompt and CTA. Text-level acronym/number readiness, credible device/LED/network 3D evidence; no actual audio/visual review."
+    }
+  },
+  "vfd-basics": {
+    "hook": 10,
+    "pacing": 8,
+    "clarity": 1,
+    "material_errors": [
+      "L19: “Vegamaa nikkanum-naa, andha drive support panna braking resistor venum.” A supported resistor is presented as necessary for fast stopping. In this regenerative-overvoltage scenario it may be required after checking the application's braking energy/duty and compatible correctly rated chopper/resistor; other supported regenerative solutions or ramp/torque management may suffice. Drive support alone is not a sufficient hardware selection condition. VFD-11/12; ABB ACS580 FW Rev G §§23.13, 28.73; Rev E p.137."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 bottle conveyor and full-speed motor +2 bottles fall on turn w12; consequence speed reduction by w15 +1 pulley change impractical for changed bottle size.",
+      "pacing": "5+1 natural load-related sequence +1 observed bottle recovery and keypad speed change +1 five-line recap/independent fan fault. No +2 all beats advance this opening; decel case is not explicitly connected to bottle turn/speed problem, but required topic, no separate unrelated-tangent deduction.",
+      "clarity": "5+1 numerical speed/current/load bus and 25Hz ratio example −3 overly categorical fast-stop resistor need L19 −1 unglossed pole/flux prerequisites −1 pole/hertz/RPM cluster L5 =1. L13 explicitly limits frequency by drive/motor/machine and describes PWM/current; L15 low-speed boost. Clarify scalar below base and actual ramp scaling. Decel solution subject to rated braking hardware/application.",
+      "gates": "All required speed, converter stages, IGBT, V/f, ramp concepts explained. Real conveyor→cause/fix/recovery, distinct unsolved fan question and CTA. Text-ready/3D-feasible only; no produced audio or model review."
+    }
+  }
+}

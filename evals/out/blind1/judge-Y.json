@@ -1,0 +1,68 @@
+{
+  "profinet": {
+    "hook": 8,
+    "pacing": 7,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 packing line and replacement-drive action +1 cable and correct IP attempts fail. Generic drive failure at w16; concrete PLC red light at w29 and line stopped at w32, not both by w25.",
+      "pacing": "5+1 natural narrative +1 name assignment restores red light/line +1 five-line recap then duplicate-name scenario −1 IRT standalone motion tangent not tied to stuck drive. No +2 all beats advance diagnosis; cyclic/watchdog and diagnostic blocks are relevant, not counted again as a separate dump.",
+      "clarity": "5+2 accurate scope in L9,15,17,19 +1 four-ms example L13 −1 MAC/watchdog and bandwidth not plainly defined in first-use context; no +2 all new concepts glossed. Name/IP and commissioning, cyclic, supported IRT and conditional module alarms all substantive.",
+      "gates": "Problem→failed checks→name mismatch→assign compatible drive name→line recovers; distinct unsolved duplicate-name prompt then CTA. Text acronym flags only; real drive/LEDs/device/network messages storyboardable. No audio or model QA. L17 supported synchronized IRT; L19 module/channel enable condition, no material error."
+    }
+  },
+  "vfd-basics": {
+    "hook": 10,
+    "pacing": 8,
+    "clarity": 1,
+    "material_errors": [
+      "L19: “Decel time koottanum, illa drive support panna braking resistor podanum.” Increasing decel is one option; prescribing a resistor merely because the drive supports it is still underqualified as a hardware remedy. A properly rated compatible braking chopper/resistor or another supported regenerative solution may be needed depending on energy/duty and required stop time, not automatically installed. VFD-11/12; ABB ACS580 FW Rev G §§23.13, 28.73; Rev E p.137."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 conveyor and spinning motor +2 bottles falling and speed reduction by w13 +1 pulley change does not solve varying products L3.",
+      "pacing": "5+1 spoken action sequence +1 30 Hz and recovery L21 +1 five-line recap/distinct fan fault; +2 withheld because the deceleration fault/solution L19 is detached from the specific speed/turn problem, although relevant required VFD concept (no extra tangent/dump deduction).",
+      "clarity": "5+1 50Hz four-pole synchronous 1500, loaded ~1450 and 415V DC-bus example −3 unqualified resistor installation alternative L19 −1 pole/flux terms −1 several first-use unglossed pole/hertz/RPM terms L5 =1. Scope V/f to scalar below base; limit and load qualifiers present; pulse-width and ramp behavior explained. Proper compatible rated chopper/resistor or supported regen is needed only as applicable.",
+      "gates": "Required rectifier, DC bus, IGBT/PWM, V/f, acceleration/deceleration and motor speed all substantively described. No agenda; distinct unanswered fan question and CTA. Text-level TTS okay; 3D conveyor, drive, energy path and current/voltage states feasible; no actual production check."
+    }
+  },
+  "modbus-rtu": {
+    "hook": 8,
+    "pacing": 8,
+    "clarity": 6,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 water treatment plant/flow and energy meters connected +1 cable/power and display checks do not restore reading; missing update w32 and stale value w35, no +2 by w25.",
+      "pacing": "5+1 natural spoken beats +1 address-one collision→CRC/timeout→ID four and recovered readings +1 six recap lines and separate welding fault. No +2 all beats advance main diagnosis: L17/19 physical layer and format not integrated into the actual ID check, but required/related, not separate tangent penalty.",
+      "clarity": "5+2 correct FC03 scoped start/count, FC06 write, offset, CRC, common-mode balanced pair, supported format, unique ID example +1 offset zero −1 unexplained parity/baud-related prerequisites −1 8 data bit/even parity/stop bit cluster L19 =6. L17 explicitly describes common-mode disturbance, not all noise, but add receiver range/common conductor and vendor polarity. L13 wrong offset may be exception, not necessarily successful wrong register read; contextual correction, no material claim changing main diagnosis.",
+      "gates": "RS-485 physical layer explained in L17; address, FC03/06, CRC, wire offset covered. One plant recovery, distinct unanswered welding timeout prompt and CTA. Text speakable; meter screen/physical pair/frames/ID change feasible. No actual audio validation."
+    }
+  },
+  "modbus-tcp": {
+    "hook": 7,
+    "pacing": 10,
+    "clarity": 7,
+    "material_errors": [],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 real boiler house with separate PLC and meter path; bad quality w36, after w25; no explicit failed test or further operational constraint (contrast is the symptom itself).",
+      "pacing": "5+2 follows actual endpoint/client/server, fields and unit routing, CRC/gateway conversion, verified firewall rule and recovery +1 conversational language +1 cause/fix/recovery +1 concise recap and distinct same-value-meter comment prompt.",
+      "clarity": "5+2 conventional server port 502, 7-byte MBAP named and fields explained, transport error detection and rebuilt RTU CRC, access rule distinct from switch change +1 port/one IP and several meters example −1 first-use bad-quality/RTU-CRC/IP terms not plainly glossed. No material error: TCP scope makes protocol ID zero and CRC statement appropriate.",
+      "gates": "All required subjects covered (protocol ID field zero is substantive identification; length follows field, unit ID routing). Separate plant story with recovery, unanswered comment problem and CTA. Text acronym/number flags only; visualize distinct endpoints, gate/packets/meters. Actual TTS/model QA not performed."
+    }
+  }
+}
