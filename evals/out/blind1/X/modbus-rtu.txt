@@ -1,0 +1,42 @@
+Oru water treatment plant. Oru PLC, moonu flow meter, oru energy meter. Ellaam oru RS four eight five line-la.
+
+Pudhusaa oru flow meter maaththunaanga. Adhukku apram, energy meter reading mattum PLC-la update aagala. Screen-la pazhaya value nikkudhu. Sila neram communication timeout alarm.
+
+Cable check pannaanga. Power check pannaanga. Meter display-la reading correct-aa irukku. Aanaa PLC-kku andha value varala.
+
+Modbus RTU-la, PLC dhaan master. Meter ellaam slave. Master oru kelvi anuppum. Andha kelvi yaarukku-nu address sollum. Andha address irukkura slave mattum dhaan badhil sollum. Matha slave ellaam amaidhiyaa irukkum.
+
+Slave address one-la irundhu two forty seven varaikkum. Ore line-la rendu device-kku ore address irukka koodaadhu.
+
+PLC energy meter-kku anuppura kelvi-la naalu paguthi. Mudhal byte address. Adhukku apram function code. Zero three-naa holding register padikka. Zero six-naa oru register-la ezhudha.
+
+Moonaavadhu data. Endha register-la irundhu, evvalavu register-nu. Meter manual-la forty thousand one-nu podirukkum. Idhu holding register-oda pazhaya number murai. Wire-la poagura address zero. Sila software adha thaane maaththum, sila software maaththaadhu. Adhanaala manual-um software-um rendaiyum paakkanum.
+
+Kadaisi rendu byte C R C. Address, function code, data, ellaththaiyum vechchu calculate panna oru check number. Slave adha thirumba calculate pannum. Match aagalaina, andha message-ai vittudum. Badhil varaadhu. PLC kaaththirundhu timeout podum.
+
+Line-la ellaa device-um ore baud rate, ore parity-la irukkanum. Modbus standard-la even parity, one stop bit. Parity vendaam-naa rendu stop bit. Sila meter-la vera default irukkum. Adha manual-la paarththu dhaan set pannanum.
+
+Ippo andha water plant.
+
+Pudhu flow meter-oda address factory default one. Energy meter-oda address-um one.
+
+PLC address one-kku kelvi anuppudhu. Rendu meter-um ore neraththula badhil sollura. Rendu signal-um line-la mothikkudhu. C R C match aagala. PLC andha badhil-ai thallidudhu. Timeout. Application logic pazhaya value-ai screen-la kaattudhu.
+
+Pudhu meter-oda address-ai four-aa maaththunaanga. PLC program-la-um address four. Ippo ovvoru kelvikkum oru meter mattum badhil sollum. Ellaa reading-um thirumba update aagudhu.
+
+Summary.
+
+Oru master kekkum, addressed slave mattum badhil sollum.
+Address one-la irundhu two forty seven, ore line-la thani thani.
+Zero three padikka, zero six ezhudha.
+Forty thousand one-naa wire-la address zero.
+C R C match aagalaina badhil illa, timeout.
+Baud, parity, stop bit ellaa device-laiyum ore maadhiri.
+
+Ungalukku oru problem.
+
+Oru panel-la PLC moonu meter-ai Modbus RTU-la padikkudhu. Kaalai-la ellaam nalla varudhu. Pakkaththu welding machine on aanadhum, sila neram ellaa meter-um timeout aagudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

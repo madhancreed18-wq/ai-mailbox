@@ -1,0 +1,35 @@
+Oru bottle conveyor. Motor full speed-la odudhu. Turn-la bottle ellaam keezha vizhudhu. Speed kammi pannanum.
+
+Pulley maaththi paathaanga. Speed kammi aachu. Aanaa pudhu bottle size vandhadhum vera speed venum. Ovvoru thadavaiyum pulley maaththa mudiyaadhu.
+
+Motor speed supply frequency-ai poruththu. Four pole motor-la, fifty hertz-ku magnetic field one thousand five hundred R P M-la sutrum. Load-la motor konjam kammi-aa, sumaar one four fifty-la odum. Frequency-ai kammi pannaa, field-um motor-um mella sutrum.
+
+VFD idha moonu paguthi-la seiyum.
+
+Muthal paguthi rectifier. Supply-la irundhu vara three phase A C-ai D C-aa maaththum. Sadharana drive-la diode bridge.
+
+Rendaavadhu D C bus. Capacitor andha D C-ai store panni smooth-aa vechchikkum. Four fifteen volt supply-ku, load-la sumaar five sixty volt. Drive design-ai poruththu konjam maarum.
+
+Moonaavadhu inverter. I G B T switch romba vegamaa on off aagum. Pulse width-ai maaththi, motor-kku pudhu frequency-um voltage-um uruvaakkum. Motor current kitta thattatta sine maadhiri odum. Frequency drive setting-la irukkura min, max limit-kkulla mattum. Motor nameplate-um machine-um adha mudivu pannum.
+
+Frequency kammi pannumbodhu voltage-um koodave kammi aaganum. Illaina motor-la magnetic flux adhigamaagi current yerum. Idhu V by f. Fifty hertz-ku four fifteen volt-naa, twenty five hertz-ku sumaar two oh seven volt. Low speed-la drive konjam boost kudukkalaam.
+
+Accel time. Conveyor-ai romba vegamaa speed yetthina, motor-kku adhigam current venum. Sila drive ramp-ai thaane neettum. Sila drive overcurrent trip aagum.
+
+Decel time. Romba vegamaa nirutthina, load innum odikittu motor-ai sutthum. Motor generator maadhiri energy-ai D C bus-ku thirumba anuppum. Bus voltage yerum. Drive ramp-ai neettum, illa overvoltage trip. Decel time koottalaam. Vegamaa nikkanum-naa, andha drive support panna braking resistor venum.
+
+Ippo andha conveyor. Motor-kku VFD pottaanga. Speed reference thirty hertz. Accel time five second. Bottle turn-la vizhaama poagudhu. Pudhu bottle-kku keypad-la speed maaththinaa podhum. Pulley maaththa vendaam.
+
+Summary.
+
+Motor speed frequency-ai poruththu.
+Rectifier A C-ai D C, D C bus smooth, I G B T inverter pudhu A C.
+V by f, voltage-um frequency-oda kammi.
+Accel romba kammi-naa current yerum.
+Decel romba kammi-naa D C bus voltage yerum.
+
+Ungalukku oru problem.
+
+Oru periya fan drive, stop pannumbodhu mattum overvoltage trip aagudhu. Start-la prachanai illa. Neenga muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

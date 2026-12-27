@@ -1,0 +1,35 @@
+Oru packing line. Oru PLC, moonu remote I/O, rendu drive. Ellaam Profinet-la.
+
+Oru drive fail aachu. Adhe model pudhu drive potaanga. Power on pannaanga. PLC diagnostic-la andha drive-ku red mark. Line start aagala.
+
+Cable maaththi paathaanga. Laptop vechchu, project-la irukkura adhe IP-ai drive-kku set pannaanga. Aanaalum red mark.
+
+Profinet-la PLC-ku IO controller-nu peru. Drive, remote I/O ellaam IO device. Project-la ovvoru IO device-kkum oru device name irukkum. Indha drive-oda name drive-one.
+
+PLC start aagumbodhu, network-la drive-one-nu thedum. Andha name irukkura device-oda MAC address kidaikkum. Adhukku apram project-la irukkura IP-ai andha device-kku set pannum. Adhanaala IP mattum set pannaa podhaadhu. Name-um match aaganum.
+
+Pudhu drive-la name kaali. PLC drive-one-ai thedudhu. Kidaikkala. Connection aagala. Adhanaala dhaan red mark.
+
+Connection aanadhum data cyclic-aa poagum. PLC drive-kku start, speed anuppum. Drive PLC-kku status, current anuppum. Idhu set panna update time-la thirumba thirumba nadakkum. Inga udhaaranamaa four millisecond. Idhu PLC scan time illa.
+
+Update time-ai project-la set pannalaam. PLC-um drive-um adha support pannanum. Sila update time-ku message varalaina, watchdog communication fault-aa eduththukkum.
+
+Drive-la pala axis ore neraththula sync-aa move aaganum-naa, I R T. Isochronous Real Time. Device-um switch-um time sync-la irukkum. Bandwidth munnaadiye reserve aagum. Sadharana switch-la I R T varaadhu. Support irukkura hardware venum, project-la configure pannanum.
+
+Diagnostics-la, device fault-ai PLC-kku alarm-aa anuppum. Udhaaranama oru output module-la wire break. Aanaa andha module-um channel-um support pannanum. Configuration-la enable pannanum. Ellaa module-um channel varaikkum sollaadhu.
+
+Ippo andha packing line. Engineering tool-la, pudhu drive-oda MAC-kku drive-one-nu name assign pannaanga. PLC name-ai kandupidichu, IP set panniduchu. Cyclic data aarambichuchu. Red mark poachu. Line start aachu.
+
+Summary.
+
+PLC IO controller, drive IO device.
+Device name match aanaa dhaan PLC IP set pannum.
+Cyclic data, set panna update time-la.
+I R T-ku support irukkura hardware-um configuration-um venum.
+Diagnostics, module support panna channel varaikkum.
+
+Ungalukku oru problem.
+
+Oru line-la rendu remote I/O-kku thappaa ore device name kuduththutaanga. Line-la enna nadakkum-nu neenga nenaikkureenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

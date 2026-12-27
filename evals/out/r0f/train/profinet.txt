@@ -1,0 +1,35 @@
+Oru packing line. Oru PLC, moonu remote I/O, rendu drive. Ellaam Profinet-la.
+
+Oru drive fail aachu. Adhe model pudhu drive potaanga. Power on pannaanga. PLC-la anda drive-ku red light. Line start aagala.
+
+Cable maaththi paathaanga. IP address-um project-la irukkura maadhiri set pannaanga. Aanaalum red light.
+
+Profinet-la PLC IO controller. Drive, remote I/O ellaam IO device. Ovvoru IO device-kkum project-la oru device name irukkum. Udhaaranama drive-one.
+
+PLC start aagumbodhu, network-la andha name-ai thedum. Andha name irukkura device-oda MAC address kandupidikkum. Adhukku apram project-la irukkura IP-ai andha device-kku kudukkum. Name-um IP-um rendum mukkiyam.
+
+Pudhu drive-la name illa. Factory-la vandha maadhiri kaaliyaa irukkudhu. PLC drive-one-ai thedudhu. Kidaikkala. Connection aagala.
+
+Connection aanadhum data cyclic-aa poagum. PLC output anuppum: start, speed. Drive input anuppum: status, current. Idhu set panna update time-la thirumba thirumba nadakkum. Udhaaranama four millisecond.
+
+Update time-ai project-la set pannalaam. Device-um PLC-um adha support pannanum. Message sila update time-ku varalaina, watchdog communication fault kaattum.
+
+Motion control-la pala axis ore neraththula move aaganum. Adhukku I R T. Isochronous Real Time. Switch-um device-um time sync-la irukkum. Bandwidth munnaadiye reserve aagum. I R T support irukkura device-um switch-um venum.
+
+Diagnostics. Device-la fault vandhaa, PLC-kku alarm varum. Sila module-la channel-level wire break kooda theriyum. Aanaa adhu andha module support pannanum, configuration-la enable pannanum.
+
+Ippo andha packing line. Pudhu drive-kku engineering tool-la assign device name panni, drive-one-nu kuduththaanga. PLC name-ai kandupidichu IP kuduththuchu. Connection aachu. Red light poachu. Line start aachu.
+
+Summary.
+
+PLC IO controller, drive IO device.
+Device name vechchu PLC device-ai kandupidichu IP kudukkum.
+Cyclic data update time-la.
+I R T-ku support irukkura hardware venum.
+Diagnostics module support pannaa mattum channel varaikkum.
+
+Ungalukku oru problem.
+
+Oru line-la rendu remote I/O-kku thappaa ore device name kuduththutaanga. Line-la enna nadakkum-nu neenga nenaikkureenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

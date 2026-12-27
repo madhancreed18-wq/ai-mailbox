@@ -1,0 +1,35 @@
+Oru conveyor. Motor full speed-la odudhu. Bottle ellaam keezha vizhudhu. Speed kammi pannanum.
+
+Pulley maaththi paathaanga. Konjam sari aachu. Aanaa pudhu product-kku vera speed venum. Thirumba pulley maaththanum.
+
+Motor speed supply frequency-ai poruththu. Four pole motor-ku, fifty hertz-la magnetic field one thousand five hundred R P M-la sutrum. Motor load-la konjam kammi, sumaar one four fifty. Frequency kammi pannaa, speed kammi aagum.
+
+VFD-kkulla moonu paguthi.
+
+Muthal paguthi rectifier. Three phase A C-ai D C-aa maaththum. Sadharana drive-la diode bridge.
+
+Rendaavadhu D C bus. Capacitor D C-ai store panni smooth-aa vechchikkum. Four fifteen volt supply-ku, load-la sumaar five sixty volt. Drive-ku drive konjam maarum.
+
+Moonaavadhu inverter. I G B T switch romba vegamaa on off aagum. Pulse width-ai maaththi, motor-kku thevaiyaana frequency-um voltage-um uruvaakkum. Aanaa drive setting-la irukkura limit-kkulla mattum.
+
+Frequency kammi pannumbodhu voltage-um kammi aaganum. Illaina motor-la magnetic flux adhigamaagum, current yerum. Idhu V by f. Fifty hertz-ku four fifteen volt-naa, twenty five hertz-ku sumaar two oh seven volt.
+
+Accel time. Motor-ai romba vegamaa speed yetthina, current adhigam venum. Drive current limit-la ramp-ai neettum, illa trip aagum.
+
+Decel time. Romba vegamaa nirutthina, load motor-ai sutthum. Motor generator maadhiri vela seiyum. Energy D C bus-ku thirumba varum. Voltage yerum. Drive ramp-ai neettum, illa overvoltage trip. Decel time koottanum, illa drive support panna braking resistor podanum.
+
+Ippo andha conveyor. VFD pottaanga. Speed reference thirty hertz. Accel five second. Bottle nalla poagudhu. Pudhu product-kku keypad-la speed maaththinaa podhum.
+
+Summary.
+
+Speed frequency-ai poruththu.
+Rectifier, D C bus, I G B T inverter.
+V by f.
+Accel romba kammi-naa current yerum.
+Decel romba kammi-naa D C bus voltage yerum.
+
+Ungalukku oru problem.
+
+Oru periya fan drive, stop pannumbodhu mattum overvoltage trip aagudhu. Start-la prachanai illa. Neenga muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

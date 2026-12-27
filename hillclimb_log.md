@@ -17,3 +17,9 @@ Status: paused after baseline until the independent judge (ChatGPT, after its us
 - My self-judge (8.70) was too generous. ChatGPT found **material technical errors I missed**: Modbus RTU "8N1" stated as standard (spec: no parity → 2 stop bits), Modbus TCP MBAP described as CRC replacement, Profinet wire-break diagnostics stated unconditionally, VFD "any frequency", IO-Link data storage restore stated unconditionally. Train raw clarity 1.50 / 1.25.
 - Scorer flaw: rule part rewards proxies (every script got pacing 10, clarity 7; an 18-word dummy with a false port also scored 10/10/7). Proposal: lint + factual accuracy as **gates**, judge score as the objective; never let a long wrong script beat a short correct one.
 - Decision: accept ChatGPT's diagnosis. Lowest train dimension = clarity → round 1 edit = factual grounding (one edit only). Before round 1: scorer v2 (gates) + frozen fact sheets per train topic, same context for v0 and v1 (mailbox 225).
+
+## Round 1 – factual-grounding edit (in progress)
+- Scorer v2 + frozen fact sheets F1 by ChatGPT (226): r0 train under v2 → mean 5.08 (H 6.50 / P 7.50 / C 1.25), **0/4 eligible** (material errors).
+- Generated with identical fact sheets: `r0f` (v0 prompt) and `r1` (v1 = v0 + factual-grounding line, `prompts/script_prompt_v1.md`). Train only.
+- Caveat: one writer (Claude) produced both arms after reading the r0 review, so the arms may not differ much; any gain may come from the fact sheets, not the prompt line.
+- Blind pairs in `evals/out/blind1/X|Y` (per-topic random order; key kept outside the repo until judging is done). Sent to ChatGPT (mailbox 227).

@@ -1,0 +1,39 @@
+Oru boiler house. SCADA PC, oru PLC, oru Modbus gateway. Gateway pinnaala, RS four eight five line-la aaru energy meter.
+
+IT team pazhaya switch-ai eduththu, pudhu managed switch pottaanga. Adhukku apram SCADA-la PLC data varudhu. Aanaa ellaa meter value-um bad quality-la nikkudhu.
+
+Cable correct. Gateway-la power irukku. Meter display-la reading irukku. Aanaa SCADA-kku varala.
+
+Modbus TCP-la, SCADA dhaan client. Adhu gateway-oda IP-kku, TCP port five zero two-la connection open pannum. Gateway server. Kelvi vaangi badhil sollum. PLC-um oru server. Adhukku thani IP.
+
+Kelvi-kkulla irukkura function code-um data-um, RTU-la irundha adhe dhaan. Zero three-naa register padikka. Aanaa TCP-la munnaadi oru ezhu byte header serum. Peru M B A P header.
+
+Mudhal rendu byte transaction I D. SCADA oru number podum. Gateway adhe number-ai badhil-la thirumba anuppum. Pala kelvi pona, endha badhil endha kelvikku-nu theriyum.
+
+Adutha rendu byte protocol I D. Modbus TCP-kku zero.
+
+Adutha rendu byte length. Idhukku apram evvalavu byte irukku-nu sollum. TCP data thundu thundaa vandhaalum, message enga mudiyudhu-nu idhu kaattum.
+
+Kadaisi byte unit I D. Gateway-oda IP ore onnu. Pinnaala aaru meter. Unit I D-la four-nu potta, andha kelvi meter four-kku.
+
+R T U-la kadaisi-la C R C irundhuchu. Modbus TCP message-la adhu illa. M B A P header check number illa. Error check-ai Ethernet frame-um TCP-um seiyum.
+
+Gateway kelvi-ai vaangi, unit I D-ai slave address-aa eduththu, RS four eight five-la RTU message-aa anuppum, pudhu C R C-oda. Meter badhil vandhadhum, adha thirumba TCP badhil-aa SCADA-kku anuppum.
+
+Ippo andha boiler house. Pudhu switch-oda, IT team oru access rule-um pottaanga. Gateway-oda IP-kku TCP five zero two allow aagala. PLC IP-kku allowed. Adhanaala PLC data vandhuchu, gateway data varala.
+
+Switch maaththunadhaala mattum idhu nadakkaadhu. Pudhu rule dhaan kaaranam. Gateway IP-kku port five zero two allow pannaanga. SCADA connection open aachu. Meter value thirumba vandhuchu.
+
+Summary.
+
+SCADA client, gateway-um PLC-um server.
+Modbus TCP port five zero two.
+M B A P header: transaction I D, protocol I D, length, unit I D.
+C R C illa, Ethernet-um TCP-um check pannum.
+Gateway unit I D-ai slave address-aa maaththi RTU-la anuppum.
+
+Ungalukku oru problem.
+
+Oru SCADA-la, ore gateway pinnaala irukkura rendu meter-um eppavume ore value kaattudhu. Neenga muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.

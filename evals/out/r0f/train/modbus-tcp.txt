@@ -1,0 +1,37 @@
+Oru boiler house. SCADA PC, oru PLC, oru gateway. Gateway pinnaala, RS four eight five-la aaru energy meter.
+
+IT team network switch-ai maaththunaanga. Adhukku apram SCADA-la PLC data varudhu. Aanaa meter data ellaam bad quality-la nikkudhu.
+
+Modbus TCP-la, Modbus message Ethernet mela, TCP connection-la poagum. Server port five zero two-la kaaththirukkum. Client connection open panni kelvi kekkum. Server badhil sollum. Inga SCADA client. PLC-um gateway-um server.
+
+Kelvi-kkulla irukkura function code-um data-um, RTU-la irundha adhe dhaan. Aanaa munnaadi oru header serum. M B A P header. Modbus Application Protocol header. Ezhu byte.
+
+Mudhal rendu byte transaction I D. Client oru number podum. Server adhe number-ai badhil-la thirumba anuppum. Endha badhil endha kelvikku-nu match panna.
+
+Adutha rendu byte protocol I D. Modbus-kku eppavum zero.
+
+Adutha rendu byte length. Idhukku apram evvalavu byte varudhu-nu sollum. TCP stream-la message enga mudiyudhu-nu theriya idhu udhavum.
+
+Kadaisi byte unit I D. Gateway-kku idhu dhaan mukkiyam. Gateway-oda IP ore onnu dhaan. Aanaa pinnaala aaru meter. Unit I D sollum, endha meter-kku andha kelvi-nu.
+
+R T U-la irundha C R C inga illa. Error check-ai Ethernet frame-um TCP-um paarththukkum.
+
+Gateway oru translator. TCP-la kelvi vaangum. Unit I D-ai slave address-aa vechchu, RS four eight five-la RTU message anuppum, C R C-oda. Badhil vandhadhum, thirumba TCP-aa maaththi SCADA-kku anuppum.
+
+Ippo andha boiler house. Pudhu switch-oda koodave, IT team oru firewall rule pottaanga. Gateway-oda IP-kku port five zero two block. PLC-kku allowed. Adhanaala PLC data vandhuchu, meter data varala.
+
+Port five zero two-ai gateway-kkum allow pannaanga. Meter data thirumba vandhuchu.
+
+Summary.
+
+Modbus TCP server port five zero two.
+Client kekkum, server badhil sollum.
+M B A P header: transaction I D, protocol I D, length, unit I D.
+C R C illa, Ethernet-um TCP-um check pannum.
+Gateway unit I D-ai slave address-aa maaththum.
+
+Ungalukku oru problem.
+
+Oru SCADA-la, ore gateway pinnaala irukkura rendu meter-um eppavume ore value kaattudhu. Neenga muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
