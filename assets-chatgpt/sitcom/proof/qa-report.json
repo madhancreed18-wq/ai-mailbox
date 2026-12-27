@@ -1,0 +1,932 @@
+{
+  "status": "REJECTED FOR PRODUCTION pending official Khronos validation and independent renderer/Blender import; candidate assets supplied as requested",
+  "test_runtime": "independent pure JavaScript binary GLB reader, PNG decoder, 30 fps animation sampler, rigid parent world-transform evaluator, software mesh rasterizer, GIF decoder; NOT Blender or Khronos validator",
+  "character_checks": [
+    {
+      "name": "karthik",
+      "errors": [],
+      "bones": 18,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.0186,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.626,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "point_forward",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.8155,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shrug",
+          "tracks": 7,
+          "samples": 61,
+          "meshMove_m": 0.6166,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "facepalm",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.9817,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.7024,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.2166,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "nod",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1561,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "head_shake",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.175,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "lean_in",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.1754,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shock_jump",
+          "tracks": 8,
+          "samples": 61,
+          "meshMove_m": 0.7041,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "tracks": 11,
+          "samples": 61,
+          "meshMove_m": 0.4902,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "type_laptop",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.5747,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.658,
+          "endPoseDelta": 0
+        }
+      ],
+      "restBounds": {
+        "min": [
+          -0.29099999970197676,
+          3.874301712780692e-10,
+          -0.13699999725818635
+        ],
+        "max": [
+          0.29099999970197676,
+          1.7562148750149964,
+          0.15000000208616257
+        ]
+      },
+      "collisions": [],
+      "headExtreme": [
+        {
+          "pose": "yaw+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "yaw-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll-",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "faceAtlas": {
+        "width": 256,
+        "height": 48,
+        "counts": {
+          "eyes": 8,
+          "brows": 4,
+          "mouth": 8
+        },
+        "embeddedPixelMatch": true,
+        "nearest": true
+      },
+      "maxWalkSoleDeviation_m": 7.94323012573428e-9,
+      "motionCollision": [
+        {
+          "clip": "point_forward",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "facepalm",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "maxOBB_overlap_mm": 1.34,
+          "hit": [
+            "upper_L",
+            "midriff",
+            23
+          ]
+        },
+        {
+          "clip": "hands_on_hips",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "shrug",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "type_laptop",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "maxOBB_overlap_mm": 0
+        }
+      ]
+    },
+    {
+      "name": "murugan",
+      "errors": [],
+      "bones": 18,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.0192,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.6461,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "point_forward",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.8417,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shrug",
+          "tracks": 7,
+          "samples": 61,
+          "meshMove_m": 0.6364,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "facepalm",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 1.0133,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.725,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.2236,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "nod",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1322,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "head_shake",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1806,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "lean_in",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.176,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shock_jump",
+          "tracks": 8,
+          "samples": 61,
+          "meshMove_m": 0.7267,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "tracks": 11,
+          "samples": 61,
+          "meshMove_m": 0.5059,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "type_laptop",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.5931,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.6791,
+          "endPoseDelta": 0
+        }
+      ],
+      "restBounds": {
+        "min": [
+          -0.3003538776045174,
+          3.9988367825372073e-10,
+          -0.14140371288813097
+        ],
+        "max": [
+          0.3003538776045174,
+          1.7499999987695887,
+          0.15482158870585933
+        ]
+      },
+      "collisions": [],
+      "headExtreme": [
+        {
+          "pose": "yaw+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "yaw-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll-",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "faceAtlas": {
+        "width": 256,
+        "height": 48,
+        "counts": {
+          "eyes": 8,
+          "brows": 4,
+          "mouth": 8
+        },
+        "embeddedPixelMatch": true,
+        "nearest": true
+      },
+      "maxWalkSoleDeviation_m": 6.616599344810847e-9,
+      "motionCollision": [
+        {
+          "clip": "point_forward",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "facepalm",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "maxOBB_overlap_mm": 1.384,
+          "hit": [
+            "upper_L",
+            "midriff",
+            23
+          ]
+        },
+        {
+          "clip": "hands_on_hips",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "shrug",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "type_laptop",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "maxOBB_overlap_mm": 0
+        }
+      ]
+    },
+    {
+      "name": "selvi",
+      "errors": [],
+      "bones": 18,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.0177,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.5981,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "point_forward",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.7792,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shrug",
+          "tracks": 7,
+          "samples": 61,
+          "meshMove_m": 0.5891,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "facepalm",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.938,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.6712,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.207,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "nod",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1295,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "head_shake",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1741,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "lean_in",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.1645,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shock_jump",
+          "tracks": 8,
+          "samples": 61,
+          "meshMove_m": 0.6727,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "tracks": 11,
+          "samples": 61,
+          "meshMove_m": 0.4683,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "type_laptop",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.5491,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.6287,
+          "endPoseDelta": 0
+        }
+      ],
+      "restBounds": {
+        "min": [
+          -0.2780418752681819,
+          3.701780184467429e-10,
+          -0.2178472424165157
+        ],
+        "max": [
+          0.2780418752681819,
+          1.6199999988609908,
+          0.14332055640199548
+        ]
+      },
+      "collisions": [],
+      "headExtreme": [
+        {
+          "pose": "yaw+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "yaw-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll-",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "faceAtlas": {
+        "width": 256,
+        "height": 48,
+        "counts": {
+          "eyes": 8,
+          "brows": 4,
+          "mouth": 8
+        },
+        "embeddedPixelMatch": true,
+        "nearest": true
+      },
+      "maxWalkSoleDeviation_m": 8.892438440114003e-9,
+      "motionCollision": [
+        {
+          "clip": "point_forward",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "facepalm",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "maxOBB_overlap_mm": 1.281,
+          "hit": [
+            "upper_L",
+            "midriff",
+            23
+          ]
+        },
+        {
+          "clip": "hands_on_hips",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "shrug",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "type_laptop",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "maxOBB_overlap_mm": 0
+        }
+      ]
+    },
+    {
+      "name": "raju",
+      "errors": [],
+      "bones": 18,
+      "clips": [
+        {
+          "clip": "idle_breathe",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.0192,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 0.6461,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "point_forward",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.8417,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shrug",
+          "tracks": 7,
+          "samples": 61,
+          "meshMove_m": 0.6364,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "facepalm",
+          "tracks": 4,
+          "samples": 61,
+          "meshMove_m": 1.0133,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.725,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hands_on_hips",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.2236,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "nod",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1341,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "head_shake",
+          "tracks": 1,
+          "samples": 61,
+          "meshMove_m": 0.1806,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "lean_in",
+          "tracks": 2,
+          "samples": 61,
+          "meshMove_m": 0.176,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "shock_jump",
+          "tracks": 8,
+          "samples": 61,
+          "meshMove_m": 0.7267,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "walk_cycle",
+          "tracks": 11,
+          "samples": 61,
+          "meshMove_m": 0.5059,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "type_laptop",
+          "tracks": 6,
+          "samples": 61,
+          "meshMove_m": 0.5931,
+          "endPoseDelta": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "tracks": 3,
+          "samples": 61,
+          "meshMove_m": 0.6791,
+          "endPoseDelta": 0
+        }
+      ],
+      "restBounds": {
+        "min": [
+          -0.3003538776045174,
+          3.9988367825372073e-10,
+          -0.14140371288813097
+        ],
+        "max": [
+          0.3003538776045174,
+          1.7499999987695887,
+          0.15482158870585933
+        ]
+      },
+      "collisions": [],
+      "headExtreme": [
+        {
+          "pose": "yaw+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "yaw-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "pitch-",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll+",
+          "torso_overlap_mm": 0
+        },
+        {
+          "pose": "roll-",
+          "torso_overlap_mm": 0
+        }
+      ],
+      "faceAtlas": {
+        "width": 256,
+        "height": 48,
+        "counts": {
+          "eyes": 8,
+          "brows": 4,
+          "mouth": 8
+        },
+        "embeddedPixelMatch": true,
+        "nearest": true
+      },
+      "maxWalkSoleDeviation_m": 6.616599344810847e-9,
+      "motionCollision": [
+        {
+          "clip": "point_forward",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "facepalm",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "arms_crossed",
+          "maxOBB_overlap_mm": 1.384,
+          "hit": [
+            "upper_L",
+            "midriff",
+            23
+          ]
+        },
+        {
+          "clip": "hands_on_hips",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "talk_gesture",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "shrug",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "type_laptop",
+          "maxOBB_overlap_mm": 0
+        },
+        {
+          "clip": "hold_prop_up",
+          "maxOBB_overlap_mm": 0
+        }
+      ]
+    }
+  ],
+  "factory": {
+    "errors": [],
+    "nodes": 354,
+    "missingAnchors": []
+  },
+  "props": {
+    "errors": [],
+    "missing": [],
+    "typing_table": "added in final props.glb; visible under laptop in clip samples"
+  },
+  "two_shot_body_OBB": [
+    {
+      "shot": "twoshot-panel",
+      "maxOBB_overlap_mm": 0
+    },
+    {
+      "shot": "twoshot-conveyor",
+      "maxOBB_overlap_mm": 0
+    },
+    {
+      "shot": "twoshot-tea",
+      "maxOBB_overlap_mm": 0
+    }
+  ],
+  "gif_checks": [
+    {
+      "name": "karthik",
+      "width": 360,
+      "height": 640,
+      "frames": 30,
+      "duration_ms": 3000,
+      "unique_frames": 30
+    },
+    {
+      "name": "murugan",
+      "width": 360,
+      "height": 640,
+      "frames": 30,
+      "duration_ms": 3000,
+      "unique_frames": 30
+    },
+    {
+      "name": "selvi",
+      "width": 360,
+      "height": 640,
+      "frames": 30,
+      "duration_ms": 3000,
+      "unique_frames": 30
+    },
+    {
+      "name": "raju",
+      "width": 360,
+      "height": 640,
+      "frames": 30,
+      "duration_ms": 3000,
+      "unique_frames": 30
+    }
+  ],
+  "qualification": "Conservative OBB positives at frames 23/37 were rechecked using convex SAT on actual beveled mesh faces/edge axes: separation 2.90–3.13 mm. Held pose and sampled trajectory checks found no visible interpenetration in the inspected meshes. Adjacent intentional joint contact and shoulder/torso seam excluded. Walk sole grounding checked at all 61 keys. Face materials + embedded PNG verified; face-plane spacing and actual renders showed no z-fighting. No exhaustive scene/prop triangle collision solver.",
+  "unverified": [
+    "official Khronos glTF Validator",
+    "Blender re-import and native rendering",
+    "third-party renderer playback",
+    "exhaustive surface collision or prop physics"
+  ],
+  "crossed_arm_exact_surface": [
+    {
+      "name": "karthik",
+      "list": [
+        {
+          "frame": 23,
+          "obb_mm": 1.34,
+          "exact_mm": -3.036
+        },
+        {
+          "frame": 37,
+          "obb_mm": 1.34,
+          "exact_mm": -3.036
+        }
+      ]
+    },
+    {
+      "name": "murugan",
+      "list": [
+        {
+          "frame": 23,
+          "obb_mm": 1.384,
+          "exact_mm": -3.133
+        },
+        {
+          "frame": 37,
+          "obb_mm": 1.384,
+          "exact_mm": -3.133
+        }
+      ]
+    },
+    {
+      "name": "selvi",
+      "list": [
+        {
+          "frame": 23,
+          "obb_mm": 1.281,
+          "exact_mm": -2.9
+        },
+        {
+          "frame": 37,
+          "obb_mm": 1.281,
+          "exact_mm": -2.9
+        }
+      ]
+    },
+    {
+      "name": "raju",
+      "list": [
+        {
+          "frame": 23,
+          "obb_mm": 1.384,
+          "exact_mm": -3.133
+        },
+        {
+          "frame": 37,
+          "obb_mm": 1.384,
+          "exact_mm": -3.133
+        }
+      ]
+    }
+  ],
+  "proof_images": {
+    "lineup": [
+      "1080x1920",
+      "1080x1920"
+    ],
+    "twoShots": [
+      "1080x1920",
+      "1080x1920",
+      "1080x1920"
+    ],
+    "face_sheets": 4,
+    "pose_sheets": 4,
+    "head_range_sheets": 4,
+    "clip_sheets": 4,
+    "grip_sheet": 1,
+    "turntables": 4,
+    "turntable_frame_sheets": 4,
+    "factory_wide": "1600x900"
+  }
+}
