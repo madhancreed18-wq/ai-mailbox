@@ -40,3 +40,14 @@ The mitten blocks are too plain. Owner wants detailed hands. Keep the voxel styl
 - Update body clips to use them: point_forward → hand_point, talk_gesture → hand_open_palm, facepalm → open palm on face (fingers on forehead, no penetration), arms_crossed → fists/relaxed tucked, hold_prop_up → hand_grip, shock_jump → open palms spread.
 - Skin colour matches arm skin; sleeves end cleanly at the wrist/forearm.
 - Proof: one close-up sheet per character showing all hand poses at 1080×1920 framing, plus grips on clipboard, tea glass, spanner, multimeter with zero finger-through-prop.
+
+## Addendum 2 (owner, 15:30): smooth motion
+Owner wants the motion smooth, not robotic. 234 clips have 61 linear samples per 2 s, which looks stiff.
+- Interpolation: CUBICSPLINE (or dense baked samples from eased curves) for every rotation/translation. No linear pops between key poses.
+- Easing: ease-in/ease-out on every pose change; anticipation before big moves (shock_jump squat 4–6 frames, point wind-up 3 frames); 2–4 frame overshoot and settle at the end of gestures.
+- Overlapping action / follow-through: head lags the torso by 2–3 frames, forearm and hand lag the upper arm by 2 frames, fingers settle 2 frames after the hand stops.
+- Secondary motion in `idle_breathe` and talk: chest rise ±1.5%, small head drift ±2°, weight shift between legs every ~2 s, never a fully frozen body.
+- Clip lengths that fit the action (not all 2 s): nod 0.8 s, shrug 1.2 s, facepalm 1.6 s, shock_jump 1.0 s, walk_cycle 1.0 s loop, idle_breathe 4 s loop, talk_gesture 3 s loop.
+- Loops: first and last frame identical in value and tangent (no hitch at the loop seam).
+- Blink: eyes `blink` for 3–4 frames at random 2–5 s intervals, documented in README for the renderer to drive.
+- Proof: per character, a 30 fps MP4 or GIF of idle → talk_gesture → point_forward → shrug → facepalm played back to back, plus an angle-vs-time graph of the shoulder and head for one clip showing smooth curves (no straight-line segments or kinks).
