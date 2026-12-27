@@ -1,0 +1,78 @@
+{
+  "modbus-rtu": {
+    "hook": 8,
+    "pacing": 7,
+    "clarity": 1,
+    "material_errors": [
+      "“Nine thousand six hundred baud, eight bit, no parity, one stop bit” presents 8N1 as standard RTU framing; standard no-parity RTU requires two stop bits. Vendor-specific 8N1 must be labeled as such. RTU-08, Modbus Serial V1.02 §2.5.1.",
+      "“Noise rendu wire-laiyum ore maadhiri vizhum. Difference maaraadhu” implies universal noise immunity; common-mode rejection has receiver limits and differential interference changes the signal. RTU-10, Modbus Serial V1.02 §§3.3–3.4, 3.6."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 (water treatment plant, connected meters) +1 (power/cable/display checks do not restore PLC value); reading absent at whitespace word 31, zero display by 35, so no +2 within 25.",
+      "pacing": "5+1 conversational rhythm +1 duplicate ID collision/fix and restored meters +1 concise six-line recap and distinct welding scenario -1 noise/serial discussion not explicitly joined to duplicate-ID diagnosis. No +2 because not every beat advances the opening repair; no list-dump penalty for that same evidence.",
+      "clarity": "5+1 conventional 40001/offset zero example -3 material framing/noise claims -1 parity/holding register not plainly glossed -1 baud, bit, parity, stop-bit cluster in one sentence =1. The observed zero is plausible for this application's behavior, not mandated by Modbus; duplicate ID may cause CRC faults/timeouts rather than necessarily always doing so.",
+      "gates": "All five requested concepts substantially discussed (accuracy separately gated); coherent meter failure/recovery and distinct unsolved comment problem; text TTS flags PLC/RS/RTU need production listen but no known unpronounceable tokens; concrete bus, meter display, frames and ID changes storyboardable. No actual TTS/model/shot QA asserted."
+    }
+  },
+  "modbus-tcp": {
+    "hook": 7,
+    "pacing": 10,
+    "clarity": 1,
+    "material_errors": [
+      "“C R C inga illa. Ethernet-e error check pannidum. Adhukku badhila ... M B A P header” misleadingly presents MBAP as replacing the CRC; MBAP identifies, frames and routes messages, not a checksum; TCP also checks its transport data. TCP-01, TCP-06, TCP-08; Modbus TCP V1.0b §§3.1.2–3.1.3; RFC 9293 §3.1."
+    ],
+    "coverage_ok": false,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 boiler house and operating meter/gateway setup. Meter data zero appears by word 34, outside 25; no actual failed check or separate believable constraint.",
+      "pacing": "5+2 boiler → client/server → gateway routing/fields → endpoint reachability advances data-path diagnosis +1 conversational short beats (not a length reward) +1 allowed port restores data +1 four-line recap and different same-value comment problem =10. Header terms are developed immediately after listing, so no disconnected list-dump deduction.",
+      "clarity": "5+1 port 502 example -3 MBAP/CRC conflation -1 protocol ID not explained on introduction -1 four unfamiliar field names in one sentence =1. Specify configured ACL/firewall-capable device and different reachable endpoint (not every switch has firewall); ‘PLC-kku vera port allowed’ is ambiguous, not proven incorrect.",
+      "gates": "MBAP protocol ID is merely named, not what it means/its value; length boundary is imprecise, so coverage of requested header fields and purpose is incomplete per TCP-04/06. Other required concepts present. One physical story; separate end problem, no answer/options. TTS review SCADA, PLC, TCP etc. No actual audio; physical device paths and packet movement feasible."
+    }
+  },
+  "profinet": {
+    "hook": 1,
+    "pacing": 6,
+    "clarity": 2,
+    "material_errors": [
+      "“Oru module-la wire break aanaa, PLC-kku exact channel number-oda alarm varum” asserts a universal channel diagnosis. Fault detection and channel granularity depend on supporting module/mode and enabled diagnostic settings. PN-10/11, PI System Description §3.3; Siemens ET 200eco PN §10.2 p.197.",
+      "“Idhula switch-um time schedule-padi packet anuppum” omits the hardware-supported synchronization and configured reserved-bandwidth prerequisites for IRT; without the required network capability an ordinary switch cannot be assumed to do this. PN-09, PI System Description §§1.2, 5."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": false,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5-2 definition -2 explicit ‘Inniki Profinet eppadi vela seiyudhu-nu paakkalaam’ agenda. Replacement-drive red light appears word 31, line stopped by 33; no early observable consequence or attempt.",
+      "pacing": "5+1 generally conversational phrasing with varied examples +1 assign name and line recovers +1 short recap and distinct duplicate-name comment scenario -2 detached cyclic/IRT/diagnostic blocks after already exposing missing name =6. No +2 causal chain; no duplicate tangent penalty.",
+      "clarity": "5+1 four-ms configurable exchange example -3 material unqualified diagnostic/IRT behavior -1 axis and TIA Portal unexplained =2. ‘IP address illa, name dhaan mukkiyam’ could be heard as ‘not IP but name’; next sentence does say IP assigned, so recommend disambiguating instead of treating that phrase alone as a literal no-IP assertion. PN-02/03.",
+      "gates": "All requested concepts explained at least in outline, technical accuracy separately gated. Definition and explicit agenda fail problem-first/no-agenda rule and lint. Physical drive/module/LED/packet examples feasible; text only, no actual sound check."
+    }
+  },
+  "vfd-basics": {
+    "hook": 10,
+    "pacing": 7,
+    "clarity": 1,
+    "material_errors": [
+      "“Endha frequency venumnaalum” implies unlimited operating frequency; frequency, current, motor and mechanical limits constrain command. VFD-08, ABB ACS580 FW Rev G limits p.58.",
+      "“Motor-ai udane full speed-ku kondu poanaa ... Drive overcurrent trip aagum” implies a guaranteed trip; high acceleration demand can cause a trip or drive torque/current limiting and extended ramp. VFD-09/10, ABB ACS580 FW Rev G parameters 23.12, 28.72.",
+      "“illa braking resistor podanum” is an unqualified hardware prescription. Only a supported, correctly rated braking chopper/resistor or other supported solution is appropriate; longer decel may suffice, actual settings/application matter. VFD-11/12, ABB ACS580 FW Rev G 23.13, 28.73 and Rev E p.137."
+    ],
+    "coverage_ok": true,
+    "owner_story_ok": true,
+    "tts_ok": true,
+    "visual_grounding_ok": true,
+    "evidence": {
+      "hook": "5+2 conveyor in immediate moving-motor beat +2 product falling by word 10 and needs slower speed +1 varying products make fixed pulley changes impractical (believable constraint, not invented failed repair) =10.",
+      "pacing": "5+1 natural sequence with spoken examples +1 30 Hz reference/ramp and restored product flow +1 short five-line recap and distinct stop-fault comment scenario -1 high-inertia braking detour not tied to the opening falling-product failure =7. No +2 all beats advance opening because decel section is separate; decel is required, link it to conveyor instead.",
+      "clarity": "5+1 numeric frequency/voltage example -3 material frequency, acceleration and braking claims -1 pole/inertia not explained -1 hertz, pole, RPM introduced together =1. 415 V to about 560 V loaded is plausible (VFD-03); 1450 rpm plausible loaded motor example, not penalized merely for approximate number. PWM synthesizes fundamental, not literally sinusoidal instantaneous voltage.",
+      "gates": "Speed/frequency, all three converter blocks, V/f, accel/decel covered in substance. Coherent conveyor narrative and separate fan fault, no premature answer. Raw VFD term is a TTS review flag, no synthesized voice test. 3D load, DC link, inverter and changing speed feasible."
+    }
+  }
+}
