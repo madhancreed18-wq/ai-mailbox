@@ -1,0 +1,2 @@
+{"headline": "ETHERNET/IP \u2022 HOW IT WORKS", "chip": "INDUSTRIAL COMMUNICATION \u2022 PART 6", "board_title": "ETHERNET/IP?", "board_lines": ["IP = INTERNET?", "RPI?", "I/O FAULT?"],
+ "devices": [{"png": "eth-cut-crop.png", "box": [590, 258, 1265, 318], "label": "", "label_xy": [0, 0]}, {"png": "eip-cluster-crop.png", "box": [575, 325, 1275, 712], "label": "", "label_xy": [0, 0]}]}
