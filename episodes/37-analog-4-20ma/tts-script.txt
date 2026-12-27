@@ -1,0 +1,50 @@
+Oru water plant. Periya tank. Keezha oru pump. Tank-la level transmitter. Level kammi aanaa, PLC pump-ai niruthanum.
+
+Oru naal tank kaaliyaa irundhuchu. Aanaa HMI-la level one meter-nu kaattudhu. Pump nikkala. Dry run aagi, pump seal pochu.
+
+Transmitter maaththunaanga. Pudhu transmitter-um adhe one meter kaattudhu. Cable check pannaanga. Ellaam correct.
+
+Transmitter tank level-ai current-aa maaththi anuppudhu. Four milliamp-la irundhu twenty milliamp varaikkum. Inga tank zero meter-naa four milliamp. Five meter-naa twenty milliamp. Naduvula ellaam straight line.
+
+Idhu two wire transmitter. PLC panel-la irundhu twenty four volt, oru wire-la transmitter-kku poagum. Adhe loop-la current thirumbi analog card-kku varum. Ore loop-la current ellaa idaththulaiyum ore alavu. Adhanaala cable neelamaa irundhaalum, current maaraadhu.
+
+Zero meter-kku zero milliamp illa, four milliamp. Tank kaaliyaa irundhaalum, four milliamp odikkitte irukkum. Wire cut aanaa, current zero aagidum. Appo PLC-kku theriyum, idhu kaali tank illa, wire prachanai-nu. Idhukku live zero-nu peru.
+
+Analog card andha current-ai oru number-aa maaththum. Siemens S7-1200 analog card-la, twenty milliamp-naa two seven six four eight. Card-la range-ai set pannanum. Four to twenty milliamp-nu set pannaa, four milliamp-naa zero. Twenty milliamp-naa two seven six four eight.
+
+Andha number PLC-la oru input word-aa varum. Inga percent I W ninety six.
+
+Program-la indha number-ai meter-aa maaththanum. Rendu step.
+
+Muthal step NORM X. Zero-la irundhu two seven six four eight varaikkum irukkura number-ai, zero-la irundhu one varaikkum maaththum. Paadhi tank-naa, zero point five.
+
+Rendaavadhu step SCALE X. Andha zero point five-ai, zero meter-la irundhu five meter range-kku maaththum. Two point five meter.
+
+Wire cut aanaa, current four milliamp-kku keezha poagum. Card number zero-kku keezha poagum. Range-ai vida romba keezha poanaa, card underflow value kudukkum. Diagnostics enable pannaa, wire break alarm-um varum. Program-la idha check panni, pump-ai nirutthalaam.
+
+Ippo andha water plant.
+
+Hardware configuration-la, andha channel zero to twenty milliamp-nu set aagi irundhuchu. Four to twenty illa.
+
+Zero to twenty range-la, zero milliamp-naa zero. Twenty milliamp-naa two seven six four eight. Appo tank kaaliyaa irukkumbodhu varura four milliamp, five thousand five hundred thirty-aa vandhuchu.
+
+NORM X adha zero point two-aa maaththuchu. SCALE X, zero point two into five meter, one meter. Tank kaali. HMI-la one meter. Low level logic trigger aagala. Pump odikkitte irundhuchu.
+
+Channel-ai four to twenty milliamp-aa maaththunaanga. Download pannaanga. Kaali tank-la, card zero kaattuchu. HMI zero meter. Low level-la pump nikkudhu.
+
+Summary.
+
+Four to twenty milliamp, two wire transmitter, ore loop.
+Four milliamp live zero. Zero milliamp-naa wire prachanai.
+S7-1200 card, twenty milliamp-naa two seven six four eight.
+Card range-um transmitter range-um ore maadhiri irukkanum.
+NORM X zero to one, SCALE X engineering unit.
+Wire break-ai program-la check pannanum.
+
+Ungalukku oru problem.
+
+Oru pressure transmitter, zero to ten bar, four to twenty milliamp. Pump odaadha appo HMI zero bar kaattudhu, correct. Aanaa pump odumbodhu, real gauge six bar kaattudhu, HMI three bar mattum kaattudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
