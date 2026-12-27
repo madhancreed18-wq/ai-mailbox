@@ -1,0 +1,2657 @@
+{
+  "duration": 273.66,
+  "pcm": "24kHz mono PCM16",
+  "audio_sha256": "427cf45af65c37a35c63525b82a230a04747b161adf3cf600ba4d6f519b55ad5",
+  "audio_git_sha": "7e9c6aacf6ac61d272c91251c289f12cb6f7231f",
+  "script_git_sha": "53645d13f6797e653f399fc2f1e070d8e6392a6e",
+  "sentences": 102,
+  "paragraphs": 32,
+  "script_words": 623,
+  "recognizer_words": 589,
+  "strong_words": 300,
+  "weak_sentences": [
+    {
+      "sentence": 1,
+      "start": 1.26,
+      "end": 3.86,
+      "strong": 2,
+      "words": 7,
+      "text": "Oru PLC, aaru remote I/O, naalu drive."
+    },
+    {
+      "sentence": 2,
+      "start": 4.16,
+      "end": 7.5,
+      "strong": 5,
+      "words": 9,
+      "text": "Ellaam oru Ethernet switch-la connect aagi, maasakkanakkaa nalla odudhu."
+    },
+    {
+      "sentence": 4,
+      "start": 10.25,
+      "end": 11.36,
+      "strong": 1,
+      "words": 4,
+      "text": "Adhukku apram dhaan prachanai."
+    },
+    {
+      "sentence": 5,
+      "start": 11.52,
+      "end": 14.31,
+      "strong": 4,
+      "words": 8,
+      "text": "Sila neram, oru remote I/O-la connection fault varudhu."
+    },
+    {
+      "sentence": 9,
+      "start": 19.02,
+      "end": 20.08,
+      "strong": 1,
+      "words": 3,
+      "text": "Cable maaththi paathaanga."
+    },
+    {
+      "sentence": 10,
+      "start": 20.2,
+      "end": 21.43,
+      "strong": 1,
+      "words": 4,
+      "text": "Switch port maaththi paathaanga."
+    },
+    {
+      "sentence": 11,
+      "start": 21.68,
+      "end": 22.84,
+      "strong": 1,
+      "words": 4,
+      "text": "IP address ellaam correct."
+    },
+    {
+      "sentence": 13,
+      "start": 24.3,
+      "end": 27.75,
+      "strong": 2,
+      "words": 6,
+      "text": "EtherNet/IP-la irukkura IP, Internet Protocol illa."
+    },
+    {
+      "sentence": 14,
+      "start": 27.97,
+      "end": 29.26,
+      "strong": 1,
+      "words": 2,
+      "text": "Industrial Protocol."
+    },
+    {
+      "sentence": 15,
+      "start": 29.44,
+      "end": 33.19,
+      "strong": 4,
+      "words": 11,
+      "text": "Ethernet cable, switch, IP address ellaam, office network-la irukkura adhe dhaan."
+    },
+    {
+      "sentence": 17,
+      "start": 37.01,
+      "end": 38.7,
+      "strong": 0,
+      "words": 3,
+      "text": "Common Industrial Protocol."
+    },
+    {
+      "sentence": 18,
+      "start": 39.16,
+      "end": 40.69,
+      "strong": 1,
+      "words": 5,
+      "text": "Cable sadharana Ethernet cable dhaan."
+    },
+    {
+      "sentence": 19,
+      "start": 40.93,
+      "end": 43.62,
+      "strong": 3,
+      "words": 6,
+      "text": "RJ45 connector, ulla naalu pair wire."
+    },
+    {
+      "sentence": 20,
+      "start": 43.62,
+      "end": 46.74,
+      "strong": 3,
+      "words": 9,
+      "text": "Factory-la shield irukkura cable, illa M12 connector use pannuvaanga."
+    },
+    {
+      "sentence": 21,
+      "start": 47.04,
+      "end": 50.25,
+      "strong": 3,
+      "words": 7,
+      "text": "Vibration, noise irukkura edaththula idhu dhaan nilaikkum."
+    },
+    {
+      "sentence": 22,
+      "start": 50.33,
+      "end": 52.15,
+      "strong": 1,
+      "words": 6,
+      "text": "Ovvoru device-kkum oru IP address venum."
+    },
+    {
+      "sentence": 23,
+      "start": 52.33,
+      "end": 54.77,
+      "strong": 3,
+      "words": 8,
+      "text": "Remote I/O adapter mela moonu rotary switch irukkum."
+    },
+    {
+      "sentence": 26,
+      "start": 61.34,
+      "end": 65.24,
+      "strong": 4,
+      "words": 7,
+      "text": "Illana BOOTP, DHCP server vechchu address kudukkalaam."
+    },
+    {
+      "sentence": 27,
+      "start": 65.42,
+      "end": 69.45,
+      "strong": 4,
+      "words": 8,
+      "text": "Rendu device-kku ore address irundhaa, rendume communication-la vilagidum."
+    },
+    {
+      "sentence": 28,
+      "start": 69.6,
+      "end": 71.07,
+      "strong": 1,
+      "words": 3,
+      "text": "PLC-ku scanner-nu peru."
+    },
+    {
+      "sentence": 29,
+      "start": 71.26,
+      "end": 73.37,
+      "strong": 2,
+      "words": 5,
+      "text": "Drive, remote I/O ellaam adapter."
+    },
+    {
+      "sentence": 30,
+      "start": 73.53,
+      "end": 76.86,
+      "strong": 7,
+      "words": 11,
+      "text": "Studio 5000-la oru device-ai serkka, adhoda E D S file venum."
+    },
+    {
+      "sentence": 31,
+      "start": 77.15,
+      "end": 82.25,
+      "strong": 5,
+      "words": 13,
+      "text": "Andha file-la, device evvalavu data anuppum, evvalavu vaangum, enna parameter ellaam irukkum-nu irukkum."
+    },
+    {
+      "sentence": 32,
+      "start": 82.81,
+      "end": 86.54,
+      "strong": 5,
+      "words": 10,
+      "text": "PLC on aanadhum, ovvoru adapter-kkum Forward Open-nu oru request anuppum."
+    },
+    {
+      "sentence": 33,
+      "start": 86.82,
+      "end": 88.8,
+      "strong": 1,
+      "words": 5,
+      "text": "Idhu connection open panra request."
+    },
+    {
+      "sentence": 34,
+      "start": 88.92,
+      "end": 91.8,
+      "strong": 0,
+      "words": 10,
+      "text": "Evvalavu byte, evvalavu neraththukku oru thadavai anuppanum-nu ellaam adhulaye irukkum."
+    },
+    {
+      "sentence": 36,
+      "start": 95.16,
+      "end": 97.08,
+      "strong": 3,
+      "words": 5,
+      "text": "EtherNet/IP-la rendu vidha message irukku."
+    },
+    {
+      "sentence": 37,
+      "start": 97.54,
+      "end": 99.0,
+      "strong": 1,
+      "words": 4,
+      "text": "Muthal vagai, explicit message."
+    },
+    {
+      "sentence": 40,
+      "start": 104.13,
+      "end": 105.42,
+      "strong": 1,
+      "words": 3,
+      "text": "Device badhil sollum."
+    },
+    {
+      "sentence": 44,
+      "start": 112.9,
+      "end": 114.17,
+      "strong": 2,
+      "words": 4,
+      "text": "Idhu dhaan I/O data."
+    },
+    {
+      "sentence": 45,
+      "start": 114.36,
+      "end": 117.59,
+      "strong": 5,
+      "words": 10,
+      "text": "Sensor input, motor speed, start command ellaam idhula dhaan poagum."
+    },
+    {
+      "sentence": 48,
+      "start": 124.48,
+      "end": 126.16,
+      "strong": 2,
+      "words": 6,
+      "text": "Andha neraththukku R P I-nu peru."
+    },
+    {
+      "sentence": 49,
+      "start": 126.68,
+      "end": 128.39,
+      "strong": 0,
+      "words": 3,
+      "text": "Requested Packet Interval."
+    },
+    {
+      "sentence": 52,
+      "start": 135.72,
+      "end": 137.2,
+      "strong": 1,
+      "words": 4,
+      "text": "Connection-ku oru timeout-um irukku."
+    },
+    {
+      "sentence": 53,
+      "start": 137.42,
+      "end": 140.2,
+      "strong": 3,
+      "words": 7,
+      "text": "R P I-ai timeout multiplier-aala perukkuna neram."
+    },
+    {
+      "sentence": 56,
+      "start": 147.16,
+      "end": 150.2,
+      "strong": 3,
+      "words": 10,
+      "text": "Output enna aaganum-nu, module configuration-la set panni vechchadhu dhaan nadakkum."
+    },
+    {
+      "sentence": 58,
+      "start": 153.96,
+      "end": 156.34,
+      "strong": 1,
+      "words": 5,
+      "text": "Idhukku producer, consumer model-nu peru."
+    },
+    {
+      "sentence": 59,
+      "start": 156.34,
+      "end": 157.87,
+      "strong": 0,
+      "words": 4,
+      "text": "Adhukku multicast use pannuvaanga."
+    },
+    {
+      "sentence": 60,
+      "start": 158.29,
+      "end": 160.19,
+      "strong": 3,
+      "words": 6,
+      "text": "Oru packet, group-la irukkura ellaarukkum poagum."
+    },
+    {
+      "sentence": 61,
+      "start": 160.75,
+      "end": 162.92,
+      "strong": 3,
+      "words": 6,
+      "text": "Aanaa unmanaged switch-kku andha group theriyaadhu."
+    },
+    {
+      "sentence": 63,
+      "start": 165.97,
+      "end": 168.91,
+      "strong": 3,
+      "words": 5,
+      "text": "Camera, HMI, laptop, ellaa port-kkum."
+    },
+    {
+      "sentence": 64,
+      "start": 169.06,
+      "end": 171.98,
+      "strong": 3,
+      "words": 8,
+      "text": "Device kooda kooda, ovvoru port-la-um traffic koodikitte poagum."
+    },
+    {
+      "sentence": 65,
+      "start": 172.68,
+      "end": 177.13,
+      "strong": 6,
+      "words": 13,
+      "text": "Managed switch-la IGMP snooping on-la irundhaa, andha packet kekkura port-kku mattum dhaan poagum."
+    },
+    {
+      "sentence": 68,
+      "start": 183.7,
+      "end": 184.76,
+      "strong": 2,
+      "words": 4,
+      "text": "Ippo andha packaging line."
+    },
+    {
+      "sentence": 69,
+      "start": 185.4,
+      "end": 189.56,
+      "strong": 4,
+      "words": 11,
+      "text": "Ellaa remote I/O-vum, multicast connection-la, ten millisecond R P I-la odudhu."
+    },
+    {
+      "sentence": 70,
+      "start": 189.71,
+      "end": 191.15,
+      "strong": 1,
+      "words": 2,
+      "text": "Switch unmanaged."
+    },
+    {
+      "sentence": 71,
+      "start": 191.42,
+      "end": 194.5,
+      "strong": 3,
+      "words": 8,
+      "text": "Pudhu rendu drive vandhadhum, multicast traffic innum koodiduchu."
+    },
+    {
+      "sentence": 72,
+      "start": 194.94,
+      "end": 196.88,
+      "strong": 3,
+      "words": 5,
+      "text": "Camera-vum adhe switch-la video anuppudhu."
+    },
+    {
+      "sentence": 73,
+      "start": 197.37,
+      "end": 198.71,
+      "strong": 1,
+      "words": 3,
+      "text": "Switch-oda buffer niraiyudhu."
+    },
+    {
+      "sentence": 74,
+      "start": 198.87,
+      "end": 200.19,
+      "strong": 1,
+      "words": 4,
+      "text": "Sila packet drop aagudhu."
+    },
+    {
+      "sentence": 75,
+      "start": 200.32,
+      "end": 203.49,
+      "strong": 2,
+      "words": 8,
+      "text": "Oru remote I/O-oda packet, timeout neraththukkulla PLC-kku varala."
+    },
+    {
+      "sentence": 76,
+      "start": 203.92,
+      "end": 204.76,
+      "strong": 0,
+      "words": 2,
+      "text": "Connection fault."
+    },
+    {
+      "sentence": 78,
+      "start": 206.5,
+      "end": 209.09,
+      "strong": 0,
+      "words": 8,
+      "text": "PLC thirumba Forward Open anuppi, connection-ai open pannudhu."
+    },
+    {
+      "sentence": 80,
+      "start": 211.76,
+      "end": 213.29,
+      "strong": 1,
+      "words": 4,
+      "text": "Fix pannadhu rendu vishayam."
+    },
+    {
+      "sentence": 81,
+      "start": 213.4,
+      "end": 215.55,
+      "strong": 3,
+      "words": 5,
+      "text": "I/O connection ellaam unicast-aa maaththunaanga."
+    },
+    {
+      "sentence": 82,
+      "start": 215.74,
+      "end": 217.6,
+      "strong": 2,
+      "words": 4,
+      "text": "Camera-vai thani network-ku maaththunaanga."
+    },
+    {
+      "sentence": 83,
+      "start": 217.98,
+      "end": 219.4,
+      "strong": 2,
+      "words": 5,
+      "text": "Adhukku apram line nalla odudhu."
+    },
+    {
+      "sentence": 84,
+      "start": 219.88,
+      "end": 220.27,
+      "strong": 0,
+      "words": 1,
+      "text": "Summary."
+    },
+    {
+      "sentence": 85,
+      "start": 220.59,
+      "end": 223.35,
+      "strong": 0,
+      "words": 4,
+      "text": "EtherNet/IP-la IP-naa Industrial Protocol."
+    },
+    {
+      "sentence": 87,
+      "start": 225.78,
+      "end": 227.63,
+      "strong": 0,
+      "words": 4,
+      "text": "Ovvoru device-kkum IP address."
+    },
+    {
+      "sentence": 88,
+      "start": 227.8,
+      "end": 231.04,
+      "strong": 2,
+      "words": 5,
+      "text": "Rotary switch, illa BOOTP, DHCP."
+    },
+    {
+      "sentence": 89,
+      "start": 231.36,
+      "end": 233.49,
+      "strong": 1,
+      "words": 4,
+      "text": "PLC scanner, device adapter."
+    },
+    {
+      "sentence": 91,
+      "start": 236.01,
+      "end": 238.03,
+      "strong": 0,
+      "words": 5,
+      "text": "Forward Open-la connection open aagum."
+    },
+    {
+      "sentence": 92,
+      "start": 238.49,
+      "end": 241.29,
+      "strong": 1,
+      "words": 4,
+      "text": "Explicit message kelvi-badhil, TCP."
+    },
+    {
+      "sentence": 93,
+      "start": 241.52,
+      "end": 245.32,
+      "strong": 5,
+      "words": 11,
+      "text": "Implicit message I/O data, UDP, R P I neraththukku oru thadavai."
+    },
+    {
+      "sentence": 94,
+      "start": 245.45,
+      "end": 248.61,
+      "strong": 0,
+      "words": 5,
+      "text": "Timeout-kkulla packet varalaina connection fault."
+    },
+    {
+      "sentence": 95,
+      "start": 248.95,
+      "end": 254.69,
+      "strong": 1,
+      "words": 11,
+      "text": "Multicast traffic-ai control panna, unicast, illa IGMP snooping irukkura managed switch."
+    },
+    {
+      "sentence": 97,
+      "start": 256.41,
+      "end": 260.41,
+      "strong": 3,
+      "words": 8,
+      "text": "Oru machine-la, PLC-yum oru drive-um EtherNet/IP-la nalla odudhu."
+    },
+    {
+      "sentence": 98,
+      "start": 260.61,
+      "end": 266.54,
+      "strong": 5,
+      "words": 14,
+      "text": "Aanaa maintenance team, adhe switch-la oru laptop connect pannumbodhu mattum, drive connection fault aagudhu."
+    },
+    {
+      "sentence": 99,
+      "start": 266.7,
+      "end": 269.3,
+      "strong": 3,
+      "words": 6,
+      "text": "Neenga engineer-naa, muthalla enna check pannuveenga?"
+    },
+    {
+      "sentence": 100,
+      "start": 269.78,
+      "end": 270.91,
+      "strong": 0,
+      "words": 2,
+      "text": "Comment-la sollunga."
+    },
+    {
+      "sentence": 101,
+      "start": 271.07,
+      "end": 273.58,
+      "strong": 2,
+      "words": 7,
+      "text": "Video useful-aa irundhaa like, share, subscribe pannunga."
+    }
+  ],
+  "flags": 271,
+  "first": 0.0,
+  "last": 273.58,
+  "structural_pass": true,
+  "boundary_review": [
+    {
+      "idx": 122,
+      "word": "oru",
+      "start": 51.26,
+      "end": 51.32,
+      "reason": "short forced interval; review before exact word animation"
+    }
+  ],
+  "boundary_corrections": [
+    {
+      "idx": 25,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        10.22,
+        10.72
+      ],
+      "new": [
+        10.22,
+        10.7
+      ],
+      "variant": "word"
+    },
+    {
+      "idx": 26,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        10.72,
+        10.9
+      ],
+      "new": [
+        10.7,
+        10.88
+      ],
+      "variant": "word"
+    },
+    {
+      "idx": 27,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        10.9,
+        10.98
+      ],
+      "new": [
+        10.88,
+        11.02
+      ],
+      "variant": "word"
+    },
+    {
+      "idx": 28,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        10.98,
+        11.58
+      ],
+      "new": [
+        11.02,
+        11.58
+      ],
+      "variant": "word"
+    },
+    {
+      "idx": 120,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        50.325,
+        50.765
+      ],
+      "new": [
+        50.325,
+        50.745
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 121,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        50.765,
+        51.265
+      ],
+      "new": [
+        50.745,
+        51.265
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 122,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        51.265,
+        51.345
+      ],
+      "new": [
+        51.265,
+        51.325
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 123,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        51.345,
+        51.565
+      ],
+      "new": [
+        51.325,
+        51.565
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 124,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        51.565,
+        51.805
+      ],
+      "new": [
+        51.565,
+        51.785
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 125,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        51.805,
+        52.245
+      ],
+      "new": [
+        51.785,
+        52.245
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 228,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        95.12,
+        96.14
+      ],
+      "new": [
+        95.12,
+        96.16
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 229,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        96.14,
+        96.46
+      ],
+      "new": [
+        96.16,
+        96.44
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 230,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        96.46,
+        96.52
+      ],
+      "new": [
+        96.44,
+        96.56
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 231,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        96.52,
+        96.9
+      ],
+      "new": [
+        96.56,
+        96.88
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 232,
+      "reason": "local acoustic re-alignment",
+      "old": [
+        96.9,
+        97.16
+      ],
+      "new": [
+        96.88,
+        97.16
+      ],
+      "variant": "native"
+    },
+    {
+      "idx": 2,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        1.24,
+        1.3
+      ],
+      "new": [
+        0.94,
+        1.26
+      ]
+    },
+    {
+      "idx": 9,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        4.18,
+        4.18
+      ],
+      "new": [
+        3.86,
+        4.16
+      ]
+    },
+    {
+      "idx": 24,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        10.22,
+        10.22
+      ],
+      "new": [
+        10.02,
+        10.25
+      ]
+    },
+    {
+      "idx": 28,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        11.58,
+        11.58
+      ],
+      "new": [
+        11.36,
+        11.52
+      ]
+    },
+    {
+      "idx": 36,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        14.3,
+        14.32
+      ],
+      "new": [
+        14.31,
+        14.46
+      ]
+    },
+    {
+      "idx": 38,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        15.34,
+        15.34
+      ],
+      "new": [
+        15.16,
+        15.42
+      ]
+    },
+    {
+      "idx": 43,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        17.2,
+        17.2
+      ],
+      "new": [
+        17.28,
+        17.42
+      ]
+    },
+    {
+      "idx": 46,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        19.02,
+        19.02
+      ],
+      "new": [
+        18.84,
+        19.02
+      ]
+    },
+    {
+      "idx": 49,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        20.16,
+        20.16
+      ],
+      "new": [
+        20.08,
+        20.2
+      ]
+    },
+    {
+      "idx": 53,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        21.62,
+        21.62
+      ],
+      "new": [
+        21.43,
+        21.68
+      ]
+    },
+    {
+      "idx": 57,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        23.04,
+        23.04
+      ],
+      "new": [
+        22.84,
+        23.03
+      ]
+    },
+    {
+      "idx": 60,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        24.25,
+        24.25
+      ],
+      "new": [
+        24.13,
+        24.3
+      ]
+    },
+    {
+      "idx": 66,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        27.88,
+        27.88
+      ],
+      "new": [
+        27.75,
+        27.97
+      ]
+    },
+    {
+      "idx": 68,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        29.26,
+        29.26
+      ],
+      "new": [
+        29.26,
+        29.44
+      ]
+    },
+    {
+      "idx": 79,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        33.5,
+        33.5
+      ],
+      "new": [
+        33.19,
+        33.47
+      ]
+    },
+    {
+      "idx": 92,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        38.94,
+        38.94
+      ],
+      "new": [
+        38.7,
+        39.16
+      ]
+    },
+    {
+      "idx": 97,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        40.92,
+        40.92
+      ],
+      "new": [
+        40.69,
+        40.93
+      ]
+    },
+    {
+      "idx": 112,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        46.88,
+        46.88
+      ],
+      "new": [
+        46.74,
+        47.04
+      ]
+    },
+    {
+      "idx": 125,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        52.24,
+        52.24
+      ],
+      "new": [
+        52.15,
+        52.33
+      ]
+    },
+    {
+      "idx": 133,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        55.08,
+        55.08
+      ],
+      "new": [
+        54.77,
+        55.08
+      ]
+    },
+    {
+      "idx": 141,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        57.9,
+        57.9
+      ],
+      "new": [
+        57.59,
+        57.95
+      ]
+    },
+    {
+      "idx": 149,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        61.38,
+        61.38
+      ],
+      "new": [
+        61.04,
+        61.34
+      ]
+    },
+    {
+      "idx": 156,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        65.47,
+        65.47
+      ],
+      "new": [
+        65.24,
+        65.42
+      ]
+    },
+    {
+      "idx": 164,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        69.48,
+        69.5
+      ],
+      "new": [
+        69.45,
+        69.6
+      ]
+    },
+    {
+      "idx": 167,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        71.24,
+        71.24
+      ],
+      "new": [
+        71.07,
+        71.26
+      ]
+    },
+    {
+      "idx": 172,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        73.46,
+        73.46
+      ],
+      "new": [
+        73.37,
+        73.53
+      ]
+    },
+    {
+      "idx": 183,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        77.17,
+        77.17
+      ],
+      "new": [
+        76.86,
+        77.15
+      ]
+    },
+    {
+      "idx": 196,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        82.46,
+        82.46
+      ],
+      "new": [
+        82.25,
+        82.81
+      ]
+    },
+    {
+      "idx": 206,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        86.83,
+        86.83
+      ],
+      "new": [
+        86.54,
+        86.82
+      ]
+    },
+    {
+      "idx": 211,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        88.76,
+        88.76
+      ],
+      "new": [
+        88.8,
+        88.92
+      ]
+    },
+    {
+      "idx": 221,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        92.17,
+        92.17
+      ],
+      "new": [
+        91.8,
+        92.18
+      ]
+    },
+    {
+      "idx": 227,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        95.12,
+        95.12
+      ],
+      "new": [
+        94.52,
+        95.16
+      ]
+    },
+    {
+      "idx": 232,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        97.16,
+        97.42
+      ],
+      "new": [
+        97.08,
+        97.54
+      ]
+    },
+    {
+      "idx": 236,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        99.16,
+        99.16
+      ],
+      "new": [
+        99.0,
+        99.13
+      ]
+    },
+    {
+      "idx": 247,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        104.13,
+        104.13
+      ],
+      "new": [
+        103.99,
+        104.13
+      ]
+    },
+    {
+      "idx": 250,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        105.5,
+        105.51
+      ],
+      "new": [
+        105.42,
+        105.54
+      ]
+    },
+    {
+      "idx": 259,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        108.48,
+        108.48
+      ],
+      "new": [
+        108.06,
+        108.48
+      ]
+    },
+    {
+      "idx": 264,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        110.91,
+        110.91
+      ],
+      "new": [
+        110.79,
+        110.96
+      ]
+    },
+    {
+      "idx": 268,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        112.93,
+        112.93
+      ],
+      "new": [
+        112.71,
+        112.9
+      ]
+    },
+    {
+      "idx": 272,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        114.37,
+        114.37
+      ],
+      "new": [
+        114.17,
+        114.36
+      ]
+    },
+    {
+      "idx": 282,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        118.12,
+        118.12
+      ],
+      "new": [
+        117.59,
+        118.1
+      ]
+    },
+    {
+      "idx": 292,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        122.03,
+        122.03
+      ],
+      "new": [
+        121.89,
+        122.03
+      ]
+    },
+    {
+      "idx": 300,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        124.44,
+        124.44
+      ],
+      "new": [
+        124.0,
+        124.48
+      ]
+    },
+    {
+      "idx": 306,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        126.47,
+        126.47
+      ],
+      "new": [
+        126.16,
+        126.68
+      ]
+    },
+    {
+      "idx": 326,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        135.62,
+        135.62
+      ],
+      "new": [
+        135.09,
+        135.72
+      ]
+    },
+    {
+      "idx": 330,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        137.37,
+        137.37
+      ],
+      "new": [
+        137.2,
+        137.42
+      ]
+    },
+    {
+      "idx": 337,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        140.67,
+        140.72
+      ],
+      "new": [
+        140.2,
+        140.75
+      ]
+    },
+    {
+      "idx": 344,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        143.98,
+        143.98
+      ],
+      "new": [
+        143.9,
+        144.03
+      ]
+    },
+    {
+      "idx": 352,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        147.16,
+        147.16
+      ],
+      "new": [
+        146.85,
+        147.16
+      ]
+    },
+    {
+      "idx": 362,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        150.84,
+        150.84
+      ],
+      "new": [
+        150.2,
+        150.9
+      ]
+    },
+    {
+      "idx": 369,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        153.96,
+        153.98
+      ],
+      "new": [
+        153.68,
+        153.96
+      ]
+    },
+    {
+      "idx": 378,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        158.16,
+        158.16
+      ],
+      "new": [
+        157.87,
+        158.29
+      ]
+    },
+    {
+      "idx": 384,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        160.74,
+        160.74
+      ],
+      "new": [
+        160.19,
+        160.75
+      ]
+    },
+    {
+      "idx": 390,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        163.04,
+        163.04
+      ],
+      "new": [
+        162.92,
+        163.18
+      ]
+    },
+    {
+      "idx": 396,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        165.88,
+        165.9
+      ],
+      "new": [
+        165.47,
+        165.97
+      ]
+    },
+    {
+      "idx": 401,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        169.01,
+        169.01
+      ],
+      "new": [
+        168.91,
+        169.06
+      ]
+    },
+    {
+      "idx": 409,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        172.46,
+        172.61
+      ],
+      "new": [
+        171.98,
+        172.68
+      ]
+    },
+    {
+      "idx": 422,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        177.69,
+        177.69
+      ],
+      "new": [
+        177.13,
+        177.73
+      ]
+    },
+    {
+      "idx": 436,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        183.65,
+        183.65
+      ],
+      "new": [
+        183.27,
+        183.7
+      ]
+    },
+    {
+      "idx": 440,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        185.43,
+        185.43
+      ],
+      "new": [
+        184.76,
+        185.4
+      ]
+    },
+    {
+      "idx": 451,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        189.49,
+        189.49
+      ],
+      "new": [
+        189.56,
+        189.71
+      ]
+    },
+    {
+      "idx": 453,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        191.28,
+        191.28
+      ],
+      "new": [
+        191.15,
+        191.42
+      ]
+    },
+    {
+      "idx": 461,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        194.67,
+        194.67
+      ],
+      "new": [
+        194.5,
+        194.94
+      ]
+    },
+    {
+      "idx": 466,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        197.13,
+        197.13
+      ],
+      "new": [
+        196.88,
+        197.37
+      ]
+    },
+    {
+      "idx": 469,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        198.79,
+        198.79
+      ],
+      "new": [
+        198.71,
+        198.87
+      ]
+    },
+    {
+      "idx": 473,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        200.13,
+        200.13
+      ],
+      "new": [
+        200.19,
+        200.32
+      ]
+    },
+    {
+      "idx": 481,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        203.55,
+        203.55
+      ],
+      "new": [
+        203.49,
+        203.92
+      ]
+    },
+    {
+      "idx": 483,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        205.01,
+        205.01
+      ],
+      "new": [
+        204.76,
+        205.09
+      ]
+    },
+    {
+      "idx": 485,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        206.11,
+        206.11
+      ],
+      "new": [
+        205.98,
+        206.5
+      ]
+    },
+    {
+      "idx": 493,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        209.3,
+        209.3
+      ],
+      "new": [
+        209.09,
+        209.46
+      ]
+    },
+    {
+      "idx": 498,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        211.26,
+        211.26
+      ],
+      "new": [
+        211.04,
+        211.76
+      ]
+    },
+    {
+      "idx": 502,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        213.3,
+        213.32
+      ],
+      "new": [
+        213.29,
+        213.4
+      ]
+    },
+    {
+      "idx": 507,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        215.55,
+        215.55
+      ],
+      "new": [
+        215.55,
+        215.74
+      ]
+    },
+    {
+      "idx": 511,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        217.94,
+        217.94
+      ],
+      "new": [
+        217.6,
+        217.98
+      ]
+    },
+    {
+      "idx": 516,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        219.58,
+        219.58
+      ],
+      "new": [
+        219.4,
+        219.88
+      ]
+    },
+    {
+      "idx": 517,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        220.62,
+        220.62
+      ],
+      "new": [
+        220.27,
+        220.59
+      ]
+    },
+    {
+      "idx": 521,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        223.66,
+        223.66
+      ],
+      "new": [
+        223.35,
+        223.67
+      ]
+    },
+    {
+      "idx": 531,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        227.77,
+        227.77
+      ],
+      "new": [
+        227.63,
+        227.8
+      ]
+    },
+    {
+      "idx": 536,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        231.18,
+        231.18
+      ],
+      "new": [
+        231.04,
+        231.36
+      ]
+    },
+    {
+      "idx": 540,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        233.74,
+        233.74
+      ],
+      "new": [
+        233.49,
+        233.77
+      ]
+    },
+    {
+      "idx": 546,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        235.86,
+        235.86
+      ],
+      "new": [
+        235.63,
+        236.01
+      ]
+    },
+    {
+      "idx": 551,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        238.26,
+        238.36
+      ],
+      "new": [
+        238.03,
+        238.49
+      ]
+    },
+    {
+      "idx": 555,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        241.5,
+        241.5
+      ],
+      "new": [
+        241.29,
+        241.52
+      ]
+    },
+    {
+      "idx": 566,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        245.58,
+        245.58
+      ],
+      "new": [
+        245.32,
+        245.45
+      ]
+    },
+    {
+      "idx": 571,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        248.77,
+        248.77
+      ],
+      "new": [
+        248.61,
+        248.95
+      ]
+    },
+    {
+      "idx": 582,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        254.85,
+        254.89
+      ],
+      "new": [
+        254.69,
+        255.14
+      ]
+    },
+    {
+      "idx": 585,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        256.37,
+        256.37
+      ],
+      "new": [
+        256.27,
+        256.41
+      ]
+    },
+    {
+      "idx": 593,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        260.67,
+        260.7
+      ],
+      "new": [
+        260.41,
+        260.61
+      ]
+    },
+    {
+      "idx": 607,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        266.76,
+        266.76
+      ],
+      "new": [
+        266.54,
+        266.7
+      ]
+    },
+    {
+      "idx": 613,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        269.54,
+        269.54
+      ],
+      "new": [
+        269.3,
+        269.78
+      ]
+    },
+    {
+      "idx": 615,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        270.82,
+        270.82
+      ],
+      "new": [
+        270.91,
+        271.07
+      ]
+    },
+    {
+      "idx": 119,
+      "reason": "measured end/start quiet",
+      "old": [
+        49.12,
+        50.33
+      ],
+      "new": [
+        49.12,
+        50.25
+      ]
+    },
+    {
+      "idx": 266,
+      "reason": "measured end/start quiet",
+      "old": [
+        111.39,
+        111.85
+      ],
+      "new": [
+        111.39,
+        111.67
+      ]
+    },
+    {
+      "idx": 289,
+      "reason": "measured end/start quiet",
+      "old": [
+        120.11,
+        120.49
+      ],
+      "new": [
+        120.11,
+        120.41
+      ]
+    },
+    {
+      "idx": 295,
+      "reason": "measured end/start quiet",
+      "old": [
+        122.73,
+        122.99
+      ],
+      "new": [
+        122.73,
+        122.91
+      ]
+    },
+    {
+      "idx": 342,
+      "reason": "measured end/start quiet",
+      "old": [
+        142.06,
+        142.62
+      ],
+      "new": [
+        142.06,
+        142.48
+      ]
+    },
+    {
+      "idx": 367,
+      "reason": "measured end/start quiet",
+      "old": [
+        152.54,
+        152.79
+      ],
+      "new": [
+        152.62,
+        152.79
+      ]
+    },
+    {
+      "idx": 554,
+      "reason": "measured end/start quiet",
+      "old": [
+        239.16,
+        240.36
+      ],
+      "new": [
+        239.16,
+        240.15
+      ]
+    },
+    {
+      "idx": 559,
+      "reason": "measured end/start quiet",
+      "old": [
+        242.8,
+        243.28
+      ],
+      "new": [
+        242.8,
+        243.06
+      ]
+    },
+    {
+      "idx": 560,
+      "reason": "measured end/start quiet",
+      "old": [
+        243.28,
+        244.08
+      ],
+      "new": [
+        243.28,
+        243.97
+      ]
+    },
+    {
+      "idx": 575,
+      "reason": "measured end/start quiet",
+      "old": [
+        250.41,
+        250.87
+      ],
+      "new": [
+        250.41,
+        250.7
+      ]
+    },
+    {
+      "idx": 587,
+      "reason": "measured end/start quiet",
+      "old": [
+        256.59,
+        257.33
+      ],
+      "new": [
+        256.59,
+        257.19
+      ]
+    },
+    {
+      "idx": 588,
+      "reason": "measured end/start quiet",
+      "old": [
+        257.33,
+        258.17
+      ],
+      "new": [
+        257.46,
+        258.17
+      ]
+    },
+    {
+      "idx": 590,
+      "reason": "measured end/start quiet",
+      "old": [
+        258.41,
+        259.03
+      ],
+      "new": [
+        258.41,
+        258.92
+      ]
+    },
+    {
+      "idx": 596,
+      "reason": "measured end/start quiet",
+      "old": [
+        261.79,
+        262.48
+      ],
+      "new": [
+        261.79,
+        262.31
+      ]
+    },
+    {
+      "idx": 603,
+      "reason": "measured end/start quiet",
+      "old": [
+        264.68,
+        265.29
+      ],
+      "new": [
+        264.68,
+        265.1
+      ]
+    },
+    {
+      "idx": 619,
+      "reason": "closing CTA two independent ASR boundary agreement",
+      "old": [
+        271.98,
+        271.98
+      ],
+      "new": [
+        272.18,
+        272.18
+      ]
+    },
+    {
+      "idx": 620,
+      "reason": "closing CTA two independent ASR boundary agreement",
+      "old": [
+        272.58,
+        272.58
+      ],
+      "new": [
+        272.51,
+        272.51
+      ]
+    },
+    {
+      "idx": 621,
+      "reason": "closing CTA two independent ASR boundary agreement",
+      "old": [
+        272.96,
+        272.96
+      ],
+      "new": [
+        272.94,
+        272.94
+      ]
+    }
+  ],
+  "phonetic_variant_sentences": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    27,
+    29,
+    30,
+    31,
+    33,
+    35,
+    36,
+    40,
+    41,
+    46,
+    47,
+    48,
+    51,
+    56,
+    57,
+    59,
+    60,
+    62,
+    64,
+    65,
+    66,
+    67,
+    70,
+    71,
+    72,
+    73,
+    74,
+    77,
+    78,
+    80,
+    82,
+    83,
+    85,
+    90,
+    91,
+    94,
+    95,
+    99,
+    100,
+    101
+  ],
+  "anchors": [
+    {
+      "anchor": "EtherNet/IP-la irukkura IP",
+      "sentence": 13,
+      "word_idx": 61,
+      "start": 24.3,
+      "end": 27.75,
+      "independent_asr": "ஏத்தரணிட் சிலாஷ் ஐப்பில் இருக்கும் ஏற்பீ டிர்ந்திட பிரோட்டுகாளில்,"
+    },
+    {
+      "anchor": "Cable sadharana",
+      "sentence": 18,
+      "word_idx": 93,
+      "start": 39.16,
+      "end": 40.69,
+      "independent_asr": "கேபல் சாதாரனாக, இந்த நட் கேபல்தான்,"
+    },
+    {
+      "anchor": "Ovvoru device-kkum oru IP address",
+      "sentence": 22,
+      "word_idx": 120,
+      "start": 50.33,
+      "end": 52.15,
+      "independent_asr": "ஊர்வாரு டிவைச்சுமும், ராய்பி ஏடிரச் வேண்டு."
+    },
+    {
+      "anchor": "PLC-ku scanner-nu peru",
+      "sentence": 28,
+      "word_idx": 165,
+      "start": 69.6,
+      "end": 71.07,
+      "independent_asr": "PLCக் 'க்கு ஸ்கானர் என் பெயரி,"
+    },
+    {
+      "anchor": "PLC on aanadhum",
+      "sentence": 32,
+      "word_idx": 197,
+      "start": 82.81,
+      "end": 86.54,
+      "independent_asr": "PLC ஆணானதும் ஒவொரு அடாப்பிருக்கும், நீங்கள் அனுப்படுத் திறக்கவும்."
+    },
+    {
+      "anchor": "EtherNet/IP-la rendu vidha message",
+      "sentence": 36,
+      "word_idx": 228,
+      "start": 95.16,
+      "end": 97.08,
+      "independent_asr": "ethnet -ipில இருந்க விதம் மசேசி இருபு."
+    },
+    {
+      "anchor": "Muthal vagai",
+      "sentence": 37,
+      "word_idx": 233,
+      "start": 97.54,
+      "end": 99.0,
+      "independent_asr": "முதல் வாய் ஏக்ஸ்பில் சிட் மசேஜ்"
+    },
+    {
+      "anchor": "Rendaavadhu vagai",
+      "sentence": 43,
+      "word_idx": 265,
+      "start": 110.96,
+      "end": 112.71,
+      "independent_asr": "இரண்டம் வதுவகை இப்போது இம்பிலிசிட் மசித்த,"
+    },
+    {
+      "anchor": "Andha neraththukku R P I",
+      "sentence": 48,
+      "word_idx": 301,
+      "start": 124.48,
+      "end": 126.16,
+      "independent_asr": "அந்ந நேறத்றிக் கர்ப்பட்டு இரு பேரு"
+    },
+    {
+      "anchor": "Connection-ku oru timeout",
+      "sentence": 52,
+      "word_idx": 327,
+      "start": 135.72,
+      "end": 137.2,
+      "independent_asr": "கணக்சனுகு ஒரு தைமாவ்டம் இருகிறது."
+    },
+    {
+      "anchor": "Adapter anuppura input data-va",
+      "sentence": 57,
+      "word_idx": 363,
+      "start": 150.9,
+      "end": 153.68,
+      "independent_asr": "அடாப்பிர் அனுப் பிறகு நேர்வு தேட்டாவை பல பிள்சி வாங்களாம்."
+    },
+    {
+      "anchor": "Aanaa unmanaged switch",
+      "sentence": 61,
+      "word_idx": 385,
+      "start": 160.75,
+      "end": 162.92,
+      "independent_asr": "ஆனால் அன்மனைஜ்ட ஸ்விஷ்ட், அந்த கரூப் பதிலியாது"
+    },
+    {
+      "anchor": "Managed switch-la",
+      "sentence": 65,
+      "word_idx": 410,
+      "start": 172.68,
+      "end": 177.13,
+      "independent_asr": "மனஜிட்சி விஷ்விடில் ஐஜ்ஃம் பிஸ்ணூப் பீங் ஓன்லர்ந்தா, அந் த்பாக்டிட கேக்ற போட்ர்கள் மட்றதுத்தன் போபுங்."
+    },
+    {
+      "anchor": "Ippo andha packaging line",
+      "sentence": 68,
+      "word_idx": 437,
+      "start": 183.7,
+      "end": 184.76,
+      "independent_asr": "இப் பும், அநத பாக்ஜிங்க லைன்"
+    },
+    {
+      "anchor": "Switch-oda buffer",
+      "sentence": 73,
+      "word_idx": 467,
+      "start": 197.37,
+      "end": 198.71,
+      "independent_asr": "சுஷியின் பாக்கை நிறைது"
+    },
+    {
+      "anchor": "Fix pannadhu",
+      "sentence": 80,
+      "word_idx": 499,
+      "start": 211.76,
+      "end": 213.29,
+      "independent_asr": "பிடித்து செய்தது இரண்டு விஷயம்,"
+    },
+    {
+      "anchor": "Summary",
+      "sentence": 84,
+      "word_idx": 517,
+      "start": 219.88,
+      "end": 220.27,
+      "independent_asr": "சமரி."
+    },
+    {
+      "anchor": "Ungalukku oru problem",
+      "sentence": 96,
+      "word_idx": 583,
+      "start": 255.14,
+      "end": 256.27,
+      "independent_asr": "உங்களுகு ஒரு பிரவலம். ஒரே"
+    },
+    {
+      "anchor": "Video useful-aa",
+      "sentence": 101,
+      "word_idx": 616,
+      "start": 271.07,
+      "end": 273.58,
+      "independent_asr": "வீடியோ யுசிப் பிறகு இருந்தால், லைக் ஷேர் சுப்ஸ்கர்ப்படுஙுங்."
+    },
+    {
+      "anchor": "like",
+      "sentence": 101,
+      "word_idx": 619,
+      "start": 272.18,
+      "end": 272.51,
+      "independent_asr": "லைக்"
+    },
+    {
+      "anchor": "share",
+      "sentence": 101,
+      "word_idx": 620,
+      "start": 272.51,
+      "end": 272.94,
+      "independent_asr": "ஷேர்"
+    },
+    {
+      "anchor": "subscribe",
+      "sentence": 101,
+      "word_idx": 621,
+      "start": 272.94,
+      "end": 273.36,
+      "independent_asr": "சுப்ஸ்கர்ப்படுஙுங்."
+    }
+  ],
+  "technical": [
+    {
+      "term": "EtherNet/IP",
+      "sentence": 13,
+      "start": 24.3,
+      "end": 26.08,
+      "script": "EtherNet/IP-la",
+      "asr1": "ஏத்தரணிட் சிலாஷ் ஐப்பில் இருக்கும்",
+      "asr2": "ஏத்தரனிட் சிலாஷ் ஐப்பில் இருக்கும்",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "EtherNet/IP",
+      "sentence": 36,
+      "start": 95.16,
+      "end": 96.16,
+      "script": "EtherNet/IP-la",
+      "asr1": "ஓடும்? ethnet -ipில இருந்க",
+      "asr2": "",
+      "strong_words": 1,
+      "word_count": 1
+    },
+    {
+      "term": "EtherNet/IP",
+      "sentence": 85,
+      "start": 220.59,
+      "end": 221.36,
+      "script": "EtherNet/IP-la",
+      "asr1": "இத் தனட் அய்ப்பில் அனைத்",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "EtherNet/IP",
+      "sentence": 97,
+      "start": 259.03,
+      "end": 259.77,
+      "script": "EtherNet/IP-la",
+      "asr1": "டிர்வுமுடியுகிலை நல்ல",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "C I P",
+      "sentence": 16,
+      "start": 35.94,
+      "end": 37.01,
+      "script": "C I P.",
+      "asr1": "முடி, c .i .p, காமண்",
+      "asr2": "ஒரி CIP, காமண்",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "C I P",
+      "sentence": 86,
+      "start": 224.52,
+      "end": 225.78,
+      "script": "C I P.",
+      "asr1": "முடி CIP. ஊர்வு",
+      "asr2": "",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "RJ45",
+      "sentence": 19,
+      "start": 40.93,
+      "end": 41.48,
+      "script": "RJ45",
+      "asr1": "கேபல்தான், ரஜ45 கணைக்குறு,",
+      "asr2": "அல்லதான் ரஜ45 கணைக்குறை",
+      "strong_words": 1,
+      "word_count": 1
+    },
+    {
+      "term": "M12",
+      "sentence": 20,
+      "start": 45.48,
+      "end": 45.78,
+      "script": "M12",
+      "asr1": "இல்லை ம்டூல்",
+      "asr2": "இல்லை ம்டுள்",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "one-nine-two dot one-six-eight dot one dot twenty",
+      "sentence": 25,
+      "start": 58.48,
+      "end": 61.04,
+      "script": "one-nine-two dot one-six-eight dot one dot twenty.",
+      "asr1": "உதாரணமா 192 .168 .1 .20 இல்லையென்றா",
+      "asr2": "முதாரணமா 192 .168 .1 .20 இல்லையென்றா",
+      "strong_words": 7,
+      "word_count": 7
+    },
+    {
+      "term": "BOOTP",
+      "sentence": 26,
+      "start": 61.78,
+      "end": 63.24,
+      "script": "BOOTP,",
+      "asr1": "இல்லையென்றா BOOTP DHCP",
+      "asr2": "இல்லையென்றா பிவோ ஓடிப் பி டிஹ்ஷ்",
+      "strong_words": 1,
+      "word_count": 1
+    },
+    {
+      "term": "BOOTP",
+      "sentence": 88,
+      "start": 228.92,
+      "end": 230.08,
+      "script": "BOOTP,",
+      "asr1": "இல்ல பூடிப் பி டிய்",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "E D S",
+      "sentence": 30,
+      "start": 75.86,
+      "end": 76.48,
+      "script": "E D S",
+      "asr1": "அதோடன் EDS வேண்டும்.",
+      "asr2": "உண்மையிலுமாக",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "E D S",
+      "sentence": 90,
+      "start": 234.52,
+      "end": 235.08,
+      "script": "E D S",
+      "asr1": "சேக் காண்டிலியின் ஏத் திருமணியையாக,",
+      "asr2": "",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "Studio 5000",
+      "sentence": 30,
+      "start": 73.53,
+      "end": 74.46,
+      "script": "Studio 5000-la",
+      "asr1": "Studio 5000 'ல ஒரு",
+      "asr2": "வணக்கம்! நான் ஏற்பத்தில் ஒரு",
+      "strong_words": 2,
+      "word_count": 2
+    },
+    {
+      "term": "Studio 5000",
+      "sentence": 55,
+      "start": 144.03,
+      "end": 145.0,
+      "script": "Studio 5000-la",
+      "asr1": "பால்ட்சியில் 5000 அநத",
+      "asr2": "",
+      "strong_words": 2,
+      "word_count": 2
+    },
+    {
+      "term": "Studio 5000",
+      "sentence": 66,
+      "start": 178.01,
+      "end": 178.93,
+      "script": "Studio 5000-la",
+      "asr1": "இல்லைன்னா, ஸ்டூடியோ 5 ,000ல் கணக்ஷ்ணையை",
+      "asr2": "",
+      "strong_words": 2,
+      "word_count": 2
+    },
+    {
+      "term": "Forward Open",
+      "sentence": 32,
+      "start": 84.78,
+      "end": 85.8,
+      "script": "Forward Open-nu",
+      "asr1": "அடாப்பிருக்கும், நீங்கள் அனுப்படுத் திறக்கவும்.",
+      "asr2": "இருக்கும், போன்று அழைக்கவேண்டும் என்றால்",
+      "strong_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "Forward Open",
+      "sentence": 78,
+      "start": 207.09,
+      "end": 207.81,
+      "script": "Forward Open",
+      "asr1": "திறுமபாக ஏற்புக் அனுபிகிறார்.",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "Forward Open",
+      "sentence": 91,
+      "start": 236.01,
+      "end": 236.92,
+      "script": "Forward Open-la",
+      "asr1": "ஏற்பு ஏட்பாட்சும்,",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 2
+    },
+    {
+      "term": "four four eight one eight",
+      "sentence": 41,
+      "start": 106.55,
+      "end": 107.77,
+      "script": "four four eight one eight-la",
+      "asr1": "44818ல் போகும்",
+      "asr2": "44818ல் போகும்",
+      "strong_words": 5,
+      "word_count": 5
+    },
+    {
+      "term": "two two two two",
+      "sentence": 47,
+      "start": 122.99,
+      "end": 123.65,
+      "script": "two two two two-la",
+      "asr1": "222ல் போகும்,",
+      "asr2": "2222 போகும்",
+      "strong_words": 4,
+      "word_count": 4
+    },
+    {
+      "term": "R P I",
+      "sentence": 48,
+      "start": 125.19,
+      "end": 125.89,
+      "script": "R P I-nu",
+      "asr1": "கர்ப்பட்டு இரு பேரு",
+      "asr2": "நேரத்திற்கு RPI என்னு பெயரு",
+      "strong_words": 0,
+      "word_count": 3
+    },
+    {
+      "term": "R P I",
+      "sentence": 50,
+      "start": 128.39,
+      "end": 128.91,
+      "script": "R P I",
+      "asr1": "எண்ணிர்வல் ர்ப்யி 10",
+      "asr2": "",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "R P I",
+      "sentence": 53,
+      "start": 137.42,
+      "end": 138.19,
+      "script": "R P I-ai",
+      "asr1": "இருகிறது. ரபியையாட் தைமோட்",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 3
+    },
+    {
+      "term": "R P I",
+      "sentence": 69,
+      "start": 188.47,
+      "end": 188.91,
+      "script": "R P I-la",
+      "asr1": "சக்ந்ர் பியியல் ஓடுது,",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 3
+    },
+    {
+      "term": "R P I",
+      "sentence": 93,
+      "start": 244.08,
+      "end": 244.54,
+      "script": "R P I",
+      "asr1": "ர்பியி நேரத்திற்",
+      "asr2": "",
+      "strong_words": 3,
+      "word_count": 3
+    },
+    {
+      "term": "IGMP",
+      "sentence": 65,
+      "start": 173.47,
+      "end": 174.23,
+      "script": "IGMP",
+      "asr1": "விஷ்விடில் ஐஜ்ஃம் பிஸ்ணூப்",
+      "asr2": "சிவைத்தில் ஐஜி ம்பி சுண்ப்பீங்க",
+      "strong_words": 0,
+      "word_count": 1
+    },
+    {
+      "term": "IGMP",
+      "sentence": 95,
+      "start": 251.83,
+      "end": 252.67,
+      "script": "IGMP",
+      "asr1": "இல்லை, ஏற்புக்கும் பெண்ணியிலிருந்து",
+      "asr2": "",
+      "strong_words": 0,
+      "word_count": 1
+    }
+  ],
+  "method": "Independent Tamil small faster-whisper ASR in overlapping 14s core windows (beam2 first 140s, beam1 remainder), separate short Tamil beam2 and English beam1 windows; forced cross-attention DTW alignment against one-to-one Tamil-script rendering of romanized script; 16 overlapping acoustic windows each for mixed-script and phonetic variants, plus local alternate re-alignment; measured waveform quiet trims. No proportion-based final timings. ASR candidate differences, not verified omissions.",
+  "acoustic_confidence_note": "Timings use forced acoustic boundaries with measured quiet trims and a three-boundary CTA correction based on agreement of independent ASR, not phoneme-certified. Weak short words and mismatches require listening before word-critical overlays."
+}

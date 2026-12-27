@@ -1,0 +1,30 @@
+Acoustic term windows. ASR output is not phoneme certification; no unsupported claim of exact pronunciation.
+term|sentence|start|end|script|pass 1|targeted pass|supported words
+EtherNet/IP|13|24.30|26.08|EtherNet/IP-la|ஏத்தரணிட் சிலாஷ் ஐப்பில் இருக்கும்|ஏத்தரனிட் சிலாஷ் ஐப்பில் இருக்கும்|0/1
+EtherNet/IP|36|95.16|96.16|EtherNet/IP-la|ஓடும்? ethnet -ipில இருந்க|(not targeted)|1/1
+EtherNet/IP|85|220.59|221.36|EtherNet/IP-la|இத் தனட் அய்ப்பில் அனைத்|(not targeted)|0/1
+EtherNet/IP|97|259.03|259.77|EtherNet/IP-la|டிர்வுமுடியுகிலை நல்ல|(not targeted)|0/1
+C I P|16|35.94|37.01|C I P.|முடி, c .i .p, காமண்|ஒரி CIP, காமண்|3/3
+C I P|86|224.52|225.78|C I P.|முடி CIP. ஊர்வு|(not targeted)|3/3
+RJ45|19|40.93|41.48|RJ45|கேபல்தான், ரஜ45 கணைக்குறு,|அல்லதான் ரஜ45 கணைக்குறை|1/1
+M12|20|45.48|45.78|M12|இல்லை ம்டூல்|இல்லை ம்டுள்|0/1
+one-nine-two dot one-six-eight dot one dot twenty|25|58.48|61.04|one-nine-two dot one-six-eight dot one dot twenty.|உதாரணமா 192 .168 .1 .20 இல்லையென்றா|முதாரணமா 192 .168 .1 .20 இல்லையென்றா|7/7
+BOOTP|26|61.78|63.24|BOOTP,|இல்லையென்றா BOOTP DHCP|இல்லையென்றா பிவோ ஓடிப் பி டிஹ்ஷ்|1/1
+BOOTP|88|228.92|230.08|BOOTP,|இல்ல பூடிப் பி டிய்|(not targeted)|0/1
+E D S|30|75.86|76.48|E D S|அதோடன் EDS வேண்டும்.|உண்மையிலுமாக|3/3
+E D S|90|234.52|235.08|E D S|சேக் காண்டிலியின் ஏத் திருமணியையாக,|(not targeted)|3/3
+Studio 5000|30|73.53|74.46|Studio 5000-la|Studio 5000 'ல ஒரு|வணக்கம்! நான் ஏற்பத்தில் ஒரு|2/2
+Studio 5000|55|144.03|145.00|Studio 5000-la|பால்ட்சியில் 5000 அநத|(not targeted)|2/2
+Studio 5000|66|178.01|178.93|Studio 5000-la|இல்லைன்னா, ஸ்டூடியோ 5 ,000ல் கணக்ஷ்ணையை|(not targeted)|2/2
+Forward Open|32|84.78|85.80|Forward Open-nu|அடாப்பிருக்கும், நீங்கள் அனுப்படுத் திறக்கவும்.|இருக்கும், போன்று அழைக்கவேண்டும் என்றால்|0/2
+Forward Open|78|207.09|207.81|Forward Open|திறுமபாக ஏற்புக் அனுபிகிறார்.|(not targeted)|0/2
+Forward Open|91|236.01|236.92|Forward Open-la|ஏற்பு ஏட்பாட்சும்,|(not targeted)|0/2
+four four eight one eight|41|106.55|107.77|four four eight one eight-la|44818ல் போகும்|44818ல் போகும்|5/5
+two two two two|47|122.99|123.65|two two two two-la|222ல் போகும்,|2222 போகும்|4/4
+R P I|48|125.19|125.89|R P I-nu|கர்ப்பட்டு இரு பேரு|நேரத்திற்கு RPI என்னு பெயரு|0/3
+R P I|50|128.39|128.91|R P I|எண்ணிர்வல் ர்ப்யி 10|(not targeted)|3/3
+R P I|53|137.42|138.19|R P I-ai|இருகிறது. ரபியையாட் தைமோட்|(not targeted)|0/3
+R P I|69|188.47|188.91|R P I-la|சக்ந்ர் பியியல் ஓடுது,|(not targeted)|0/3
+R P I|93|244.08|244.54|R P I|ர்பியி நேரத்திற்|(not targeted)|3/3
+IGMP|65|173.47|174.23|IGMP|விஷ்விடில் ஐஜ்ஃம் பிஸ்ணூப்|சிவைத்தில் ஐஜி ம்பி சுண்ப்பீங்க|0/1
+IGMP|95|251.83|252.67|IGMP|இல்லை, ஏற்புக்கும் பெண்ணியிலிருந்து|(not targeted)|0/1

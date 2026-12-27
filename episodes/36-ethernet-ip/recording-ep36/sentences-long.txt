@@ -1,0 +1,102 @@
+0|0|0.00|0.94|Oru packaging line.
+1|0|1.26|3.86|Oru PLC, aaru remote I/O, naalu drive.
+2|0|4.16|7.50|Ellaam oru Ethernet switch-la connect aagi, maasakkanakkaa nalla odudhu.
+3|1|7.50|10.02|Pudhusaa rendu drive-um, oru camera-vum serththaanga.
+4|1|10.25|11.36|Adhukku apram dhaan prachanai.
+5|1|11.52|14.31|Sila neram, oru remote I/O-la connection fault varudhu.
+6|1|14.46|15.16|Line nikkudhu.
+7|1|15.42|17.28|Konja neraththula thaanaagave sari aagidudhu.
+8|1|17.42|18.84|HMI-yum slow-aa irukku.
+9|2|19.02|20.08|Cable maaththi paathaanga.
+10|2|20.20|21.43|Switch port maaththi paathaanga.
+11|2|21.68|22.84|IP address ellaam correct.
+12|2|23.03|24.13|Aanaalum fault varudhu.
+13|3|24.30|27.75|EtherNet/IP-la irukkura IP, Internet Protocol illa.
+14|3|27.97|29.26|Industrial Protocol.
+15|3|29.44|33.19|Ethernet cable, switch, IP address ellaam, office network-la irukkura adhe dhaan.
+16|3|33.47|37.01|Aanaa adhu mela, PLC-um device-um pesura mozhi C I P.
+17|3|37.01|38.70|Common Industrial Protocol.
+18|4|39.16|40.69|Cable sadharana Ethernet cable dhaan.
+19|4|40.93|43.62|RJ45 connector, ulla naalu pair wire.
+20|4|43.62|46.74|Factory-la shield irukkura cable, illa M12 connector use pannuvaanga.
+21|4|47.04|50.25|Vibration, noise irukkura edaththula idhu dhaan nilaikkum.
+22|5|50.33|52.15|Ovvoru device-kkum oru IP address venum.
+23|5|52.33|54.77|Remote I/O adapter mela moonu rotary switch irukkum.
+24|5|55.08|57.59|Adhula set panra number dhaan, address-oda kadaisi number.
+25|5|57.95|61.04|Udhaaranama one-nine-two dot one-six-eight dot one dot twenty.
+26|5|61.34|65.24|Illana BOOTP, DHCP server vechchu address kudukkalaam.
+27|5|65.42|69.45|Rendu device-kku ore address irundhaa, rendume communication-la vilagidum.
+28|6|69.60|71.07|PLC-ku scanner-nu peru.
+29|6|71.26|73.37|Drive, remote I/O ellaam adapter.
+30|6|73.53|76.86|Studio 5000-la oru device-ai serkka, adhoda E D S file venum.
+31|6|77.15|82.25|Andha file-la, device evvalavu data anuppum, evvalavu vaangum, enna parameter ellaam irukkum-nu irukkum.
+32|7|82.81|86.54|PLC on aanadhum, ovvoru adapter-kkum Forward Open-nu oru request anuppum.
+33|7|86.82|88.80|Idhu connection open panra request.
+34|7|88.92|91.80|Evvalavu byte, evvalavu neraththukku oru thadavai anuppanum-nu ellaam adhulaye irukkum.
+35|7|92.18|94.52|Adapter okay sonna dhaan, data odum.
+36|8|95.16|97.08|EtherNet/IP-la rendu vidha message irukku.
+37|9|97.54|99.00|Muthal vagai, explicit message.
+38|9|99.13|100.66|Idhu kelvi-badhil maadhiri.
+39|9|100.66|103.99|PLC oru parameter-ai padikkanum, illa maaththanum-naa request anuppum.
+40|9|104.13|105.42|Device badhil sollum.
+41|9|105.54|108.06|Idhu TCP port four four eight one eight-la poagum.
+42|9|108.48|110.79|Avasaram illaadha data-kku idhu podhum.
+43|10|110.96|112.71|Rendaavadhu vagai, implicit message.
+44|10|112.90|114.17|Idhu dhaan I/O data.
+45|10|114.36|117.59|Sensor input, motor speed, start command ellaam idhula dhaan poagum.
+46|10|118.10|121.89|Yaarum kekkaama, set panna neraththukku oru thadavai, thaanaagave anuppikitte irukkum.
+47|10|122.03|124.00|Idhu UDP port two two two two-la poagum.
+48|11|124.48|126.16|Andha neraththukku R P I-nu peru.
+49|11|126.68|128.39|Requested Packet Interval.
+50|11|128.39|132.77|R P I ten millisecond-naa, PLC ovvoru ten millisecond-kkum output anuppum.
+51|11|132.79|135.09|Adapter-um ovvoru ten millisecond-kkum input anuppum.
+52|12|135.72|137.20|Connection-ku oru timeout-um irukku.
+53|12|137.42|140.20|R P I-ai timeout multiplier-aala perukkuna neram.
+54|12|140.75|143.90|Andha neraththukkulla oru packet-um varalaina, connection fault.
+55|12|144.03|146.85|Studio 5000-la andha module mela manjal triangle varum.
+56|12|147.16|150.20|Output enna aaganum-nu, module configuration-la set panni vechchadhu dhaan nadakkum.
+57|13|150.90|153.68|Adapter anuppura input data-va, pala PLC vaangalaam.
+58|13|153.96|156.34|Idhukku producer, consumer model-nu peru.
+59|13|156.34|157.87|Adhukku multicast use pannuvaanga.
+60|13|158.29|160.19|Oru packet, group-la irukkura ellaarukkum poagum.
+61|14|160.75|162.92|Aanaa unmanaged switch-kku andha group theriyaadhu.
+62|14|163.18|165.47|Adhu multicast packet-ai, ovvoru port-kkum anuppidum.
+63|14|165.97|168.91|Camera, HMI, laptop, ellaa port-kkum.
+64|14|169.06|171.98|Device kooda kooda, ovvoru port-la-um traffic koodikitte poagum.
+65|15|172.68|177.13|Managed switch-la IGMP snooping on-la irundhaa, andha packet kekkura port-kku mattum dhaan poagum.
+66|15|177.73|180.89|Illana Studio 5000-la connection-ai unicast-aa maaththalaam.
+67|15|180.89|183.27|Appo input data, andha PLC-kku mattum dhaan poagum.
+68|16|183.70|184.76|Ippo andha packaging line.
+69|17|185.40|189.56|Ellaa remote I/O-vum, multicast connection-la, ten millisecond R P I-la odudhu.
+70|17|189.71|191.15|Switch unmanaged.
+71|17|191.42|194.50|Pudhu rendu drive vandhadhum, multicast traffic innum koodiduchu.
+72|17|194.94|196.88|Camera-vum adhe switch-la video anuppudhu.
+73|18|197.37|198.71|Switch-oda buffer niraiyudhu.
+74|18|198.87|200.19|Sila packet drop aagudhu.
+75|18|200.32|203.49|Oru remote I/O-oda packet, timeout neraththukkulla PLC-kku varala.
+76|18|203.92|204.76|Connection fault.
+77|18|205.09|205.98|Line nikkudhu.
+78|18|206.50|209.09|PLC thirumba Forward Open anuppi, connection-ai open pannudhu.
+79|18|209.46|211.04|Adhanaala dhaan thaanaagave sari aagudhu.
+80|19|211.76|213.29|Fix pannadhu rendu vishayam.
+81|19|213.40|215.55|I/O connection ellaam unicast-aa maaththunaanga.
+82|19|215.74|217.60|Camera-vai thani network-ku maaththunaanga.
+83|19|217.98|219.40|Adhukku apram line nalla odudhu.
+84|20|219.88|220.27|Summary.
+85|21|220.59|223.35|EtherNet/IP-la IP-naa Industrial Protocol.
+86|21|223.67|225.78|Ulla pesura mozhi C I P.
+87|22|225.78|227.63|Ovvoru device-kkum IP address.
+88|22|227.80|231.04|Rotary switch, illa BOOTP, DHCP.
+89|23|231.36|233.49|PLC scanner, device adapter.
+90|23|233.77|235.63|Device-ai serkka E D S file.
+91|24|236.01|238.03|Forward Open-la connection open aagum.
+92|25|238.49|241.29|Explicit message kelvi-badhil, TCP.
+93|25|241.52|245.32|Implicit message I/O data, UDP, R P I neraththukku oru thadavai.
+94|26|245.45|248.61|Timeout-kkulla packet varalaina connection fault.
+95|27|248.95|254.69|Multicast traffic-ai control panna, unicast, illa IGMP snooping irukkura managed switch.
+96|28|255.14|256.27|Ungalukku oru problem.
+97|29|256.41|260.41|Oru machine-la, PLC-yum oru drive-um EtherNet/IP-la nalla odudhu.
+98|29|260.61|266.54|Aanaa maintenance team, adhe switch-la oru laptop connect pannumbodhu mattum, drive connection fault aagudhu.
+99|30|266.70|269.30|Neenga engineer-naa, muthalla enna check pannuveenga?
+100|30|269.78|270.91|Comment-la sollunga.
+101|31|271.07|273.58|Video useful-aa irundhaa like, share, subscribe pannunga.

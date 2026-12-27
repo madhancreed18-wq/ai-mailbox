@@ -1,0 +1,23 @@
+Independent short windows, Tamil ASR beam2, no prompt. Recognition strings do not certify pronunciation.
+24.00–29.00 | EtherNet/IP, IP, Internet Protocol |  ஏத்தரனிட் சிலாஷ் ஐப்பில் இருக்கும் ஏற்பீ டிர்னட் பிரோட்டுகாளில், டெரியல் புரோக்டைக் காணல்
+34.30–39.00 | C I P / Common Industrial Protocol |  பில்சியும் வேண்டுமும், பேசுரம் ஒரி CIP, காமண் இந்தஷ்டியல் பிருடைக்குள்
+40.50–46.90 | RJ45, M12 |  அல்லதான் ரஜ45 கணைக்குறை உள்ள நாளு பேர் வாயர் நிறுவனத்தில் ஷீழ் இருக் கேபல் இல்லை ம்டுள் கணை.
+58.00–65.10 | one-nine-two dot one-six-eight dot one dot twenty, BOOTP, DHCP |  முதாரணமா 192.168.1.20 இல்லையென்றா பிவோ ஓடிப் பி டிஹ்ஷ் சிபி சேர்வர் வைச்சு அடிர்ச் குடுக்கலாம்
+73.00–77.30 | Studio 5000, E D S |  வணக்கம்! நான் ஏற்பத்தில் ஒரு திவைச்சி சேக்கவேண்டும் அனுப்புகிறேன் அது உண்மையிலுமாக இருந்தாலுங்கள்.
+83.00–87.10 | Forward Open |  ஒரு அடாப்பி இருக்கும், போன்று அழைக்கவேண்டும் என்றால் ஒரே குறையும். இது…
+104.80–109.20 | four four eight one eight |  இது tcp port 44818ல் போகும் அவசரம் இல்லாத
+121.80–127.40 | two two two two, R P I |  இது UDP போ 2222 போகும் அந்த நேரத்திற்கு RPI என்னு பெயரு ரிக்ஸ்டேட் பாட்டு
+172.50–177.40 | IGMP |  மானிஜ்டு சிவைத்தில் ஐஜி ம்பி சுண்ப்பீங்க ஆண்டிலருந்தா அந் த பக்கிட் கேக்ற போற்றுக் கூம்பத் தும் போகும்.
+270.50–273.66 | like, share, subscribe |  வீடியோ யுச்வுள் அருந்தால் லைக் சேர் சுப்பிர்ப்படுங்கள்.
+
+English-language corroboration (may translate Tamil; not exact transcript or phoneme certification):
+24.20–28.30 | EtherNet/IP | (no usable decode)
+35.40–38.80 | C I P |  we are talking about is CIP, Common Industrial Protocol.
+40.75–46.65 | RJ45 M12 |  RJ45 connector with 4 pair wires Cable with shield or M12 connector
+57.95–65.10 | IP digits, BOOTP |  For example, 192.168.1.20 Or you can add the address with bootp DHCP server
+73.35–77.05 | Studio 5000 E D S |  To add a device in Studio 5000, you need an EDS file.
+84.25–86.10 | Forward Open |  and forward open.
+105.35–108.35 | 44818 |  This is going to be in the TCP port 44818.
+122.15–126.30 | 2222 RPI |  UDP port 2222 will be in UDP. That time it is called RPI.
+173.15–175.20 | IGMP |  switch with IGMP snooping on.
+206.40–209.30 | Forward Open (repeat) |  and connect it forward.

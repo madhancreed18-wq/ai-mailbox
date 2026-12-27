@@ -1,0 +1,273 @@
+Every unmatched/weak independent ASR group is a candidate; ASR spelling/segmenting is imperfect for Tanglish. Do not treat as actual TTS changes.
+idx|sentence|start|end|script|independent ASR|similarity|status
+0|1|1.26|1.48|Oru|ஒரே|0.67|candidate only; listen to confirm
+1|1|2.34|2.70|aaru remote|ரிமோட்|0.57|candidate only; listen to confirm
+2|1|2.70|3.22|I/O,|யோ,|0.50|candidate only; listen to confirm
+3|1|3.60|3.86|drive.|டிர்வ,|0.60|candidate only; listen to confirm
+4|2|4.56|4.70|oru|ஒரி|0.67|candidate only; listen to confirm
+5|2|4.70|5.08|Ethernet|ஏதனைச்|0.43|candidate only; listen to confirm
+6|2|5.32|5.90|connect aagi,|கணெட்டாய்|0.50|candidate only; listen to confirm
+7|3|8.36|8.60|rendu|இரண்டி|0.55|candidate only; listen to confirm
+8|3|9.22|9.64|camera-vum|கம்பராவு|0.67|candidate only; listen to confirm
+9|4|10.25|11.02|Adhukku apram dhaan|அதுக்பொருந்துதான்,|0.64|candidate only; listen to confirm
+10|5|12.70|12.88|remote|ரிமோட|0.67|candidate only; listen to confirm
+11|5|12.88|13.26|I/O-la|யோவில்|0.44|candidate only; listen to confirm
+12|5|13.26|13.50|connection|கணக்ஷன்|0.23|candidate only; listen to confirm
+13|5|13.50|13.86|fault|வாழ்ட்டு|0.60|candidate only; listen to confirm
+14|8|17.42|17.98|HMI-yum|ஏற்சியமையும்|0.56|candidate only; listen to confirm
+15|9|19.02|19.46|Cable|கேபில்|0.40|candidate only; listen to confirm
+16|9|19.46|19.66|maaththi|மாற்றிப்|0.67|candidate only; listen to confirm
+17|10|20.20|20.74|Switch port|சுவிட்டு|0.53|candidate only; listen to confirm
+18|10|21.00|21.43|paathaanga.|தாக்தாங்.|0.71|candidate only; listen to confirm
+19|11|21.68|21.92|IP|ஐப்பி|0.67|candidate only; listen to confirm
+20|11|21.92|22.18|address|அடித்ரது|0.46|candidate only; listen to confirm
+21|11|22.50|22.84|correct.|கருட்சனம்|0.12|candidate only; listen to confirm
+22|13|24.30|26.08|EtherNet/IP-la|ஏத்தரணிட் சிலாஷ் ஐப்பில்|0.55|candidate only; listen to confirm
+23|13|26.78|27.20|Internet|டிர்ந்திட|0.50|candidate only; listen to confirm
+24|13|27.20|27.75|Protocol illa.|பிரோட்டுகாளில்,|0.64|candidate only; listen to confirm
+25|14|28.28|29.26|Protocol.|புரோக்டைக்|0.47|candidate only; listen to confirm
+26|15|29.44|29.82|Ethernet|(not independently recognized)|0.00|candidate only; listen to confirm
+27|15|29.82|30.44|cable,|காபல்,|0.60|candidate only; listen to confirm
+28|15|30.44|30.92|switch,|சுவிச்சு,|0.73|candidate only; listen to confirm
+29|15|30.92|31.14|IP|ஐப்பி|0.67|candidate only; listen to confirm
+30|15|31.14|31.42|address|ஆட்சியை|0.50|candidate only; listen to confirm
+31|15|31.92|32.12|office|அல்வார்கள்|0.00|candidate only; listen to confirm
+32|15|32.12|32.62|network-la|நேர்வக்களில்|0.53|candidate only; listen to confirm
+33|16|34.36|35.04|PLC-um|பிள்சையும்,|0.71|candidate only; listen to confirm
+34|16|35.04|35.47|device-um|திவாய்ச்முமுறைப்|0.46|candidate only; listen to confirm
+35|16|35.70|35.94|mozhi|முடி,|0.50|candidate only; listen to confirm
+36|17|37.01|37.51|Common|காமண்|0.40|candidate only; listen to confirm
+37|17|37.51|37.98|Industrial|இநிர்ஷ்டியில்,|0.60|candidate only; listen to confirm
+38|17|37.98|38.70|Protocol.|பிழ்சால்,|0.43|candidate only; listen to confirm
+39|18|39.16|39.52|Cable|கேபல்|0.40|candidate only; listen to confirm
+40|18|39.94|40.30|Ethernet|இந்த நட்|0.43|candidate only; listen to confirm
+41|18|40.30|40.69|cable dhaan.|கேபல்தான்,|0.62|candidate only; listen to confirm
+42|19|41.48|42.14|connector,|கணைக்குறு,|0.23|candidate only; listen to confirm
+43|19|42.72|42.98|pair|பேர்|0.57|candidate only; listen to confirm
+44|19|42.98|43.62|wire.|வாயர்|0.44|candidate only; listen to confirm
+45|20|43.62|44.16|Factory-la|காபித்தில்|0.38|candidate only; listen to confirm
+46|20|44.86|45.32|cable,|கேபல்|0.40|candidate only; listen to confirm
+47|20|45.48|45.78|M12|ம்டூல்|0.29|candidate only; listen to confirm
+48|20|45.78|46.26|connector|கணனக்கள் ஓர்ச்|0.30|candidate only; listen to confirm
+49|20|46.26|46.74|use pannuvaanga.|செய்துவிட்டார்.|0.46|candidate only; listen to confirm
+50|21|47.04|47.72|Vibration,|விரையில்,|0.59|candidate only; listen to confirm
+51|21|47.72|47.86|noise|நோய்சி|0.60|candidate only; listen to confirm
+52|21|47.86|48.22|irukkura|இருப்படுத்|0.53|candidate only; listen to confirm
+53|21|48.22|48.56|edaththula|திரும்பது|0.50|candidate only; listen to confirm
+54|22|50.33|50.74|Ovvoru|ஊர்வாரு|0.55|candidate only; listen to confirm
+55|22|50.74|51.56|device-kkum oru IP|டிவைச்சுமும்,|0.58|candidate only; listen to confirm
+56|22|51.56|51.78|address|ராய்பி ஏடிரச்|0.50|candidate only; listen to confirm
+57|23|52.33|52.66|Remote|ரிமோட|0.67|candidate only; listen to confirm
+58|23|52.66|52.90|I/O|ஐயோ|0.67|candidate only; listen to confirm
+59|23|52.90|53.28|adapter|அடாப்பிற்கு|0.67|candidate only; listen to confirm
+60|23|53.44|53.98|moonu|300|0.00|candidate only; listen to confirm
+61|23|53.98|54.34|rotary|ரோட்ரி|0.73|candidate only; listen to confirm
+62|24|55.08|55.34|Adhula|அதில்|0.67|candidate only; listen to confirm
+63|24|57.28|57.59|number.|நமர்|0.55|candidate only; listen to confirm
+64|26|61.34|61.78|Illana|இல்லையென்றா|0.71|candidate only; listen to confirm
+65|26|63.76|64.06|server|சேவர்|0.55|candidate only; listen to confirm
+66|26|64.06|64.46|vechchu|வைத்து|0.44|candidate only; listen to confirm
+67|27|65.42|65.76|Rendu|இரண்ணி|0.40|candidate only; listen to confirm
+68|27|66.40|66.76|address|அட்ரசு|0.73|candidate only; listen to confirm
+69|27|67.26|67.67|rendume|இரணுமே|0.71|candidate only; listen to confirm
+70|27|67.67|68.22|communication-la|கமினிக்ஷ்னிலே|0.46|candidate only; listen to confirm
+71|28|70.22|70.82|scanner-nu|ஸ்கானர் என்|0.67|candidate only; listen to confirm
+72|28|70.82|71.07|peru.|பெயரி,|0.60|candidate only; listen to confirm
+73|29|71.26|72.14|Drive, remote|ட ரிமோட்|0.67|candidate only; listen to confirm
+74|29|72.14|72.28|I/O|ஐயோ|0.67|candidate only; listen to confirm
+75|30|74.64|75.06|device-ai|விஷயத்தைச்|0.56|candidate only; listen to confirm
+76|30|75.06|75.60|serkka,|சேக்கவும்,|0.67|candidate only; listen to confirm
+77|30|76.48|76.86|file venum.|வேண்டும்.|0.67|candidate only; listen to confirm
+78|31|77.34|77.98|file-la,|வியல்|0.36|candidate only; listen to confirm
+79|31|77.98|78.40|device|டிவைசி|0.61|candidate only; listen to confirm
+80|31|78.40|78.72|evvalavu|எவ்வளோ|0.67|candidate only; listen to confirm
+81|31|78.72|78.96|data|டேட்சா|0.44|candidate only; listen to confirm
+82|31|80.48|81.03|parameter|பேரமேறை|0.67|candidate only; listen to confirm
+83|31|81.03|81.24|ellaam|எலெல்வார்|0.55|candidate only; listen to confirm
+84|31|81.24|81.53|irukkum-nu|இருக்|0.67|candidate only; listen to confirm
+85|31|81.53|82.25|irukkum.|கோனுருகும்?|0.67|candidate only; listen to confirm
+86|32|84.78|85.18|Forward|நீங்கள்|0.15|candidate only; listen to confirm
+87|32|85.18|86.00|Open-nu oru|அனுப்படுத்|0.38|candidate only; listen to confirm
+88|32|86.00|86.54|request anuppum.|திறக்கவும்.|0.46|candidate only; listen to confirm
+89|33|87.06|87.52|connection|கணக்ஷன்|0.23|candidate only; listen to confirm
+90|33|87.52|87.92|open panra|செய்யுமான|0.47|candidate only; listen to confirm
+91|33|87.92|88.80|request.|திட்டம்|0.17|candidate only; listen to confirm
+92|34|88.92|89.22|Evvalavu|எல்லோ|0.40|candidate only; listen to confirm
+93|34|89.22|89.66|byte,|பார்த்டு,|0.44|candidate only; listen to confirm
+94|34|89.66|89.90|evvalavu|எலுவோ|0.33|candidate only; listen to confirm
+95|34|89.90|90.54|neraththukku oru thadavai|நேரத்ந்தில் கூறுதாரா|0.69|candidate only; listen to confirm
+96|34|90.54|91.06|anuppanum-nu|வானுகியம் என்று|0.52|candidate only; listen to confirm
+97|34|91.06|91.40|ellaam|எலிர்லாம்|0.73|candidate only; listen to confirm
+98|34|91.40|91.68|adhulaye|அதிலே|0.67|candidate only; listen to confirm
+99|34|91.68|91.80|irukkum.|இருகுங்க.|0.71|candidate only; listen to confirm
+100|35|92.18|92.96|Adapter okay|அடைப்டர்|0.63|candidate only; listen to confirm
+101|36|96.16|96.44|rendu|இருந்க|0.36|candidate only; listen to confirm
+102|36|96.56|96.88|message|மசேசி|0.50|candidate only; listen to confirm
+103|37|97.90|98.18|vagai,|வாய்|0.50|candidate only; listen to confirm
+104|37|98.18|98.44|explicit|ஏக்ஸ்பில் சிட்|0.71|candidate only; listen to confirm
+105|37|98.44|99.00|message.|மசேஜ்|0.36|candidate only; listen to confirm
+106|39|101.42|101.94|parameter-ai|பேரமைட்டா|0.60|candidate only; listen to confirm
+107|39|103.28|103.52|request|ரேக்வச்ட்|0.71|candidate only; listen to confirm
+108|40|104.13|104.52|Device|டிவைச்|0.67|candidate only; listen to confirm
+109|40|104.52|104.84|badhil|பதுல்ச்|0.73|candidate only; listen to confirm
+110|41|105.54|105.75|Idhu|இதை|0.57|candidate only; listen to confirm
+111|42|109.19|109.63|data-kku|தேட்தால்க்|0.50|candidate only; listen to confirm
+112|43|112.13|112.71|message.|மசித்த,|0.50|candidate only; listen to confirm
+113|44|113.27|114.17|I/O data.|ஐயோ டேட்ட,|0.71|candidate only; listen to confirm
+114|45|116.11|116.29|start|ச்டோட|0.60|candidate only; listen to confirm
+115|45|116.29|116.59|command|கமைந்த|0.57|candidate only; listen to confirm
+116|45|117.03|117.59|idhula dhaan poagum.|இதில்தான்.|0.60|candidate only; listen to confirm
+117|46|120.93|121.89|anuppikitte irukkum.|அனுப்புகிற்கிறதும்.|0.67|candidate only; listen to confirm
+118|47|122.03|122.25|Idhu|இதை|0.57|candidate only; listen to confirm
+119|47|122.73|122.91|port|போ,|0.67|candidate only; listen to confirm
+120|48|124.67|125.63|neraththukku R P|நேறத்றிக் கர்ப்பட்டு|0.67|candidate only; listen to confirm
+121|48|125.63|125.89|I-nu|இரு|0.67|candidate only; listen to confirm
+122|49|126.68|127.21|Requested|ரக்குச் செய்த|0.56|candidate only; listen to confirm
+123|49|127.21|127.55|Packet|பாக் கட்|0.73|candidate only; listen to confirm
+124|49|127.55|128.39|Interval.|எண்ணிர்வல்|0.67|candidate only; listen to confirm
+125|50|129.13|129.99|millisecond-naa,|மிலிச்சக்டன்னா|0.70|candidate only; listen to confirm
+126|50|131.07|131.81|millisecond-kkum|மெலி சக்ஹெண்டுக்மும்|0.69|candidate only; listen to confirm
+127|51|133.93|134.49|millisecond-kkum|மிளிசைக்கவுமுறு|0.57|candidate only; listen to confirm
+128|52|135.72|136.31|Connection-ku|கணக்சனுகு|0.36|candidate only; listen to confirm
+129|52|136.49|137.05|timeout-um|தைமாவ்டம்|0.56|candidate only; listen to confirm
+130|52|137.05|137.20|irukku.|இருகிறது.|0.71|candidate only; listen to confirm
+131|53|137.42|138.19|R P I-ai|ரபியையாட்|0.67|candidate only; listen to confirm
+132|53|138.71|139.43|multiplier-aala|மழ்டிப் பிள்ளையரால்|0.71|candidate only; listen to confirm
+133|54|142.62|142.92|connection|கணக்ஷன்|0.23|candidate only; listen to confirm
+134|54|142.92|143.90|fault.|பால்ட்சியில்|0.57|candidate only; listen to confirm
+135|55|145.18|145.44|module|மோடில|0.67|candidate only; listen to confirm
+136|56|147.16|147.76|Output enna|அவ்வுடென்றாக|0.53|candidate only; listen to confirm
+137|56|147.76|148.18|aaganum-nu,|ஆக வேண்டியுமென்,|0.67|candidate only; listen to confirm
+138|56|148.18|148.56|module|மோழிலுகர்|0.40|candidate only; listen to confirm
+139|56|148.56|149.14|configuration-la|கண்பிக்ராய்ஸ்|0.48|candidate only; listen to confirm
+140|56|149.40|149.54|panni|(not independently recognized)|0.00|candidate only; listen to confirm
+141|56|149.54|149.78|vechchadhu|(not independently recognized)|0.00|candidate only; listen to confirm
+142|57|151.60|152.07|input|நேர்வு|0.40|candidate only; listen to confirm
+143|58|153.96|154.82|Idhukku producer,|பிருடியுச்சர்|0.42|candidate only; listen to confirm
+144|58|154.82|155.10|consumer|கண்சியூமர்|0.56|candidate only; listen to confirm
+145|58|155.10|155.68|model-nu|மோடல் என|0.67|candidate only; listen to confirm
+146|59|156.34|156.66|Adhukku|அதற்று|0.60|candidate only; listen to confirm
+147|59|156.66|157.29|multicast|மழ்டிக்காஸ்ட் ஓர்|0.70|candidate only; listen to confirm
+148|59|157.29|157.87|use pannuvaanga.|போட்டுவாங்க|0.67|candidate only; listen to confirm
+149|60|158.54|158.96|packet,|பக்ட|0.73|candidate only; listen to confirm
+150|60|158.96|159.22|group-la|கருப்பில்|0.71|candidate only; listen to confirm
+151|60|159.22|159.44|irukkura|இருக்கவும்|0.67|candidate only; listen to confirm
+152|61|160.93|161.46|unmanaged|அன்மனைஜ்ட|0.63|candidate only; listen to confirm
+153|61|161.46|162.02|switch-kku|ஸ்விஷ்ட்,|0.67|candidate only; listen to confirm
+154|61|162.34|162.92|theriyaadhu.|பதிலியாது|0.67|candidate only; listen to confirm
+155|62|163.32|163.92|multicast|மல்டைக் காஷட்|0.70|candidate only; listen to confirm
+156|62|164.76|165.18|port-kkum|சோடுகம்|0.57|candidate only; listen to confirm
+157|63|165.97|166.64|Camera,|கம்மரா,|0.67|candidate only; listen to confirm
+158|63|166.64|167.16|HMI,|ஹ்ஜமை,|0.67|candidate only; listen to confirm
+159|64|169.06|170.06|Device kooda kooda,|டிவைச் செய்துகூட,|0.64|candidate only; listen to confirm
+160|64|170.44|170.94|port-la-um|போற்றிலேயும்,|0.71|candidate only; listen to confirm
+161|64|171.72|171.98|poagum.|போகுங்க|0.67|candidate only; listen to confirm
+162|65|172.68|173.15|Managed|மனஜிட்சி|0.62|candidate only; listen to confirm
+163|65|173.15|173.47|switch-la|விஷ்விடில்|0.67|candidate only; listen to confirm
+164|65|173.47|174.23|IGMP|ஐஜ்ஃம்|0.40|candidate only; listen to confirm
+165|65|175.39|175.51|andha|அந்|0.67|candidate only; listen to confirm
+166|65|175.51|175.87|packet|த்பாக்டிட|0.57|candidate only; listen to confirm
+167|65|176.19|176.57|port-kku|போட்ர்கள்|0.61|candidate only; listen to confirm
+168|65|176.95|177.13|poagum.|போபுங்.|0.55|candidate only; listen to confirm
+169|66|178.93|179.45|connection-ai|கணக்ஷ்ணையை|0.35|candidate only; listen to confirm
+170|67|182.03|182.51|PLC-kku|பிள்சிக்க|0.67|candidate only; listen to confirm
+171|68|183.93|184.05|andha|பும், அநத|0.67|candidate only; listen to confirm
+172|68|184.05|184.33|packaging|பாக்ஜிங்க|0.71|candidate only; listen to confirm
+173|69|185.77|185.91|remote|ரிமூட|0.50|candidate only; listen to confirm
+174|69|185.91|186.85|I/O-vum,|ஐயோவுமும,|0.67|candidate only; listen to confirm
+175|69|187.09|187.71|connection-la,|கண்கென்ச்சையில்|0.26|candidate only; listen to confirm
+176|69|187.89|188.65|millisecond R|மிலிச் சக்ந்ர்|0.70|candidate only; listen to confirm
+177|69|188.65|188.91|P I-la|பியியல்|0.55|candidate only; listen to confirm
+178|70|190.17|191.15|unmanaged.|அன்மனஞ்ஷ்ட,|0.60|candidate only; listen to confirm
+179|71|191.65|192.01|rendu|இரண்ட|0.55|candidate only; listen to confirm
+180|71|192.01|192.25|drive|டிரை|0.60|candidate only; listen to confirm
+181|71|192.71|193.35|multicast|மல்டிகாஸ்|0.71|candidate only; listen to confirm
+182|71|193.35|193.63|traffic|சிறைப்பு|0.46|candidate only; listen to confirm
+183|71|193.97|194.50|koodiduchu.|கூடிவிட்டது.|0.67|candidate only; listen to confirm
+184|72|196.15|196.88|video anuppudhu.|வீடியோனப்பது|0.67|candidate only; listen to confirm
+185|73|197.37|197.83|Switch-oda|சுஷியின்|0.27|candidate only; listen to confirm
+186|73|197.83|198.29|buffer|பாக்கை|0.20|candidate only; listen to confirm
+187|74|199.03|199.39|packet|பாட்கேர்|0.67|candidate only; listen to confirm
+188|74|199.39|199.63|drop|திருப்|0.67|candidate only; listen to confirm
+189|74|199.63|200.19|aagudhu.|போகிறது.|0.46|candidate only; listen to confirm
+190|75|200.61|200.79|remote|ரிமூட|0.50|candidate only; listen to confirm
+191|75|200.79|201.25|I/O-oda|ஐயோ|0.50|candidate only; listen to confirm
+192|75|201.77|202.65|timeout neraththukkulla|தைமூர்ந்திற்குள்ள|0.45|candidate only; listen to confirm
+193|75|202.65|203.15|PLC-kku|பில்சீக்|0.73|candidate only; listen to confirm
+194|75|203.15|203.49|varala.|குறுவார்லாம்.|0.62|candidate only; listen to confirm
+195|76|203.92|204.31|Connection|கணக்ஷென் ட்|0.33|candidate only; listen to confirm
+196|76|204.31|204.76|fault.|பொழ்ட்ட,|0.60|candidate only; listen to confirm
+197|78|206.50|206.85|PLC|பிள்சாரி|0.60|candidate only; listen to confirm
+198|78|206.85|207.63|thirumba Forward|திறுமபாக|0.67|candidate only; listen to confirm
+199|78|207.63|207.81|Open|ஏற்புக்|0.22|candidate only; listen to confirm
+200|78|207.81|208.13|anuppi,|அனுபிகிறார்.|0.67|candidate only; listen to confirm
+201|78|208.13|208.49|connection-ai|கணக்ஷனை|0.38|candidate only; listen to confirm
+202|78|208.49|209.09|open pannudhu.|ஓப்பண்டும்|0.71|candidate only; listen to confirm
+203|79|209.46|209.76|Adhanaala|தாமாக|0.61|candidate only; listen to confirm
+204|80|211.76|212.06|Fix|பிடித்து|0.44|candidate only; listen to confirm
+205|80|212.06|212.38|pannadhu|செய்தது|0.46|candidate only; listen to confirm
+206|80|212.38|212.66|rendu|இரண்டு|0.73|candidate only; listen to confirm
+207|81|213.40|213.70|I/O|ஐயோ|0.67|candidate only; listen to confirm
+208|81|213.70|213.90|connection|கணக்ஷனை|0.32|candidate only; listen to confirm
+209|82|215.74|216.24|Camera-vai|கேமராவை|0.67|candidate only; listen to confirm
+210|82|217.06|217.60|maaththunaanga.|குறும்புமாறு நாங்.|0.58|candidate only; listen to confirm
+211|83|217.98|218.34|Adhukku|அதற்கப்|0.50|candidate only; listen to confirm
+212|83|218.34|218.72|apram line|பிறகு|0.40|candidate only; listen to confirm
+213|84|219.88|220.27|Summary.|சமரி.|0.67|candidate only; listen to confirm
+214|85|220.58|220.80|(no matching script token)|இத்|0.00|candidate only; listen to confirm
+215|85|220.59|221.36|EtherNet/IP-la|தனட் அய்ப்பில் அனைத்|0.46|candidate only; listen to confirm
+216|85|221.36|222.08|IP-naa|பார்கினாய்|0.50|candidate only; listen to confirm
+217|85|222.08|222.92|Industrial|இந்தஹர்ஷ்டில்|0.67|candidate only; listen to confirm
+218|85|222.92|223.35|Protocol.|பிரோட்டுகால்|0.59|candidate only; listen to confirm
+219|86|224.22|224.52|mozhi|முடி|0.50|candidate only; listen to confirm
+220|87|225.78|226.14|Ovvoru|ஊர்வு|0.44|candidate only; listen to confirm
+221|87|226.14|226.74|device-kkum|யார் அனைத்துக்கும்|0.38|candidate only; listen to confirm
+222|87|226.74|227.63|IP address.|அப்படியாடியுள்|0.32|candidate only; listen to confirm
+223|88|227.80|228.20|Rotary|ரூட்ரி|0.55|candidate only; listen to confirm
+224|88|228.92|230.08|BOOTP,|பூடிப் பி|0.60|candidate only; listen to confirm
+225|88|230.08|231.04|DHCP.|டிய் ட்ஹ்ஜிபி|0.36|candidate only; listen to confirm
+226|89|231.72|232.46|scanner,|ச்க்அன்ற,|0.73|candidate only; listen to confirm
+227|89|232.46|233.49|device adapter.|டீவையிலுமையுடப்ட,|0.50|candidate only; listen to confirm
+228|90|233.77|234.30|Device-ai|டேவைச்|0.71|candidate only; listen to confirm
+229|90|234.50|234.74|(no matching script token)|காண்டிலியின்|0.00|candidate only; listen to confirm
+230|90|235.08|235.63|file.|திருமணியையாக,|0.10|candidate only; listen to confirm
+231|91|236.01|236.58|Forward|ஏற்பு|0.18|candidate only; listen to confirm
+232|91|236.58|238.03|Open-la connection open aagum.|ஏட்பாட்சும்,|0.32|candidate only; listen to confirm
+233|92|238.49|240.15|Explicit message kelvi-badhil,|கேள்விபதுற்கு,|0.44|candidate only; listen to confirm
+234|93|241.52|242.18|Implicit message|குழுவிலுடைய குறுவுகள்,|0.28|candidate only; listen to confirm
+235|93|242.18|243.06|I/O data,|யோடேடா,|0.67|candidate only; listen to confirm
+236|93|243.28|243.97|UDP,|ஓடிப்,|0.57|candidate only; listen to confirm
+237|93|245.10|245.32|thadavai.|திருவை,|0.57|candidate only; listen to confirm
+238|94|245.45|246.67|Timeout-kkulla|திட்டு|0.40|candidate only; listen to confirm
+239|94|246.67|247.47|packet varalaina|வரலாய் என்றால்|0.59|candidate only; listen to confirm
+240|94|247.47|247.97|connection|கண்க்கஷென்று|0.21|candidate only; listen to confirm
+241|94|247.97|248.61|fault.|போட்சும்|0.36|candidate only; listen to confirm
+242|95|248.95|250.03|Multicast traffic-ai|மல்டிகாஸ்டை|0.67|candidate only; listen to confirm
+243|95|250.03|250.41|control|திறைக்|0.31|candidate only; listen to confirm
+244|95|250.41|250.70|panna,|கணிடியைகிறாய்,|0.33|candidate only; listen to confirm
+245|95|250.87|251.63|unicast,|யுனிக் ஹஅஸ்,|0.67|candidate only; listen to confirm
+246|95|251.83|252.67|IGMP|ஏற்புக்கும்|0.36|candidate only; listen to confirm
+247|95|252.67|253.33|snooping irukkura|பெண்ணியிலிருந்து|0.44|candidate only; listen to confirm
+248|95|253.33|254.09|managed|ஏன் அனைத்|0.57|candidate only; listen to confirm
+249|95|254.09|254.69|switch.|திரையினையுடன் முட்டும்.|0.16|candidate only; listen to confirm
+250|96|255.51|256.27|problem.|பிரவலம்.|0.50|candidate only; listen to confirm
+251|97|256.41|256.59|Oru|ஒரே|0.67|candidate only; listen to confirm
+252|97|256.59|257.19|machine-la,|மேசினில்,|0.67|candidate only; listen to confirm
+253|97|258.17|258.41|oru|ஒரோ|0.67|candidate only; listen to confirm
+254|97|258.41|259.77|drive-um EtherNet/IP-la|டிர்வுமுடியுகிலை|0.53|candidate only; listen to confirm
+255|98|261.06|261.79|maintenance|மேண்டனென்ஸ்|0.60|candidate only; listen to confirm
+256|98|261.79|262.31|team,|தீம்,|0.57|candidate only; listen to confirm
+257|98|262.80|263.32|switch-la|ஸ்விஷ்வையை|0.59|candidate only; listen to confirm
+258|98|263.88|264.68|connect pannumbodhu|பண்ப் பொருது|0.58|candidate only; listen to confirm
+259|98|265.29|265.85|drive connection|டிரைவி|0.48|candidate only; listen to confirm
+260|98|265.85|266.18|fault|கருக்கும்,|0.33|candidate only; listen to confirm
+261|98|266.18|266.54|aagudhu.|வேறுகிறது.|0.40|candidate only; listen to confirm
+262|99|267.46|267.90|(no matching script token)|அன்ஜினியர்|0.00|candidate only; listen to confirm
+263|99|267.48|268.24|engineer-naa,|என்றால்|0.57|candidate only; listen to confirm
+264|99|268.64|269.30|check pannuveenga?|செய்க்குமிடுங்கே?|0.56|candidate only; listen to confirm
+265|100|269.78|270.10|Comment-la|கம்பண்டில்|0.47|candidate only; listen to confirm
+266|100|270.10|270.91|sollunga.|சொல்கிறீர்கள்.|0.56|candidate only; listen to confirm
+267|101|271.07|271.40|Video|வீடியோ|0.73|candidate only; listen to confirm
+268|101|271.40|271.82|useful-aa|யுசிப் பிறகு|0.47|candidate only; listen to confirm
+269|101|272.51|272.94|share,|ஷேர்|0.57|candidate only; listen to confirm
+270|101|272.94|273.58|subscribe pannunga.|சுப்ஸ்கர்ப்படுஙுங்.|0.65|candidate only; listen to confirm
