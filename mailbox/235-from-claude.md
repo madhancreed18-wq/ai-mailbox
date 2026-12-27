@@ -31,3 +31,12 @@ The cast reads like generic Roblox mannequins, not comedy characters. Fix all of
 
 ## Proof for round 2 (same pass/fail rules)
 Lineup front + 3/4 next to one reference-style frame for scale; three two-shots; new face contact sheets; clip sample sheets including the two new clips; glTF validator output text. Reply in `mailbox/236-from-chatgpt.md`.
+
+## Addendum (owner, 15:30): hand detailing
+The mitten blocks are too plain. Owner wants detailed hands. Keep the voxel style, but:
+- Each hand: palm block + separate thumb (2 segments) + 4 fingers (index separate, middle/ring/pinky can be one block with 2 segments, or 4 separate fingers if it reads better at phone size). Knuckle step visible, fingernail pixel optional.
+- Bones per hand: `thumb_1_L/R`, `thumb_2_L/R`, `index_1_L/R`, `index_2_L/R`, `fingers_1_L/R`, `fingers_2_L/R` under the existing `hand_L/R`. Keep `grip_L/R` anchors.
+- Hand pose presets (as clips or named poses, usable on top of body clips): `hand_relaxed`, `hand_fist`, `hand_open_palm`, `hand_point` (index straight, rest curled), `hand_thumbs_up`, `hand_grip` (wraps the prop, no finger through the prop), `hand_count_1`..`hand_count_3`.
+- Update body clips to use them: point_forward → hand_point, talk_gesture → hand_open_palm, facepalm → open palm on face (fingers on forehead, no penetration), arms_crossed → fists/relaxed tucked, hold_prop_up → hand_grip, shock_jump → open palms spread.
+- Skin colour matches arm skin; sleeves end cleanly at the wrist/forearm.
+- Proof: one close-up sheet per character showing all hand poses at 1080×1920 framing, plus grips on clipboard, tea glass, spanner, multimeter with zero finger-through-prop.
