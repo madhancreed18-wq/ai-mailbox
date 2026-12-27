@@ -1,0 +1,95 @@
+{
+  "episode": "37-analog-4-20ma",
+  "revision": "method v2",
+  "status": "preview-checked draft; formal validation pending",
+  "coordinate_system": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z"
+  },
+  "assets": [
+    {
+      "name": "generic-plc-ai",
+      "size": 146408,
+      "nodes": 61,
+      "meshes": 53,
+      "errors": []
+    },
+    {
+      "name": "old-level-sensor-0-10v",
+      "size": 124500,
+      "nodes": 30,
+      "meshes": 25,
+      "errors": []
+    },
+    {
+      "name": "resistor-250r",
+      "size": 105724,
+      "nodes": 26,
+      "meshes": 22,
+      "errors": []
+    },
+    {
+      "name": "cable-tray",
+      "size": 59736,
+      "nodes": 45,
+      "meshes": 40,
+      "errors": []
+    },
+    {
+      "name": "overhead-tank-pump",
+      "size": 654808,
+      "nodes": 68,
+      "meshes": 60,
+      "errors": []
+    }
+  ],
+  "retained": [
+    "water-tank-pump.glb (legacy ground tank, replaced in scene by overhead-tank-pump.glb)",
+    "level-transmitter.glb",
+    "panel-4-20.glb (contains 24 V PSU)",
+    "loop-cable.glb",
+    "multimeter.glb"
+  ],
+  "deprecated_for_v2": [
+    "s7-1200-ai.glb"
+  ],
+  "anchors": {
+    "generic-plc-ai.glb": [
+      "ai0_plus",
+      "ai0_minus",
+      "a_ai0_plus",
+      "a_ai0_minus",
+      "a_24v",
+      "a_24v_m",
+      "a_mount"
+    ],
+    "old-level-sensor-0-10v.glb": [
+      "v_plus",
+      "signal_out",
+      "v_minus",
+      "a_mount"
+    ],
+    "resistor-250r.glb": [
+      "r_plus",
+      "r_minus",
+      "a_mount"
+    ],
+    "cable-tray.glb": [
+      "a_start",
+      "a_end",
+      "a_cable_start",
+      "a_cable_end"
+    ],
+    "overhead-tank-pump.glb": [
+      "a_tx",
+      "a_pump",
+      "a_overflow",
+      "a_fill_inlet",
+      "a_suction",
+      "water"
+    ]
+  },
+  "usage": "Use overhead model for new episode; water retains bottom pivot and scale.y control. Cable tray 6 m module, repeat 25 times for nominal 150 m or use forced perspective. PSU already in original panel. Set model in illustrative scene; do not assume actual installation clearance or ratings. Separate resistor + voltage input alternate circuit.",
+  "qa": "Basic GLB size/bufferView/mesh/index accessor checks, and inspected direct geometry CPU previews; Blender re-import/studio render and official Khronos validator not run due blocked Blender execution. No claim of official zero errors."
+}
