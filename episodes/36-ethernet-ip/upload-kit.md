@@ -1,7 +1,7 @@
 # EtherNet/IP episode (Industrial Communication Part 6) – upload kit
 
 **Title**
-EtherNet/IP Explained in Tamil | CIP, RPI, Multicast, Allen-Bradley | Industrial Communication Part 6
+EtherNet/IP Explained in Tamil | CIP, RPI, Multicast | Industrial Communication Part 6
 
 **Description**
 Packaging line-la pudhusaa rendu drive-um oru camera-vum serththadhum, remote I/O-la random-aa connection fault. Line nikkudhu, konja neraththula thaanaagave sari aagudhu. Cable, switch port, IP ellaam correct. Prachanai enga? Indha video-la EtherNet/IP eppadi vela seiyudhu-nu 3D animation-la paakkalaam: IP = Industrial Protocol, CIP, RJ45 / M12 cable, IP address with rotary switch / BOOTP / DHCP, scanner & adapter, EDS file, Forward Open, explicit message (TCP 44818), implicit I/O (UDP 2222), RPI, connection timeout, producer–consumer, multicast, unmanaged vs managed switch, IGMP snooping and unicast.
@@ -46,3 +46,5 @@ Unga plant-la EtherNet/IP I/O "connection timed out" fault vandhirukkaa? Kadaisi
 **Problem answer (for comment replies, not in the video):** laptop has a static IP equal to the drive's IP (IP conflict) → the drive's connection times out while the laptop is connected.
 
 **Thumbnail**: `thumbs/thumb-A.png` (house layout, chip "PART 6") – images from ChatGPT (mailbox 223).
+
+**Published** 2026-12-27 (Asia/Bangkok), public: https://youtu.be/wooNk_N7vhU – playlist Industrial communication. Title shortened (YouTube 100-char limit).
