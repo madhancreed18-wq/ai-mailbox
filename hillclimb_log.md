@@ -11,3 +11,9 @@ Train: `evals/topics_train.json` (4). Test: `evals/topics_test.json` (2, held ou
 - Lowest train dimension: hook → round 1 edit will target the opening (first sentence = machine, failure within 25 words, tried-and-failed line, no definition).
 
 Status: paused after baseline until the independent judge (ChatGPT, after its usage reset 27 Dec 07:42) scores r0 blind.
+
+## Round 0b – independent judge (ChatGPT, mailbox 222)
+- Blind, two passes: train 6.85 / 6.80, test 6.90 / 6.80 (hybrid). Judge repeat MAE 0.11 per cell, max composite diff 0.20 → noise floor ≈ 0.2 (same ChatGPT context both passes, so still optimistic).
+- My self-judge (8.70) was too generous. ChatGPT found **material technical errors I missed**: Modbus RTU "8N1" stated as standard (spec: no parity → 2 stop bits), Modbus TCP MBAP described as CRC replacement, Profinet wire-break diagnostics stated unconditionally, VFD "any frequency", IO-Link data storage restore stated unconditionally. Train raw clarity 1.50 / 1.25.
+- Scorer flaw: rule part rewards proxies (every script got pacing 10, clarity 7; an 18-word dummy with a false port also scored 10/10/7). Proposal: lint + factual accuracy as **gates**, judge score as the objective; never let a long wrong script beat a short correct one.
+- Decision: accept ChatGPT's diagnosis. Lowest train dimension = clarity → round 1 edit = factual grounding (one edit only). Before round 1: scorer v2 (gates) + frozen fact sheets per train topic, same context for v0 and v1 (mailbox 225).
