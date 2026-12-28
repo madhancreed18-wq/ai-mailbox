@@ -21,7 +21,7 @@ for clip in ['rest','hand_relaxed','hand_fist','hand_point','hand_thumbs_up','ha
         for pb in a.pose.bones: pb.rotation_quaternion=(1,0,0,0)
     bpy.context.view_layer.update()
     pb=a.pose.bones['hand_L'];ctr=a.matrix_world@((pb.head+pb.tail)/2+(pb.tail-pb.head)*0.6)
-    for az in (0,-90,90):
+    for az in (0,180,-90):
         th=math.radians(az);co.location=ctr+Vector((2*math.sin(th),-2*math.cos(th),0));co.rotation_euler=(ctr-co.location).to_track_quat('-Z','Y').to_euler()
         p='/tmp/hq_%s_%d.png'%(clip,az);s.render.filepath=p;bpy.ops.render.render(write_still=True);fs.append(p)
 sheet(fs,OUT,cols=6)

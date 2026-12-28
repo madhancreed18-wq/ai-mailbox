@@ -136,6 +136,11 @@ for sd in 'LR':
     for f,rb,rt in (('index',0.0094,0.0088),('middle',0.0096,0.0090),('ring',0.0092,0.0086),('pinky',0.0086,0.0080)):
         P=capsule_chain([f'{f}1_{sd}',f'{f}2_{sd}',f'{f}3_{sd}'],rb*g('fthick',1.0),rt*g('fthick',1.0),ext_base=0.012,ext_tip=tips[f])
         fps[f]=P;parts.append(P)
+    tb=ARM[f'thumb1_{sd}'].head_local
+    mz=[tb.z+0.004-0.020*i/10 for i in range(11)]
+    mp=[Vector((tb.x-sg*0.010,0.004,z)) for z in mz]
+    mr=[(0.010*math.sin(math.pi*(0.15+0.7*i/10)),0.011*math.sin(math.pi*(0.15+0.7*i/10))) for i in range(11)]
+    parts.append((mp,mr,[{f'hand_{sd}':1}]*11))
     hand=remesh_union(f'hand4_{sd}',parts,paper,g('vox',0.0011))
     hand.data.materials.append(ink)
     so=hand.modifiers.new('outline','SOLIDIFY');so.thickness=g('ol',0.0040);so.offset=1.0;so.use_flip_normals=True;so.use_rim=False;so.material_offset=1;so.use_even_offset=False
@@ -147,12 +152,28 @@ for sd in 'LR':
     for k in range(3):
         A=fps[names[k]];Bp=fps[names[k+1]];m=len(A[0])
         i0=int(m*g('gstart',0.30));i1=m-3
-        lp=[(A[0][i]+Bp[0][i])/2+Vector((0,0,0)) for i in range(i0,i1)]
+        lp=[(A[0][i]+Bp[0][i])/2+Vector((0,-g('gback',0.0055),0)) for i in range(i0,i1)]
         lw=[dict(Bp[2][i]) for i in range(i0,i1)]
         lr=[(g('gr',0.0011),g('gr',0.0011)*g('gdepth',9.0)) for _ in lp]
         ln=make_obj(f'hand4_{sd}_groove{k}',[(lp,lr,lw)],ink)
     T=capsule_chain([f'thumb1_{sd}',f'thumb2_{sd}'],0.0105*g('tthick',1.0),0.0085*g('tthick',1.0),n=16,ext_base=g('t_base',0.014),ext_tip=0.003)
     tz0=ARM[f'thumb1_{sd}'].head_local.z
     tp=[Vector((p.x+sg*g('t_out',0.004)*min(1,max(0,(tz0-p.z)/0.04)),p.y-g('t_fwd',0.007),p.z)) for p in T[0]]
+    import mathutils
+    from mathutils.bvhtree import BVHTree
+    dg=bpy.context.evaluated_depsgraph_get();bvh=BVHTree.FromObject(hand,dg)
+    def crease(name,pts2d):
+        pts=[];
+        for (x,z) in pts2d:
+            hit=bvh.ray_cast(Vector((x,0.2,z)),Vector((0,-1,0)))
+            if hit[0] is not None: pts.append(hit[0]+Vector((0,0.0004,0)))
+        if len(pts)>2:
+            ob=make_obj(name,[(pts,[g('cr',0.0010)]*len(pts),[{f'hand_{sd}':1}]*len(pts))],ink)
+    px0=fx[0];px3=fx[3];hz0=hz;bz=baseZ
+    W=px0-px3
+    # life line: from between thumb & index arcing down around thumb mound
+    crease(f'hand4_{sd}_crease1',[(px0-W*0.08-W*0.22*math.sin(t*math.pi*0.6), bz+0.012+(hz0-bz)*0.70*t) for t in [i/12 for i in range(13)]])
+    # heart line: across upper palm from pinky side, curving up toward index
+    crease(f'hand4_{sd}_crease2',[(px3+W*(0.02+0.62*t), bz+0.006+0.010*t-0.003*math.sin(t*math.pi)) for t in [i/12 for i in range(13)]])
     th=make_obj(f'hand4_{sd}_thumb',[(tp,T[1],T[2])],paper);hull(th,g('ol',0.0040))
 bpy.ops.wm.save_as_mainfile(filepath=OUT);print('saved')
