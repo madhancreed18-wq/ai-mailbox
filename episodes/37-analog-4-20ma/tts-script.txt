@@ -1,38 +1,38 @@
-Oru water plant. Periya overhead tank. Keezha oru fill pump. Tank-la level sensor. Tank niranjadhum, PLC pump-ai niruthanum.
+Oru biscuit factory. Neelamaana tunnel oven. Ulla conveyor-la biscuit mella poagudhu. Oven temperature two hundred degree-la irukkanum. Temperature-ai PLC paarththu, burner-ai control pannudhu.
 
-Oru naal raathiri, tank overflow aagi, thanneer ellaam keezha kottudhu. Aanaa control room HMI-la tank level zero. Kaali-nu kaattudhu. PLC kaali tank-ku thanneer yeththikitte irundhuchu.
+Oru naal, oven-la irundhu pugai varudhu. Biscuit ellaam karuppaa karugi varudhu. Aanaa control room HMI-la oven temperature zero degree. PLC oven aarippochu-nu nenachchu, burner-ai full-aa eriya vechchirukku.
 
-Sensor-ai check pannaanga. Sensor nalla irukku. Panel-la irundhu tank varaikkum, nooru aimbadhu meter cable. Andha cable naduvula oru idaththula cut aagi irundhuchu.
+Temperature sensor-ai check pannaanga. Sensor nalla irukku. Oven-la irundhu panel varaikkum, neelamaana cable. Oven soodu pakkaththula, andha cable oru idaththula urugi cut aagi irundhuchu.
 
-Indha pazhaya sensor, level-ai voltage-aa anuppudhu. Zero volt-naa kaali tank. Ten volt-naa full tank. Indha plant-oda PLC input-la, wire cut aanaa reading zero volt-kku pogum. Sila input-la reading float aagi, edhaavadhu oru value kaattum. Eppadi irundhaalum, voltage-ai vechchu cable cut-aa, kaali tank-aa-nu PLC-aala pirichchu solla mudiyaadhu.
+Indha pazhaya transmitter, temperature-ai voltage-aa anuppudhu. Zero volt-naa zero degree. Ten volt-naa three hundred degree. Indha plant-oda PLC input-la, wire cut aanaa reading zero volt-kku pogum. Sila input-la reading float aagi, edhaavadhu oru value kaattum. Eppadi irundhaalum, voltage-ai vechchu cable cut-aa, oven aarippochaa-nu PLC-aala pirichchu solla mudiyaadhu.
 
 Idhukku dhaan four to twenty milliamp.
 
-Inga transmitter level-ai voltage-aa illa, current-aa anuppum. Kaali tank-naa four milliamp. Full tank-naa twenty milliamp. Paadhi tank-naa twelve milliamp. Naduvula straight line.
+Inga transmitter temperature-ai voltage-aa illa, current-aa anuppum. Zero degree-naa four milliamp. Three hundred degree-naa twenty milliamp. One fifty degree-naa twelve milliamp. Naduvula straight line.
 
-Zero level-kku zero milliamp illa, four milliamp. Tank kaaliyaa irundhaalum, four milliamp odikkitte irukkum. Idhukku live zero-nu peru. Loop wire muzhusaa cut aanaa, current zero aagum. Four milliamp-kku romba keezha current vandhaa, adhu kaali tank illa. Loop fault.
+Zero degree-kku zero milliamp illa, four milliamp. Oven aari irundhaalum, four milliamp odikkitte irukkum. Idhukku live zero-nu peru. Loop wire muzhusaa cut aanaa, current zero aagum. Four milliamp-kku romba keezha current vandhaa, adhu aarippona oven illa. Loop fault.
 
 NAMUR N E forty three support panra transmitter-la, fault vandhaa current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela pogum. Normal reading three point eight-la irundhu twenty point five milliamp-kkulla irukkum. PLC-la andha limit-ai vechchu fault-ai thaniyaa kandupidikkalaam.
 
-Four milliamp-kku innoru kaaranam-um irukku. Idhu two wire transmitter. Thani power cable illa. Andha rendu wire-la varura current-la dhaan, transmitter thannoda circuit-ai odavaikkum. Normal-aa current four milliamp-kku keezha pogaadhadhaala, kaali tank-la kooda transmitter-kku power kidaikkum.
+Four milliamp-kku innoru kaaranam-um irukku. Idhu two wire transmitter. Thani power cable illa. Andha rendu wire-la varura current-la dhaan, transmitter thannoda circuit-ai odavaikkum. Normal-aa current four milliamp-kku keezha pogaadhadhaala, oven aari irundhaalum transmitter-kku power kidaikkum.
 
 Ippo loop. Indha example-la PLC-la passive current input. Panel power supply twenty four volt plus, transmitter plus-kku pogum. Transmitter minus, analog input plus-kku pogum. Analog input minus, power supply zero volt-kku thirumbum. Ellaam oru series loop.
 
 Series loop-la current ellaa idaththulaiyum ore alavu. Cable neelamaa irundhaa, cable resistance-la voltage drop koodum. Transmitter-kku thevaiyaana minimum voltage kidaikkura varaikkum, current maaraadhu. Adhanaala supply voltage-la podhumaana headroom irukkanum.
 
-Voltage signal-ai vida, current loop noise-kku nalla thaangum. Aanaalum motor cable pakkaththula route pannaama, twisted pair, shield, correct grounding use pannanum.
+Voltage signal-ai vida, current loop noise-kku nalla thaangum. Aanaalum burner motor cable pakkaththula route pannaama, twisted pair, shield, correct grounding use pannanum.
 
 Sila analog card current-ai neraa alakkum. Sila card voltage input. Appo loop-la precision two fifty ohm resistor poduvaanga. Four milliamp two fifty ohm-la one volt. Twenty milliamp five volt.
 
-PLC-la milliamp-ai level-aa maaththa oru formula. Zero-la start aagura range-kku, current-la irundhu four kazhichchu, padhinaaru-aala vagukkanum. Adha full range-aala perukkanum. Tank five meter-naa, twelve milliamp. Twelve minus four, eight. Eight vagu padhinaaru, zero point five. Into five, two point five meter.
+PLC-la milliamp-ai temperature-aa maaththa oru formula. Zero-la start aagura range-kku, current-la irundhu four kazhichchu, padhinaaru-aala vagukkanum. Adha full range-aala perukkanum. Range three hundred degree. Fourteen point six seven milliamp vandhaa, fourteen point six seven minus four, ten point six seven. Vagu padhinaaru, zero point six six seven. Into three hundred, two hundred degree.
 
 Loop current-ai check panna, process-ai safe-aa isolate pannittu, multimeter-oda fused milliamp port-la, loop-la series-aa podanum. Illana D C milliamp clamp meter-ai oru wire-la mattum vechchu paakkalaam.
 
-Ippo andha water plant.
+Ippo andha biscuit factory.
 
-Pazhaya voltage sensor-ai eduththu, four to twenty milliamp two wire level transmitter pottaanga. PLC-la, current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela vandhaa, signal fault alarm. Fault-naa fill pump nirkkum. Koodave thani high high level switch-um pottaanga.
+Pazhaya voltage transmitter-ai eduththu, four to twenty milliamp two wire temperature transmitter pottaanga. Cable-ai oven soodu illaadha route-la maaththunaanga. PLC-la, current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela vandhaa, signal fault alarm. Fault-naa burner off aagum. Koodave thani high temperature cutout-um pottaanga.
 
-Adutha thadavai cable damage aanappo, HMI-la level zero illa. Sensor fault alarm vandhuchu. Pump nichuchu. Tank overflow aagala.
+Adutha thadavai cable damage aanappo, HMI-la zero degree illa. Sensor fault alarm vandhuchu. Burner off aachu. Biscuit karugala.
 
 Summary.
 
@@ -41,11 +41,11 @@ Four milliamp live zero. Romba keezha ponaa loop fault.
 NAMUR transmitter, fault-la three point six-kku keezha, illa twenty one-kku mela.
 Two wire transmitter, ore loop-la power-um signal-um.
 Series loop-la current ellaa idaththulaiyum ore alavu.
-Level equals current minus four, vagu padhinaaru, into range.
+Value equals current minus four, vagu padhinaaru, into range.
 
 Ungalukku oru problem.
 
-Oru tank level transmitter, zero to five meter, four to twenty milliamp. Multimeter loop-la twelve milliamp kaattudhu. Aanaa HMI-la one point two five meter mattum kaattudhu.
+Oru oven temperature transmitter, zero to three hundred degree, four to twenty milliamp. Multimeter loop-la twelve milliamp kaattudhu. Aanaa HMI-la seventy five degree mattum kaattudhu.
 
 Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
 
