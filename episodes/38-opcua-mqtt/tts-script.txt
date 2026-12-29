@@ -1,59 +1,51 @@
 Oru plant-la irubadhu machine. Siemens PLC, Mitsubishi PLC, Delta PLC, ellaam kalandhu irukku. Ellaa machine data-vum oru SCADA-la venum. Manager mobile-la-yum venum.
 
-Ovvoru brand-kkum thani driver, thani protocol. Pudhu machine vandhaa, SCADA-la marubadiyum setup. Mobile-la paakka, PLC-ai internet-kku neraa thirandhu vekka mudiyaadhu.
+Prachanai enna-naa, ovvoru brand PLC-um thanakkunu oru thani mozhi pesudhu. SCADA ovvoru mozhikkum thani driver vechchu pesanum. Pudhu brand machine vandhaa, marubadiyum ellaam setup pannanum.
 
 Indha prachanaikku rendu protocol. OPC U A. M Q T T.
 
-Muthalla OPC U A. Open Platform Communications, Unified Architecture.
+Muthalla OPC U A. Idhu ellaa brand-um pesura oru common mozhi maadhiri.
 
-OPC U A client server model. PLC-la OPC U A server enable pannalaam. SCADA, MES maadhiri software client-aa connect aagum. Ella PLC-layum server irukkaadhu. Appadi illa-na, oru gateway illa PC-la server run pannalaam. OPC U A T C P-kku common port four eight four zero.
+PLC-la OPC U A server irukkum. SCADA client. Client server-kitta poi data kekkum. PLC-la server illa-na, naduvula oru gateway vechchu pannalaam.
 
-Server-oda address space-la machine-nu oru object irukkum. Adhukkulla temperature, speed, motor status-nu data nodes. Client-la idhai folder tree maadhiri browse pannalaam. Ovvoru node-kkum, adhai adaiyaalam kaatta oru unique Node I D irukkum.
+Server-kulla data ellaam oru tree maadhiri arrange aagi irukkum. Machine one. Adhukkulla temperature, speed, motor status. Endha brand PLC-aa irundhaalum, SCADA-la ore maadhiri therium.
 
-Permission irundhaa node-ai read pannalaam. Write permission irukkura node-ai mattum write pannalaam. Udhaaranama, speed setpoint write pannalaam. Temperature read mattum dhaan.
+Client data-vai padikkalaam. Permission irundhaa, speed setpoint maadhiri value-ai maaththalaam.
 
-Ovvoru value-kkaagavum thaniyaa read request anuppa vendaam. Client subscription set pannum. Server sampling interval-la temperature-ai check pannum. Muthalla current value varum. Adhukkapparam value illa status maarinaa, publishing interval-la notification varum. Maatram illa-na, subscription alive-aa irukku-nu keep alive message varum.
+Ovvoru second-um SCADA poi kekka vendaam. Subscribe pannittaa, value maarumbodhu server thaane anuppum.
 
-OPC U A-la ovvoru value-oda, status code-um varum. Good, Uncertain, Bad-nu quality theriyum. Koodave timestamp. Source timestamp, andha value edukkapatta time. Server timestamp, server andha value-ai vaangina time.
+Value koodave innum rendu vishayam varum. Andha value nalla value-aa, bad-aa-nu quality. Eppo edukkapattadhu-nu time. Sensor wire cut aanaa, bad-nu theriyum.
 
-Security options-um irukku. Client-um server-um trusted certificate vechchu orudharai oruthar verify pannalaam. Sign mode-la message maarala-nu check pannalaam. Sign and Encrypt mode-la, message-ai vera yaarum padikka mudiyaadhu. Username password vechchu user login-um pannalaam.
+Certificate, password vechchu, theriyaadha aal connect aagaama paathukkalaam.
 
 Ippo M Q T T.
 
-M Q T T-la publisher-um subscriber-um neraa pesaadhu. Rendum oru broker-kitta connect aagum. Andha broker dhaan M Q T T server. Oru post office maadhiri.
+Idhu YouTube maadhiri. Neenga oru channel-ai subscribe panreenga. Channel video podumbodhu, ungalukku notification varum. Channel-kku neenga yaarunu theriya vendaam.
 
-Data anupparavan publisher. Data vaangaravan subscriber. Publisher oru topic-la message podum. Udhaaranama, plant one slash line one slash temperature. Andha topic-ai subscribe panna clients-kku, broker message-ai anuppum. Publisher-kku subscriber yaarunu theriya vendaam.
+M Q T T-la naduvula irukkura YouTube-kku peru broker. Data anuppura device publisher. Data vaangura dashboard subscriber.
 
-Subscribe pannumbodhu wildcard-um use pannalaam. Plus-na oru level. Hash-na andha level-um, adhukku keezha irukkura ella level-um. Plant one slash line one slash hash subscribe panna, line one-oda temperature, speed, status ellaam varum.
+Publisher oru topic-la data podum. Topic-na oru address. Udhaaranama, plant one slash line one slash temperature. Andha topic-ai subscribe panna ellaarukkum broker data-vai anuppum.
 
-Common port one eight eight three. T L S secure connection-kku eight eight eight three. Port maaththalaam. Certificate-um access permission-um correct-aa set pannanum.
+Q o S-nu moonu level. Q o S zero, anuppittu marandhidum. Miss aanaa theriyaadhu. Q o S one, vandhu serndhadha-nu confirm vaangum. Sila neram rendu thadavai varalaam. Q o S two, sariyaa oru thadavai mattum.
 
-Q o S-nu moonu level. Q o S zero, acknowledgement illa. Message varalaam, miss-um aagalaam. Q o S one, receiver acknowledge pannum. Connection poyi thirumba vandhaa retry pannum. Adhanaala duplicate varalaam. Q o S two, extra handshake vechchu, oru thadavai mattum deliver pannum.
+Retained message. Broker andha topic-oda kadaisi value-ai vechchikkum. Pudhusaa dashboard open panna udane adhu kidaikkum. Aanaa adhu pazhaya value-aa irukkalaam. Adhanaala time-um koodave anuppanum.
 
-Retained message. Publisher retain flag pottu anuppinaa, broker andha topic-oda kadaisi retained message-ai vechchikkum. Pudhusaa subscribe panna dashboard-kku adhu udane kidaikkum. Aanaa adhu live value-nu artham illa. Adhanaala value-oda timestamp-um anuppanum.
+Last Will. Device thideernu internet-la irundhu poyidichi-naa, broker ellaarukkum indha device offline-nu sollidum.
 
-Last Will. Client connect aagumbodhe broker-kitta sollidum. Naan thideernu disconnect aanaa, offline-nu indha topic-la podu.
+Rendaiyum serththu use pannalaam. Naduvula oru edge gateway. OPC U A vazhiya PLC-la irundhu data edukkum. M Q T T vazhiya cloud broker-kku anuppum. Manager mobile broker-la subscribe pannum.
 
-Keep alive. Udhaaranama twenty seconds. Vera packet illa-na, client ping anuppum. Broker-kku thirty seconds varaikkum endha packet-um varalaina, connection-ai close pannum. Last Will set pannirundhaa, broker offline message-ai publish pannum.
-
-OPC U A-la structured data model-um security-um. M Q T T-la light-aa, pala dashboard-kku data anuppalaam.
-
-Rendaiyum serththu use pannalaam. Naduvula oru edge gateway. OPC U A client-aa PLC-la irundhu data edukkum. Adhai M Q T T message-aa maaththi, publisher-aa broker-kku anuppum. Dashboard broker-la subscribe pannum.
-
-Ippo andha plant. Siemens, Mitsubishi, Delta, endha brand-aa irundhaalum, OPC U A server vazhiya SCADA ore maadhiri data edukkum. Gateway thaane cloud broker-kku connect aagi data anuppum. PLC-ai internet-kku thirakka vendaam.
+Ippo andha plant. Endha brand PLC-aa irundhaalum, SCADA OPC U A vazhiya ore maadhiri data edukkum. Gateway M Q T T vazhiya cloud-kku anuppum. PLC-ai neraa internet-kku thirakka vendaam.
 
 Summary.
 
-OPC U A, client server. Common port four eight four zero.
-Node, browse, permission irundhaa read write, subscription.
-Value-oda quality-um timestamp-um.
-M Q T T, broker vazhiya publish subscribe, topic, wildcard.
+OPC U A, ellaa brand-kkum common mozhi. Server, client. Tree maadhiri data. Value-oda quality-um time-um.
+M Q T T, YouTube maadhiri. Broker, publisher, subscriber, topic.
 Q o S zero, one, two. Retained message. Last Will.
 Rendaiyum inaikkaradhu edge gateway.
 
 Ungalukku oru problem.
 
-Oru plant-la rendu edge gateway, rendu line-kku. Rendum ore broker-kku, thani thani topic-la data anuppudhu. Line one connect aanaa, line two disconnect aagudhu. Line two thirumba connect aanaa, line one disconnect aagudhu. Maari maari idhe nadakkudhu.
+Oru plant-la rendu gateway, rendu line-kku. Rendum ore broker-kku data anuppudhu. Line one connect aanaa, line two disconnect aagudhu. Line two connect aanaa, line one disconnect aagudhu. Maari maari idhe nadakkudhu.
 
 Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
 
