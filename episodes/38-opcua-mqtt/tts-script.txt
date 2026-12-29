@@ -40,6 +40,8 @@ OPC U A-la structured data model-um security-um. M Q T T-la light-aa, pala dashb
 
 Rendaiyum serththu use pannalaam. Naduvula oru edge gateway. OPC U A client-aa PLC-la irundhu data edukkum. Adhai M Q T T message-aa maaththi, publisher-aa broker-kku anuppum. Dashboard broker-la subscribe pannum.
 
+Ippo andha plant. Siemens, Mitsubishi, Delta, endha brand-aa irundhaalum, OPC U A server vazhiya SCADA ore maadhiri data edukkum. Gateway thaane cloud broker-kku connect aagi data anuppum. PLC-ai internet-kku thirakka vendaam.
+
 Summary.
 
 OPC U A, client server. Common port four eight four zero.
