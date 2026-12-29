@@ -1,0 +1,66 @@
+Oru factory. Steam boiler, rendu packing line. Plant manager mobile-la oru dashboard. Boiler pressure, line speed, ellaam live-aa paakkalaam.
+
+Oru naal raathiri, boiler trip aagi ninnuduchu. Aanaa manager mobile-la, boiler pressure eight bar, normal-nu kaattudhu. Kaalai varaikkum yaarukkum theriyala. Steam illaama, kaalai shift-la packing line ellaam nikkudhu.
+
+PLC correct-aa irundhuchu. Pressure transmitter correct-aa irundhuchu. Prachanai PLC-la illa. PLC-la irundhu mobile varaikkum data pogura vazhiyila.
+
+Andha vazhiyila rendu protocol. Factory-kkulla OPC U A. Factory-la irundhu cloud-kku M Q T T.
+
+Muthalla OPC U A. Open Platform Communications, Unified Architecture.
+
+OPC U A-la, PLC-kkulla oru OPC U A server odum. SCADA, MES maadhiri software client. Client server-kitta connect pannum. Port four eight four zero.
+
+Server-kkulla oru address space irukkum. Folder maadhiri tree. Boiler folder-kkulla pressure, temperature, burner status. Ovvoru item-um oru node. Ovvoru node-kkum oru Node I D.
+
+Client tree-ai browse panni, endha node venum-nu thedalaam. Read pannalaam, write pannalaam.
+
+Ovvoru thadavaiyum kekka vendaam. Subscription. Client sollum, indha pressure node-ai monitor pannu. Value maarinaa mattum enakku anuppu. Server sampling panni, maaruna value-ai mattum anuppum.
+
+OPC U A anuppura ovvoru value-kkum, moonu vishayam koodave varum. Value. Status code, idhu Good-aa Bad-aa. Timestamp, idhu eppo edukkapatta value-nu.
+
+Security-um ulle irukku. Certificate vechchu server-um client-um orudharai oruthar check pannum. Message-ai sign pannalaam, encrypt pannalaam. Username password-um vekkalaam.
+
+Ippo M Q T T.
+
+M Q T T-la client-um server-um nera pesaadhu. Naduvula oru broker. Broker oru post office maadhiri.
+
+Data anupparavan publisher. Data vaangaravan subscriber. Publisher oru topic-la message podum. Udhaaranama, plant one slash boiler slash pressure. Andha topic-ai subscribe panna ellaarukkum, broker andha message-ai anuppum. Publisher-kku subscriber yaarunu theriya vendaam.
+
+Port one eight eight three. Security venum-naa T L S-oda, eight eight eight three.
+
+Q o S-nu moonu level. Q o S zero, oru thadavai anuppum, confirm illa. Q o S one, kandippaa poi serum, aanaa rendu thadavai varalaam. Q o S two, sariyaa oru thadavai mattum.
+
+Retained message. Broker ovvoru topic-oda kadaisi message-ai vechchikkum. Pudhusaa subscribe panna dashboard-kku, udane andha kadaisi value kidaikkum.
+
+Last Will. Client connect aagumbodhe broker-kitta sollidum, naan thideernu disconnect aanaa, indha message-ai podu. Udhaaranama, gateway offline. Keep alive neraththukkulla client-kitta irundhu edhuvum varalaina, broker andha Last Will message-ai publish pannum.
+
+Rendukkum vera vera velai. Factory-kkulla, PLC-la irundhu SCADA, MES-kku, OPC U A. Model-um security-um strong. Factory-la irundhu cloud, mobile, pala dashboard-kku, M Q T T. Light-aa irukkum, internet-la easy-aa pogum.
+
+Naduvula oru edge gateway. OPC U A client-aa PLC-la irundhu data edukkum. M Q T T publisher-aa broker-kku anuppum.
+
+Ippo andha factory.
+
+Andha raathiri, gateway-oda internet connection pochu. Gateway-kitta irundhu broker-kku message varala. Aanaa broker-la boiler pressure topic-la, retained message-aa kadaisi value eight bar irundhuchu. Dashboard adha dhaan kaattikitte irundhuchu.
+
+Gateway-kku Last Will set pannala. Adhanaala broker yaarukkum gateway offline-nu sollala. Dashboard-la timestamp-um kaattala.
+
+Fix pannadhu moonu vishayam. Gateway-kku Last Will, gateway offline. Dashboard-la ovvoru value-kkum timestamp, OPC U A status code-um koodave. Value pazhasaa irundhaa, dashboard grey-aagum.
+
+Adutha thadavai internet pochu-naa, manager mobile-la udane gateway offline alarm.
+
+Summary.
+
+OPC U A, client server, port four eight four zero.
+Address space, node, browse, read, write, subscription.
+Ovvoru value-kkum status code-um timestamp-um.
+M Q T T, broker vazhiya publish subscribe, topic.
+Q o S zero, one, two. Retained message. Last Will.
+Factory-kkulla OPC U A, cloud-kku M Q T T, naduvula edge gateway.
+
+Ungalukku oru problem.
+
+Oru plant-la rendu edge gateway, rendu line-kku. Rendum ore broker-kku M Q T T-la data anuppudhu. Line one data varumbodhu, line two data nikkudhu. Line two varumbodhu, line one nikkudhu. Rendu gateway-um maari maari disconnect aagudhu.
+
+Neenga engineer-naa, muthalla enna check pannuveenga? Comment-la sollunga.
+
+Video useful-aa irundhaa like, share, subscribe pannunga.
