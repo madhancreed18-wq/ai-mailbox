@@ -1,4 +1,8 @@
-PLC data-vai SCADA, MES, cloud, mobile dashboard-kku kondu pora rendu protocol. OPC U A. M Q T T.
+Oru plant-la irubadhu machine. Siemens PLC, Mitsubishi PLC, Delta PLC, ellaam kalandhu irukku. Ellaa machine data-vum oru SCADA-la venum. Manager mobile-la-yum venum.
+
+Ovvoru brand-kkum thani driver, thani protocol. Pudhu machine vandhaa, SCADA-la marubadiyum setup. Mobile-la paakka, PLC-ai internet-kku neraa thirandhu vekka mudiyaadhu.
+
+Indha prachanaikku rendu protocol. OPC U A. M Q T T.
 
 Muthalla OPC U A. Open Platform Communications, Unified Architecture.
 
