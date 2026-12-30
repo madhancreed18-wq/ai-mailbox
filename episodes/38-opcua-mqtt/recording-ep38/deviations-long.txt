@@ -1,0 +1,138 @@
+Every unmatched/weak independent ASR group is a candidate; ASR spelling/segmenting is imperfect for Tanglish. Do not treat as actual TTS changes.
+idx|sentence|start|end|script|independent ASR|similarity|status
+0|0|0.18|0.54|plant-la|பள்ண்டில்|0.71|candidate only; listen to confirm
+1|0|0.54|1.02|irubadhu|இருவுது|0.71|candidate only; listen to confirm
+2|2|7.06|7.24|oru|ஒரே|0.67|candidate only; listen to confirm
+3|3|8.24|8.78|Manager|மானஜர்|0.71|candidate only; listen to confirm
+4|4|10.35|10.76|Prachanai|பிரச் சென்றாய்|0.63|candidate only; listen to confirm
+5|5|15.84|16.24|mozhikkum|முளிக் குண்|0.71|candidate only; listen to confirm
+6|5|16.50|16.90|driver|டிர்|0.55|candidate only; listen to confirm
+7|5|16.90|17.10|vechchu|வைத்துப்|0.40|candidate only; listen to confirm
+8|5|17.10|17.45|pesanum.|பேסணோ,|0.55|candidate only; listen to confirm
+9|7|21.58|22.06|prachanaikku|பிறச்சனைக்களுக்கவுமுறு|0.69|candidate only; listen to confirm
+10|7|22.06|22.28|rendu|இரண்ப்பு|0.55|candidate only; listen to confirm
+11|7|22.28|23.00|protocol.|ஓப்சி|0.33|candidate only; listen to confirm
+12|8|23.10|23.64|OPC|(not independently recognized)|0.00|candidate only; listen to confirm
+13|9|24.24|24.93|M Q T T.|ம்க்ஜூட்ச்டி,|0.71|candidate only; listen to confirm
+14|10|26.52|27.20|U A.|Yuyay,|0.57|candidate only; listen to confirm
+15|15|37.10|37.54|server|(not independently recognized)|0.00|candidate only; listen to confirm
+16|15|37.54|38.10|illa-na,|இல்லையில் ஏன்|0.57|candidate only; listen to confirm
+17|15|38.68|39.08|gateway|கேடுவை|0.67|candidate only; listen to confirm
+18|15|39.08|39.30|vechchu|வைத்து|0.44|candidate only; listen to confirm
+19|15|39.30|39.76|pannalaam.|செய்யலாம்.|0.57|candidate only; listen to confirm
+20|16|41.46|41.86|ellaam oru|எலுமுறு|0.71|candidate only; listen to confirm
+21|18|44.68|45.06|Adhukkulla|அதற்கொள்ள|0.67|candidate only; listen to confirm
+22|20|52.66|53.09|padikkalaam.|வடிக்கவலான்.|0.70|candidate only; listen to confirm
+23|21|54.36|54.68|speed|வாழ்க்கைப்|0.18|candidate only; listen to confirm
+24|21|54.68|55.22|setpoint|பார்த்துக் கொண்டு|0.44|candidate only; listen to confirm
+25|21|55.40|55.80|value-ai|வாளியும்|0.57|candidate only; listen to confirm
+26|22|57.84|58.44|SCADA poi|ஸ்காடாவை|0.67|candidate only; listen to confirm
+27|23|59.09|59.72|Subscribe|சுப்பிர்|0.61|candidate only; listen to confirm
+28|23|59.72|60.22|pannittaa,|செய்துவிட்டால்,|0.38|candidate only; listen to confirm
+29|23|60.22|60.60|value|வாலியூ|0.73|candidate only; listen to confirm
+30|24|63.05|63.38|Value|வாளியோக்|0.50|candidate only; listen to confirm
+31|24|64.11|64.33|rendu|இரண்பு|0.55|candidate only; listen to confirm
+32|24|64.60|64.76|varum.|வருங்க,|0.67|candidate only; listen to confirm
+33|25|65.38|65.69|value|வாய்யோ|0.44|candidate only; listen to confirm
+34|26|69.11|69.59|time.|வேண்டும்.|0.40|candidate only; listen to confirm
+35|27|69.96|70.38|Sensor|(not independently recognized)|0.00|candidate only; listen to confirm
+36|27|71.22|71.54|bad-nu|போல்|0.25|candidate only; listen to confirm
+37|28|72.81|73.54|Certificate,|சர்டுவிக்கட்|0.64|candidate only; listen to confirm
+38|28|73.88|74.30|vechchu,|வைத்து|0.44|candidate only; listen to confirm
+39|28|74.90|75.44|connect aagaama|கண்டக் காண்பாக|0.70|candidate only; listen to confirm
+40|32|81.98|83.41|podumbodhu, ungalukku notification varum.|போடும்புது|0.38|candidate only; listen to confirm
+41|33|82.38|84.98|(no matching script token)|உங்ளுக்களுகு|0.00|candidate only; listen to confirm
+42|34|87.70|88.00|irukkura|இருகும் பெரு|0.71|candidate only; listen to confirm
+43|34|88.00|88.54|YouTube-kku|ஓட்டுப்பிற்கைப்|0.53|candidate only; listen to confirm
+44|34|88.80|89.51|broker.|பிறகு|0.50|candidate only; listen to confirm
+45|35|91.12|91.66|publisher.|செய்து|0.31|candidate only; listen to confirm
+46|36|93.26|94.54|subscriber.|சுபிக்ரிபர் பிப்பட்சர்|0.53|candidate only; listen to confirm
+47|37|94.88|95.34|Publisher|(not independently recognized)|0.00|candidate only; listen to confirm
+48|40|102.38|102.76|topic-ai|தாவ்பைக்|0.71|candidate only; listen to confirm
+49|40|102.76|103.16|subscribe|கண்சுக்றிப்|0.59|candidate only; listen to confirm
+50|41|106.66|107.02|moonu|மூன்ற|0.67|candidate only; listen to confirm
+51|42|109.04|109.48|anuppittu|அனைப்பட்டு|0.67|candidate only; listen to confirm
+52|44|111.66|111.82|Q|(not independently recognized)|0.00|candidate only; listen to confirm
+53|44|111.82|111.98|o|(not independently recognized)|0.00|candidate only; listen to confirm
+54|44|113.82|114.12|confirm|கண்பெர்வு|0.59|candidate only; listen to confirm
+55|45|115.50|115.74|rendu|இரண்டு|0.73|candidate only; listen to confirm
+56|45|115.74|115.92|thadavai|திருவை|0.57|candidate only; listen to confirm
+57|47|119.82|120.77|Retained message.|ரீட்ரின் திட்சி,|0.52|candidate only; listen to confirm
+58|48|121.13|121.52|Broker|(not independently recognized)|0.00|candidate only; listen to confirm
+59|48|121.52|121.66|andha|(not independently recognized)|0.00|candidate only; listen to confirm
+60|48|121.66|122.12|topic-oda|(not independently recognized)|0.00|candidate only; listen to confirm
+61|48|122.12|122.54|kadaisi|(not independently recognized)|0.00|candidate only; listen to confirm
+62|48|122.54|122.98|value-ai|(not independently recognized)|0.00|candidate only; listen to confirm
+63|48|122.98|123.28|vechchikkum.|(not independently recognized)|0.00|candidate only; listen to confirm
+64|49|124.80|124.88|panna|மண்ணு|0.50|candidate only; listen to confirm
+65|50|127.20|127.60|value-aa|வேலையும்|0.71|candidate only; listen to confirm
+66|53|132.34|132.72|internet-la|ஊந்திரனட்டிலேந்|0.43|candidate only; listen to confirm
+67|53|132.72|132.92|irundhu|து|0.50|candidate only; listen to confirm
+68|53|135.12|135.68|offline-nu|அவ்லினினு|0.62|candidate only; listen to confirm
+69|54|137.80|138.23|use pannalaam.|யோச்சுபோலான்|0.53|candidate only; listen to confirm
+70|56|140.61|140.77|U|யோவை|0.29|candidate only; listen to confirm
+71|56|141.15|141.91|PLC-la irundhu|பில்சிலின்|0.73|candidate only; listen to confirm
+72|57|142.77|143.15|M Q|ம்க்ஷ்டி|0.57|candidate only; listen to confirm
+73|57|143.83|144.11|cloud|கலாவ்ப்பட்டு|0.62|candidate only; listen to confirm
+74|57|144.11|144.89|broker-kku anuppum.|கணுப் போ,|0.50|candidate only; listen to confirm
+75|58|145.20|145.75|Manager|மானைஜர்|0.67|candidate only; listen to confirm
+76|58|145.75|146.09|mobile|முபல்|0.73|candidate only; listen to confirm
+77|58|146.49|147.42|subscribe pannum.|சுபக்றிப் செய்தோம்.|0.59|candidate only; listen to confirm
+78|59|148.04|148.25|Ippo|இப்மான|0.44|candidate only; listen to confirm
+79|60|149.49|150.25|brand PLC-aa|பிழ்ச்சாயா|0.50|candidate only; listen to confirm
+80|61|154.97|155.15|T|கூட்டி|0.67|candidate only; listen to confirm
+81|61|155.61|155.99|cloud-kku|கலோடு|0.46|candidate only; listen to confirm
+82|62|157.54|158.08|internet-kku|இந்தரனட்கித்|0.73|candidate only; listen to confirm
+83|64|162.20|162.70|brand-kkum|விரண்ணுகுகம்|0.70|candidate only; listen to confirm
+84|64|163.16|163.48|mozhi.|முடி,|0.50|candidate only; listen to confirm
+85|65|164.76|165.09|client.|கலைந்ட,|0.71|candidate only; listen to confirm
+86|66|165.52|165.70|Tree|திடி|0.57|candidate only; listen to confirm
+87|66|165.70|166.02|maadhiri|மாரிதி|0.67|candidate only; listen to confirm
+88|66|166.02|166.36|data.|தெடுத்தை,|0.73|candidate only; listen to confirm
+89|67|166.82|167.28|Value-oda|வாலியுடை|0.71|candidate only; listen to confirm
+90|67|167.28|168.28|quality-um time-um.|காலையும்|0.61|candidate only; listen to confirm
+91|68|168.99|169.16|M|(not independently recognized)|0.00|candidate only; listen to confirm
+92|68|169.16|169.32|Q|(not independently recognized)|0.00|candidate only; listen to confirm
+93|68|169.32|169.48|T|(not independently recognized)|0.00|candidate only; listen to confirm
+94|68|169.48|169.92|T,|(not independently recognized)|0.00|candidate only; listen to confirm
+95|68|169.92|170.10|YouTube|(not independently recognized)|0.00|candidate only; listen to confirm
+96|68|170.10|170.70|maadhiri.|(not independently recognized)|0.00|candidate only; listen to confirm
+97|69|170.98|171.42|Broker,|(not independently recognized)|0.00|candidate only; listen to confirm
+98|69|171.70|172.44|publisher,|(not independently recognized)|0.00|candidate only; listen to confirm
+99|69|172.44|172.93|subscriber,|(not independently recognized)|0.00|candidate only; listen to confirm
+100|69|173.20|173.94|topic.|(not independently recognized)|0.00|candidate only; listen to confirm
+101|70|174.09|174.28|Q|(not independently recognized)|0.00|candidate only; listen to confirm
+102|70|174.28|174.46|o|(not independently recognized)|0.00|candidate only; listen to confirm
+103|70|174.46|174.60|S|(not independently recognized)|0.00|candidate only; listen to confirm
+104|70|174.60|175.20|zero,|(not independently recognized)|0.00|candidate only; listen to confirm
+105|70|175.28|175.74|one,|(not independently recognized)|0.00|candidate only; listen to confirm
+106|70|175.74|175.95|two.|(not independently recognized)|0.00|candidate only; listen to confirm
+107|71|176.43|176.80|Retained|(not independently recognized)|0.00|candidate only; listen to confirm
+108|71|176.80|177.34|message.|(not independently recognized)|0.00|candidate only; listen to confirm
+109|72|177.72|177.94|Last|(not independently recognized)|0.00|candidate only; listen to confirm
+110|72|177.94|178.19|Will.|(not independently recognized)|0.00|candidate only; listen to confirm
+111|73|178.56|179.14|Rendaiyum|(not independently recognized)|0.00|candidate only; listen to confirm
+112|73|179.14|179.78|inaikkaradhu|(not independently recognized)|0.00|candidate only; listen to confirm
+113|73|179.78|179.98|edge|(not independently recognized)|0.00|candidate only; listen to confirm
+114|73|179.98|180.45|gateway.|(not independently recognized)|0.00|candidate only; listen to confirm
+115|75|183.54|184.10|rendu|இரண்டு|0.73|candidate only; listen to confirm
+116|75|184.10|184.48|gateway,|கேட்வை,|0.73|candidate only; listen to confirm
+117|75|184.62|184.96|rendu|இரணில்|0.36|candidate only; listen to confirm
+118|76|185.50|186.20|Rendum|இரணடும்|0.71|candidate only; listen to confirm
+119|76|186.48|187.02|broker-kku|பிறகு|0.71|candidate only; listen to confirm
+120|76|186.88|186.98|(no matching script token)|இருகிறது|0.00|candidate only; listen to confirm
+121|77|188.08|188.42|Line|லென்|0.57|candidate only; listen to confirm
+122|77|189.40|189.64|line|லேன்|0.57|candidate only; listen to confirm
+123|77|189.64|190.56|two disconnect aagudhu.|இருந்திருகும்,|0.37|candidate only; listen to confirm
+124|78|190.66|191.16|Line|(not independently recognized)|0.00|candidate only; listen to confirm
+125|78|191.16|191.34|two|(not independently recognized)|0.00|candidate only; listen to confirm
+126|78|191.34|191.72|connect|(not independently recognized)|0.00|candidate only; listen to confirm
+127|78|191.72|192.16|aanaa,|(not independently recognized)|0.00|candidate only; listen to confirm
+128|78|192.66|193.06|disconnect|(not independently recognized)|0.00|candidate only; listen to confirm
+129|78|193.06|193.33|aagudhu.|(not independently recognized)|0.00|candidate only; listen to confirm
+130|80|195.76|196.64|engineer-naa,|ஊஞ்சினியர் என்றா|0.72|candidate only; listen to confirm
+131|81|198.66|199.13|sollunga.|சொல்கிறீர்கள்.|0.56|candidate only; listen to confirm
+132|82|202.20|202.44|M Q|ம்க்ஷூ்|0.67|candidate only; listen to confirm
+133|82|202.78|203.34|rendukkum|இரண்கூம்|0.67|candidate only; listen to confirm
+134|82|203.34|203.58|practical|(not independently recognized)|0.00|candidate only; listen to confirm
+135|83|207.25|207.85|subscribe pannunga.|subscribe.|0.70|candidate only; listen to confirm

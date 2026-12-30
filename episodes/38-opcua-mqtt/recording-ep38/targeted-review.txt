@@ -1,0 +1,39 @@
+Targeted independent short-window decoding (ta and en). English output may translate Tamil; it is evidence for phrase identity, not exact pronunciation.
+No confirmed script substitution/omission was established. Full independent ASR had weak/missing groups; see deviations-long.txt. Exact syllable-for-syllable equality remains unverified. In particular, the Tamil targeted closing explicitly recognized pannunga where the long decoder omitted it; retained/summary/quiz were recovered in the targeted windows.
+Technical pronunciation: OPC U A rendered by ASR as OPC UA / ஓப்பி சியுவே; MQTT as MQTT / ம்க்கூட்டி; Q o S as QOS / QoS (0, 1, 2 independently recognized); SCADA as ஸ்காடா / ச்காடா, roughly SKA-da; topic as plant 1 slash line 1 slash temperature (both languages). These are ASR spellings, not certified phonetic transcriptions.
+CTA corrected using the targeted timings and near-silence preceding like: like 206.40, share 206.82, subscribe 207.25, pannunga 207.69; estimated end 207.85. Word edges are estimates, not sample-exact.
+
+SCADA opening | ta | 1.21-10.63: சிமன்ஸ் பில்சி, மித்துவிஷ் பீல்ஷி, டெட்டா பீழ்ஹி எல்லாம் கழந்திருக்கு, எலா மஷீண் தேடாவும் ஒரு ச்காடால வேண்டும், மானைஜர் மோபை லியுமு வேனும்.
+SCADA opening | en | 1.21-10.63: Cminus PLC, Mitsubishi PLC and Delta PLC have all been destroyed. All machine data needs a SCADA, manager needs mobile even.
+OPC U A / M Q T T | ta | 20.69-30.96: இந்தப் பிரச்சனைக்கு இரண்டு பிறகு ஓப்பிசி ஊயா ம்க் கூட்டி முதல்ல ஓ பிசீ ஓயா இது எல்வா பிள்ளையும் பேசுக்ற ஒரு காமன் மொழி மாதிரி
+OPC U A / M Q T T | en | 20.69-30.96: This is the case with two protocols. OPC UA MQTT First, OPC UA This is like a common word that all brands talk about. PL
+OPC U A / SCADA | ta | 30.07-40.65: PLC'ல ஓப்பி சியுவாய் சர்வர் இருக்கும் ச்காடா கிளையன்டு கிழையண்ட் சிர்வார்க் கிட்ட போய் தேட்க கேடும். PLCல சிற்ற வர் இல்லானா நடுல ஒரு கேற்பேய் வைத்து பண்ணலாம்.
+OPC U A / SCADA | en | 30.07-40.65: In PLC, there will be an OPC UA server. Skada Client. The client will go to the server and ask for data. If there is no server in PLC then we can make a gateway in between.
+SCADA | ta | 47.49-59.53: எந்த பிரண்ட பில்சியா இருந் தாலும் ச்காடால ஒரே மாதிரி தெரியும். களையின் தேட்டாவைப் படிக்கலாம். பர்மிஷ்ணி இருண்றதா, வாழ்க்கவுமாற்றி வேலையுவை மாறுத்தலான். ஒவ்வொரு சக்டும், ச் காட்கை வைக் கேடக் வேண்ணாம்
+SCADA | en | 47.49-59.53: No brand PLC or SCADA will be the same. You can learn client data. If you have permission, you can change the value like speed set point. Don't ask SCADA for every second.
+MQTT | ta | 72.17-79.95: சர்ட்டுவிக்கட் பாச்வோட் வைத்து தெரியாதால் கணைக் காணை அமைப்பார்த் துக்கவல்லாம். இப் போ, mqtt. இது யூட்ஜியப் மாதிரி.
+MQTT | en | 72.17-79.95: You can connect with a password or a certificate. Now, MQTT. This is like YouTube.
+MQTT | ta | 85.69-94.95: ம்க்குட்டியில் நடுவிலே இருக்கவும் யூட்புகப் பெரு பிரோக்ர, தேடா அனுப்பூரா வாங்கியைப்பட்டு வாருங்கள். தேத்தா வம்கற டாஷ்வோட் காண்பார்கள்
+MQTT | en | 85.69-94.95: MQTT's YouTube channel is called Broker, Data Anupura Device Publisher, Data Vangara Dashboard Subscriber.
+topic address | ta | 94.05-106.31: பாப்பிலிஷர் ஒரு தாபிக்கில் தேட்டப் போடும். தாலிகின்றான் ஒ ராட்ரச் உதார்ந்தமா பலாண்ட் 1 ஸ்லாஷ் லைன் 1 ஸாஜ் தெம்பரேஷயர் அந்நத தாவ்பைக் கச்சிப்பட்டு அனுப்டம் எல்லருக்கவும் பிரோக்ர தேண்ணா வாணுபும்,
+topic address | en | 94.05-106.31: Publisher will put data in a topic. The topic is an address. For example, plant 1 slash line 1 slash temperature. Everyone who subscribes to that topic will be sent as broker data.
+QoS 0/1/2 | ta | 105.41-120.25: QOS'னு மூன்று level, QOS zero, அனுப்பிட்டு மறந்துரும் மிசானா தெரியாது. QOS one, வந்நு சேந்றதா என்றைக் கண்பெர்வு வாங்கும். சீலனேரோ இரண்டித் தரவை வரலாம். QOS two, சரி யா ஒரு தரוை மட்�ும், ரீட்டி.
+QoS 0/1/2 | en | 105.41-120.25: QOS is 3 levels. QOS 0. It will be forgotten. It is not a MISS. QOS 1. It is confirmed that it has come together. It can come in a few times. QOS 2. It will come only once.
+gateway acronyms | ta | 138.00-148.14: நடுவில் ஒரு எஜ்கிகேட் வே, ஊப்பிச் சீவே வழியா, பிள்சீலிலின் தேடா இடுக்கும், ம்க் குட்டி வழையா கலோட் பிருகர் காணுப் போ, மானிஜர் முபையில், பிறகு டிர்ப்பட்டுள்ள சொல்லுங்க செய்கண்டோம்.
+gateway acronyms | en | 138.00-148.14: In the middle, there is an edge gateway. Through OPC UA, it will take data from PLC. Through MQTT, it shows Cloud Broker. The Manager will subscribe to Mobile Broker
+SCADA / OPC UA / MQTT | ta | 148.74-159.67: எந்த பிள்சியா இருந் தாலும் ச்காடா ஓப்பிச் சீவே வழியை ஒரே மாதிரி தேட்டை எடுக்கும், கேடுவே ஏன் ம்க் கூட்திடீ வழையை கலோடு காணுப் போம். பில்சீயை நேரா இன்றாணிட்கத் திரக்கவேண்டாம்.
+SCADA / OPC UA / MQTT | en | 148.74-159.67: No matter which brand PLC is, it will take the same data via SCADA, OPC, UAV Gateway, MQTT via cloud Don't open PLC directly to the internet
+summary acronyms | ta | 160.31-176.91: ஓப்பி சீக்கும் எல்லா வரண்டுக் குமன்முழி, சேவர் களைந்த, திரி மாதிர் டேட்டா, வேலியோட குலிட்சியும், mqtt யூட்டிப் மாற்றி, பிரோக்ர, பாப்படிக் ஜ்ர்க்ஸ்ரிபர் தாபிக, qos012, ரீட்ணிடி,
+summary acronyms | en | 160.31-176.91: OPC UA is a common feature for all brands Server, Client Tree-like data Quality of value MQTT is like YouTube Broker, Publisher, Subscriber, Topic QOS 012 Retained
+closing acronyms / CTA | ta | 199.05-207.93: வரு நாட்களில் ஓப்பி சீவை, ம்க்கூட்டி, இரண்டுக் கும் பிரக்டைகள் வீடியையுமும போடுறேன். வீண்ணியோ யோசிவிலாக இருந்தால், லைக், ஷேர் சாப்ஸ்கிரைப் பணங்கே.
+closing acronyms / CTA | en | 199.05-207.93: In Varunathakal, I will also upload OPC UA, MQTT and both practical videos. If the video was useful, like, share and subscribe.
+retain | ta | 119.70-126.50: ரீட்டேன்ட் மேசிஜ், பிரோக்கார்ந்த தாப்பிக் குடைசி வேண்டும் புதுசா டாஷ்போட் ஓப்பட்டம் உடனே அது கிடைக்கவும்.
+retain | en | 119.70-126.50: Retained message. The last value of the broken on the topic will get it when you open a new dashboard.
+summary MQTT/QoS | ta | 168.70-176.30: mqtt youtube மாதிரி broker publisher subscriber topic qos012
+summary MQTT/QoS | en | 168.70-176.30: MQTT YouTube Madri, Broker, Publisher, Subscriber, Topic, QoS012
+summary retained, Will and gateway | ta | 176.20-181.30: ரீட்டையின் திருமணத்தி, லாஸ்ட்வில் இரண்டேயும் எனக்கு இருந்து ஏஜ்கேட் வேற்று
+summary retained, Will and gateway | en | 176.20-181.30: Retained message, last will. Both of them are my edge gateway.
+quiz connections | ta | 185.50-195.80: இரண்டும் ஒரே பிரோக்றுக்கு தேட்ட அனுப்புது லைன் 1 கண்ணெக்டானா, லன் 2 கணண்கிடாகிறது. லென்2 கணக்ணிட் ஆனா ல்ன்1 கணுகிறார்றது. மாறி மாரி இதே நடக்கவும்.
+quiz connections | en | 185.50-195.80: both send the same data to the broker if line 1 connects, line 2 disconnects if line 2 connects, lines 1 disconnects this is how it works
+CTA exact tail | ta | 205.30-207.93: வீடியோ யுச்வுள் அருந்தால் லைக் சேர் சாப்ப் பிறக்கிறீர்கள்
+CTA exact tail | en | 205.30-207.93: If the video was useful, like, share and subscribe.

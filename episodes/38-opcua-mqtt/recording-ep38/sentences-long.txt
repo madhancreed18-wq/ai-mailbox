@@ -1,0 +1,84 @@
+0|0|0.00|1.33|Oru plant-la irubadhu machine.
+1|0|1.58|5.85|Siemens PLC, Mitsubishi PLC, Delta PLC, ellaam kalandhu irukku.
+2|0|5.99|8.06|Ellaa machine data-vum oru SCADA-la venum.
+3|0|8.24|10.18|Manager mobile-la-yum venum.
+4|1|10.35|14.47|Prachanai enna-naa, ovvoru brand PLC-um thanakkunu oru thani mozhi pesudhu.
+5|1|14.98|17.45|SCADA ovvoru mozhikkum thani driver vechchu pesanum.
+6|1|17.99|21.08|Pudhu brand machine vandhaa, marubadiyum ellaam setup pannanum.
+7|2|21.35|23.00|Indha prachanaikku rendu protocol.
+8|2|23.10|24.01|OPC U A.
+9|2|24.24|24.93|M Q T T.
+10|3|25.58|27.20|Muthalla OPC U A.
+11|3|27.58|30.15|Idhu ellaa brand-um pesura oru common mozhi maadhiri.
+12|4|30.69|32.60|PLC-la OPC U A server irukkum.
+13|4|33.03|34.07|SCADA client.
+14|4|34.19|36.09|Client server-kitta poi data kekkum.
+15|4|36.65|39.76|PLC-la server illa-na, naduvula oru gateway vechchu pannalaam.
+16|5|39.99|43.14|Server-kulla data ellaam oru tree maadhiri arrange aagi irukkum.
+17|5|43.65|44.43|Machine one.
+18|5|44.68|47.76|Adhukkulla temperature, speed, motor status.
+19|5|47.88|51.09|Endha brand PLC-aa irundhaalum, SCADA-la ore maadhiri therium.
+20|6|51.53|53.09|Client data-vai padikkalaam.
+21|6|53.52|56.64|Permission irundhaa, speed setpoint maadhiri value-ai maaththalaam.
+22|7|56.97|58.90|Ovvoru second-um SCADA poi kekka vendaam.
+23|7|59.09|62.56|Subscribe pannittaa, value maarumbodhu server thaane anuppum.
+24|8|63.05|64.76|Value koodave innum rendu vishayam varum.
+25|8|65.13|67.59|Andha value nalla value-aa, bad-aa-nu quality.
+26|8|68.04|69.59|Eppo edukkapattadhu-nu time.
+27|8|69.96|72.20|Sensor wire cut aanaa, bad-nu theriyum.
+28|9|72.81|75.94|Certificate, password vechchu, theriyaadha aal connect aagaama paathukkalaam.
+29|10|76.56|77.83|Ippo M Q T T.
+30|11|78.17|79.13|Idhu YouTube maadhiri.
+31|11|79.42|80.94|Neenga oru channel-ai subscribe panreenga.
+32|11|81.22|83.41|Channel video podumbodhu, ungalukku notification varum.
+33|11|83.86|85.90|Channel-kku neenga yaarunu theriya vendaam.
+34|12|86.49|89.51|M Q T T-la naduvula irukkura YouTube-kku peru broker.
+35|12|89.90|91.66|Data anuppura device publisher.
+36|12|92.11|94.54|Data vaangura dashboard subscriber.
+37|13|94.88|96.59|Publisher oru topic-la data podum.
+38|13|96.91|97.92|Topic-na oru address.
+39|13|98.22|101.49|Udhaaranama, plant one slash line one slash temperature.
+40|13|102.16|105.58|Andha topic-ai subscribe panna ellaarukkum broker data-vai anuppum.
+41|14|106.00|107.25|Q o S-nu moonu level.
+42|14|107.75|109.83|Q o S zero, anuppittu marandhidum.
+43|14|110.26|111.11|Miss aanaa theriyaadhu.
+44|14|111.66|114.63|Q o S one, vandhu serndhadha-nu confirm vaangum.
+45|14|114.97|116.26|Sila neram rendu thadavai varalaam.
+46|14|116.85|119.53|Q o S two, sariyaa oru thadavai mattum.
+47|15|119.82|120.77|Retained message.
+48|15|121.13|123.28|Broker andha topic-oda kadaisi value-ai vechchikkum.
+49|15|123.63|126.32|Pudhusaa dashboard open panna udane adhu kidaikkum.
+50|15|126.32|127.89|Aanaa adhu pazhaya value-aa irukkalaam.
+51|15|128.10|129.88|Adhanaala time-um koodave anuppanum.
+52|16|130.52|131.50|Last Will.
+53|16|131.50|136.44|Device thideernu internet-la irundhu poyidichi-naa, broker ellaarukkum indha device offline-nu sollidum.
+54|17|137.10|138.23|Rendaiyum serththu use pannalaam.
+55|17|138.45|140.03|Naduvula oru edge gateway.
+56|17|140.17|142.77|OPC U A vazhiya PLC-la irundhu data edukkum.
+57|17|142.77|144.89|M Q T T vazhiya cloud broker-kku anuppum.
+58|17|145.20|147.42|Manager mobile broker-la subscribe pannum.
+59|18|148.04|148.72|Ippo andha plant.
+60|18|149.13|154.13|Endha brand PLC-aa irundhaalum, SCADA OPC U A vazhiya ore maadhiri data edukkum.
+61|18|154.13|156.66|Gateway M Q T T vazhiya cloud-kku anuppum.
+62|18|156.77|158.67|PLC-ai neraa internet-kku thirakka vendaam.
+63|19|159.60|159.99|Summary.
+64|20|160.88|163.48|OPC U A, ellaa brand-kkum common mozhi.
+65|20|163.89|165.09|Server, client.
+66|20|165.52|166.36|Tree maadhiri data.
+67|20|166.82|168.28|Value-oda quality-um time-um.
+68|20|168.99|170.70|M Q T T, YouTube maadhiri.
+69|20|170.98|173.94|Broker, publisher, subscriber, topic.
+70|20|174.09|175.95|Q o S zero, one, two.
+71|20|176.43|177.34|Retained message.
+72|20|177.72|178.19|Last Will.
+73|20|178.56|180.45|Rendaiyum inaikkaradhu edge gateway.
+74|21|181.33|182.22|Ungalukku oru problem.
+75|22|182.96|185.40|Oru plant-la rendu gateway, rendu line-kku.
+76|22|185.50|187.62|Rendum ore broker-kku data anuppudhu.
+77|22|188.08|190.56|Line one connect aanaa, line two disconnect aagudhu.
+78|22|190.66|193.33|Line two connect aanaa, line one disconnect aagudhu.
+79|22|193.72|195.42|Maari maari idhe nadakkudhu.
+80|23|195.42|197.80|Neenga engineer-naa, muthalla enna check pannuveenga?
+81|23|198.36|199.13|Comment-la sollunga.
+82|24|199.54|204.48|Varum naatkalla, OPC U A, M Q T T rendukkum practical video-vum poduren.
+83|25|205.36|207.85|Video useful-aa irundhaa like, share, subscribe pannunga.
