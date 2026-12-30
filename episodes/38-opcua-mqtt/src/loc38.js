@@ -13,7 +13,7 @@ function showLabel(s,p,txt,col,size,op){drawPill(s,txt,col);const cam=I.cam;cons
  const v=p.clone().project(cam);s.visible=v.z<1&&Math.abs(v.x)<1.15&&Math.abs(v.y)<1.15}
 /* ---------- glow ---------- */
 let GT;function glowTex(){const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,2,64,64,62);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new T.CanvasTexture(c)}
-function glow(){const s=new T.Sprite(new T.SpriteMaterial({map:GT,transparent:true,depthWrite:false,blending:T.AdditiveBlending}));s.visible=false;s.renderOrder=980;S.add(s);return s}
+function glow(add){const s=new T.Sprite(new T.SpriteMaterial({map:GT,transparent:true,depthWrite:false,blending:add?T.AdditiveBlending:T.NormalBlending}));s.visible=false;s.renderOrder=980;S.add(s);return s}
 /* ---------- emissive / colour overrides (reset each frame) ---------- */
 const CACHE=new Set();
 function meshes(o){const a=[];o.traverse(q=>{if(q.isMesh)a.push(q)});return a}
@@ -27,7 +27,7 @@ function place(k,name,x,y,z,ry,s){const o=grab(k);o.position.set(x,y,z);o.rotati
 function iso(k,node,name,x,y,z,ry,s){const src=grab(k);const n=fnd(src,node);n.removeFromParent();const inner=new T.Group();inner.add(n);inner.updateMatrixWorld(true);const b=bb(inner);inner.position.set(-(b.min.x+b.max.x)/2,-b.min.y,-(b.min.z+b.max.z)/2);
  const g=new T.Group();g.add(inner);g.position.set(x,y,z);g.rotation.y=ry||0;g.scale.setScalar(s||1);S.add(g);D[name]=g;g.userData.p0=g.position.clone();g.userData.s0=g.scale.x;return g}
 function box(w,h,d,col,x,y,z,m,r){const o=new T.Mesh(new T.BoxGeometry(w,h,d),SM(col,m||0,r==null?.6:r));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;S.add(o);return o}
-function pedestal(x,z,w,d,h){return box(w,h,d,'#f1f5f9',x,h/2,z,0,.7)}
+function pedestal(x,z,w,d,h){const o=box(w,h,d,'#e9eef4',x,h/2,z,0,.55);const r=new T.Mesh(new T.BoxGeometry(w+.006,.01,d+.006),new T.MeshStandardMaterial({color:'#14b8a6',emissive:'#14b8a6',emissiveIntensity:.35,roughness:.4}));r.position.set(x,h-.016,z);S.add(r);return o}
 function wall(x,z,w,h){const o=box(w,h,.04,'#dde3ea',x,h/2,z,0,.85);return o}
 function screenTex(mesh,w,h){const ct=canv(w,h,false);mesh.material=new T.MeshBasicMaterial({map:ct.t,toneMapped:false});return ct}
 /* ---------- points ---------- */
@@ -35,19 +35,22 @@ function at(spec){if(Array.isArray(spec))return V(...spec);const [dev,node,dy]=s
  const b=bb(o);const c=b.getCenter(new T.Vector3());return V(c.x,b.max.y+(+(dy||.04)),c.z)}
 function ctr(spec){if(Array.isArray(spec))return V(...spec);const [dev,node,dy]=spec.split(':');const o=node?fnd(D[dev],node):D[dev];const bx=bb(o);const c=bx.isEmpty()?wpos(o):bx.getCenter(new T.Vector3());c.y+=+(dy||0);return c}
 /* ---------- packets ---------- */
-function pkPool(){N.dot=Array.from({length:40},()=>{const m=new T.Mesh(new T.SphereGeometry(.022,18,14),new T.MeshBasicMaterial({color:'#2dd4bf'}));m.visible=false;S.add(m);m.userData.g=glow();return m});
+function pkPool(){N.dot=Array.from({length:40},()=>{const m=new T.Mesh(new T.SphereGeometry(.026,20,16),new T.MeshBasicMaterial({color:'#2dd4bf'}));m.visible=false;S.add(m);m.userData.g=glow();return m});
  N.cube=Array.from({length:16},()=>{const m=new T.Mesh(new T.BoxGeometry(.034,.034,.034),new T.MeshBasicMaterial({color:'#ef4444'}));m.visible=false;S.add(m);m.userData.g=glow();return m});
  N.tet=Array.from({length:16},()=>{const m=new T.Mesh(new T.TetrahedronGeometry(.03),new T.MeshBasicMaterial({color:'#f59e0b'}));m.visible=false;S.add(m);m.userData.g=glow();return m});
- N.env=Array.from({length:10},()=>{const e=grab('message_envelope');e.visible=false;S.add(e);e.userData.g=glow();return e})}
+ N.env=Array.from({length:12},()=>{const e=grab('message_envelope');e.visible=false;S.add(e);e.userData.g=glow();return e});
+ N.tr=Array.from({length:420},()=>{const m=new T.Mesh(new T.SphereGeometry(.011,10,8),new T.MeshBasicMaterial({color:'#14b8a6',transparent:true,depthWrite:false}));m.visible=false;S.add(m);return m});N.plab=Array.from({length:8},label)}
 let PU;
-function runPk(t,list){PU={dot:0,cube:0,tet:0,env:0};(list||[]).forEach(pk=>{const [a,d,from,to,col,kind,arc,lost,sz]=pk;if(t<a||t>a+d)return;let u=(t-a)/d;const k=kind||'dot';const pool=k.startsWith('env')?'env':k;const m=N[pool][PU[pool]++];if(!m)return;
+function runPk(t,list){PU={dot:0,cube:0,tet:0,env:0};let TI=0,PL=0;N.tr.forEach(m=>m.visible=false);N.plab.forEach(l=>l.visible=false);(list||[]).forEach(pk=>{const [a,d,from,to,col,kind,arc,lost,sz,txt]=pk;if(t<a||t>a+d)return;let u=(t-a)/d;const k=kind||'dot';const pool=k.startsWith('env')?'env':k;const m=N[pool][PU[pool]++];if(!m)return;
  const A=typeof from==='string'?ctr(from):V(...from),B=typeof to==='string'?ctr(to):V(...to);const mid=A.clone().lerp(B,.5);mid.y+=arc==null?.12:arc;
- const ue=ease(u);const p=A.clone().multiplyScalar((1-ue)*(1-ue)).add(mid.clone().multiplyScalar(2*ue*(1-ue))).add(B.clone().multiplyScalar(ue*ue));
+ const bz=w=>A.clone().multiplyScalar((1-w)*(1-w)).add(mid.clone().multiplyScalar(2*w*(1-w))).add(B.clone().multiplyScalar(w*w));const ue=ease(u);const p=bz(ue);
+ const lim=lost?.62:1;for(let j=1;j<=12;j++){const w=ue-j*.022;if(w<0||ue>lim+.05)break;const q=N.tr[TI++];if(!q)break;q.visible=true;q.position.copy(bz(w));q.material.color.set(col||'#14b8a6');q.material.opacity=.55*(1-j/13);q.scale.setScalar((pool==='env'?1.6:1.15)*(1-j/16)*(sz||1))}
+ if(txt){const l=N.plab[PL++];if(l)showLabel(l,p.clone().add(V(0,pool==='env'?.09:.06,0)),txt,col,.06,1)}
  let op=1;if(lost&&u>.5){op=clamp(1-(u-.5)/.2,0,1);p.y-=(u-.5)*.3}
  m.visible=op>0;m.position.copy(p);const s=(sz||1);
  if(pool==='env'){m.scale.setScalar(.7*s);m.rotation.set(0,0,Math.sin(t*6)*.08);const ak=fnd(m,'ack_tick'),rf=fnd(m,'retain_flag');if(ak)ak.visible=k==='envA';if(rf)rf.visible=k==='envR';fade(m,op);if(col){const en=fnd(m,'env');if(en)tint(en,col)}}
  else{m.material.color.set(col||'#2dd4bf');m.material.transparent=true;m.material.opacity=op;m.scale.setScalar(s);m.rotation.set(t*3,t*2,0)}
- const g=m.userData.g;g.visible=op>0;g.position.copy(p);g.material.color.set(col||'#2dd4bf');g.material.opacity=op;g.scale.setScalar((pool==='env'?.2:.13)*s)})}
+ const g=m.userData.g;g.visible=op>0;g.position.copy(p);g.material.color.set(col||'#2dd4bf');g.material.opacity=op;g.scale.setScalar((pool==='env'?.22:.15)*s)})}
 /* ---------- screens ---------- */
 function drawScada(ct,st){const k=JSON.stringify(st);if(ct.last===k)return;ct.last=k;const x=ct.x,w=ct.c.width,h=ct.c.height;x.fillStyle='#0b1220';x.fillRect(0,0,w,h);
  x.fillStyle='#1e293b';x.fillRect(0,0,w,h*.14);x.fillStyle='#e2e8f0';x.font=`bold ${h*.08}px Arial`;x.textBaseline='middle';x.textAlign='left';x.fillText('SCADA',w*.04,h*.07);
@@ -112,15 +115,17 @@ function build(i){I=i;T=I.T;S=I.S;D=I.D;V=I.V;SM=I.SM;grab=I.grab;by=I.by;bb=I.b
  N.lab=Array.from({length:14},label);N.gl=Array.from({length:10},glow);pkPool();buildHud()}
 /* =================== FRAME =================== */
 function setSeg(s){EV=s}
-function camAt(keys,t){let i=0;while(i<keys.length-1&&keys[i+1][0]<=t)i++;const a=keys[i],b=keys[i+1];if(!b||t<=a[0])return a;const dur=Math.min(b[0]-a[0],b[8]||1.6),st=b[0]-dur;if(t<st)return a;const k=ease((t-st)/dur);return a.map((v,j)=>j==0?t:v+(b[j]-v)*k)}
+function pose(keys,i,t){const a=keys[i];const nx=keys[i+1];const d=clamp((t-a[0])/Math.max(2.5,(nx?nx[0]:a[0]+6)-a[0]),0,1);const tg=V(a[4],a[5],a[6]);const off=V(a[1],a[2],a[3]).sub(tg);off.multiplyScalar(1-.12*ease(d));off.applyAxisAngle(V(0,1,0),(i%2?1:-1)*.1*d);const p=tg.clone().add(off);return [t,p.x,p.y,p.z,tg.x,tg.y,tg.z,a[7],a[8]]}
+function camAt(keys,t){let i=0;while(i<keys.length-1&&keys[i+1][0]<=t)i++;const b=keys[i+1];if(!b||t<=keys[i][0])return pose(keys,i,t);const dur=Math.min(b[0]-keys[i][0],b[8]||1.6),st=b[0]-dur;if(t<st)return pose(keys,i,t);const a=pose(keys,i,st);const k=ease((t-st)/dur);return a.map((v,j)=>j==0?t:v+(b[j]-v)*k)}
 const STX=[0,20,40,60,80];
 function frame(t,pre){const cam=I.cam;const c=camAt(EV.cam,t);cam.fov=c[7]||34;cam.aspect=1920/1080;cam.updateProjectionMatrix();const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);
- const off=pos.clone().sub(tg);off.applyAxisAngle(V(0,1,0),Math.sin(t*.3)*.03);cam.position.copy(tg).add(off);cam.lookAt(tg);cam.updateMatrixWorld();
+ const off=pos.clone().sub(tg);cam.position.copy(tg).add(off);cam.lookAt(tg);cam.updateMatrixWorld();
  let sx=STX.reduce((b,x)=>Math.abs(cam.position.x-x)<Math.abs(cam.position.x-b)?x:b,0);if(sx===20&&cam.position.x>22.8)sx=25.5;
  const K=I.KEY;const tgt=V(tg.x,.9,0);K.position.copy(tgt).add(V(1.4,3.2,2.4));K.target.position.copy(tgt);K.target.updateMatrixWorld();const sc=K.shadow.camera;sc.left=sc.bottom=-3;sc.right=sc.top=3;sc.near=.05;sc.far=9;sc.updateProjectionMatrix();
  resetM();N.lab.forEach(l=>l.visible=false);N.gl.forEach(g=>g.visible=false);['dot','cube','tet','env'].forEach(p=>N[p].forEach(m=>{m.visible=false;m.userData.g.visible=false}));
  /* visibility windows */
- const VW={};(EV.vis||[]).forEach(([a,b,d])=>{(VW[d]=VW[d]||[]).push([a,b])});Object.entries(VW).forEach(([d,ws])=>{const o=D[d];if(!o)return;let k=0;ws.forEach(([a,b])=>{if(t>=a&&t<=b)k=Math.max(k,clamp(Math.min((t-a)/.3,(b-t)/.3),0,1))});o.visible=k>0;const s0=o.userData.s0||1;o.scale.setScalar(s0*(k>0?(.6+.4*ease(k)):1))});
+ const VW={};(EV.vis||[]).forEach(([a,b,d])=>{(VW[d]=VW[d]||[]).push([a,b])});Object.entries(VW).forEach(([d,ws])=>{const o=D[d];if(!o)return;let k=0;ws.forEach(([a,b])=>{if(t>=a&&t<=b)k=Math.max(k,clamp(Math.min((t-a)/.3,(b-t)/.3),0,1))});o.visible=k>0;const s0=o.userData.s0||1;o.scale.setScalar(s0*(k>0?(.6+.4*ease(k)):1));if(o.userData.p0)o.position.y=o.userData.p0.y-.25*(1-ease(k))});
+ (EV.grow||[]).forEach(([a,spec])=>{const [d,n]=spec.split(':');const o=n?fnd(D[d],n):D[d];if(!o)return;if(o.userData.gs==null)o.userData.gs=o.scale.clone();const k=clamp((t-a)/.45,0,1);const e=k<=0?0.0001:k<1?1+Math.sin(k*Math.PI)*.25*(1-k)+(ease(k)-1):1;o.scale.copy(o.userData.gs).multiplyScalar(Math.max(.0001,e))});
  /* moves: [a,b,dev:node,[dx,dy,dz] offset at start -> 0 at end] */
  (EV.mv||[]).forEach(([a,b,spec,off,back])=>{const [d,n]=spec.split(':');const o=n?fnd(D[d],n):D[d];if(!o)return;if(o.userData.lp==null)o.userData.lp=o.position.clone();if(t<a)return;const k=ease(clamp((t-a)/(b-a),0,1));const f=back?k:1-k;o.position.copy(o.userData.lp).add(V(...off).multiplyScalar(f))});
  (EV.rot||[]).forEach(([a,b,spec,ax,r0,r1])=>{const [d,n]=spec.split(':');const o=n?fnd(D[d],n):D[d];if(!o)return;if(o.userData.r0==null)o.userData.r0=o.rotation[ax];if(t<a)return;const k=ease(clamp((t-a)/(b-a),0,1));o.rotation[ax]=o.userData.r0+r0+(r1-r0)*k});
