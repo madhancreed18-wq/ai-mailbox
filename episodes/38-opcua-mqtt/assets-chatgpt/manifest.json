@@ -1,0 +1,3590 @@
+{
+  "episode": "38 OPC UA & MQTT",
+  "units": "metres; glTF Y up, +Z toward front, root base centre",
+  "style": "Original generic industrial PBR and dimensional teaching props; no vendor marks or text textures",
+  "assets": [
+    {
+      "file": "mixed-plc-line.glb",
+      "bytes": 628424,
+      "sha256": "744d07bbe2dffddf7506047492cea55e47ddde468624811f3329493798f602b1",
+      "dimensions_gltf_m": [
+        1.7,
+        0.6,
+        0.1445
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.85,
+          0.0,
+          -0.07225
+        ],
+        "max": [
+          0.85,
+          0.6,
+          0.07225
+        ]
+      },
+      "root": "mixed-plc-line_root",
+      "required_nodes": {
+        "plc_a": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.59,
+            0.0,
+            -0.06525
+          ],
+          "parent": "mixed-plc-line_root",
+          "gltf_node_index": 213,
+          "local_translation_m": [
+            -0.5900000333786011,
+            0,
+            -0.06525000184774399
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_eth_a": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.663,
+            0.416,
+            0.06985
+          ],
+          "parent": "plc_a",
+          "gltf_node_index": 5,
+          "local_translation_m": [
+            -0.07300001382827759,
+            0.41600000858306885,
+            0.13510000705718994
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_a_status0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.648,
+            0.439,
+            0.06855
+          ],
+          "parent": "plc_a",
+          "gltf_node_index": 210,
+          "local_translation_m": [
+            -0.05799996852874756,
+            0.4390000104904175,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_a_status1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.639,
+            0.439,
+            0.06855
+          ],
+          "parent": "plc_a",
+          "gltf_node_index": 211,
+          "local_translation_m": [
+            -0.04900002479553223,
+            0.4390000104904175,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_a_status2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.63,
+            0.439,
+            0.06855
+          ],
+          "parent": "plc_a",
+          "gltf_node_index": 212,
+          "local_translation_m": [
+            -0.04000002145767212,
+            0.4390000104904175,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "plc_b": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.0,
+            0.0,
+            -0.06525
+          ],
+          "parent": "mixed-plc-line_root",
+          "gltf_node_index": 475,
+          "local_translation_m": [
+            0,
+            0,
+            -0.06525000184774399
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_0_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.154,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 448,
+          "local_translation_m": [
+            -0.15400001406669617,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_0_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.146,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 449,
+          "local_translation_m": [
+            -0.14600001275539398,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_0_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.154,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 450,
+          "local_translation_m": [
+            -0.15400001406669617,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_0_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.146,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 451,
+          "local_translation_m": [
+            -0.14600001275539398,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_1_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.095,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 452,
+          "local_translation_m": [
+            -0.0950000062584877,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_1_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.087,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 453,
+          "local_translation_m": [
+            -0.08700000494718552,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_1_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.095,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 454,
+          "local_translation_m": [
+            -0.0950000062584877,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_1_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.087,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 455,
+          "local_translation_m": [
+            -0.08700000494718552,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_2_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.045,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 456,
+          "local_translation_m": [
+            -0.04500000178813934,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_2_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.037,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 457,
+          "local_translation_m": [
+            -0.03700000047683716,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_2_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.045,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 458,
+          "local_translation_m": [
+            -0.04500000178813934,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_2_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.037,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 459,
+          "local_translation_m": [
+            -0.03700000047683716,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_3_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.003,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 460,
+          "local_translation_m": [
+            0.003000000026077032,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_3_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.011,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 461,
+          "local_translation_m": [
+            0.01100000087171793,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_3_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.003,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 462,
+          "local_translation_m": [
+            0.003000000026077032,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_3_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.011,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 463,
+          "local_translation_m": [
+            0.01100000087171793,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_4_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.051,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 464,
+          "local_translation_m": [
+            0.05100000277161598,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_4_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.059,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 465,
+          "local_translation_m": [
+            0.05900000408291817,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_4_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.051,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 466,
+          "local_translation_m": [
+            0.05100000277161598,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_4_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.059,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 467,
+          "local_translation_m": [
+            0.05900000408291817,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_5_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.099,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 468,
+          "local_translation_m": [
+            0.0990000069141388,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_5_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.107,
+            0.433,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 469,
+          "local_translation_m": [
+            0.10700000822544098,
+            0.43300002813339233,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_5_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.099,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 470,
+          "local_translation_m": [
+            0.0990000069141388,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_5_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.107,
+            0.426,
+            0.06725
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 471,
+          "local_translation_m": [
+            0.10700000822544098,
+            0.42600002884864807,
+            0.13250000774860382
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_eth_b": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.086,
+            0.401,
+            0.06985
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 214,
+          "local_translation_m": [
+            -0.0860000029206276,
+            0.4010000228881836,
+            0.13510000705718994
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_status0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.071,
+            0.424,
+            0.06855
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 472,
+          "local_translation_m": [
+            -0.07100000232458115,
+            0.4240000247955322,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_status1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.062,
+            0.424,
+            0.06855
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 473,
+          "local_translation_m": [
+            -0.06200000271201134,
+            0.4240000247955322,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_b_status2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.053,
+            0.424,
+            0.06855
+          ],
+          "parent": "plc_b",
+          "gltf_node_index": 474,
+          "local_translation_m": [
+            -0.05300000309944153,
+            0.4240000247955322,
+            0.13380001485347748
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "plc_c": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.59,
+            0.0,
+            -0.06525
+          ],
+          "parent": "mixed-plc-line_root",
+          "gltf_node_index": 719,
+          "local_translation_m": [
+            0.5900000333786011,
+            0,
+            -0.06525000184774399
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_0_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.427,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 695,
+          "local_translation_m": [
+            -0.16300001740455627,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_0_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.433,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 696,
+          "local_translation_m": [
+            -0.15700000524520874,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_0_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.439,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 697,
+          "local_translation_m": [
+            -0.1510000228881836,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_1_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.491,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 698,
+          "local_translation_m": [
+            -0.0990000069141388,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_1_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.497,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 699,
+          "local_translation_m": [
+            -0.09300002455711365,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_1_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.503,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 700,
+          "local_translation_m": [
+            -0.08700001239776611,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_2_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.555,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 701,
+          "local_translation_m": [
+            -0.0350000262260437,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_2_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.561,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 702,
+          "local_translation_m": [
+            -0.02899998426437378,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_2_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.567,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 703,
+          "local_translation_m": [
+            -0.023000001907348633,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_3_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.595,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 704,
+          "local_translation_m": [
+            0.004999995231628418,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_3_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.601,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 705,
+          "local_translation_m": [
+            0.010999977588653564,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_3_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.607,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 706,
+          "local_translation_m": [
+            0.017000019550323486,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_4_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.635,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 707,
+          "local_translation_m": [
+            0.04500001668930054,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_4_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.641,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 708,
+          "local_translation_m": [
+            0.050999999046325684,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_4_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.647,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 709,
+          "local_translation_m": [
+            0.05699998140335083,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_5_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.675,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 710,
+          "local_translation_m": [
+            0.08499997854232788,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_5_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.681,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 711,
+          "local_translation_m": [
+            0.0910000205039978,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_5_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.687,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 712,
+          "local_translation_m": [
+            0.09700000286102295,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_6_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.715,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 713,
+          "local_translation_m": [
+            0.125,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_6_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.721,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 714,
+          "local_translation_m": [
+            0.13099998235702515,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_6_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.727,
+            0.415,
+            0.03585
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 715,
+          "local_translation_m": [
+            0.13700002431869507,
+            0.4150000214576721,
+            0.10110000520944595
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_eth_c": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.497,
+            0.387,
+            0.03935
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 476,
+          "local_translation_m": [
+            -0.09300002455711365,
+            0.38700002431869507,
+            0.10460000485181808
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_status0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.512,
+            0.41,
+            0.03805
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 716,
+          "local_translation_m": [
+            -0.078000009059906,
+            0.4100000262260437,
+            0.10330000519752502
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_status1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.521,
+            0.41,
+            0.03805
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 717,
+          "local_translation_m": [
+            -0.0690000057220459,
+            0.4100000262260437,
+            0.10330000519752502
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_c_status2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.53,
+            0.41,
+            0.03805
+          ],
+          "parent": "plc_c",
+          "gltf_node_index": 718,
+          "local_translation_m": [
+            -0.06000000238418579,
+            0.4100000262260437,
+            0.10330000519752502
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 721,
+      "material_count": 12,
+      "proof_qa": {
+        "file": "mixed-plc-line.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 714,
+        "triangles": 126600,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          1.7000000476837158,
+          0.1445000022649765,
+          0.6000000238418579
+        ],
+        "bytes": 628424,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "mixed-plc-line.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 3,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "scada-station.glb",
+      "bytes": 177736,
+      "sha256": "9808e1ec92f9596b6f3939b7363792c2deecb924f96df4758948c95ee91326a2",
+      "dimensions_gltf_m": [
+        1.12,
+        1.21,
+        0.65
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.56,
+          0.0,
+          -0.325
+        ],
+        "max": [
+          0.56,
+          1.21,
+          0.325
+        ]
+      },
+      "root": "scada-station_root",
+      "required_nodes": {
+        "screen": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            1.038,
+            -0.0726
+          ],
+          "parent": "scada-station_root",
+          "gltf_node_index": 95,
+          "local_translation_m": [
+            0,
+            1.0380001068115234,
+            -0.07259999960660934
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_industrial_monitor_power": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.283,
+            0.868,
+            -0.073
+          ],
+          "parent": "scada-station_root",
+          "gltf_node_index": 90,
+          "local_translation_m": [
+            0.28300002217292786,
+            0.8680000305175781,
+            -0.07300000637769699
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_ipc_power": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.318,
+            0.817,
+            -0.0052
+          ],
+          "parent": "scada-station_root",
+          "gltf_node_index": 91,
+          "local_translation_m": [
+            0.31800001859664917,
+            0.8170000314712524,
+            -0.005200000014156103
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 98,
+      "material_count": 5,
+      "proof_qa": {
+        "file": "scada-station.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 97,
+        "triangles": 18576,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          1.1200000047683716,
+          0.6500000357627869,
+          1.2100000381469727
+        ],
+        "bytes": 177736,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "scada-station.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 2,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      },
+      "texture_ready_uv_nodes": [
+        "screen"
+      ]
+    },
+    {
+      "file": "opcua-server-core.glb",
+      "bytes": 159104,
+      "sha256": "3a166006022812abe664d67f75ade2c4816ad4246d7c56e243955dd81da5a645",
+      "dimensions_gltf_m": [
+        0.178,
+        0.2,
+        0.0691
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.089,
+          0.0,
+          -0.03455
+        ],
+        "max": [
+          0.089,
+          0.2,
+          0.03455
+        ]
+      },
+      "root": "opcua-server-core_root",
+      "required_nodes": {
+        "opcua_core": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.119,
+            0.00845
+          ],
+          "parent": "opcua-server-core_root",
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            0,
+            0.11900000274181366,
+            0.008450000546872616
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_port": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.0,
+            0.026,
+            0.03455
+          ],
+          "parent": "opcua-server-core_root",
+          "gltf_node_index": 0,
+          "local_translation_m": [
+            0,
+            0.026000000536441803,
+            0.034550003707408905
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_core_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.06,
+            0.174,
+            0.01245
+          ],
+          "parent": "opcua-server-core_root",
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            0.06000000238418579,
+            0.17400000989437103,
+            0.012450000271201134
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_core_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.06,
+            0.165,
+            0.01245
+          ],
+          "parent": "opcua-server-core_root",
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            0.06000000238418579,
+            0.16500000655651093,
+            0.012450000271201134
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_core_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.06,
+            0.156,
+            0.01245
+          ],
+          "parent": "opcua-server-core_root",
+          "gltf_node_index": 20,
+          "local_translation_m": [
+            0.06000000238418579,
+            0.15600000321865082,
+            0.012450000271201134
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 41,
+      "material_count": 9,
+      "proof_qa": {
+        "file": "opcua-server-core.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 39,
+        "triangles": 6572,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.17800000309944153,
+          0.06910000741481781,
+          0.20000000298023224
+        ],
+        "bytes": 159104,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "opcua-server-core.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "opcua-tree.glb",
+      "bytes": 142580,
+      "sha256": "fb5aff0d538434488c468e0736d72ae76e957a17ca13e6add1a5558fa6f09e0f",
+      "dimensions_gltf_m": [
+        0.487,
+        0.279,
+        0.076
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.2435,
+          0.0,
+          -0.038
+        ],
+        "max": [
+          0.2435,
+          0.279,
+          0.038
+        ]
+      },
+      "root": "opcua-tree_root",
+      "required_nodes": {
+        "node_machine1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.254,
+            -0.002
+          ],
+          "parent": "opcua-tree_root",
+          "gltf_node_index": 7,
+          "local_translation_m": [
+            0,
+            0.2540000081062317,
+            -0.001999998465180397
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "node_temperature": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.171,
+            0.084,
+            -0.002
+          ],
+          "parent": "opcua-tree_root",
+          "gltf_node_index": 24,
+          "local_translation_m": [
+            -0.17100000381469727,
+            0.08400000631809235,
+            -0.001999998465180397
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "lock_readonly": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.137,
+            0.068,
+            0.031
+          ],
+          "parent": "node_temperature",
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            0.03399999439716339,
+            -0.01600000262260437,
+            0.032999999821186066
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "node_speed": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.084,
+            -0.002
+          ],
+          "parent": "opcua-tree_root",
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            0,
+            0.08400000631809235,
+            -0.001999998465180397
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "pen_writable": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.038,
+            0.083,
+            0.033
+          ],
+          "parent": "node_speed",
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            0.03800000250339508,
+            -0.0010000020265579224,
+            0.034999996423721313
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0.28595221042633057,
+            0.9582439064979553
+          ]
+        },
+        "node_motor_status": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.171,
+            0.084,
+            -0.002
+          ],
+          "parent": "opcua-tree_root",
+          "gltf_node_index": 11,
+          "local_translation_m": [
+            0.17100000381469727,
+            0.08400000631809235,
+            -0.001999998465180397
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_motor_running": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.208,
+            0.084,
+            0.029
+          ],
+          "parent": "node_motor_status",
+          "gltf_node_index": 8,
+          "local_translation_m": [
+            0.03700000047683716,
+            0,
+            0.03100000135600567
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 28,
+      "material_count": 10,
+      "proof_qa": {
+        "file": "opcua-tree.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 27,
+        "triangles": 3804,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.4870000183582306,
+          0.07600000500679016,
+          0.27900001406669617
+        ],
+        "bytes": 142580,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "opcua-tree.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "datavalue-capsule.glb",
+      "bytes": 115580,
+      "sha256": "d6377c4a664d5f5349330c3a7d4f968310788db2fa7dc2555d8fa9d330b9a706",
+      "dimensions_gltf_m": [
+        0.328,
+        0.116,
+        0.0954
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.164,
+          0.0,
+          -0.0477
+        ],
+        "max": [
+          0.164,
+          0.116,
+          0.0477
+        ]
+      },
+      "root": "datavalue-capsule_root",
+      "required_nodes": {
+        "cmp_value": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.112,
+            0.058,
+            -0.0047
+          ],
+          "parent": "datavalue-capsule_root",
+          "gltf_node_index": 25,
+          "local_translation_m": [
+            -0.1120000034570694,
+            0.058000002056360245,
+            -0.0047000013291835785
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cmp_quality": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.058,
+            -0.0047
+          ],
+          "parent": "datavalue-capsule_root",
+          "gltf_node_index": 4,
+          "local_translation_m": [
+            0,
+            0.058000002056360245,
+            -0.0047000013291835785
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "cmp_time": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.112,
+            0.058,
+            -0.0047
+          ],
+          "parent": "datavalue-capsule_root",
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            0.1120000034570694,
+            0.058000002056360245,
+            -0.0047000013291835785
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "hand_h": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.112,
+            0.058,
+            0.0436
+          ],
+          "parent": "cmp_time",
+          "gltf_node_index": 7,
+          "local_translation_m": [
+            0,
+            0,
+            0.04830000177025795
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0.36627253890037537,
+            0.9305076599121094
+          ]
+        },
+        "hand_m": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.112,
+            0.058,
+            0.0453
+          ],
+          "parent": "cmp_time",
+          "gltf_node_index": 8,
+          "local_translation_m": [
+            0,
+            0,
+            0.05000000074505806
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            -0.5646425485610962,
+            0.8253355622291565
+          ]
+        }
+      },
+      "color_swap": {
+        "node": "cmp_quality",
+        "material": "quality",
+        "suggested_linear_RGB": {
+          "good": [
+            0.04,
+            0.68,
+            0.27
+          ],
+          "uncertain": [
+            0.97,
+            0.48,
+            0.045
+          ],
+          "bad": [
+            0.85,
+            0.035,
+            0.04
+          ]
+        },
+        "note": "Change baseColor and emission; quality_tick1/2 are independent white check marks, hide for Bad/Uncertain and overlay appropriate symbol."
+      },
+      "node_count": 27,
+      "material_count": 8,
+      "proof_qa": {
+        "file": "datavalue-capsule.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 26,
+        "triangles": 4456,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.328000009059906,
+          0.09540000557899475,
+          0.11600000411272049
+        ],
+        "bytes": 115580,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "datavalue-capsule.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "security-kit.glb",
+      "bytes": 164624,
+      "sha256": "fa05acaea6b20080cb7c68439e54e3f0175469e3767e7233f3a12eca1a572528",
+      "dimensions_gltf_m": [
+        0.3115,
+        0.182,
+        0.0454
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.15575,
+          0.0,
+          -0.0227
+        ],
+        "max": [
+          0.15575,
+          0.182,
+          0.0227
+        ]
+      },
+      "root": "security-kit_root",
+      "required_nodes": {
+        "cert": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.09475,
+            0.091,
+            -0.0167
+          ],
+          "parent": "security-kit_root",
+          "gltf_node_index": 10,
+          "local_translation_m": [
+            -0.09475000947713852,
+            0.09100000560283661,
+            -0.016699999570846558
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "padlock": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.03325,
+            0.04,
+            -0.0007
+          ],
+          "parent": "security-kit_root",
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            0.03324999660253525,
+            0.03999999910593033,
+            -0.0006999997422099113
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "padlock_shackle": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.00985,
+            0.0616,
+            -0.0007
+          ],
+          "parent": "padlock",
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            -0.023400001227855682,
+            0.02160000056028366,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "key": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.12925,
+            0.014,
+            0.0013
+          ],
+          "parent": "security-kit_root",
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            0.12925000488758087,
+            0.013999998569488525,
+            0.001300000585615635
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 20,
+      "material_count": 7,
+      "proof_qa": {
+        "file": "security-kit.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 18,
+        "triangles": 4232,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.31150001287460327,
+          0.04540000110864639,
+          0.18200001120567322
+        ],
+        "bytes": 164624,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "security-kit.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "edge-gateway.glb",
+      "bytes": 167776,
+      "sha256": "497787289cb5a38722c93fe8fbbc5b3496aca50db831f52e6d68d0538b37eca8",
+      "dimensions_gltf_m": [
+        0.1276,
+        0.138,
+        0.1116
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.0638,
+          0.0,
+          -0.0558
+        ],
+        "max": [
+          0.0638,
+          0.138,
+          0.0558
+        ]
+      },
+      "root": "edge-gateway_root",
+      "required_nodes": {
+        "a_lan": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.029,
+            0.053,
+            0.0558
+          ],
+          "parent": "edge-gateway_root",
+          "gltf_node_index": 0,
+          "local_translation_m": [
+            -0.029000001028180122,
+            0.05300000309944153,
+            0.055799998342990875
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "a_wan": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.029,
+            0.053,
+            0.0558
+          ],
+          "parent": "edge-gateway_root",
+          "gltf_node_index": 1,
+          "local_translation_m": [
+            0.029000001028180122,
+            0.05300000309944153,
+            0.055799998342990875
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_pwr": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.035,
+            0.084,
+            0.0525
+          ],
+          "parent": "edge-gateway_root",
+          "gltf_node_index": 39,
+          "local_translation_m": [
+            -0.03500000014901161,
+            0.08400000631809235,
+            0.05250000208616257
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_lan": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.084,
+            0.0525
+          ],
+          "parent": "edge-gateway_root",
+          "gltf_node_index": 38,
+          "local_translation_m": [
+            0,
+            0.08400000631809235,
+            0.05250000208616257
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_wan": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.035,
+            0.084,
+            0.0525
+          ],
+          "parent": "edge-gateway_root",
+          "gltf_node_index": 40,
+          "local_translation_m": [
+            0.03500000014901161,
+            0.08400000631809235,
+            0.05250000208616257
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 53,
+      "material_count": 10,
+      "proof_qa": {
+        "file": "edge-gateway.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 50,
+        "triangles": 9144,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.12759999930858612,
+          0.11160001158714294,
+          0.1380000114440918
+        ],
+        "bytes": 167776,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "edge-gateway.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 2,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-1.jpg",
+        "threequarter": "proof/contact-threequarter-1.jpg"
+      }
+    },
+    {
+      "file": "mqtt-broker-hub.glb",
+      "bytes": 111012,
+      "sha256": "362124f82b5f2f576baf757ca83681310e01927cece2708928c36429cbcf2dd4",
+      "dimensions_gltf_m": [
+        0.324,
+        0.3148,
+        0.189
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.162,
+          0.0,
+          -0.0945
+        ],
+        "max": [
+          0.162,
+          0.3148,
+          0.0945
+        ]
+      },
+      "root": "mqtt-broker-hub_root",
+      "required_nodes": {
+        "slot_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.097,
+            0.239,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 10,
+          "local_translation_m": [
+            -0.09700000286102295,
+            0.23900000751018524,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.057,
+            0.239,
+            0.0765
+          ],
+          "parent": "slot_0",
+          "gltf_node_index": 7,
+          "local_translation_m": [
+            0.03999999910593033,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "slot_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.097,
+            0.164,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            -0.09700000286102295,
+            0.164000004529953,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.057,
+            0.164,
+            0.0765
+          ],
+          "parent": "slot_1",
+          "gltf_node_index": 11,
+          "local_translation_m": [
+            0.03999999910593033,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "slot_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.097,
+            0.089,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            -0.09700000286102295,
+            0.08900000154972076,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.057,
+            0.089,
+            0.0765
+          ],
+          "parent": "slot_2",
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            0.03999999910593033,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "slot_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.097,
+            0.239,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            0.09700000286102295,
+            0.23900000751018524,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.137,
+            0.239,
+            0.0765
+          ],
+          "parent": "slot_3",
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            0.040000006556510925,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "slot_4": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.097,
+            0.164,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 26,
+          "local_translation_m": [
+            0.09700000286102295,
+            0.164000004529953,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_4": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.137,
+            0.164,
+            0.0765
+          ],
+          "parent": "slot_4",
+          "gltf_node_index": 23,
+          "local_translation_m": [
+            0.040000006556510925,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "slot_5": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.097,
+            0.089,
+            0.0595
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 30,
+          "local_translation_m": [
+            0.09700000286102295,
+            0.08900000154972076,
+            0.05950000137090683
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_slot_5": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.137,
+            0.089,
+            0.0765
+          ],
+          "parent": "slot_5",
+          "gltf_node_index": 27,
+          "local_translation_m": [
+            0.040000006556510925,
+            0,
+            0.016999997198581696
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "core": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.164,
+            0.0685
+          ],
+          "parent": "mqtt-broker-hub_root",
+          "gltf_node_index": 2,
+          "local_translation_m": [
+            0,
+            0.164000004529953,
+            0.06850000470876694
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 46,
+      "material_count": 8,
+      "proof_qa": {
+        "file": "mqtt-broker-hub.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 45,
+        "triangles": 7420,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.3240000009536743,
+          0.18900001049041748,
+          0.3148000240325928
+        ],
+        "bytes": 111012,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "mqtt-broker-hub.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      }
+    },
+    {
+      "file": "topic-address-tags.glb",
+      "bytes": 78520,
+      "sha256": "867c81d20b3becd525e681e2aadb8e175a19bca1e731536b1a1f427ca61c812a",
+      "dimensions_gltf_m": [
+        0.447,
+        0.096,
+        0.039
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.2235,
+          0.0,
+          -0.0195
+        ],
+        "max": [
+          0.2235,
+          0.096,
+          0.0195
+        ]
+      },
+      "root": "topic-address-tags_root",
+      "required_nodes": {
+        "seg_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.1555,
+            0.048,
+            -0.0015
+          ],
+          "parent": "topic-address-tags_root",
+          "gltf_node_index": 2,
+          "local_translation_m": [
+            -0.15550000965595245,
+            0.04800000041723251,
+            -0.0015000002458691597
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0115,
+            0.048,
+            -0.0015
+          ],
+          "parent": "topic-address-tags_root",
+          "gltf_node_index": 5,
+          "local_translation_m": [
+            -0.011499999091029167,
+            0.04800000041723251,
+            -0.0015000002458691597
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "seg_3": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.1435,
+            0.048,
+            -0.0015
+          ],
+          "parent": "topic-address-tags_root",
+          "gltf_node_index": 8,
+          "local_translation_m": [
+            0.14350001513957977,
+            0.04800000041723251,
+            -0.0015000002458691597
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 12,
+      "material_count": 5,
+      "proof_qa": {
+        "file": "topic-address-tags.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 11,
+        "triangles": 1572,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.44700002670288086,
+          0.039000004529953,
+          0.09600000083446503
+        ],
+        "bytes": 78520,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "topic-address-tags.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 3,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      },
+      "texture_ready_uv_nodes": [
+        "tag_face_1",
+        "tag_face_2",
+        "tag_face_3"
+      ]
+    },
+    {
+      "file": "message-envelope.glb",
+      "bytes": 44916,
+      "sha256": "45066200f49f9ccb5b10ac27cd74a29dc3651587cd4a90e941f28bfa3ed85f80",
+      "dimensions_gltf_m": [
+        0.224,
+        0.18,
+        0.055804
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.112,
+          0.0,
+          -0.027902
+        ],
+        "max": [
+          0.112,
+          0.18,
+          0.027902
+        ]
+      },
+      "root": "message-envelope_root",
+      "required_nodes": {
+        "env": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.0,
+            0.081,
+            -0.010902
+          ],
+          "parent": "message-envelope_root",
+          "gltf_node_index": 9,
+          "local_translation_m": [
+            0,
+            0.08100000023841858,
+            -0.01090211234986782
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "retain_flag": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.078,
+            0.153,
+            -0.015902
+          ],
+          "parent": "message-envelope_root",
+          "gltf_node_index": 11,
+          "local_translation_m": [
+            0.07800000160932541,
+            0.15300001204013824,
+            -0.015902113169431686
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ack_tick": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.077,
+            0.03,
+            0.018098
+          ],
+          "parent": "message-envelope_root",
+          "gltf_node_index": 3,
+          "local_translation_m": [
+            0.07700000703334808,
+            0.030000001192092896,
+            0.0180978886783123
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 13,
+      "material_count": 5,
+      "proof_qa": {
+        "file": "message-envelope.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 11,
+        "triangles": 940,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.2240000069141388,
+          0.05580422654747963,
+          0.18000000715255737
+        ],
+        "bytes": 44916,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "message-envelope.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      }
+    },
+    {
+      "file": "subscriber-devices.glb",
+      "bytes": 130324,
+      "sha256": "c706ec1b5cebf5b795dc43bea703ebdcb8ab4d283244140c9da54a4b63c21d8e",
+      "dimensions_gltf_m": [
+        0.6065,
+        0.204,
+        0.217
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.30325,
+          0.0,
+          -0.1085
+        ],
+        "max": [
+          0.30325,
+          0.204,
+          0.1085
+        ]
+      },
+      "root": "subscriber-devices_root",
+      "required_nodes": {
+        "phone": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.26375,
+            0.0,
+            -0.0445
+          ],
+          "parent": "subscriber-devices_root",
+          "gltf_node_index": 79,
+          "local_translation_m": [
+            -0.26375001668930054,
+            0,
+            -0.044499997049570084
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "phone_screen": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.26375,
+            0.083,
+            -0.0372
+          ],
+          "parent": "phone",
+          "gltf_node_index": 76,
+          "local_translation_m": [
+            0,
+            0.08300000429153442,
+            0.007300000637769699
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "tablet": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            -0.10475,
+            0.0,
+            -0.0445
+          ],
+          "parent": "subscriber-devices_root",
+          "gltf_node_index": 82,
+          "local_translation_m": [
+            -0.10474999994039536,
+            0,
+            -0.044499997049570084
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "tablet_screen": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.10475,
+            0.102,
+            -0.0377
+          ],
+          "parent": "tablet",
+          "gltf_node_index": 80,
+          "local_translation_m": [
+            0,
+            0.10200000554323196,
+            0.006799999624490738
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "laptop": {
+          "kind": "anchor/group",
+          "translation_world_gltf_m": [
+            0.15425,
+            0.0,
+            -0.0445
+          ],
+          "parent": "subscriber-devices_root",
+          "gltf_node_index": 75,
+          "local_translation_m": [
+            0.15425001084804535,
+            0,
+            -0.044499997049570084
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "laptop_screen": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.15425,
+            0.105,
+            -0.0935
+          ],
+          "parent": "laptop",
+          "gltf_node_index": 73,
+          "local_translation_m": [
+            0,
+            0.10500000417232513,
+            -0.049000006169080734
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 84,
+      "material_count": 7,
+      "proof_qa": {
+        "file": "subscriber-devices.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 80,
+        "triangles": 15040,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.6065000295639038,
+          0.21700000762939453,
+          0.20400001108646393
+        ],
+        "bytes": 130324,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "subscriber-devices.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 3,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      },
+      "texture_ready_uv_nodes": [
+        "phone_screen",
+        "tablet_screen",
+        "laptop_screen"
+      ]
+    },
+    {
+      "file": "cloud-node.glb",
+      "bytes": 134220,
+      "sha256": "f89de5a67df0335f6e704867c40eda52a0fbe5518b9b596f83021280b2c96ff1",
+      "dimensions_gltf_m": [
+        0.261,
+        0.3211,
+        0.1465
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.1305,
+          0.0,
+          -0.07325
+        ],
+        "max": [
+          0.1305,
+          0.3211,
+          0.07325
+        ]
+      },
+      "root": "cloud-node_root",
+      "required_nodes": {
+        "led_cloud_0_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0755,
+            0.035,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 12,
+          "local_translation_m": [
+            -0.0755000188946724,
+            0.03500000014901161,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_0_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0655,
+            0.035,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 13,
+          "local_translation_m": [
+            -0.06550001353025436,
+            0.03500000014901161,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_0_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0555,
+            0.035,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 14,
+          "local_translation_m": [
+            -0.05550001561641693,
+            0.03500000014901161,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_1_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0755,
+            0.078,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            -0.0755000188946724,
+            0.07800000160932541,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_1_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0655,
+            0.078,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 16,
+          "local_translation_m": [
+            -0.06550001353025436,
+            0.07800000160932541,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_1_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0555,
+            0.078,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 17,
+          "local_translation_m": [
+            -0.05550001561641693,
+            0.07800000160932541,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_2_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0755,
+            0.121,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 18,
+          "local_translation_m": [
+            -0.0755000188946724,
+            0.1210000067949295,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_2_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0655,
+            0.121,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 19,
+          "local_translation_m": [
+            -0.06550001353025436,
+            0.1210000067949295,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_2_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0555,
+            0.121,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 20,
+          "local_translation_m": [
+            -0.05550001561641693,
+            0.1210000067949295,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_3_0": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0755,
+            0.164,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            -0.0755000188946724,
+            0.164000004529953,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_3_1": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0655,
+            0.164,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            -0.06550001353025436,
+            0.164000004529953,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "led_cloud_3_2": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.0555,
+            0.164,
+            0.07225
+          ],
+          "parent": "cloud-node_root",
+          "gltf_node_index": 23,
+          "local_translation_m": [
+            -0.05550001561641693,
+            0.164000004529953,
+            0.07225000113248825
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 29,
+      "material_count": 7,
+      "proof_qa": {
+        "file": "cloud-node.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 28,
+        "triangles": 6812,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.26099997758865356,
+          0.14650000631809235,
+          0.32110002636909485
+        ],
+        "bytes": 134220,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "cloud-node.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 5,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      }
+    },
+    {
+      "file": "will-alert.glb",
+      "bytes": 78540,
+      "sha256": "b4926e36baf014a1339117d4298a10d44de4c444ad55f51781e7fc698731d0fd",
+      "dimensions_gltf_m": [
+        0.339,
+        0.117,
+        0.1
+      ],
+      "bounds_gltf_m": {
+        "min": [
+          -0.1695,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.1695,
+          0.117,
+          0.05
+        ]
+      },
+      "root": "will-alert_root",
+      "required_nodes": {
+        "beacon": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            -0.1195,
+            0.072,
+            -0.0
+          ],
+          "parent": "will-alert_root",
+          "gltf_node_index": 15,
+          "local_translation_m": [
+            -0.11950001120567322,
+            0.07200000435113907,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "chain_l": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.042872,
+            0.078135,
+            -0.0
+          ],
+          "parent": "will-alert_root",
+          "gltf_node_index": 21,
+          "local_translation_m": [
+            0.04287192225456238,
+            0.0781346783041954,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "chain_r": {
+          "kind": "mesh",
+          "translation_world_gltf_m": [
+            0.084128,
+            0.029865,
+            -0.0
+          ],
+          "parent": "will-alert_root",
+          "gltf_node_index": 22,
+          "local_translation_m": [
+            0.08412807434797287,
+            0.029865330085158348,
+            0
+          ],
+          "local_rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "node_count": 24,
+      "material_count": 4,
+      "proof_qa": {
+        "file": "will-alert.glb",
+        "loaded_from_glb": true,
+        "mesh_objects": 23,
+        "triangles": 3128,
+        "zero_area_triangles": 0,
+        "nonfinite_vertices": 0,
+        "nonunit_nonzero_vertex_normals": 0,
+        "negative_volume_meshes": [],
+        "post_weld_nonmanifold_meshes": [],
+        "duplicates_within_mesh": 0,
+        "missing_nodes": [],
+        "wrong_node_type": [],
+        "base_origin_pass": true,
+        "actual_dimensions_native_m": [
+          0.33899998664855957,
+          0.10000000149011612,
+          0.11700000613927841
+        ],
+        "bytes": 78540,
+        "pass": true,
+        "required_node_translation_test": true
+      },
+      "khronos_validator": {
+        "file": "will-alert.glb",
+        "validatorVersion": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "hints": 0,
+        "messages": [],
+        "missing": []
+      },
+      "visual_proof": {
+        "front": "proof/contact-front-2.jpg",
+        "threequarter": "proof/contact-threequarter-2.jpg"
+      }
+    }
+  ],
+  "schema_version": 1,
+  "asset_count": 13,
+  "anchor_axis": "Socket anchors local +Z outward along front normal; inward insertion direction is -Z. Position is at face opening. Symbolic objects are not CAD.",
+  "source": "source/build38.py",
+  "proof_protocol": "Actual GLB imported into empty Blender 4.3.2 scene; geometry checks in proof-qa.json; Khronos validator in validator-qa.json; 2 camera proof angles, optional OIDN noise filter only. No guaranteed exhaustive cross-mesh coplanar detection; visible surfaces reviewed.",
+  "total_bytes": 2133356,
+  "technical_pass": true
+}

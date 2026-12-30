@@ -1,0 +1,132 @@
+[
+  {
+    "file": "mixed-plc-line.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "scada-station.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "opcua-server-core.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "opcua-tree.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "datavalue-capsule.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "security-kit.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "edge-gateway.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "mqtt-broker-hub.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "topic-address-tags.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "message-envelope.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "subscriber-devices.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 3,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "cloud-node.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 5,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "will-alert.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  }
+]
