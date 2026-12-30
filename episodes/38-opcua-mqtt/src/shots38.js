@@ -4,8 +4,8 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
   B_TREE:[[20,1.5,2.3],[20,1.15,-.15]],B_TS:[[20.7,1.45,2.3],[20.7,1.08,-.05]],B_CAP:[[24.2,1.35,1.75],[24.2,1.08,0]],B_SEC:[[26.85,1.35,2.0],[26.85,1.0,0]],
   C_WIDE:[[40.15,1.6,3.6],[40.15,1.05,-.1]],C_PB:[[39.2,1.45,2.3],[39.2,1.05,-.1]],C_BS:[[40.9,1.45,2.4],[40.9,1.05,-.1]],C_TAG:[[39.85,1.7,1.9],[39.85,1.45,-.2]],
   D_WIDE:[[60.0,1.55,3.7],[60.0,1.05,-.1]],D_L:[[59.4,1.4,2.0],[59.5,1.15,-.45]],D_R:[[61.4,1.45,2.6],[61.6,1.1,0]],E_WIDE:[[79.65,1.55,2.9],[79.65,1.05,0]],
-  A_PA:[[-.82,1.25,.95],[-.82,1.15,-.5]],A_PB:[[0,1.25,.95],[0,1.15,-.5]],A_PC:[[.82,1.25,.95],[.82,1.15,-.5]],A_LOW:[[.4,.75,2.6],[.6,1.0,-.2]],A_DRV:[[1.4,1.05,1.3],[1.75,.85,.3]],
-  B_LOW:[[19.6,.95,1.8],[20,1.2,-.15]],B_NODE:[[19.5,1.42,1.65],[19.65,1.2,-.1]],B_SP:[[20,1.3,1.2],[20,1.15,-.1]],B_SCR:[[21.1,1.35,1.3],[21.4,1.05,.1]],B_Q:[[24.2,1.15,1.0],[24.2,1.08,0]],
+  A_PA:[[-.95,1.3,1.0],[-.82,1.2,-.5]],A_PB:[[0,1.3,1.0],[0,1.2,-.5]],A_PC:[[.95,1.3,1.0],[.82,1.2,-.5]],A_LOW:[[.4,.75,2.6],[.6,1.0,-.2]],A_DRV:[[1.4,1.05,1.3],[1.75,.85,.3]],
+  B_LOW:[[19.6,.95,1.8],[20,1.2,-.15]],B_NODE:[[19.5,1.42,1.65],[19.65,1.2,-.1]],B_SP:[[20,1.3,1.2],[20,1.15,-.1]],B_SCR:[[21.1,1.35,1.3],[21.4,1.05,.1]],B_Q:[[24.2,1.2,1.4],[24.2,1.08,0]],
   C_LOW:[[39.6,1.0,2.4],[40,1.15,-.1]],C_BRK:[[39.85,1.35,1.35],[39.85,1.15,-.15]],C_SUB:[[41.5,1.2,1.5],[41.6,1.0,-.05]],C_PUB:[[38.6,1.2,1.4],[38.5,1.0,0]],C_WILL:[[39.2,1.4,1.4],[39.2,1.15,0]],
   D_GW:[[60.1,1.2,1.2],[60.2,1.05,-.55]],D_CL:[[62.0,1.3,1.9],[61.9,1.1,0]],E_CL:[[79.0,1.2,1.7],[78.9,1.0,.1]]};
  const Y='#facc15',G='#22c55e',B='#3b82f6',Rd='#ef4444',W='#ffffff',O='#f97316',TL='#14b8a6',Pu='#a855f7';
@@ -14,22 +14,22 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  const L=(a,b,txt,col,at,sz)=>labels.push([a,b,txt,col,at,sz||.04]);
  const PL=['plcs:a_eth_a','plcs:a_eth_b','plcs:a_eth_c'];
  /* ===== A: hook ===== */
- L(1.6,5.9,'Siemens',W,'plcs:plc_a:.66',.038);L(2.6,5.9,'Mitsubishi',W,'plcs:plc_b:.66',.038);L(3.6,5.9,'Delta',W,'plcs:plc_c:.66',.038);
+ L(1.6,5.9,'Siemens',W,[-0.82,1.64,-.35],.038);L(2.6,5.9,'Mitsubishi',W,[0,1.64,-.35],.038);L(3.6,5.9,'Delta',W,[0.82,1.64,-.35],.038);
  L(6.0,10.1,'SCADA',Y,'scada:screen:.32',.042);L(8.3,10.2,'Manager mobile',Y,'phone:phone_screen:.32',.04);
  str(PL[0],'scada:ipc_case',6.2,10.3,.9,Rd,'cube',.35,1.2);str(PL[1],'scada:ipc_case',6.5,10.3,.9,'#f59e0b','tet',.35,1.2);str(PL[2],'scada:ipc_case',6.8,10.3,.9,Pu,'dot',.35,1.2,1.3);
  str(PL[1],'phone:phone_screen',8.4,10.3,.8,'#f59e0b','tet',.5,1.3);
  /* different languages */
- str(PL[0],'scada:ipc_case',10.4,21.1,.7,Rd,'cube',.35,1.1);pk.push([11.2,1.1,PL[0],'scada:ipc_case',Rd,'cube',.35,0,1,'D100']);pk.push([11.9,1.1,PL[1],'scada:ipc_case','#f59e0b','tet',.35,0,1,'%MW10']);pk.push([12.6,1.1,PL[2],'scada:ipc_case',Pu,'dot',.35,0,1.3,'40001']);str(PL[1],'scada:ipc_case',10.6,21.1,.7,'#f59e0b','tet',.35,1.1);str(PL[2],'scada:ipc_case',10.8,21.1,.7,Pu,'dot',.35,1.1,1.3);
- L(11.6,14.5,'language A',Rd,'plcs:plc_a:.66',.036);L(12.3,14.5,'language B','#f59e0b','plcs:plc_b:.66',.036);L(13.0,14.5,'language C',Pu,'plcs:plc_c:.66',.036);
+ str(PL[0],'scada:ipc_case',10.4,21.1,.7,Rd,'cube',.35,1.1);pk.push([11.2,1.1,PL[0],'scada:ipc_case',Rd,'cube',.35,0,1,'S7']);pk.push([11.9,1.1,PL[1],'scada:ipc_case','#f59e0b','tet',.35,0,1,'SLMP']);pk.push([12.6,1.1,PL[2],'scada:ipc_case',Pu,'dot',.35,0,1.3,'Modbus']);str(PL[1],'scada:ipc_case',10.6,21.1,.7,'#f59e0b','tet',.35,1.1);str(PL[2],'scada:ipc_case',10.8,21.1,.7,Pu,'dot',.35,1.1,1.3);
+ L(11.6,14.5,'S7',Rd,[-0.82,1.64,-.35],.036);L(12.3,14.5,'SLMP','#f59e0b',[0,1.64,-.35],.036);L(13.0,14.5,'Modbus',Pu,[0.82,1.64,-.35],.036);
  [0,1,2].forEach(k=>vis.push([15.0+k*.5,25.4,'drv'+k]));vis.push([18.6,25.4,'drv3']);
  L(15.3,17.6,'driver × 3',Y,'drv1::.05',.04);L(18.7,21.1,'new brand → new driver, setup again',Rd,'drv3::.06',.036);
- L(21.4,25.4,'OPC UA',TL,'plcs:plc_b:.66',.05);L(23.1,25.4,'MQTT',O,'phone:phone_screen:.32',.05);
+ L(21.4,25.4,'OPC UA',TL,[0,1.64,-.35],.05);L(23.1,25.4,'MQTT',O,'phone:phone_screen:.32',.05);
  /* ===== A: OPC UA common language ===== */
- L(25.7,30.3,'OPC UA',TL,'plcs:plc_b:.66',.05);[0,1,2].forEach(k=>str(PL[k],'scada:ipc_case',27.7+k*.25,30.6,.8,TL,'dot',.35,1.1,1.3));L(28.2,30.4,'one common language',TL,'scada:screen:.32',.04);
+ L(25.7,30.3,'OPC UA',TL,[0,1.64,-.35],.05);[0,1,2].forEach(k=>str(PL[k],'scada:ipc_case',27.7+k*.25,30.6,.8,TL,'dot',.35,1.1,1.3));L(28.2,30.4,'one language',TL,'scada:screen:.32',.04);
  vis.push([30.7,51.6,'acore']);hi.push([30.9,39.9,'acore:opcua_core',TL,1.4]);L(31.0,36.4,'OPC UA SERVER',TL,'acore::.05',.04);
  L(33.1,36.4,'CLIENT',B,'scada:screen:.32',.042);
  for(let t=34.3;t<36.5;t+=1.0){pk.push([t,.55,'scada:ipc_case','acore:opcua_core',B,'dot',.3,0,1.2]);pk.push([t+.55,.55,'acore:opcua_core','scada:ipc_case',TL,'dot',.3,0,1.2])}
- L(36.8,39.9,'no server',Rd,'plcs:plc_c:.66',.036);vis.push([37.6,51.6,'agw']);L(38.0,39.9,'gateway',TL,'agw::.05',.04);
+ L(36.8,39.9,'no server',Rd,[.82,1.47,-.3],.036);vis.push([37.6,51.6,'agw']);L(38.0,39.9,'gateway',TL,'agw::.05',.04);
  str('plcs:a_eth_c','agw:a_lan',38.3,39.9,.7,Pu,'dot',.15,.6,1.3);str('agw:a_lan','scada:ipc_case',38.6,39.95,.7,TL,'dot',.3,.8,1.3);
  /* ===== B: tree ===== */
  const grow=[[40.0,'tree:trunk'],[40.3,'tree:node_machine1'],[41.4,'tree:branch'],[44.9,'tree:node_temperature_stem'],[45.06,'tree:node_temperature'],[45.7,'tree:node_speed_stem'],[45.88,'tree:node_speed'],[46.4,'tree:node_motor_status_stem'],[46.58,'tree:node_motor_status']];
@@ -65,7 +65,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  glows.push([86.5,94.8,'broker:core',O,.35]);L(87.6,94.8,'BROKER',O,'broker::.05',.045);L(90.0,94.8,'PUBLISHER',Y,'pub::.05',.04);
  [['sphone',92.2],['stab',92.4],['slap',92.6]].forEach(([d,t])=>glows.push([t,94.8,d,G,.25]));L(92.3,94.8,'SUBSCRIBERS',G,'stab::.06',.04);
  /* topic */
- vis.push([96.9,130.4,'tags']);
+ vis.push([96.9,105.9,'tags']);
  pk.push([95.0,1.2,'pub:a_wan','broker:core',O,'env',.3,0,1,'72.4']);L(95.6,98.1,'topic',Y,'pub::.05',.04);
  hi.push([99.1,101.6,'tags:seg_1',Y,.8]);hi.push([99.92,101.6,'tags:seg_2',Y,.8]);hi.push([100.88,101.6,'tags:seg_3',Y,.8]);L(97.0,101.7,'topic = address',Y,'tags::.04',.036);
  pk.push([102.3,.8,'pub:a_wan','broker:core',O,'env',.3,0,1,'plant1/line1/temperature']);pk.push([103.1,.5,'broker:core','broker:slot_2',O,'env',.05]);glows.push([103.2,104.4,'broker:slot_2',O,.25]);hi.push([103.2,104.4,'broker:led_slot_2',O,2]);pk.push([103.6,1.1,'broker:slot_2','sphone',O,'env',.3,0,1,'72.4']);pk.push([103.7,1.1,'broker:slot_2','stab',O,'env',.3,0,1,'72.4']);
@@ -83,18 +83,18 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  L(126.4,128.0,'old value?',Y,'slap::.05',.036);L(128.2,130.4,'send time too',Y,'slap::.05',.036);
  /* last will */
  vis.push([130.5,137.0,'will']);mv.push([132.2,132.8,'will:chain_l',[0,0,0]]);mv.push([132.2,132.8,'will:chain_r',[.05,0,0],1]);
- hi.push([133.7,137.0,'will:beacon',Rd,2.2]);L(131.0,133.6,'LAST WILL',Rd,'will::.06',.04);
+ hi.push([133.7,137.0,'will:beacon',Rd,.9]);L(131.0,133.6,'LAST WILL',Rd,'will::.06',.04);
  ['sphone','stab','slap'].forEach((d,k)=>pk.push([134.3+k*.12,1.0,'broker:core',d,Rd,'env',.3,0,1,k==1?'offline':null]));L(134.8,137.0,'gateway OFFLINE',Rd,'stab::.06',.036);
  tint.push([132.3,137.0,'pub:led_wan','#111827']);
  /* ===== D: both together ===== */
  L(138.5,142.7,'edge gateway',Y,'dgw::.05',.04);
- ['plcs','plcs','plcs'];['dplcs:a_eth_a','dplcs:a_eth_b','dplcs:a_eth_c'].forEach((p,k)=>str(p,'dgw:a_lan',140.2+k*.2,147.9,.9,TL,'dot',.18,.8,1.3));L(140.3,142.7,'OPC UA',TL,'dplcs:plc_b:.62',.042);
+ ['plcs','plcs','plcs'];['dplcs:a_eth_a','dplcs:a_eth_b','dplcs:a_eth_c'].forEach((p,k)=>str(p,'dgw:a_lan',140.2+k*.2,147.9,.9,TL,'dot',.18,.8,1.3));L(140.3,142.7,'OPC UA',TL,[59.0,1.5,-.4],.042);
  str('dgw:a_wan','cloud',142.8,159.5,1.1,O,'env',.35,1.0);pk.push([143.1,1.0,'dgw:a_wan','cloud',O,'env',.35,0,1,'plant1/line1']);L(143.0,145.1,'MQTT → cloud broker',O,'cloud::.05',.04);
  str('cloud','dphone',145.6,159.5,1.1,O,'env',.3,1.0);L(145.3,147.5,'manager mobile',G,'dphone::.05',.036);
- L(149.2,154.0,'Siemens',W,'dplcs:plc_a:.6',.034);L(149.6,154.0,'Mitsubishi',W,'dplcs:plc_b:.6',.034);L(150.0,154.0,'Delta',W,'dplcs:plc_c:.6',.034);
+ L(149.2,154.0,'Siemens',W,[58.47,1.5,-.4],.034);L(149.6,154.0,'Mitsubishi',W,[59.0,1.5,-.4],.034);L(150.0,154.0,'Delta',W,[59.53,1.5,-.4],.034);
  ['dplcs:a_eth_a','dplcs:a_eth_b','dplcs:a_eth_c'].forEach((p,k)=>str(p,'dscada:ipc_case',149.3+k*.25,154.2,.9,TL,'dot',.3,1.0,1.3));L(151.2,154.0,'OPC UA → SCADA',TL,'dscada:screen:.32',.038);
  L(154.3,156.6,'MQTT → cloud',O,'cloud::.05',.04);
- vis.push([156.8,207.9,'fw']);vis.push([156.8,207.9,'dsec']);mv.push([156.9,157.5,'dsec:padlock_shackle',[0,.012,0]]);L(157.0,159.5,'PLC not open to internet',G,'dsec::.05',.036);
+ vis.push([156.8,207.9,'fw']);vis.push([156.8,207.9,'dsec']);mv.push([156.9,157.5,'dsec:padlock_shackle',[0,.012,0]]);L(157.0,159.5,'PLC not open to internet',G,[60.3,1.75,-.1],.036);
  /* ===== summary (camera tour) ===== */
  [0,1,2].forEach(k=>str(PL[k],'scada:ipc_case',160.9+k*.25,165.5,.8,TL,'dot',.35,1.1,1.3));vis.push([160.9,165.5,'acore']);
  hi.push([165.5,168.9,'tree:node_machine1',TL,.4]);
@@ -107,7 +107,6 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  on(188.64,191.3,'e1');off(189.8,191.3,'e2','gw2');L(189.9,191.2,'disconnected',Rd,'gw2::.05',.034);
  on(191.34,193.7,'e2');off(191.34,193.7,'e1','gw1');off(188.64,189.8,'e2','gw2');L(192.4,193.6,'disconnected',Rd,'gw1::.05',.034);
  for(let t=193.72,k=0;t<199.5;t+=.75,k++){if(k%2){on(t,t+.75,'e1');off(t,t+.75,'e2','gw2')}else{on(t,t+.75,'e2');off(t,t+.75,'e1','gw1')}}
- L(195.5,199.4,'what will you check first?',Y,'ebroker::.05',.04);
  /* ===== practical / CTA ===== */
  str('dgw:a_wan','cloud',199.6,207.9,1.1,O,'env',.35,1.0);['dplcs:a_eth_a','dplcs:a_eth_b','dplcs:a_eth_c'].forEach((p,k)=>str(p,'dgw:a_lan',199.6+k*.2,207.9,.9,TL,'dot',.18,.8,1.3));
  /* screens */
@@ -124,7 +123,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
   [160.9,163.5,'OPC UA – common language for all brands',TL],[163.9,165.1,'Server · Client',TL],[165.5,166.4,'Data as a tree',TL],[166.8,168.3,'Value + quality + time',TL],[169.0,170.7,'MQTT – like YouTube',O],[171.0,173.9,'Broker · Publisher · Subscriber · Topic',O],[174.1,176.0,'QoS 0 · 1 · 2',O],[176.4,177.4,'Retained message',O],[177.7,178.3,'Last Will',Rd],[178.6,180.5,'Edge gateway connects both',Y],
   [195.5,199.4,'What will you check first? Comment below 👇',Y],[199.6,204.5,'Practical OPC UA & MQTT video – coming soon',G]);
  vis.push([0,0,'will']);
- const cam=[K(0,P.A_PA,36),K(1.58,P.A_PA,36,C),K(2.7,P.A_PB,36,C),K(4.0,P.A_PC,36,C),K(5.0,P.A_WIDE,42,1.0),K(5.99,P.A_SC,40,1.0),K(8.24,P.A_PH,40,C),
+ const cam=[K(0,P.A_PA,42),K(1.58,P.A_PA,42,C),K(2.7,P.A_PB,42,C),K(4.0,P.A_PC,42,C),K(5.0,P.A_WIDE,42,1.0),K(5.99,P.A_SC,40,1.0),K(8.24,P.A_PH,40,C),
   K(10.35,P.A_LOW,40,C),K(12.6,P.A_WIDE,42,1.2),K(14.98,P.A_DRV,36,C),K(17.99,P.A_DRV,30,1.2),K(21.35,P.A_WIDE,42,C),
   K(25.58,P.A_LOW,40,C),K(27.58,P.A_WIDE,42,1.4),K(30.69,P.A_PB,40,C),K(31.4,P.A_CORE,40,1.0),K(33.03,P.A_SC,40,1.2),K(36.65,P.A_C,40,C),
   K(39.99,P.B_TREE,40,C),K(43.65,P.B_TREE,40,1.2),K(45.0,P.B_NODE,36,C),K(46.2,P.B_SP,38,1.0),K(47.88,P.B_TREE,42,1.0),

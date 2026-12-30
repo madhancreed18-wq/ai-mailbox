@@ -6,7 +6,7 @@ const win=(t,a,b,f)=>{f=f||.25;return clamp(Math.min((t-a)/f,(b-t)/f),0,1)};
 function canv(w,h,flip){const c=document.createElement('canvas');c.width=w;c.height=h;const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;if(flip===false)t.flipY=false;t.anisotropy=8;return{c,x:c.getContext('2d'),t,last:null}}
 function fnd(root,name){let r=null;const re=new RegExp('^'+name+'(_?\\d+)?$');root.traverse(o=>{if(!r&&re.test(o.name))r=o});return r}
 /* ---------- labels ---------- */
-function label(){const ct=canv(1024,128);const s=new T.Sprite(new T.SpriteMaterial({map:ct.t,transparent:true,depthTest:false}));s.renderOrder=990;s.visible=false;s.userData.ct=ct;S.add(s);return s}
+function label(){const ct=canv(1024,128);const s=new T.Sprite(new T.SpriteMaterial({map:ct.t,transparent:true,depthTest:false}));s.renderOrder=990;s.visible=false;s.layers.set(1);s.userData.ct=ct;S.add(s);return s}
 function drawPill(s,txt,col){const ct=s.userData.ct,k=txt+col;if(ct.last===k)return;ct.last=k;const x=ct.x;x.clearRect(0,0,1024,128);x.font='bold 62px Arial';const w=Math.min(1000,x.measureText(txt).width+70),x0=(1024-w)/2;
  x.fillStyle='rgba(15,23,42,.9)';x.beginPath();x.roundRect(x0,12,w,104,22);x.fill();x.strokeStyle=col||'#facc15';x.lineWidth=7;x.stroke();x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,512,66,980);ct.t.needsUpdate=true}
 function showLabel(s,p,txt,col,size,op){drawPill(s,txt,col);const cam=I.cam;const d=cam.position.distanceTo(p);const h=d*Math.tan(cam.fov*Math.PI/360)*2*size;s.scale.set(h*8,h,1);s.position.copy(p);s.material.opacity=op;
@@ -24,11 +24,42 @@ function tint(o,col){meshes(o).forEach(m=>{if(!m.material.isMeshStandardMaterial
 function fade(o,a){meshes(o).forEach(m=>{cacheM(m);m.material.transparent=true;m.material.opacity=m.userData.m0.op*a})}
 /* ---------- placement ---------- */
 function place(k,name,x,y,z,ry,s){const o=grab(k);o.position.set(x,y,z);o.rotation.y=ry||0;if(s)o.scale.setScalar(s);S.add(o);D[name]=o;o.userData.p0=o.position.clone();o.userData.s0=o.scale.x;return o}
+/* sheet-steel enclosure + glands + drop cables around one PLC panel group */
+function enclosure(dev,node){S.updateMatrixWorld(true);const b=bb(fnd(D[dev],node)),k=D[dev].scale.x,m=.035*k,z0=-.638,z1=b.max.z+.035*k,x0=b.min.x-m,x1=b.max.x+m,y0=b.min.y-m,y1=b.max.y+m,cx=(x0+x1)/2,cy=(y0+y1)/2,w=x1-x0,h=y1-y0,d=z1-z0,th=.012*k,C='#d5dade';
+ box(w,h,.006,'#eef1f3',cx,cy,b.min.z-.004,.25,.38);box(th,h,d,C,x0,cy,(z0+z1)/2,.1,.42);box(th,h,d,C,x1,cy,(z0+z1)/2,.1,.42);box(w+th,th,d,C,cx,y1,(z0+z1)/2,.1,.42);box(w+th,th,d,C,cx,y0,(z0+z1)/2,.1,.42);
+ const lip=.014*k;box(lip,h,.004,C,x0+lip/2,cy,z1,.1,.42);box(lip,h,.004,C,x1-lip/2,cy,z1,.1,.42);box(w,lip,.004,C,cx,y1-lip/2,z1,.1,.42);box(w,lip,.004,C,cx,y0+lip/2,z1,.1,.42);
+ [-.16,-.08,0,.08].forEach((o,i)=>{const x=cx+o*k,z=(z0+z1)/2;const g=new T.Mesh(new T.CylinderGeometry(.013*k,.013*k,.03*k,6),SM('#1f2937',0,.5));g.position.set(x,y0-.018*k,z);g.castShadow=true;S.add(g);const c=new T.Mesh(new T.CylinderGeometry(.008*k,.008*k,y0-.02*k,14),SM(['#111827','#111827','#0f766e','#374151'][i],0,.55));c.position.set(x,(y0-.02*k)/2,z);c.castShadow=c.receiveShadow=true;S.add(c)})}
 function iso(k,node,name,x,y,z,ry,s){const src=grab(k);const n=fnd(src,node);n.removeFromParent();const inner=new T.Group();inner.add(n);inner.updateMatrixWorld(true);const b=bb(inner);inner.position.set(-(b.min.x+b.max.x)/2,-b.min.y,-(b.min.z+b.max.z)/2);
  const g=new T.Group();g.add(inner);g.position.set(x,y,z);g.rotation.y=ry||0;g.scale.setScalar(s||1);S.add(g);D[name]=g;g.userData.p0=g.position.clone();g.userData.s0=g.scale.x;return g}
+/* ---------- studio look: contrast environment, key/rim, half-res AO + composite ---------- */
+let PP=null;
+function studio(){const pm=new T.PMREMGenerator(I.R),es=new T.Scene();const c=document.createElement('canvas');c.width=8;c.height=256;const x=c.getContext('2d');const g=x.createLinearGradient(0,0,0,256);g.addColorStop(0,'#aebccd');g.addColorStop(.45,'#8793a3');g.addColorStop(.55,'#59626e');g.addColorStop(1,'#7d8692');x.fillStyle=g;x.fillRect(0,0,8,256);const dt=new T.CanvasTexture(c);dt.colorSpace=T.SRGBColorSpace;
+ es.add(new T.Mesh(new T.SphereGeometry(20,32,24),new T.MeshBasicMaterial({side:T.BackSide,map:dt})));
+ [[0,9,2,9,4,6],[8,4,5,3,6,7],[-9,5,3,2.2,7,5],[-3,3,-9,8,2,4]].forEach(([a,b,d,w,h,k])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(k,k,k),side:T.DoubleSide}));m.position.set(a,b,d);m.lookAt(0,0,0);es.add(m)});
+ S.environment=pm.fromScene(es,.02).texture;S.environmentIntensity=.62;
+ S.traverse(o=>{if(o.isHemisphereLight)o.intensity=.22;if(o.isDirectionalLight&&o!==I.KEY){o.intensity=1.1;o.color.set('#bcd4ff');o.position.set(-3,2.4,-2)}if(o.isMesh&&o.geometry.type==='PlaneGeometry'&&o.geometry.parameters.width===400){o.material=SM('#c9d1da',0,.42)}});
+ I.KEY.intensity=2.7;I.KEY.color.set('#fff1dc');I.KEY.shadow.radius=5;I.KEY.shadow.normalBias=.03;I.KEY.shadow.bias=-.0012;S.background=new T.Color('#c4cedb');S.fog=new T.Fog('#c4cedb',6,17)}
+function initPP(){const W=I.R.domElement.width,H=I.R.domElement.height;const dt=new T.DepthTexture(W,H);dt.type=T.UnsignedIntType;const rt=new T.WebGLRenderTarget(W,H,{type:T.HalfFloatType,samples:4,depthTexture:dt});const ao=new T.WebGLRenderTarget(W/2,H/2,{minFilter:T.LinearFilter,magFilter:T.LinearFilter});
+ const vs='varying vec2 u_;void main(){u_=uv;gl_Position=vec4(position.xy,0.,1.);}';
+ const aoM=new T.ShaderMaterial({depthTest:false,depthWrite:false,toneMapped:false,uniforms:{d:{value:dt},pi:{value:new T.Matrix4()},pm:{value:new T.Matrix4()},px:{value:new T.Vector2(1/W,1/H)}},vertexShader:vs,fragmentShader:`varying vec2 u_;uniform highp sampler2D d;uniform mat4 pi,pm;uniform vec2 px;
+ vec3 P(vec2 u){vec4 c=pi*vec4(vec3(u,texture2D(d,u).x)*2.-1.,1.);return c.xyz/c.w;}
+ void main(){float z=texture2D(d,u_).x;if(z>=.99999){gl_FragColor=vec4(1.);return;}vec3 p=P(u_);
+ vec3 a=P(u_+vec2(px.x,0.))-p,a2=p-P(u_-vec2(px.x,0.));if(abs(a2.z)<abs(a.z))a=a2;vec3 b=P(u_+vec2(0.,px.y))-p,b2=p-P(u_-vec2(0.,px.y));if(abs(b2.z)<abs(b.z))b=b2;vec3 n=normalize(cross(a,b));
+ float r0=6.2831*fract(52.9829189*fract(dot(floor(gl_FragCoord.xy),vec2(.06711056,.00583715))));float occ=0.;float R=.13;float s=R*pm[1][1]/(-p.z)*.5;
+ for(int i=0;i<14;i++){float f=(float(i)+.5)/14.;float an=r0+float(i)*2.39996;vec2 o=vec2(cos(an),sin(an))*sqrt(f)*s;o.x*=px.x/px.y;vec3 v=P(u_+o)-p;float l=length(v);occ+=max(0.,dot(n,v/max(l,1e-4))-.2)*smoothstep(R*1.6,R*.3,l);}
+ gl_FragColor=vec4(vec3(clamp(1.-occ/14.*2.9,0.,1.)),1.);}`});
+ const coM=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{c:{value:rt.texture},a:{value:ao.texture},px:{value:new T.Vector2(2/W,2/H)}},vertexShader:vs,fragmentShader:`varying vec2 u_;uniform sampler2D c,a;uniform vec2 px;
+ void main(){float o=0.;for(int i=0;i<4;i++)for(int j=0;j<4;j++)o+=texture2D(a,u_+(vec2(float(i),float(j))-1.5)*px).r;o/=16.;vec3 k=texture2D(c,u_).rgb*mix(vec3(.10,.13,.19),vec3(1.),o);vec2 q=u_-.5;k*=1.-dot(q,q)*.42;gl_FragColor=vec4(k,1.);
+ #include <tonemapping_fragment>
+ #include <colorspace_fragment>
+ }`});
+ const q=new T.Mesh(new T.PlaneGeometry(2,2),aoM);q.frustumCulled=false;const qs=new T.Scene();qs.add(q);PP={rt,ao,aoM,coM,q,qs,oc:new T.OrthographicCamera(-1,1,1,-1,0,1)}}
+function renderPP(cam){const r=I.R;if(!PP)initPP();cam.layers.set(0);r.setRenderTarget(PP.rt);r.clear();r.render(S,cam);PP.aoM.uniforms.pi.value.copy(cam.projectionMatrixInverse);PP.aoM.uniforms.pm.value.copy(cam.projectionMatrix);
+ PP.q.material=PP.aoM;r.setRenderTarget(PP.ao);r.render(PP.qs,PP.oc);PP.q.material=PP.coM;r.setRenderTarget(null);r.render(PP.qs,PP.oc);
+ const bg=S.background,sh=r.shadowMap.autoUpdate;S.background=null;r.shadowMap.autoUpdate=false;r.autoClear=false;r.clearDepth();cam.layers.set(1);r.render(S,cam);cam.layers.set(0);r.autoClear=true;r.shadowMap.autoUpdate=sh;S.background=bg}
 function box(w,h,d,col,x,y,z,m,r){const o=new T.Mesh(new T.BoxGeometry(w,h,d),SM(col,m||0,r==null?.6:r));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;S.add(o);return o}
-function pedestal(x,z,w,d,h){const o=box(w,h,d,'#e9eef4',x,h/2,z,0,.55);const r=new T.Mesh(new T.BoxGeometry(w+.006,.01,d+.006),new T.MeshStandardMaterial({color:'#14b8a6',emissive:'#14b8a6',emissiveIntensity:.35,roughness:.4}));r.position.set(x,h-.016,z);S.add(r);return o}
-function wall(x,z,w,h){const o=box(w,h,.04,'#dde3ea',x,h/2,z,0,.85);return o}
+function pedestal(x,z,w,d,h){const o=box(w,h,d,'#dfe5ec',x,h/2,z,0,.4);const r=new T.Mesh(new T.BoxGeometry(w+.006,.01,d+.006),new T.MeshStandardMaterial({color:'#14b8a6',emissive:'#14b8a6',emissiveIntensity:.35,roughness:.4}));r.position.set(x,h-.016,z);S.add(r);return o}
+function wall(x,z,w,h){const o=box(w,h,.04,'#b9c4d0',x,h/2,z,0,.7);return o}
 function screenTex(mesh,w,h){const ct=canv(w,h,false);mesh.material=new T.MeshBasicMaterial({map:ct.t,toneMapped:false});return ct}
 /* ---------- points ---------- */
 function at(spec){if(Array.isArray(spec))return V(...spec);const [dev,node,dy]=spec.split(':');const o=D[dev];if(!o)throw new Error('nodev '+spec);if(node){const n=fnd(o,node);if(!n)throw new Error('nonode '+spec);return wpos(n).add(V(0,+(dy||0),0))}
@@ -57,8 +88,8 @@ function drawScada(ct,st){const k=JSON.stringify(st);if(ct.last===k)return;ct.la
  const tiles=st.tiles||[];tiles.forEach((tl,i)=>{const tw=w*.29,x0=w*.035+i*(tw+w*.03),y0=h*.22;x.fillStyle=tl.c||'#1e293b';x.fillRect(x0,y0,tw,h*.66);x.fillStyle='#94a3b8';x.font=`bold ${h*.07}px Arial`;x.fillText(tl.n,x0+tw*.08,y0+h*.1);
   x.fillStyle=tl.vc||'#4ade80';x.font=`bold ${h*.15}px Arial`;x.fillText(tl.v,x0+tw*.08,y0+h*.36);x.fillStyle='#64748b';x.font=`bold ${h*.06}px Arial`;x.fillText(tl.s||'',x0+tw*.08,y0+h*.56)});ct.t.needsUpdate=true}
 function drawPhone(ct,st){const k=JSON.stringify(st);if(ct.last===k)return;ct.last=k;const x=ct.x,w=ct.c.width,h=ct.c.height;x.fillStyle=st.off?'#020617':'#0b1220';x.fillRect(0,0,w,h);if(st.off){ct.t.needsUpdate=true;return}
- x.textAlign='center';x.textBaseline='middle';x.fillStyle='#94a3b8';x.font=`bold ${w*.1}px Arial`;x.fillText(st.title||'Dashboard',w/2,h*.12);
- (st.rows||[]).forEach((r,i)=>{const y=h*.28+i*h*.2;x.fillStyle=r.bg||'#1e293b';x.beginPath();x.roundRect(w*.07,y-h*.08,w*.86,h*.16,w*.05);x.fill();x.fillStyle=r.c||'#4ade80';x.font=`bold ${w*(r.big?.16:.12)}px Arial`;x.fillText(r.t,w/2,y)});ct.t.needsUpdate=true}
+ x.textAlign='center';x.textBaseline='middle';x.fillStyle='#94a3b8';const fs=Math.min(w,h*.8);x.font=`bold ${fs*.1}px Arial`;x.fillText(st.title||'Dashboard',w/2,h*.12);
+ (st.rows||[]).forEach((r,i)=>{const y=h*.34+i*h*.24;x.fillStyle=r.bg||'#1e293b';x.beginPath();x.roundRect(w*.07,y-h*.1,w*.86,h*.2,w*.05);x.fill();x.fillStyle=r.c||'#4ade80';x.font=`bold ${fs*(r.big?.16:.105)}px Arial`;x.fillText(r.t,w/2,y)});ct.t.needsUpdate=true}
 function drawTag(ct,txt){if(ct.last===txt)return;ct.last=txt;const x=ct.x,w=ct.c.width,h=ct.c.height;x.fillStyle='#f8fafc';x.fillRect(0,0,w,h);x.fillStyle='#0f172a';x.font=`bold ${h*.42}px Arial`;x.textAlign='center';x.textBaseline='middle';x.fillText(txt,w/2,h/2,w*.9);ct.t.needsUpdate=true}
 /* ---------- HUD captions ---------- */
 let HP=[];
@@ -73,11 +104,11 @@ const LK={};function link(key,A,B,col,r,sag){const a=at(A),b=at(B);const m=a.clo
 /* =================== BUILD =================== */
 function build(i){I=i;T=I.T;S=I.S;D=I.D;V=I.V;SM=I.SM;grab=I.grab;by=I.by;bb=I.bb;wpos=I.wpos;ease=I.ease||(x=>x<=0?0:x>=1?1:x*x*(3-2*x));GT=glowTex();
  /* ---- A: plant (x=0) ---- */
- wall(0,-.66,5.4,2.4);place('mixed_plc_line','plcs',0,.72,-.57,0,1.4);
+ wall(0,-.66,5.4,2.4);place('mixed_plc_line','plcs',0,.72,-.57,0,1.4);['plc_a','plc_b','plc_c'].forEach(n=>enclosure('plcs',n));
  place('scada_station','scada',1.95,0,.2,-.7);
  pedestal(-1.85,.1,.32,.32,1.0);iso('subscriber_devices','phone','phone',-1.85,1.0,.1,.45,2.4);
  N.drv=['#ef4444','#f59e0b','#a855f7','#e879f9'].map((c,k)=>{const o=box(.07,.05,.05,c,0,0,0,.2,.4);o.position.copy(V(1.55+k*.09,.79,.42));o.visible=false;D['drv'+k]=o;return o});
- place('opcua_server_core','acore',0,1.6,-.25,0,1.2);
+ place('opcua_server_core','acore',0,1.7,-.25,0,1.2);
  place('edge_gateway','agw',1.42,.9,-.62,0,1.4);
  /* ---- B: OPC UA (x=20) ---- */
  pedestal(20,-.1,1.9,.7,.72);place('opcua_tree','tree',20,.72,-.15,0,2.8);
@@ -91,14 +122,14 @@ function build(i){I=i;T=I.T;S=I.S;D=I.D;V=I.V;SM=I.SM;grab=I.grab;by=I.by;bb=I.b
  pedestal(39.85,-.15,.95,.55,.72);place('mqtt_broker_hub','broker',39.85,.72,-.15,0,2.3);
  pedestal(41.65,-.05,1.35,.55,.78);iso('subscriber_devices','phone','sphone',41.15,.78,0,-.25,2.2);iso('subscriber_devices','tablet','stab',41.58,.78,-.05,-.25,1.7);iso('subscriber_devices','laptop','slap',42.08,.78,-.05,-.3,1.25);
  place('topic_address_tags','tags',39.85,1.62,-.2,0,2.0);
- place('will_alert','will',39.15,1.2,.15,0,2.2);
+ place('will_alert','will',39.03,1.2,.15,0,1.85);
  /* ---- D: architecture (x=60) ---- */
- wall(59.3,-.64,3.2,2.3);place('mixed_plc_line','dplcs',59.0,.85,-.55,0,.9);
+ wall(59.3,-.64,3.2,2.3);place('mixed_plc_line','dplcs',59.0,.85,-.55,0,.9);['plc_a','plc_b','plc_c'].forEach(n=>enclosure('dplcs',n));
  place('scada_station','dscada',57.45,0,.35,.75);
  place('edge_gateway','dgw',60.25,1.0,-.6,0,1.4);
  pedestal(61.6,-.2,.85,.6,.75);place('cloud_node','cloud',61.6,.75,-.2,0,2.6);
  pedestal(62.35,.35,.3,.3,.95);iso('subscriber_devices','phone','dphone',62.35,.95,.35,-.45,2.2);
- {const fw=new T.Mesh(new T.BoxGeometry(.03,1.9,1.8),new T.MeshStandardMaterial({color:'#f97316',transparent:true,opacity:.28,roughness:.3}));fw.position.set(60.85,.95,.0);S.add(fw);D.fw=fw}
+ {const fw=new T.Mesh(new T.BoxGeometry(.03,1.9,1.8),new T.MeshStandardMaterial({color:'#f97316',transparent:true,opacity:.42,roughness:.3}));fw.position.set(60.85,.95,.0);S.add(fw);D.fw=fw}
  place('security_kit','dsec',60.85,1.92,.3,0,1.5);
  /* ---- E: problem (x=80) ---- */
  pedestal(78.45,.1,.4,.4,.8);place('edge_gateway','gw1',78.45,.8,.1,.25,2.3);
@@ -110,15 +141,15 @@ function build(i){I=i;T=I.T;S=I.S;D=I.D;V=I.V;SM=I.SM;grab=I.grab;by=I.by;bb=I.b
  link('dlan','dgw:a_lan',[59.6,1.05,-.5],'#1aa39a',.004,.0);
  /* screens */
  N.scr={};[['scada','screen'],['bscada','screen'],['dscada','screen']].forEach(([d,n])=>{const m=fnd(D[d],n);if(m)N.scr[d]=screenTex(m,1024,640)});
- [['phone','phone_screen'],['sphone','phone_screen'],['dphone','phone_screen'],['stab','tablet_screen'],['slap','laptop_screen']].forEach(([d,n])=>{const m=fnd(D[d],n);if(m)N.scr[d]=screenTex(m,d==='slap'||d==='stab'?768:400,d==='slap'||d==='stab'?560:800)});
+ [['phone','phone_screen'],['sphone','phone_screen'],['dphone','phone_screen'],['stab','tablet_screen'],['slap','laptop_screen']].forEach(([d,n])=>{const m=fnd(D[d],n);if(m)N.scr[d]=screenTex(m,d==='slap'?800:d==='stab'?600:400,d==='slap'?500:d==='stab'?680:800)});
  N.tag=[1,2,3].map(k=>{const m=fnd(D.tags,'tag_face_'+k);return m?screenTex(m,512,256):null});
- N.lab=Array.from({length:14},label);N.gl=Array.from({length:10},glow);pkPool();buildHud()}
+ studio();N.lab=Array.from({length:14},label);N.gl=Array.from({length:10},glow);pkPool();buildHud()}
 /* =================== FRAME =================== */
 function setSeg(s){EV=s}
 function pose(keys,i,t){const a=keys[i];const nx=keys[i+1];const d=clamp((t-a[0])/Math.max(2.5,(nx?nx[0]:a[0]+6)-a[0]),0,1);const tg=V(a[4],a[5],a[6]);const off=V(a[1],a[2],a[3]).sub(tg);off.multiplyScalar(1-.12*ease(d));off.applyAxisAngle(V(0,1,0),(i%2?1:-1)*.1*d);const p=tg.clone().add(off);return [t,p.x,p.y,p.z,tg.x,tg.y,tg.z,a[7],a[8]]}
 function camAt(keys,t){let i=0;while(i<keys.length-1&&keys[i+1][0]<=t)i++;const b=keys[i+1];if(!b||t<=keys[i][0])return pose(keys,i,t);const dur=Math.min(b[0]-keys[i][0],b[8]||1.6),st=b[0]-dur;if(t<st)return pose(keys,i,t);const a=pose(keys,i,st);const k=ease((t-st)/dur);return a.map((v,j)=>j==0?t:v+(b[j]-v)*k)}
 const STX=[0,20,40,60,80];
-function frame(t,pre){const cam=I.cam;const c=camAt(EV.cam,t);cam.fov=c[7]||34;cam.aspect=1920/1080;cam.updateProjectionMatrix();const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);
+function frame(t,pre){const cam=I.cam;const c=camAt(EV.cam,t);cam.fov=c[7]||34;cam.aspect=1920/1080;cam.near=.12;cam.far=40;cam.updateProjectionMatrix();const pos=V(c[1],c[2],c[3]),tg=V(c[4],c[5],c[6]);
  const off=pos.clone().sub(tg);cam.position.copy(tg).add(off);cam.lookAt(tg);cam.updateMatrixWorld();
  let sx=STX.reduce((b,x)=>Math.abs(cam.position.x-x)<Math.abs(cam.position.x-b)?x:b,0);if(sx===20&&cam.position.x>22.8)sx=25.5;
  const K=I.KEY;const tgt=V(tg.x,.9,0);K.position.copy(tgt).add(V(1.4,3.2,2.4));K.target.position.copy(tgt);K.target.updateMatrixWorld();const sc=K.shadow.camera;sc.left=sc.bottom=-3;sc.right=sc.top=3;sc.near=.05;sc.far=9;sc.updateProjectionMatrix();
@@ -139,6 +170,6 @@ function frame(t,pre){const cam=I.cam;const c=camAt(EV.cam,t);cam.fov=c[7]||34;c
  runPk(t,EV.pk);
  let li=0;(EV.labels||[]).forEach(([a,b,txt,col,sp,sz])=>{if(t<a||t>b)return;const l=N.lab[li++];if(!l)return;showLabel(l,at(sp),txt,col,(sz||.045)*1.95,win(t,a,b))});
  let gi=0;(EV.glows||[]).forEach(([a,b,sp,col,sz])=>{if(t<a||t>b)return;const g=N.gl[gi++];if(!g)return;g.visible=true;g.position.copy(ctr(sp));g.material.color.set(col||'#22c55e');g.material.opacity=win(t,a,b);g.scale.setScalar((sz||.1)*(1+.12*Math.sin(t*8)))});
- if(pre)return null;I.R.render(S,cam);hud(t);return I.R.domElement.toDataURL('image/jpeg',.9)}
+ if(pre)return null;renderPP(cam);hud(t);return I.R.domElement.toDataURL('image/jpeg',.9)}
 window.B34={build,setSeg,frame,N};
 })();
