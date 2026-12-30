@@ -1,6 +1,6 @@
 /* EP38 OPC UA & MQTT shots. Times = ep38.wav (recording-ep38, ChatGPT 247). Intro inserted at 25.3 in assembly. */
 window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];const C=.001;
- const P={A_WIDE:[[0,1.55,4.4],[0,1.05,-.25]],A_PLC:[[-.15,1.3,1.9],[-.1,1.12,-.5]],A_SC:[[.6,1.45,2.6],[1.15,.95,-.1]],A_CORE:[[.05,1.75,1.45],[0,1.55,-.3]],A_C:[[.95,1.3,1.45],[1.05,1.08,-.5]],A_PH:[[-1.1,1.4,2.2],[-1.4,1.1,0]],
+ const P={A_WIDE:[[0,1.55,4.4],[0,1.05,-.25]],A_PLC:[[-.15,1.3,1.9],[-.1,1.12,-.5]],A_SC:[[.6,1.45,2.6],[1.15,.95,-.1]],A_CORE:[[.05,1.9,1.5],[0,1.66,-.3]],A_C:[[.95,1.3,1.45],[1.05,1.08,-.5]],A_PH:[[-1.1,1.4,2.2],[-1.4,1.1,0]],
   B_TREE:[[20,1.5,2.3],[20,1.15,-.15]],B_TS:[[20.7,1.45,2.3],[20.7,1.08,-.05]],B_CAP:[[24.2,1.35,1.75],[24.2,1.08,0]],B_SEC:[[26.85,1.35,2.0],[26.85,1.0,0]],
   C_WIDE:[[40.15,1.6,3.6],[40.15,1.05,-.1]],C_PB:[[39.2,1.45,2.3],[39.2,1.05,-.1]],C_BS:[[40.9,1.45,2.4],[40.9,1.05,-.1]],C_TAG:[[39.85,1.7,1.9],[39.85,1.45,-.2]],
   D_WIDE:[[60.0,1.55,3.7],[60.0,1.05,-.1]],D_L:[[59.4,1.4,2.0],[59.5,1.15,-.45]],D_R:[[61.4,1.45,2.6],[61.6,1.1,0]],E_WIDE:[[79.65,1.55,2.9],[79.65,1.05,0]],
@@ -32,13 +32,13 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  L(36.8,39.9,'no server',Rd,'plcs:plc_c:.66',.036);vis.push([37.6,51.6,'agw']);L(38.0,39.9,'gateway',TL,'agw::.05',.04);
  str('plcs:a_eth_c','agw:a_lan',38.3,39.9,.7,Pu,'dot',.15,.6,1.3);str('agw:a_lan','scada:ipc_case',38.6,39.95,.7,TL,'dot',.3,.8,1.3);
  /* ===== B: tree ===== */
- const grow=[[40.3,'tree:trunk'],[40.6,'tree:branch'],[43.65,'tree:node_machine1'],[44.9,'tree:node_temperature_stem'],[45.06,'tree:node_temperature'],[45.7,'tree:node_speed_stem'],[45.88,'tree:node_speed'],[46.4,'tree:node_motor_status_stem'],[46.58,'tree:node_motor_status']];
+ const grow=[[40.0,'tree:trunk'],[40.3,'tree:node_machine1'],[41.4,'tree:branch'],[44.9,'tree:node_temperature_stem'],[45.06,'tree:node_temperature'],[45.7,'tree:node_speed_stem'],[45.88,'tree:node_speed'],[46.4,'tree:node_motor_status_stem'],[46.58,'tree:node_motor_status']];
  ['foot_-171','foot_0','foot_171','footstem_-171','footstem_0','footstem_171'].forEach((n,k)=>grow.push([44.9+(k%3)*.8,'tree:'+n]));
- hi.push([40.3,51.5,'tree:trunk',TL,.3]);L(41.9,43.4,'tree',Y,'tree::.05',.045);
+ hi.push([40.3,51.5,'tree:trunk',TL,.3]);L(41.9,43.4,'tree',Y,'tree:node_machine1:.17',.045);
  hi.push([43.65,51.5,'tree:node_machine1',TL,.4]);L(43.7,51.4,'Machine 1',W,'tree:node_machine1:.17',.036);
  hi.push([45.06,47.9,'tree:node_temperature',Y,.35]);hi.push([45.88,47.9,'tree:node_speed',Y,.35]);hi.push([46.58,47.9,'tree:node_motor_status',Y,.35]);
  L(45.06,51.4,'temperature',W,'tree:node_temperature:-.19',.032);L(45.88,51.4,'speed',W,'tree:node_speed:-.19',.032);L(46.58,51.4,'motor status',W,'tree:node_motor_status:-.19',.032);
- L(48.0,51.4,'any brand → same tree',TL,'tree::.05',.042);
+ L(48.0,51.4,'any brand → same tree',TL,'tree:node_machine1:.32',.042);
  /* read / write */
  pk.push([52.0,.9,'tree:node_temperature','bscada:screen',TL,'dot',.35,0,1.4,'72.4 °C']);L(52.4,56.9,'72.4 °C',G,'tree:node_temperature:.2',.036);
  hi.push([53.5,56.9,'tree:lock_readonly',Rd,1.6]);L(53.6,56.9,'read only',Rd,'tree:lock_readonly:.12',.03);
@@ -52,7 +52,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  hi.push([63.4,72.6,'cap:cmp_value',B,.5]);L(65.3,72.6,'value 72.4 °C',W,'cap:cmp_value:.24',.032);
  hi.push([66.0,70.5,'cap:cmp_quality',G,.4]);L(66.1,69.9,'quality: Good',G,'cap:cmp_quality:.24',.032);
  hi.push([68.04,72.6,'cap:cmp_time',Y,.2]);rot.push([68.1,69.5,'cap:hand_m','z',0,-6.28]);rot.push([68.1,69.5,'cap:hand_h','z',0,-.52]);L(68.4,72.6,'time 10:02:15',Y,'cap:cmp_time:.24',.032);
- tint.push([70.6,72.75,'cap:cmp_quality',Rd]);hide.push([70.6,72.75,'cap:quality_tick1']);hide.push([70.6,72.75,'cap:quality_tick2']);L(70.7,72.6,'quality: BAD',Rd,'cap:cmp_quality:.24',.034);
+ tint.push([70.6,72.75,'cap:cmp_quality',Rd]);hi.push([70.6,72.75,'cap:cmp_quality',Rd,.35]);hide.push([70.6,72.75,'cap:quality_tick1']);hide.push([70.6,72.75,'cap:quality_tick2']);L(70.7,72.6,'quality: BAD',Rd,'cap:cmp_quality:.24',.034);
  /* security */
  hi.push([72.9,76.5,'sec:cert',Y,.35]);L(73.0,76.5,'certificate',Y,'sec:cert:.06',.034);mv.push([73.6,74.2,'sec:padlock_shackle',[0,.012,0]]);L(73.7,76.5,'password',W,'sec:padlock:.05',.034);
  pk.push([74.3,1.1,'badpc','sec:padlock',Rd,'dot',.25,1,1.4]);L(74.6,76.5,'unknown ✗',Rd,'badpc::.04',.034);
@@ -62,7 +62,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  pk.push([79.8,1.0,'sphone','broker:core',B,'dot',.35,0,1.5]);L(80.0,81.1,'subscribe',B,'broker::.05',.036);
  pk.push([81.3,1.0,'pub:a_wan','broker:core',O,'env',.3]);['sphone','stab','slap'].forEach((d,k)=>pk.push([82.3+k*.12,1.0,'broker:core',d,O,'env',.3]));L(82.4,83.8,'notification',O,'broker::.05',.036);
  L(84.0,86.4,"doesn't know you",W,'pub::.12',.034);
- hi.push([86.5,94.8,'broker:core',O,1.0]);L(87.6,94.8,'BROKER',O,'broker::.05',.045);L(90.0,94.8,'PUBLISHER',Y,'pub::.05',.04);
+ glows.push([86.5,94.8,'broker:core',O,.35]);L(87.6,94.8,'BROKER',O,'broker::.05',.045);L(90.0,94.8,'PUBLISHER',Y,'pub::.05',.04);
  [['sphone',92.2],['stab',92.4],['slap',92.6]].forEach(([d,t])=>glows.push([t,94.8,d,G,.25]));L(92.3,94.8,'SUBSCRIBERS',G,'stab::.06',.04);
  /* topic */
  vis.push([96.9,130.4,'tags']);
@@ -97,7 +97,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  vis.push([156.8,207.9,'fw']);vis.push([156.8,207.9,'dsec']);mv.push([156.9,157.5,'dsec:padlock_shackle',[0,.012,0]]);L(157.0,159.5,'PLC not open to internet',G,'dsec::.05',.036);
  /* ===== summary (camera tour) ===== */
  [0,1,2].forEach(k=>str(PL[k],'scada:ipc_case',160.9+k*.25,165.5,.8,TL,'dot',.35,1.1,1.3));vis.push([160.9,165.5,'acore']);
- hi.push([165.5,168.9,'tree:node_machine1',TL,1.0]);
+ hi.push([165.5,168.9,'tree:node_machine1',TL,.4]);
  str('pub:a_wan','broker:core',169.0,180.4,1.2,O,'env',.3,1.0);str('broker:core','sphone',169.6,180.4,1.2,O,'env',.3,1.0);
  vis.push([177.7,178.6,'will']);
  /* ===== E: problem ===== */
@@ -127,7 +127,7 @@ window.SHOTS38=function(){const K=(t,p,f,d)=>[t,...p[0],...p[1],f||36,d||1.3];co
  const cam=[K(0,P.A_PA,36),K(1.58,P.A_PA,36,C),K(2.7,P.A_PB,36,C),K(4.0,P.A_PC,36,C),K(5.0,P.A_WIDE,42,1.0),K(5.99,P.A_SC,40,1.0),K(8.24,P.A_PH,40,C),
   K(10.35,P.A_LOW,40,C),K(12.6,P.A_WIDE,42,1.2),K(14.98,P.A_DRV,36,C),K(17.99,P.A_DRV,30,1.2),K(21.35,P.A_WIDE,42,C),
   K(25.58,P.A_LOW,40,C),K(27.58,P.A_WIDE,42,1.4),K(30.69,P.A_PB,40,C),K(31.4,P.A_CORE,40,1.0),K(33.03,P.A_SC,40,1.2),K(36.65,P.A_C,40,C),
-  K(39.99,P.B_LOW,40,C),K(43.65,P.B_TREE,40,1.2),K(45.0,P.B_NODE,36,C),K(46.2,P.B_SP,38,1.0),K(47.88,P.B_TREE,42,1.0),
+  K(39.99,P.B_TREE,40,C),K(43.65,P.B_TREE,40,1.2),K(45.0,P.B_NODE,36,C),K(46.2,P.B_SP,38,1.0),K(47.88,P.B_TREE,42,1.0),
   K(51.53,P.B_TS,40,C),K(53.52,P.B_NODE,36,C),K(54.36,P.B_SP,36,.8),K(56.97,P.B_TS,40,C),K(59.09,P.B_SCR,36,C),K(60.4,P.B_TS,40,.8),
   K(63.05,P.B_CAP,40,C),K(65.13,P.B_Q,34,1.2),K(68.04,P.B_CAP,38,1.0),K(69.96,P.B_Q,32,C),K(72.81,P.B_SEC,40,C),
   K(76.56,P.C_LOW,42,C),K(78.17,P.C_PUB,38,C),K(79.42,P.C_SUB,38,C),K(81.22,P.C_WIDE,42,C),K(83.86,P.C_PUB,38,C),K(86.49,P.C_BRK,38,C),K(89.9,P.C_PUB,38,C),K(92.11,P.C_SUB,38,C),
