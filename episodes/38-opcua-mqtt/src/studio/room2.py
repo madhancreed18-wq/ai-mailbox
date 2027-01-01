@@ -83,21 +83,30 @@ LG=M('#9fb0b8',.45)
 def line3(k,pts,R=.013,m=None):CUR[k]=(pts,R);tube(pts,R,m or LG)
 for n,(k,x) in enumerate(zip('abc',X)):
     y=2.56;z=3.04-n*.05;ex=VX-2.02+n*.05-.16
-    line3(k,[(x+.04,2.93,1.72),(x+.38,2.72,1.95),(x+.40,y+.1,2.35),(x+.42,y,z-.12),(x+.56,y,z),(x+1.2,y,z),(ex-.6,y,z),(ex-.13,y,z),(ex,y+.02,z-.13),(ex,2.72,2.5),(ex,2.86,1.45),(ex+.02,2.7,1.0),(ex+.25,1.5,.85)])
+    line3(k,[(x+.04,2.93,1.72),(x+.38,2.72,1.95),(x+.40,y+.1,2.35),(x+.42,y,z-.12),(x+.56,y,z),(x+1.2,y,z),(ex-.6,y,z),(ex-.13,y,z),(ex,y+.02,z-.13),(ex,2.72,2.5),(ex,2.86,1.6),(ex-.12+n*.03,2.88,1.17)])
     box(x+.42,y+.1,2.13,.05,.05,.05,GM,.006)
 # gateway wall box
 GX=-.30
 box(GX,2.97,1.62,.62,.12,.66,CB,.01);box(GX,2.905,1.62,.54,.01,.58,IN,.003);box(GX,2.895,1.62,.5,.012,.05,AL,.001)
 GN,glo,ghi=glb('38-opcua-mqtt/'+R+'edge-gateway.glb',GX,1.64,2.885,.36,'gw')
 line3('cg',[(X[2]+.1,2.86,1.55),(X[2]+.42,2.55,1.5),(X[2]+.62,2.6,1.35),(GX-.5,2.78,1.28),(GX-.15,2.6,1.38),(GX-.078,2.67,1.625)],.011,TE)
-line3('gs',[(GX+.078,2.67,1.625),(GX+.15,2.6,1.36),(GX+.5,2.8,1.24),(.55,2.85,1.2),(.95,2.7,1.0),(1.25,1.6,.84)],.011,TE)
+line3('gs',[(GX+.078,2.67,1.625),(GX+.15,2.6,1.36),(GX+.5,2.8,1.2),(.35,2.84,1.02),(.655,2.86,.98)],.011,TE)
+# network switch on the wall: every cable really lands here, then a raceway runs down to the server
+box(.89,2.91,1.0,.46,.17,.32,GM,.012);box(.89,2.822,1.0,.42,.008,.28,BK,.004)
+for i in range(8):
+    xx=.89-.158+i*.045;box(xx,2.816,.96,.034,.008,.03,AL,.002);box(xx,2.811,.958,.024,.006,.02,BK,0)
+    box(xx,2.816,1.0,.01,.006,.008,M(['#35e08a','#35e08a','#ffb020'][i%3],.4,0,5),0)
+box(.89,2.816,1.09,.3,.006,.045,CB,.002)
+for xx in(.85,.88,.91,.94):box(xx,2.88,1.175,.022,.03,.035,GM,.003)
+box(.66,2.86,.98,.03,.03,.03,GM,.003)
+box(.89,3.0,.42,.09,.06,.84,CB,.004)
 # teal wall accent, plant
 box(0,3.035,1.02,26,.02,.05,TE,0)
 def pot(x,y,s=1):
     bpy.ops.mesh.primitive_cylinder_add(radius=.17*s,depth=.36*s,location=(x,y,.18*s));o=bpy.context.object;q=o.modifiers.new('b','BEVEL');q.width=.02;q.segments=3;o.data.materials.append(DSK);g=M('#3f8f5f',.55);import random;random.seed(3)
     for i in range(16):
         a=i*2.4;h=(.45+.35*random.random())*s;t=.35+.3*random.random();bpy.ops.mesh.primitive_uv_sphere_add(radius=1,segments=14,ring_count=8,location=(x+math.cos(a)*h*t*.5,y+math.sin(a)*h*t*.5,.34*s+h*.55));o=bpy.context.object;o.scale=(.05*s,.012*s,h*.55);o.rotation_euler=(0,t*.75,a);o.data.materials.append(g);bpy.ops.object.shade_smooth()
-pot(.45,2.7);pot(-5.75,2.65)
+pot(.2,2.6);pot(-5.75,2.65)
 # ---- light ----
 area((-5,-5,5.5),(-1,2.5,1.2),3,3,560,(1,.95,.88));area((6.5,-3.5,4.5),(3,2,1.2),2,3,230,(.86,.93,1));area((0,.6,4.6),(0,1.6,0),9,.5,190,(1,1,1))
 W=D.worlds.new('w');sc.world=W;W.use_nodes=True;b=W.node_tree.nodes['Background'];b.inputs[0].default_value=(*hx('#dfe8f2'),1);b.inputs[1].default_value=.4

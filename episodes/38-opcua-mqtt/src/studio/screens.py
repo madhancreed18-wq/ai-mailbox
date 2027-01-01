@@ -87,3 +87,44 @@ if __name__=='__main__':
     X_=dict(mimic=mimic(),trends=trends(),alarms=alarms(),l1=line(1),l2=line(2,20,B,'68.1','1500'),l3=line(3,40,O,'70.9','960'),energy=energy(),phone=phone(),brk_title=title(),ph_topic=dash(540,1120,'line1/temp','72.4','°C'),tab_topic=dash(800,960,'line1/temp','72.4','°C'),lap_topic=dash(1100,640,'line2/speed','1500','rpm',B),unknown=unknown())
     for i,(a,b) in enumerate(SL):X_[f'slot{i}']=slot(a,b)
     for n,i in X_.items():i.save(f'/tmp/bl/scr/{n}.png')
+def _rr(d,a,c,**k):d.rounded_rectangle(a,12,fill=c,**k)
+def ua(n=1,kids=3,t='72.4',sp='1500',hl=None,mode=None,flash=False,sub=False):
+    """OPC UA browser: n machines, kids opened under machine 1. hl = highlighted child row"""
+    im,d=base('OPC UA SERVER  -  DATA TREE',T)
+    def tri(x,y,op,c):d.polygon([(x,y-9),(x+20,y-9),(x+10,y+10)] if op else [(x,y-11),(x+18,y),(x,y+11)],fill=c)
+    y=104;_rr(d,(30,y,1250,y+74),PN);tri(52,y+37,n>0,T);d.text((92,y+37),'Plant 1',font=f(40,800),fill=TX,anchor='lm')
+    rows=[]
+    if n:
+        rows.append(('m','MACHINE 1',T))
+        rows+=[('k',i) for i in range(kids)]
+        if kids<3 or n>1:rows+=[('m',f'MACHINE {k}',[T,B,O][k-1]) for k in range(2,n+1)]
+    y=192;h=104
+    K=[('temperature',t,'°C','READ ONLY',R),('speed',sp,'rpm','READ / WRITE',G),('motor status','ON','','READ ONLY',R)]
+    for r in rows:
+        if y>650:break
+        if r[0]=='m':
+            _rr(d,(90,y,1250,y+h-10),(28,46,76));tri(112,y+39,r[1]=='MACHINE 1' and kids>0,r[2]);d.text((152,y+39),r[1],font=f(40,800),fill=r[2],anchor='lm')
+        else:
+            a,v,u,ac,c=K[r[1]];on=hl==r[1]
+            _rr(d,(150,y,1250,y+h-10),(20,92,86) if on else PN,outline=T if on else None,width=4);d.line((118,y-10,118,y+39,150,y+39),fill=MU,width=4)
+            d.text((180,y+39),a,font=f(40,700),fill=TX,anchor='lm')
+            d.text((800,y+39),v+(' '+u if u else ''),font=f(44,800),fill=Y if (flash and r[1]==0) else G,anchor='rm')
+            if mode=='acc':d.text((1226,y+39),ac,font=f(32,800),fill=c,anchor='rm')
+            if sub and r[1]==0:_rr(d,(900,y+10,1236,y+68),B);d.text((1068,y+39),'SUBSCRIBED',font=f(36,800),fill=TX,anchor='mm')
+        y+=h
+    return im
+def vqt(v='72.4',q=None,tm=False):
+    bad=q=='BAD';im,d=base('MACHINE 1  /  temperature',R if bad else T)
+    d.rounded_rectangle((40,112,1240,372),18,fill=PN);d.text((80,160),'VALUE',font=f(34,700),fill=MU,anchor='lm');d.text((640,262),v+' °C',font=f(160,800),fill=MU if bad else G,anchor='mm')
+    for i,(n,t,c,on) in enumerate([('QUALITY',q,R if bad else G,q),('TIME','10:02:15',Y,tm)]):
+        x=40+i*610;d.rounded_rectangle((x,402,x+590,682),18,fill=((74,20,26) if bad and i==0 else PN) if on else (16,27,46));d.text((x+40,450),n,font=f(34,700),fill=MU,anchor='lm')
+        if on:d.text((x+295,570),t,font=f(100,800),fill=c,anchor='mm')
+        else:d.text((x+295,570),'?',font=f(100,800),fill=(60,78,104),anchor='mm')
+    return im
+def login(st=0):
+    im,d=base('OPC UA  -  SECURITY',Y)
+    L=[('SCADA PC','certificate','OK' if st>0 else '. . .',G if st>0 else MU),('User: engineer','password  '+('*'*8 if st>1 else ''),'OK' if st>1 else '. . .',G if st>1 else MU),('Unknown PC','no certificate','BLOCKED' if st>2 else '',R)]
+    for i,(a,b,q,c) in enumerate(L):
+        if i==2 and st<3:break
+        y=116+i*190;d.rounded_rectangle((40,y,1240,y+168),18,fill=(74,20,26) if i==2 else PN);d.rectangle((40,y,56,y+168),fill=c);d.text((90,y+58),a,font=f(50,800),fill=TX,anchor='lm');d.text((90,y+118),b,font=f(38,600),fill=MU,anchor='lm');d.text((1200,y+84),q,font=f(60,800),fill=c,anchor='rm')
+    return im

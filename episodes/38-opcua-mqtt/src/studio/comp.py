@@ -23,7 +23,9 @@ def paste(img,sp,cx,cy,sc=1.,op=1.):
     if x1<=x0 or y1<=y0:return
     s=sp[y0-y:y1-y,x0-x:x1-x];a=s[:,:,3:]/255*op;img[y0:y1,x0:x1]=(img[y0:y1,x0:x1]*(1-a)+s[:,:,:3]*a)
 class F:
-    def __init__(s,n,M):s.n=n;s.p,s.j=plate(n);s.M=M;s.k=M[0,0]
+    def __init__(s,n,M):
+        s.n=n;s.p,s.j=plate(n);s.M=M;s.k=M[0,0]
+        if 'mon1' in s.j['quad']:q=s.j['quad']['mon1'];s.j['anch']['m1']=((q[0][0]+q[1][0])/2,(q[0][1]+q[1][1])/2,1)
     def P(s,q):return s.k*q[0]+s.M[0,2],s.k*q[1]+s.M[1,2]
 def screens(img,fr,scr,t):
     for q,fn in scr.items():
@@ -116,7 +118,7 @@ def render(i,t):
                 if txt:x_,y_=arcp(pa,pb,v,150);tags.append((txt,col,x_,y_-52))
     drawL(img,L)
     for cl,(x,y),op,txt,col,sz in late:
-        paste(img,ENV[cl],x,y,.42*sz,op)
+        paste(img,ENV[cl],x,y,.36*sz,op)
         if txt:paste(img,pill(txt,col,30),x,y-78,1,op)
     for txt,col,x,y in tags:paste(img,pill(txt,col,30),x,y)
     for e in sh.get('ev',()):
