@@ -2,7 +2,7 @@ Oru factory-la steam boiler. Boiler steam pressure ten bar-la irukkanum. Steam p
 
 Oru naal, boiler-la irundhu periya sathham. Safety valve thirandhu, steam veliya adikkudhu. Aanaa control room HMI-la steam pressure zero bar. PLC pressure illa-nu nenachchu, burner-ai full-aa eriya vechchirukku.
 
-Boiler-oda mechanical pressure switch-um safety valve-um vela senjadhaala, periya accident aagala. Transmitter-ai check pannaanga. Transmitter nalla irukku. Boiler-la irundhu panel varaikkum, neelamaana cable. Soodaana steam pipe pakkaththula, andha cable oru idaththula urugi cut aagi irundhuchu.
+Safety valve correct-aa vela senjadhaala, periya accident aagala. Transmitter-ai check pannaanga. Transmitter nalla irukku. Boiler-la irundhu panel varaikkum, neelamaana cable. Soodaana steam pipe pakkaththula, andha cable oru idaththula urugi cut aagi irundhuchu.
 
 Indha pazhaya transmitter, pressure-ai voltage-aa anuppudhu. Zero volt-naa zero bar. Ten volt-naa twenty bar. Indha plant-oda PLC input-la, wire cut aanaa reading zero volt-kku pogum. Sila input-la reading float aagi, edhaavadhu oru value kaattum. Eppadi irundhaalum, voltage-ai vechchu cable cut-aa, pressure illaya-nu PLC-aala pirichchu solla mudiyaadhu.
 
@@ -30,7 +30,7 @@ Loop current-ai check panna, process-ai safe-aa isolate pannittu, multimeter-oda
 
 Ippo andha boiler.
 
-Pazhaya voltage transmitter-ai eduththu, four to twenty milliamp two wire steam pressure transmitter pottaanga. Cable-ai steam pipe soodu illaadha route-la maaththunaanga. PLC-la, current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela vandhaa, signal fault alarm. Fault-naa burner off aagum. Mechanical pressure switch-um safety valve-um appadiye irukku.
+Pazhaya voltage transmitter-ai eduththu, four to twenty milliamp two wire steam pressure transmitter pottaanga. Cable-ai steam pipe soodu illaadha route-la maaththunaanga. PLC-la, current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela vandhaa, signal fault alarm. Fault-naa burner off aagum. Idhu koodave, PLC-ai nambaama burner-ai neraa cut panra high pressure switch-aiyum check panni sari pannaanga.
 
 Adutha thadavai cable damage aanappo, HMI-la zero bar illa. Sensor fault alarm vandhuchu. Burner off aachu. Safety valve thirakkala.
 
