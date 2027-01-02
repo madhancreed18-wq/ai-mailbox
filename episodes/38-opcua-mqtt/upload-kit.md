@@ -41,3 +41,5 @@ Unga plant-la machine data-vai SCADA illa mobile-la paakka enna use panreenga â€
 **Problem answer (comment replies only):** both gateways use the same MQTT client ID â†’ the broker closes the older connection each time.
 
 **Thumbnail**: `thumbs/thumb-A.png`. **Playlist**: Industrial communication. Final video 3:38.
+
+**Published:** 2027-01-02, public, https://www.youtube.com/watch?v=_mX68b75Hrk (video: studio/Blender version, src/studio + src/asm38b.py)
