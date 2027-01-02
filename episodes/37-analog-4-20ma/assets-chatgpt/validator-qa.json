@@ -1,0 +1,92 @@
+[
+  {
+    "file": "steam-boiler.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 27,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "pressure-tx-4-20.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "pressure-tx-0-10v.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "tx-3wire-4-20.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "tx-4wire-4-20.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "hot-pipe-cable.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "generic-plc-ai-active.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "generic-plc-ai.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 11,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  },
+  {
+    "file": "panel-4-20.glb",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 303,
+    "hints": 0,
+    "messages": [],
+    "missing": []
+  }
+]
