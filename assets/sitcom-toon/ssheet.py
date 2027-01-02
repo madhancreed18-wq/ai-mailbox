@@ -17,4 +17,4 @@ def helm(h):
 if not globals().get('NOSEL'):
     _h=hide_phone
     def hide_phone(h):helm(h)
-    go([('FRONT',S_idle,dict(mouthSmile=.35),0,0,1),('SIDE',S_idle,{},50,0,1),('BACK',S_idle,{},160,0,1),('Office look',S_idle,dict(mouthSmile=.6),24,1,0),('Target enna aachu?',S_hip,dict(browAngry=.8,squint=.3,mouthFrown=.35),-8,1,1),('Target! Target!',S_up,dict(jawOpen=.55,mouthWide=.4,browAngry=.5,eyeWide=.3),6,1,1),('Report check',S_read,dict(lookDown=.7,browSad=.2),-12,1,1),('Yaaru stop pannadhu?!',S_lean,dict(jawOpen=.8,browAngry=1,eyeWide=.6),0,1,1)],'/home/claude/toon/selvi-sheet.png')
+    go([('FRONT',S_idle,dict(mouthSmile=.35),0,0,1),('SIDE',S_idle,{},50,0,1),('PONYTAIL',S_idle,{},138,1,0),('Office look',S_idle,dict(mouthSmile=.6),24,1,0),('Target enna aachu?',S_hip,dict(browAngry=.8,squint=.3,mouthFrown=.35),-8,1,1),('Target! Target!',S_up,dict(jawOpen=.55,mouthWide=.4,browAngry=.5,eyeWide=.3),6,1,1),('Report check',S_read,dict(lookDown=.7,browSad=.2),-12,1,1),('Yaaru stop pannadhu?!',S_lean,dict(jawOpen=.8,browAngry=1,eyeWide=.6),0,1,1)],'/home/claude/toon/selvi-sheet.png')

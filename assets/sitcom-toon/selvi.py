@@ -93,10 +93,10 @@ for step in range(2):
     ring=nx
 TH=tree(H)
 def fs_(x,z,o):h=TH.ray_cast(Vector((x,-4,z)),Vector((0,1,0)));return Vector((x,(h[0].y if h[0] else -.8)-o,z))
-c=fs_(0,10.50,.012);vs=[c+Vector((0,-.012,0))]+[c+Vector((.040*math.cos(a*math.tau/20),.006,.040*math.sin(a*math.tau/20))) for a in range(20)];mk('bindi',vs,[(0,1+(a+1)%20,1+a) for a in range(20)],mat('bindi_red',(.34,.008,.015),.5),bone='DEF-spine.006',sub=0)
+c=fs_(0,10.53,.010);vs=[c+Vector((0,-.012,0))]+[c+Vector((.027*math.cos(a*math.tau/20),.006,.027*math.sin(a*math.tau/20))) for a in range(20)];mk('bindi',vs,[(0,1+(a+1)%20,1+a) for a in range(20)],mat('bindi_red',(.34,.008,.015),.5),bone='DEF-spine.006',sub=0)
 for sx in(1,-1):
     e=D['ear.L' if sx>0 else 'ear.R'];pts=[v.co for v in e.data.vertices];zl=min(p.z for p in pts);lb=min(pts,key=lambda p:p.z)
-    for nm,r_,dz in(('stud',.045,.035),('drop',.060,-.065)):
+    for nm,r_,dz in(('stud',.048,.05),):
         vs=[];n_=10
         for i in range(n_+1):
             for a in range(14):
@@ -104,27 +104,45 @@ for sx in(1,-1):
         mk(f'ear{nm}{sx}',vs,[(i*14+a,(i+1)*14+a,(i+1)*14+(a+1)%14,i*14+(a+1)%14) for i in range(n_) for a in range(14)],GOLD,bone='DEF-spine.006',sub=0)
 # ---- hair: centre parting, tied in a low bun with jasmine
 HB=mat('hair_black2',(.012,.009,.009),.42);h_=part('hair: receding','the moustache');h0=h_[h_.index("hc=Vector"):h_.index("nu,nv=72,18")].replace("[62,64,70,56,24,-10,-10,-10,-30,-36]","[56,50,42,32,12,-2,10,2,-26,-34]");exec(h0);exec(h_[h_.index("nu,nv=72,18"):h_.index("vs=[];fs=[]\nfor c_ in range(17)")])
-vs=[];fs=[];bun=Vector((0,.93,-.36))
+vs=[];fs=[];bun=Vector((0,.98,-.06))
 for sx in(1,-1):
-    for i in range(17):
-        u0=i/16;ang=math.radians(56+ (150-56)*u0);d0=Vector((sx*.02,-math.cos(ang),math.sin(ang)));side=math.radians(float(np.interp(u0,[0,.3,1],[-2,14,40])));dm=Vector((sx*math.cos(side),-.42+.85*u0,math.sin(side)))
+    for i in range(21):
+        u0=i/20;ang=math.radians(56+ (158-56)*u0);d0=Vector((sx*.02,-math.cos(ang),math.sin(ang)));side=math.radians(float(np.interp(u0,[0,.3,1],[-2,14,40])));dm=Vector((sx*math.cos(side),-.42+.85*u0,math.sin(side)))
         pth=[]
         for j in range(15):
             u=j/14;d=d0*(1-u)**2+dm*2*u*(1-u)*1.25+bun*u*u;pth.append(sc(d,.070+.030*math.sin(u*math.pi)+.03*(1-u0)*math.sin(min(1,u*2)*math.pi)))
         clump(pth,.078,.036,tip=.7,root=.7)
-bc=sc(bun,.20)
-for i in range(16): # coiled bun
-    q0=i*math.tau/16;clump([bc+Vector((.24*math.cos(q0+u*2.2)*(1-.75*u),.06+.17*math.sin(min(1,u*1.2)*math.pi/2),.24*math.sin(q0+u*2.2)*(1-.75*u))) for u in[j/9 for j in range(10)]],.085,.075,tip=.6,root=.8)
+for sx in(1,-1):   # nape and sides pulled up into the tie
+    for i in range(15):
+        az=math.radians(88+91*i/14);el=math.radians(low(math.degrees(az))+2);d0=Vector((sx*math.sin(az)*math.cos(el),-math.cos(az)*math.cos(el),math.sin(el)));bd=bun.normalized()
+        clump([sc(d0.lerp(bd,(j/12)),.050+.045*math.sin(min(1,j/12*1.1+.08)*math.pi*.75)) for j in range(13)],.070,.034,tip=.8,root=.35)
 mk('hair_side',vs,fs,HB,bone='DEF-spine.006')
-JAS=mat('jasmine',(.90,.89,.80),.6);GRN=mat('jasmine_leaf',(.10,.30,.06),.7)
-vs=[];fs=[];ix=[]
-for i in range(44):
-    q=i*math.tau/22;rr_=.285+.035*(i//22)+random.uniform(-.008,.012);c=bc+Vector((rr_*math.cos(q+.07*(i//22)),.015+.05*(i//22)-.02,rr_*math.sin(q+.07*(i//22))));r_=.046*random.uniform(.9,1.15);b0=len(vs)
-    for a in range(5):
-        for b_ in range(8):f=math.pi*a/4;vs.append(c+Vector((r_*math.sin(f)*math.cos(b_*math.tau/8),r_*1.2*math.cos(f),r_*math.sin(f)*math.sin(b_*math.tau/8))))
-    for a in range(4):
-        for b_ in range(8):fs.append((b0+a*8+b_,b0+a*8+(b_+1)%8,b0+(a+1)*8+(b_+1)%8,b0+(a+1)*8+b_));ix.append(1 if i%7==3 else 0)
-mk('hair_back',vs,fs,[JAS,GRN],bone='DEF-spine.006',sub=0,idx=ix)
+# ponytail: hair tie, then a full tapered tail that falls behind the shoulders
+bc=sc(bun,.10);vs=[];fs=[]
+spine=lambda u:bc+Vector((.05*math.sin(u*3.2),.10+.34*math.sin(min(1,u*1.25)*math.pi*.5)-.16*max(0,u-.55),.10*math.sin(min(1,u*4)*math.pi)-1.62*u**1.25))
+for i in range(15):
+    q=i*math.tau/15;r0=0 if i%5==0 else 1
+    def pt_(u):
+        R=float(np.interp(u,[0,.06,.22,.5,.8,1],[.07,.10,.175,.165,.10,.03]))*(.45 if i%3==0 else 1);return spine(u)+Vector((R*math.cos(q+.5*u),R*.72*math.sin(q+.5*u),0))
+    clump([pt_(j/15) for j in range(16)],.085,.060,tip=.16,root=.8)
+TL=mk('hair_tail',vs,fs,HB,bone='DEF-spine.006')
+g6=TL.vertex_groups['DEF-spine.006'];g4=TL.vertex_groups.new(name='DEF-spine.003')
+for v in TL.data.vertices:
+    t=sm(0,1,(bc.z-.25-v.co.z)/1.0)*.75;g6.add([v.index],1-t,'REPLACE');g4.add([v.index],t,'REPLACE')
+TIE=mat('hair_tie',(.55,.03,.09),.6);tc_=spine(.045)
+tube('hair_tie',[tc_+Vector((.135*math.cos(a*math.tau/24),.02+.03*math.sin(a*math.tau/24),.125*math.sin(a*math.tau/24))) for a in range(24)],.045,TIE,True)
+mk('hair_back',[bc+Vector((.01*i,0,0)) for i in range(3)],[(0,1,2)],HB,bone='DEF-spine.006',sub=0)
+# ---- cat-eye spectacles
+FR=mat('specs_wine',(.20,.012,.045),.22);GLD=bpy.data.materials['lens'];GX,GY,GZ=.318,-.985,10.335
+def rim(sx,a):
+    c_,s_=math.cos(a),math.sin(a);x=.262*math.copysign(abs(c_)**.86,c_);z=.190*math.copysign(abs(s_)**.90,s_);o_=max(0,c_);up=max(0,s_);z+=.085*(o_**1.6)*(up**.5 if up>0 else 0)+.035*o_*(1 if s_>-.2 else .3);x+=.035*o_*up
+    return Vector((sx*(GX+x),GY+.13*max(0,c_)**1.5,GZ+z))
+for sx in(1,-1):
+    pr=[rim(sx,a*math.tau/48) for a in range(48)];tube(f'rim{sx}',pr,.019,FR,True);top_=[rim(sx,math.radians(d)) for d in range(8,173,8)];tube(f'rimtop{sx}',[p+Vector((0,-.004,.006)) for p in top_],.027,FR)
+    o=mk(f'lens{sx}',pr,[tuple(range(48))],GLD,bone='DEF-spine.006',sub=0);o.visible_shadow=False
+    e0=rim(sx,math.radians(35));ec=D['ear.L' if sx>0 else 'ear.R'].data.vertices;ex=sum(v.co.x for v in ec)/len(ec);ez=max(v.co.z for v in ec)
+    tube(f'temple{sx}',[e0,e0+Vector((sx*.045,.06,0)),Vector((ex-sx*.01,-.42,(e0.z+ez)/2)),Vector((ex-sx*.02,.0,ez-.06)),Vector((ex-sx*.02,.14,ez-.15))],.017,FR)
+tube('bridge',[Vector((x*.062,GY-.012*(1-x*x),GZ+.055+.022*(1-x*x))) for x in(-1,-.5,0,.5,1)],.019,FR)
 # ---- helmet (green), fitted over the combed hair
 hz=part('safety helmet','tea tumbler');hz=hz[hz.index("HEL=mat"):].replace("(.92,.52,.015)","(.02,.34,.12)").replace("p.z>10.80]","p.z>10.95]").replace("D['hair_back'])","D['hair_cap'])");exec(hz)
 exec(part('steel-toe safety boots','clamp meter').replace("(.30,.155,.055)","(.16,.075,.045)").replace("(.80,.55,.06)","(.60,.58,.52)"))
