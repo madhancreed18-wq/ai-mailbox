@@ -146,9 +146,9 @@ c=P(.67,7.9,.03);rod('tester',c,.042,7.55,8.16,YEL);rod('testercap',c,.030,8.16,
 # ---- shirt tucked into high-waist trousers, belt, ankle-high hems, white socks
 if 'pocets' in D:bpy.data.objects.remove(D['pocets'])
 b=bmesh.new();b.from_mesh(S.data);b.transform(S.matrix_world)
-lo=[v for v in b.verts if v.co.z<6.25 and abs(v.co.x)<2];cy=.30
+lo=[v for v in b.verts if v.co.z<6.34 and abs(v.co.x)<2];cy=.30
 for v in lo:
-    t=min(1,(6.25-v.co.z)/.25);q=Vector((v.co.x,v.co.y-cy,0))*(1-.16*t);v.co.x=q.x;v.co.y=q.y+cy
+    t=min(1,(6.34-v.co.z)/.14);q=Vector((v.co.x,v.co.y-cy,0))*(1-.30*t);v.co.x=q.x;v.co.y=q.y+cy
 b.transform(S.matrix_world.inverted());b.to_mesh(S.data);b.free()
 SEC={}
 def rad(a,z=6.33):
