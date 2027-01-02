@@ -16,7 +16,15 @@ NAMUR N E forty three support panra transmitter-la, fault vandhaa current three 
 
 Four milliamp-kku innoru kaaranam-um irukku. Idhu two wire transmitter. Thani power cable illa. Andha rendu wire-la varura current-la dhaan, transmitter thannoda circuit-ai odavaikkum. Normal-aa current four milliamp-kku keezha pogaadhadhaala, pressure zero-vaa irundhaalum transmitter-kku power kidaikkum.
 
-Ippo loop. Indha example-la PLC-la passive current input. Panel power supply twenty four volt plus, transmitter plus-kku pogum. Transmitter minus, analog input plus-kku pogum. Analog input minus, power supply zero volt-kku thirumbum. Ellaam oru series loop.
+Ippo wiring. Transmitter moonu vagai. Two wire, three wire, four wire.
+
+Muthalla two wire. Panel power supply twenty four volt plus, transmitter plus-kku pogum. Transmitter minus, PLC analog input plus-kku pogum. Analog input minus, power supply zero volt-kku thirumbum. Ellaam oru series loop. Namma boiler-la idhu dhaan.
+
+Aduththu three wire. Twenty four volt plus-um zero volt-um transmitter-kku power kudukkum. Moonaavadhu wire signal. Adhu analog input plus-kku pogum. Analog input minus, adhe zero volt-kku pogum.
+
+Four wire-la, transmitter-kku thaniyaa power supply. Signal-kku thaniyaa rendu wire. Output plus, analog input plus-kku. Output minus, analog input minus-kku. Inga transmitter-e loop current-ai anuppum. Adhanaala loop-la panel twenty four volt-ai serkka koodaadhu.
+
+Wiring-ku munnaadi PLC card manual-la oru vishayam paarunga. Passive input-aa, active input-aa. Passive input-naa, loop-kku power veliya irundhu kudukkanum. Active input-naa, card-e loop power kudukkum. Two wire transmitter-ai neraa connect pannalaam. Aanaa four wire active transmitter-ai active input-la connect pannaadheenga. Rendu power source modhum. Reading thappaagum, card kooda damage aagalaam.
 
 Series loop-la current ellaa idaththulaiyum ore alavu. Cable neelamaa irundhaa, cable resistance-la voltage drop koodum. Transmitter-kku thevaiyaana minimum voltage kidaikkura varaikkum, current maaraadhu. Adhanaala supply voltage-la podhumaana headroom irukkanum.
 
@@ -40,6 +48,8 @@ Four to twenty milliamp, current signal.
 Four milliamp live zero. Romba keezha ponaa loop fault.
 NAMUR transmitter, fault-la three point six-kku keezha, illa twenty one-kku mela.
 Two wire transmitter, ore loop-la power-um signal-um.
+Three wire-la signal thani wire. Four wire-la power-um signal-um thani thani.
+Connect pannradhukku munnaadi, input active-aa passive-aa-nu paarunga.
 Series loop-la current ellaa idaththulaiyum ore alavu.
 Value equals current minus four, vagu padhinaaru, into range.
 
