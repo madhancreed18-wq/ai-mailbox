@@ -31,7 +31,7 @@ def K_panic():
     P_shock()
     for S_ in'LR':arm(S_,(.02,-.45,-.9),(-.10,-.75,.72),(.0,-.45,.9));fingers(S_,all=.02)
     rot('head',z=10)
-shot('c',K_panic,dict(jawOpen=.95,mouthWide=.4,browUp=1,eyeWide=.9),M_sip,dict(blink=.5),(0,0,7.9),18.8,0)
+shot('c',K_panic,dict(jawOpen=.95,mouthWide=.4,browUp=1,eyeWide=.9),M_meter,dict(lookDown=.7,squint=.2),(0,0,7.9),18.8,0)
 o=Image.new('RGB',(2160,1280))
 for i,m in enumerate(out):o.paste(m,(i*720,0))
 o.save('/home/claude/toon/karthik-murugan.png')
