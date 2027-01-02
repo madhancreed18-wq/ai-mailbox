@@ -1,0 +1,48 @@
+anchor|sentence_idx|word_idx|start|end|independent_asr
+Oru naal|4|22|8.86|9.62|ஒரினால்,
+Safety valve correct-aa|8|50|19.77|20.72|செய்து வேலை சென்றால்,
+Soodaana steam pipe|12|70|28.36|29.42|சூடான ச்டீன் பைப்
+Indha pazhaya transmitter|13|82|32.93|34.06|இந்றது பழைய திர்ஸ்மிட்ர,
+wire cut aanaa|16|100|40.60|41.38|வயர் கடடா என்றால்
+Idhukku dhaan four to twenty|19|128|51.90|52.94|இதுகுதான் 4 to 20
+Inga transmitter pressure-ai|20|134|53.98|55.22|
+Zero bar-naa four|21|141|57.06|58.04|0 bar நான் 4mA,
+Twenty bar-naa twenty|22|145|58.84|59.82|20 bar ந்னான், 20mA
+Ten bar-naa twelve|23|149|60.56|61.32|10 bar நடுவில்
+live zero-nu peru|27|172|70.32|71.64|ஏதுகான வாழ்க் குழுவுகள்
+Loop wire muzhusaa|28|175|71.64|72.62|குழுவுகள்
+NAMUR N E|31|195|79.24|80.02|குழுவுகள்
+Normal reading three point eight|32|217|86.80|88.34|நரமல் ரீடிங் 3 .8ல்லந்து
+Four milliamp-kku innoru|34|235|93.72|94.86|பாட்த
+Ippo wiring|39|270|107.51|108.15|பிறகு
+Muthalla two wire|42|281|111.48|112.14|பிறகு வாயர்
+Transmitter minus, PLC|44|294|115.72|117.22|பிரியாத்திற்கு
+Analog input minus, power supply|45|301|118.74|120.36|திறானிலாக மினித்ரு பார்ப்பிலையை
+Aduththu three wire|48|317|124.11|125.19|
+Moonaavadhu wire|50|329|128.50|129.24|மூனாவத் வையர்
+Four wire-la, transmitter-kku|53|344|134.17|135.59|4V 'ல் Transmitters 'கை
+Output plus|55|354|138.28|139.09|
+Output minus|56|359|140.27|141.19|பல்லாது, அனுப்பிட் மின்னால் அன்லோல்
+Wiring-ku munnaadi|59|377|147.12|147.87|
+Passive input-naa|61|389|152.13|153.21|
+Active input-naa|62|396|154.89|155.75|அக்ட்டவினுடைய காட்காடலுப்
+Aanaa four wire active|64|408|159.38|160.55|க
+Series loop-la current|67|427|166.85|167.82|க கேவில்
+Voltage signal-ai vida|71|456|178.90|179.84|வழட்சி கிடைக்
+Sila analog card|73|479|187.70|188.68|சிலா அனலாக் ஹாட்
+two fifty ohm resistor|75|492|192.28|193.28|
+PLC-la milliamp-ai|78|508|198.30|199.64|PLC 'ல மிலியம்ப்பைப்
+Twelve milliamp vandhaa|82|531|209.44|210.49|12
+Loop current-ai check|85|548|216.52|217.27|லூப் கரண்டை செக்கும்
+clamp meter-ai|86|567|224.67|225.29|clamp -meter ஒரு
+Ippo andha boiler|87|574|227.34|228.38|இப்போ அந்த போய்லர்,
+signal fault alarm|90|611|241.10|241.90|சிக்னல் பாட்ட அலோம்
+high pressure switch-aiyum|92|626|246.77|248.19|கட்
+Adutha thadavai|93|633|249.61|250.39|கட்
+Summary|97|652|257.71|258.17|சம்மரி,
+Ungalukku oru problem|108|720|284.40|285.53|உங்களுகு ஒரு பிர்ப் பலம்.
+Neenga engineer-naa|112|746|294.05|295.26|தி அஜ்ஞ்ணியர் என்றால்
+Video useful-aa|114|754|297.76|298.52|வீடியோ யுச்விலா
+like|114|757|298.72|299.02|இருந்தால், லைக்
+share|114|758|299.02|299.30|சேர்
+subscribe|114|759|299.30|299.64|சாப்பிர்ப்

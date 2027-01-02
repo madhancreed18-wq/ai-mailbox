@@ -1,0 +1,358 @@
+Confirmed real spoken deviations: none established by machine checks. IMPORTANT: at 77.44–77.74 s, illa is supported by multiple targeted Tamil decodes and one English decode; shorter English decodes ambiguous. Human spot-listen still advised; NO confirmed negation loss. See targeted-review.txt.
+Every unmatched/weak independent ASR group is a candidate; ASR spelling/segmenting is imperfect for Tanglish. Do not treat as actual TTS changes.
+idx|sentence|start|end|script|independent ASR|similarity|status
+0|0|0.14|0.58|factory-la|காட்டிலில்|0.44|candidate only; listen to confirm
+1|0|0.58|0.98|steam|சென்று|0.40|candidate only; listen to confirm
+2|0|0.98|1.33|boiler.|பார்க்கிறேன்.|0.43|candidate only; listen to confirm
+3|1|1.49|1.86|Boiler|பாத்திரியாளர்|0.71|candidate only; listen to confirm
+4|1|1.86|2.40|steam pressure|சிறிப்புள்ளியைப்|0.35|candidate only; listen to confirm
+5|1|2.48|3.62|ten bar-la irukkanum.|பாடுக்கவேண்டும்.|0.59|candidate only; listen to confirm
+6|2|3.62|4.04|Steam|சின்னுடைய|0.46|candidate only; listen to confirm
+7|2|4.04|4.86|pressure transmitter,|பாச்சியில்,|0.40|candidate only; listen to confirm
+8|2|4.86|5.26|pressure-ai|பால்|0.33|candidate only; listen to confirm
+9|2|5.84|6.13|anuppudhu.|கொண்ணியுடன் பாக்பிலாக இருகிறது.|0.29|candidate only; listen to confirm
+10|3|7.36|7.82|burner-ai|குழுவியத்|0.23|candidate only; listen to confirm
+11|3|7.82|8.18|control|தொடர்ப்படுகொணுக|0.18|candidate only; listen to confirm
+12|3|8.18|8.74|pannudhu.|முடியவிலை.|0.23|candidate only; listen to confirm
+13|4|9.62|10.26|boiler-la irundhu|சிலுகாளிலர்லினிலே|0.45|candidate only; listen to confirm
+14|5|11.05|11.46|Safety|செவ்டி|0.67|candidate only; listen to confirm
+15|5|12.18|12.36|steam|செய்ம்|0.67|candidate only; listen to confirm
+16|6|14.02|14.54|HMI-la|ஹஜமாயில்ல,|0.67|candidate only; listen to confirm
+17|6|14.54|14.78|steam|செட்டிப்|0.67|candidate only; listen to confirm
+18|6|14.78|15.44|pressure zero|பிரச்சிற்கு|0.70|candidate only; listen to confirm
+19|6|15.44|15.90|bar.|விளைப்புக்காண்பிலில்,|0.22|candidate only; listen to confirm
+20|7|16.50|17.30|pressure illa-nu|சிறிபிபுத்திலுமான|0.43|candidate only; listen to confirm
+21|7|17.30|17.74|nenachchu,|நினைத்சு,|0.71|candidate only; listen to confirm
+22|7|18.12|18.80|full-aa eriya|முறையின்|0.47|candidate only; listen to confirm
+23|7|18.80|19.27|vechchirukku.|புதிவுள்ளது.|0.33|candidate only; listen to confirm
+24|8|19.77|20.46|Safety valve|செய்து|0.47|candidate only; listen to confirm
+25|8|20.46|20.92|correct-aa vela|வேலை|0.59|candidate only; listen to confirm
+26|8|20.92|21.36|senjadhaala,|சென்றால்,|0.67|candidate only; listen to confirm
+27|9|22.58|23.44|Transmitter-ai|பெண்|0.13|candidate only; listen to confirm
+28|9|23.44|23.52|check|வாழ்க்|0.29|candidate only; listen to confirm
+29|9|23.52|23.97|pannaanga.|கைபேசியைபோன்னார்.|0.36|candidate only; listen to confirm
+30|10|24.21|24.76|Transmitter|பெடுதாளர்|0.40|candidate only; listen to confirm
+31|11|25.42|26.38|Boiler-la irundhu|பையலர்லில்|0.64|candidate only; listen to confirm
+32|12|30.04|30.58|cable oru|கேவிலுரி|0.62|candidate only; listen to confirm
+33|12|30.58|30.86|idaththula|அடத்லாக|0.67|candidate only; listen to confirm
+34|13|32.93|33.12|Indha|இந்றது|0.60|candidate only; listen to confirm
+35|14|36.70|36.91|bar.|வார்,|0.67|candidate only; listen to confirm
+36|15|38.20|39.03|bar.|வாற்ற.|0.57|candidate only; listen to confirm
+37|16|39.64|40.10|PLC|பிலில|0.67|candidate only; listen to confirm
+38|16|40.10|40.60|input-la,|சிறிப்பட்ட,|0.53|candidate only; listen to confirm
+39|16|40.98|41.38|cut aanaa|கடடா என்றால்|0.71|candidate only; listen to confirm
+40|16|42.02|42.34|volt-kku|(not independently recognized)|0.00|candidate only; listen to confirm
+41|16|42.34|43.00|pogum.|(not independently recognized)|0.00|candidate only; listen to confirm
+42|17|43.04|43.32|Sila|(not independently recognized)|0.00|candidate only; listen to confirm
+43|17|43.32|43.78|input-la|(not independently recognized)|0.00|candidate only; listen to confirm
+44|17|43.78|44.04|reading|(not independently recognized)|0.00|candidate only; listen to confirm
+45|17|44.04|45.24|float aagi, edhaavadhu|ஏதாவது|0.64|candidate only; listen to confirm
+46|18|47.76|48.00|vechchu|வைத்து|0.44|candidate only; listen to confirm
+47|18|49.56|50.36|PLC-aala|பிள்ளிச்|0.57|candidate only; listen to confirm
+48|18|50.36|50.68|pirichchu|சிறித்ரு|0.61|candidate only; listen to confirm
+49|19|52.94|53.79|milliamp.|(not independently recognized)|0.00|candidate only; listen to confirm
+50|20|53.98|54.14|Inga|(not independently recognized)|0.00|candidate only; listen to confirm
+51|20|54.14|54.80|transmitter|(not independently recognized)|0.00|candidate only; listen to confirm
+52|20|54.80|55.22|pressure-ai|(not independently recognized)|0.00|candidate only; listen to confirm
+53|20|55.22|55.70|voltage-aa|(not independently recognized)|0.00|candidate only; listen to confirm
+54|21|57.78|58.69|four milliamp.|4mA,|0.55|candidate only; listen to confirm
+55|22|59.48|60.27|twenty milliamp.|20mA|0.61|candidate only; listen to confirm
+56|23|61.32|62.20|milliamp.|12mA|0.36|candidate only; listen to confirm
+57|24|62.20|62.48|Naduvula|நடவியிலே|0.56|candidate only; listen to confirm
+58|24|63.14|63.96|(no matching script token)|நிறுவனுக்கு|0.00|candidate only; listen to confirm
+59|25|64.68|65.36|zero milliamp|0mA|0.55|candidate only; listen to confirm
+60|25|65.56|66.32|four milliamp.|4mB,|0.55|candidate only; listen to confirm
+61|26|67.86|68.60|irundhaalum, four|இல்|0.33|candidate only; listen to confirm
+62|26|68.60|69.02|milliamp|(not independently recognized)|0.00|candidate only; listen to confirm
+63|26|69.02|69.40|odikkitte|(not independently recognized)|0.00|candidate only; listen to confirm
+64|26|69.40|70.02|irukkum.|(not independently recognized)|0.00|candidate only; listen to confirm
+65|27|70.02|70.32|Idhukku|ஏதுகான|0.50|candidate only; listen to confirm
+66|27|70.32|71.64|live zero-nu peru.|வாழ்க்|0.13|candidate only; listen to confirm
+67|28|71.64|72.02|Loop|(not independently recognized)|0.00|candidate only; listen to confirm
+68|28|72.02|72.28|wire|(not independently recognized)|0.00|candidate only; listen to confirm
+69|28|72.28|72.62|muzhusaa|(not independently recognized)|0.00|candidate only; listen to confirm
+70|28|72.62|72.84|cut|(not independently recognized)|0.00|candidate only; listen to confirm
+71|28|72.84|73.15|aanaa,|(not independently recognized)|0.00|candidate only; listen to confirm
+72|28|73.24|73.54|current|(not independently recognized)|0.00|candidate only; listen to confirm
+73|28|73.54|73.82|zero|(not independently recognized)|0.00|candidate only; listen to confirm
+74|28|73.82|74.06|aagum.|(not independently recognized)|0.00|candidate only; listen to confirm
+75|29|74.34|74.72|Four|(not independently recognized)|0.00|candidate only; listen to confirm
+76|29|74.72|75.24|milliamp-kku|(not independently recognized)|0.00|candidate only; listen to confirm
+77|29|75.24|75.56|romba|(not independently recognized)|0.00|candidate only; listen to confirm
+78|29|75.56|75.78|keezha|(not independently recognized)|0.00|candidate only; listen to confirm
+79|29|75.78|76.16|current|(not independently recognized)|0.00|candidate only; listen to confirm
+80|29|76.16|76.70|vandhaa,|(not independently recognized)|0.00|candidate only; listen to confirm
+81|29|76.70|76.90|adhu|(not independently recognized)|0.00|candidate only; listen to confirm
+82|29|76.90|77.17|zero|(not independently recognized)|0.00|candidate only; listen to confirm
+83|29|77.17|77.44|pressure|(not independently recognized)|0.00|candidate only; listen to confirm
+84|29|77.44|77.74|illa.|(not independently recognized)|0.00|candidate only; listen to confirm
+85|30|77.87|78.50|Loop fault.|குழுவுகள்|0.44|candidate only; listen to confirm
+86|31|79.24|79.72|NAMUR|(not independently recognized)|0.00|candidate only; listen to confirm
+87|31|79.72|79.94|N|(not independently recognized)|0.00|candidate only; listen to confirm
+88|31|79.94|80.02|E|(not independently recognized)|0.00|candidate only; listen to confirm
+89|31|80.02|80.28|forty|(not independently recognized)|0.00|candidate only; listen to confirm
+90|31|80.28|80.54|three|(not independently recognized)|0.00|candidate only; listen to confirm
+91|31|80.54|80.76|support|(not independently recognized)|0.00|candidate only; listen to confirm
+92|31|80.76|81.06|panra|(not independently recognized)|0.00|candidate only; listen to confirm
+93|31|81.06|81.78|transmitter-la,|(not independently recognized)|0.00|candidate only; listen to confirm
+94|31|81.78|84.04|fault vandhaa current three point six milliamp-kku|கீழே|0.14|candidate only; listen to confirm
+95|31|84.04|84.84|keezha, illa|இல்லை|0.73|candidate only; listen to confirm
+96|32|87.80|88.56|point eight-la irundhu|.8ல்லந்து|0.60|candidate only; listen to confirm
+97|32|88.86|89.08|point|(not independently recognized)|0.00|candidate only; listen to confirm
+98|33|91.72|93.39|vechchu fault-ai thaniyaa kandupidikkalaam.|வைத்தியும்,|0.41|candidate only; listen to confirm
+99|34|93.72|95.43|Four milliamp-kku innoru kaaranam-um irukku.|பாட்த|0.12|candidate only; listen to confirm
+100|35|95.57|95.86|Idhu|(not independently recognized)|0.00|candidate only; listen to confirm
+101|35|95.97|96.10|two|(not independently recognized)|0.00|candidate only; listen to confirm
+102|35|96.10|96.34|wire|(not independently recognized)|0.00|candidate only; listen to confirm
+103|35|96.34|96.75|transmitter.|(not independently recognized)|0.00|candidate only; listen to confirm
+104|36|96.89|97.23|Thani|(not independently recognized)|0.00|candidate only; listen to confirm
+105|36|97.23|97.51|power|(not independently recognized)|0.00|candidate only; listen to confirm
+106|36|97.51|97.77|cable|(not independently recognized)|0.00|candidate only; listen to confirm
+107|37|98.47|98.75|rendu|இரண்டு|0.73|candidate only; listen to confirm
+108|37|99.19|99.87|current-la dhaan,|குறண்றில்தான்|0.73|candidate only; listen to confirm
+109|37|99.87|100.41|transmitter|தன்னித்தன்|0.67|candidate only; listen to confirm
+110|37|100.41|100.65|thannoda|உடை|0.40|candidate only; listen to confirm
+111|38|103.05|105.45|milliamp-kku keezha pogaadhadhaala, pressure zero-vaa|மிலியம்ப்|0.36|candidate only; listen to confirm
+112|38|105.45|105.91|irundhaalum|(not independently recognized)|0.00|candidate only; listen to confirm
+113|38|105.91|106.49|transmitter-kku|(not independently recognized)|0.00|candidate only; listen to confirm
+114|38|106.49|106.79|power|(not independently recognized)|0.00|candidate only; listen to confirm
+115|38|106.79|107.00|kidaikkum.|(not independently recognized)|0.00|candidate only; listen to confirm
+116|39|107.51|107.71|Ippo|(not independently recognized)|0.00|candidate only; listen to confirm
+117|39|107.71|108.15|wiring.|(not independently recognized)|0.00|candidate only; listen to confirm
+118|40|108.15|109.29|Transmitter moonu vagai.|பிறகு|0.31|candidate only; listen to confirm
+119|41|109.42|109.67|Two|(not independently recognized)|0.00|candidate only; listen to confirm
+120|41|109.67|110.03|wire,|(not independently recognized)|0.00|candidate only; listen to confirm
+121|41|110.03|110.23|three|(not independently recognized)|0.00|candidate only; listen to confirm
+122|41|110.23|110.55|wire,|(not independently recognized)|0.00|candidate only; listen to confirm
+123|41|110.55|110.85|four|(not independently recognized)|0.00|candidate only; listen to confirm
+124|41|110.85|111.18|wire.|(not independently recognized)|0.00|candidate only; listen to confirm
+125|42|111.48|111.75|Muthalla|(not independently recognized)|0.00|candidate only; listen to confirm
+126|43|112.59|113.13|power supply|போயரிலிலும்|0.46|candidate only; listen to confirm
+127|43|114.83|115.61|plus-kku pogum.|பிள்ளையின்|0.32|candidate only; listen to confirm
+128|44|115.72|116.22|Transmitter|(not independently recognized)|0.00|candidate only; listen to confirm
+129|44|116.22|118.16|minus, PLC analog input plus-kku|பிரியாத்திற்கு|0.35|candidate only; listen to confirm
+130|45|118.74|119.28|Analog input|திறானிலாக|0.48|candidate only; listen to confirm
+131|45|119.28|119.96|minus,|மினித்ரு|0.67|candidate only; listen to confirm
+132|45|119.96|120.36|power supply|பார்ப்பிலையை|0.64|candidate only; listen to confirm
+133|45|120.66|121.00|volt-kku|வ|0.25|candidate only; listen to confirm
+134|45|121.00|121.58|thirumbum.|(not independently recognized)|0.00|candidate only; listen to confirm
+135|46|121.58|121.90|Ellaam|(not independently recognized)|0.00|candidate only; listen to confirm
+136|46|121.90|122.06|oru|(not independently recognized)|0.00|candidate only; listen to confirm
+137|46|122.06|122.24|series|(not independently recognized)|0.00|candidate only; listen to confirm
+138|46|122.24|122.67|loop.|(not independently recognized)|0.00|candidate only; listen to confirm
+139|47|122.78|122.98|Namma|(not independently recognized)|0.00|candidate only; listen to confirm
+140|47|122.98|123.34|boiler-la|(not independently recognized)|0.00|candidate only; listen to confirm
+141|47|123.34|123.60|idhu|(not independently recognized)|0.00|candidate only; listen to confirm
+142|47|123.60|123.73|dhaan.|(not independently recognized)|0.00|candidate only; listen to confirm
+143|48|124.11|124.48|Aduththu|(not independently recognized)|0.00|candidate only; listen to confirm
+144|48|124.48|124.58|three|(not independently recognized)|0.00|candidate only; listen to confirm
+145|48|124.58|125.19|wire.|(not independently recognized)|0.00|candidate only; listen to confirm
+146|49|125.19|126.34|Twenty four volt plus-um|'ம்,|0.14|candidate only; listen to confirm
+147|49|126.34|126.64|zero|0V|0.67|candidate only; listen to confirm
+148|52|132.72|132.94|adhe|அதையே|0.67|candidate only; listen to confirm
+149|52|132.94|133.68|zero volt-kku pogum.|0Vக்கவும்.|0.53|candidate only; listen to confirm
+150|53|134.17|134.53|Four|4V|0.67|candidate only; listen to confirm
+151|53|134.53|135.59|wire-la, transmitter-kku|'ல் Transmitters 'கை|0.73|candidate only; listen to confirm
+152|54|136.59|138.03|Signal-kku thaniyaa rendu wire.|சி|0.16|candidate only; listen to confirm
+153|55|138.28|138.61|Output|(not independently recognized)|0.00|candidate only; listen to confirm
+154|55|138.69|140.27|plus, analog input plus-kku.|பல்லாது,|0.37|candidate only; listen to confirm
+155|56|140.27|140.65|Output|அனுப்பிட்|0.46|candidate only; listen to confirm
+156|56|140.65|141.19|minus,|மின்னால்|0.73|candidate only; listen to confirm
+157|56|141.19|141.35|analog|அன்லோல்|0.73|candidate only; listen to confirm
+158|56|141.35|141.67|input|இறுவு|0.40|candidate only; listen to confirm
+159|56|141.67|142.51|minus-kku.|மிற்று,|0.55|candidate only; listen to confirm
+160|57|142.77|143.39|transmitter-e|முதல்|0.35|candidate only; listen to confirm
+161|58|145.05|145.49|panel|பணில|0.73|candidate only; listen to confirm
+162|58|145.85|146.09|volt-ai|லோட்டன்|0.55|candidate only; listen to confirm
+163|58|146.09|146.33|serkka|சே|0.57|candidate only; listen to confirm
+164|58|146.33|146.71|koodaadhu.|(not independently recognized)|0.00|candidate only; listen to confirm
+165|59|147.12|147.59|Wiring-ku|(not independently recognized)|0.00|candidate only; listen to confirm
+166|59|147.59|147.87|munnaadi|(not independently recognized)|0.00|candidate only; listen to confirm
+167|59|147.87|148.29|PLC|(not independently recognized)|0.00|candidate only; listen to confirm
+168|59|148.29|148.45|card|(not independently recognized)|0.00|candidate only; listen to confirm
+169|59|148.45|148.99|manual-la|(not independently recognized)|0.00|candidate only; listen to confirm
+170|59|148.99|149.39|oru|(not independently recognized)|0.00|candidate only; listen to confirm
+171|59|149.39|149.59|vishayam|(not independently recognized)|0.00|candidate only; listen to confirm
+172|59|149.59|150.01|paarunga.|(not independently recognized)|0.00|candidate only; listen to confirm
+173|60|150.01|150.49|Passive|(not independently recognized)|0.00|candidate only; listen to confirm
+174|60|150.49|150.99|input-aa,|(not independently recognized)|0.00|candidate only; listen to confirm
+175|60|150.99|151.19|active|(not independently recognized)|0.00|candidate only; listen to confirm
+176|60|151.19|152.01|input-aa.|(not independently recognized)|0.00|candidate only; listen to confirm
+177|61|152.13|154.23|Passive input-naa, loop-kku power veliya irundhu|வெளியர்ந்து|0.46|candidate only; listen to confirm
+178|62|154.89|155.75|Active input-naa,|அக்ட்டவினுடைய பாத்தினை|0.62|candidate only; listen to confirm
+179|62|155.83|156.43|card-e loop|காட்காடலுப்|0.63|candidate only; listen to confirm
+180|62|156.43|156.61|power|பூர்|0.50|candidate only; listen to confirm
+181|62|156.61|157.16|kudukkum.|கொள்ளுகுகிறோம்.|0.56|candidate only; listen to confirm
+182|63|157.69|158.25|transmitter-ai|(not independently recognized)|0.00|candidate only; listen to confirm
+183|63|158.77|159.27|pannalaam.|கண்ணைக்|0.46|candidate only; listen to confirm
+184|64|159.38|159.63|Aanaa|(not independently recognized)|0.00|candidate only; listen to confirm
+185|64|159.63|159.97|four|(not independently recognized)|0.00|candidate only; listen to confirm
+186|64|159.97|160.21|wire|(not independently recognized)|0.00|candidate only; listen to confirm
+187|64|160.21|160.55|active|(not independently recognized)|0.00|candidate only; listen to confirm
+188|64|160.55|161.17|transmitter-ai|(not independently recognized)|0.00|candidate only; listen to confirm
+189|64|161.17|161.45|active|(not independently recognized)|0.00|candidate only; listen to confirm
+190|64|161.45|161.71|input-la|(not independently recognized)|0.00|candidate only; listen to confirm
+191|64|161.71|162.05|connect|(not independently recognized)|0.00|candidate only; listen to confirm
+192|64|162.05|162.55|pannaadheenga.|(not independently recognized)|0.00|candidate only; listen to confirm
+193|65|162.70|163.00|Rendu|(not independently recognized)|0.00|candidate only; listen to confirm
+194|65|163.00|163.34|power source|க|0.18|candidate only; listen to confirm
+195|65|163.34|164.03|modhum.|(not independently recognized)|0.00|candidate only; listen to confirm
+196|66|164.18|164.52|Reading|(not independently recognized)|0.00|candidate only; listen to confirm
+197|66|164.52|165.22|thappaagum,|(not independently recognized)|0.00|candidate only; listen to confirm
+198|66|165.34|165.68|card|(not independently recognized)|0.00|candidate only; listen to confirm
+199|66|165.68|165.76|kooda|(not independently recognized)|0.00|candidate only; listen to confirm
+200|66|165.76|166.16|damage|(not independently recognized)|0.00|candidate only; listen to confirm
+201|66|166.16|166.40|aagalaam.|(not independently recognized)|0.00|candidate only; listen to confirm
+202|67|166.85|167.16|Series|(not independently recognized)|0.00|candidate only; listen to confirm
+203|67|167.16|167.58|loop-la|(not independently recognized)|0.00|candidate only; listen to confirm
+204|67|167.58|168.30|current ellaa|கேவில்|0.43|candidate only; listen to confirm
+205|67|168.30|168.72|idaththulaiyum|(not independently recognized)|0.00|candidate only; listen to confirm
+206|67|168.72|168.94|ore|(not independently recognized)|0.00|candidate only; listen to confirm
+207|67|168.94|169.43|alavu.|(not independently recognized)|0.00|candidate only; listen to confirm
+208|68|169.55|170.20|Cable neelamaa|நீலமா|0.71|candidate only; listen to confirm
+209|68|170.52|171.34|cable resistance-la|கேபிலிரசியிலும்|0.58|candidate only; listen to confirm
+210|68|171.34|171.58|voltage|வழ்டையிருட்டால்,|0.40|candidate only; listen to confirm
+211|68|171.58|171.88|drop|வழக்கைப்|0.33|candidate only; listen to confirm
+212|68|171.88|172.57|koodum.|பார்க்கவும்.|0.46|candidate only; listen to confirm
+213|69|172.70|173.30|Transmitter-kku|திரைவிற்குத்|0.67|candidate only; listen to confirm
+214|69|173.60|175.87|minimum voltage kidaikkura varaikkum, current maaraadhu.|மின்னிமும்,|0.29|candidate only; listen to confirm
+215|70|175.87|177.12|Adhanaala supply voltage-la|வல்ட்காக|0.41|candidate only; listen to confirm
+216|70|177.12|178.37|podhumaana headroom irukkanum.|வழட்சி|0.27|candidate only; listen to confirm
+217|71|178.90|179.34|Voltage|(not independently recognized)|0.00|candidate only; listen to confirm
+218|71|179.34|181.18|signal-ai vida, current loop noise-kku nalla|கிடைக்|0.32|candidate only; listen to confirm
+219|71|181.18|181.80|thaangum.|(not independently recognized)|0.00|candidate only; listen to confirm
+220|72|181.80|182.50|Aanaalum burner|பெர்னர்,|0.56|candidate only; listen to confirm
+221|72|182.50|183.04|blower|பல்வர்|0.67|candidate only; listen to confirm
+222|72|184.78|185.14|twisted|துரித்டுப்|0.43|candidate only; listen to confirm
+223|72|186.20|186.42|correct|கருக்|0.73|candidate only; listen to confirm
+224|72|186.42|186.94|grounding use|கராணிங்க்|0.64|candidate only; listen to confirm
+225|72|186.94|187.27|pannanum.|விரும்பும்.|0.27|candidate only; listen to confirm
+226|73|188.36|188.68|card|ஹாட்|0.57|candidate only; listen to confirm
+227|73|188.68|189.71|current-ai neraa alakkum.|காட|0.38|candidate only; listen to confirm
+228|74|189.90|190.08|Sila|(not independently recognized)|0.00|candidate only; listen to confirm
+229|74|190.08|190.44|card|(not independently recognized)|0.00|candidate only; listen to confirm
+230|74|190.44|190.90|voltage|(not independently recognized)|0.00|candidate only; listen to confirm
+231|74|190.90|191.28|input.|(not independently recognized)|0.00|candidate only; listen to confirm
+232|75|191.42|191.62|Appo|(not independently recognized)|0.00|candidate only; listen to confirm
+233|75|191.62|191.92|loop-la|(not independently recognized)|0.00|candidate only; listen to confirm
+234|75|191.92|192.28|precision|(not independently recognized)|0.00|candidate only; listen to confirm
+235|75|192.28|192.62|two|(not independently recognized)|0.00|candidate only; listen to confirm
+236|75|192.62|192.88|fifty|(not independently recognized)|0.00|candidate only; listen to confirm
+237|75|192.88|193.06|ohm|(not independently recognized)|0.00|candidate only; listen to confirm
+238|75|193.06|193.28|resistor|(not independently recognized)|0.00|candidate only; listen to confirm
+239|75|193.28|193.98|poduvaanga.|(not independently recognized)|0.00|candidate only; listen to confirm
+240|76|194.08|194.58|Four|(not independently recognized)|0.00|candidate only; listen to confirm
+241|76|194.58|195.06|milliamp|(not independently recognized)|0.00|candidate only; listen to confirm
+242|76|195.06|195.16|two|(not independently recognized)|0.00|candidate only; listen to confirm
+243|76|195.16|195.42|fifty|(not independently recognized)|0.00|candidate only; listen to confirm
+244|76|195.42|195.66|ohm-la|(not independently recognized)|0.00|candidate only; listen to confirm
+245|76|195.66|196.02|one|(not independently recognized)|0.00|candidate only; listen to confirm
+246|76|196.02|196.46|volt.|(not independently recognized)|0.00|candidate only; listen to confirm
+247|77|196.84|197.28|milliamp|(not independently recognized)|0.00|candidate only; listen to confirm
+248|77|197.28|198.30|five volt.|.5V.|0.57|candidate only; listen to confirm
+249|79|201.45|201.88|Zero-la|0 'லு|0.67|candidate only; listen to confirm
+250|79|202.44|203.18|range-kku,|ரேஞ்ஹிக்|0.71|candidate only; listen to confirm
+251|79|204.98|205.60|padhinaaru-aala|'ல|0.31|candidate only; listen to confirm
+252|80|206.48|207.24|full range-aala|புர|0.53|candidate only; listen to confirm
+253|80|207.24|207.80|perukkanum.|(not independently recognized)|0.00|candidate only; listen to confirm
+254|81|208.07|208.46|Range|(not independently recognized)|0.00|candidate only; listen to confirm
+255|81|208.46|208.82|twenty|(not independently recognized)|0.00|candidate only; listen to confirm
+256|81|208.82|209.10|bar.|(not independently recognized)|0.00|candidate only; listen to confirm
+257|82|209.44|211.10|Twelve milliamp vandhaa, twelve minus|12|0.00|candidate only; listen to confirm
+258|83|212.76|213.38|padhinaaru,|16|0.00|candidate only; listen to confirm
+259|83|213.58|213.82|point|(not independently recognized)|0.00|candidate only; listen to confirm
+260|84|214.37|214.61|Into|x|0.00|candidate only; listen to confirm
+261|85|218.31|218.69|safe-aa|சேவ்பாக|0.61|candidate only; listen to confirm
+262|85|218.69|219.63|isolate pannittu,|அஇசிலையிட்டு|0.58|candidate only; listen to confirm
+263|85|220.37|221.41|fused milliamp|பாத்திரியில்|0.39|candidate only; listen to confirm
+264|85|221.41|221.83|port-la,|போட்சுல்|0.67|candidate only; listen to confirm
+265|85|221.83|222.27|loop-la|ரூபில|0.73|candidate only; listen to confirm
+266|85|222.79|223.47|podanum.|ப|0.44|candidate only; listen to confirm
+267|86|223.47|223.79|Illana|(not independently recognized)|0.00|candidate only; listen to confirm
+268|86|225.47|225.75|wire-la|வைரில்|0.67|candidate only; listen to confirm
+269|88|228.96|229.34|voltage|ஓல்டிஷ்|0.55|candidate only; listen to confirm
+270|88|229.34|229.88|transmitter-ai|விள்டையை|0.46|candidate only; listen to confirm
+271|88|230.58|231.54|to twenty milliamp|-20mA|0.53|candidate only; listen to confirm
+272|88|232.86|233.50|pottaanga.|போட்றவார்.|0.67|candidate only; listen to confirm
+273|89|233.50|235.48|Cable-ai steam pipe soodu illaadha route-la|கேப்படி|0.34|candidate only; listen to confirm
+274|89|235.48|236.16|maaththunaanga.|(not independently recognized)|0.00|candidate only; listen to confirm
+275|90|236.20|237.06|PLC-la,|(not independently recognized)|0.00|candidate only; listen to confirm
+276|90|237.06|237.26|current|(not independently recognized)|0.00|candidate only; listen to confirm
+277|90|237.26|238.54|three point six milliamp-kku|மில்யாம்க்கு|0.58|candidate only; listen to confirm
+278|90|241.28|241.60|fault|பாட்ட|0.67|candidate only; listen to confirm
+279|90|241.60|241.90|alarm.|அலோம்|0.67|candidate only; listen to confirm
+280|91|242.16|242.85|Fault-naa|பட்ராக்|0.61|candidate only; listen to confirm
+281|91|242.85|243.66|burner off aagum.|காண்பாகம்.|0.55|candidate only; listen to confirm
+282|92|246.03|246.51|neraa cut|நேரா|0.73|candidate only; listen to confirm
+283|92|246.51|246.77|panra|(not independently recognized)|0.00|candidate only; listen to confirm
+284|92|246.77|247.01|high|(not independently recognized)|0.00|candidate only; listen to confirm
+285|92|247.01|247.41|pressure|(not independently recognized)|0.00|candidate only; listen to confirm
+286|92|247.41|248.19|switch-aiyum|(not independently recognized)|0.00|candidate only; listen to confirm
+287|92|248.19|248.35|check|(not independently recognized)|0.00|candidate only; listen to confirm
+288|92|248.35|248.63|panni|(not independently recognized)|0.00|candidate only; listen to confirm
+289|92|248.63|248.79|sari|(not independently recognized)|0.00|candidate only; listen to confirm
+290|92|248.79|249.19|pannaanga.|(not independently recognized)|0.00|candidate only; listen to confirm
+291|93|249.61|250.15|Adutha|கட்|0.50|candidate only; listen to confirm
+292|93|250.15|250.39|thadavai|(not independently recognized)|0.00|candidate only; listen to confirm
+293|93|250.39|250.57|cable|(not independently recognized)|0.00|candidate only; listen to confirm
+294|93|250.57|250.85|damage|(not independently recognized)|0.00|candidate only; listen to confirm
+295|93|250.85|251.55|aanappo,|(not independently recognized)|0.00|candidate only; listen to confirm
+296|93|251.55|251.97|HMI-la|(not independently recognized)|0.00|candidate only; listen to confirm
+297|93|252.31|253.07|bar illa.|வாரிலில்,|0.61|candidate only; listen to confirm
+298|94|253.63|253.95|fault|பாரண்ட்களை|0.38|candidate only; listen to confirm
+299|95|254.62|255.05|Burner|பெண்ணர்|0.73|candidate only; listen to confirm
+300|95|255.05|255.64|off aachu.|அவ்வாட்சியுடன்|0.38|candidate only; listen to confirm
+301|96|255.88|256.25|Safety|செய்தி|0.67|candidate only; listen to confirm
+302|96|256.25|256.53|valve|வேல்|0.50|candidate only; listen to confirm
+303|98|259.77|259.93|current|குறன்ற|0.61|candidate only; listen to confirm
+304|98|259.93|260.34|signal.|சிங்கில்.|0.67|candidate only; listen to confirm
+305|99|260.56|260.84|Four|(not independently recognized)|0.00|candidate only; listen to confirm
+306|99|260.84|261.30|milliamp|(not independently recognized)|0.00|candidate only; listen to confirm
+307|99|261.30|261.54|live|(not independently recognized)|0.00|candidate only; listen to confirm
+308|99|261.54|261.81|zero.|(not independently recognized)|0.00|candidate only; listen to confirm
+309|100|261.99|262.36|Romba|(not independently recognized)|0.00|candidate only; listen to confirm
+310|100|262.36|262.54|keezha|(not independently recognized)|0.00|candidate only; listen to confirm
+311|100|262.54|262.84|ponaa|(not independently recognized)|0.00|candidate only; listen to confirm
+312|100|262.84|263.10|loop|(not independently recognized)|0.00|candidate only; listen to confirm
+313|100|263.10|263.40|fault.|(not independently recognized)|0.00|candidate only; listen to confirm
+314|101|263.55|265.38|NAMUR transmitter, fault-la|4|0.00|candidate only; listen to confirm
+315|101|265.38|266.62|three point six-kku keezha,|கீழ்டா|0.44|candidate only; listen to confirm
+316|103|271.18|271.52|wire-la|வாரிலை|0.71|candidate only; listen to confirm
+317|104|272.92|273.29|wire-la|வாறிலில|0.67|candidate only; listen to confirm
+318|104|273.29|274.23|power-um signal-um thani|பபவருமும|0.65|candidate only; listen to confirm
+319|104|274.23|274.90|thani.|சி|0.33|candidate only; listen to confirm
+320|105|274.99|275.24|Connect|(not independently recognized)|0.00|candidate only; listen to confirm
+321|105|275.24|275.58|pannradhukku|(not independently recognized)|0.00|candidate only; listen to confirm
+322|105|275.58|275.96|munnaadi,|(not independently recognized)|0.00|candidate only; listen to confirm
+323|105|275.96|276.26|input|(not independently recognized)|0.00|candidate only; listen to confirm
+324|105|276.26|276.66|active-aa|(not independently recognized)|0.00|candidate only; listen to confirm
+325|105|276.66|277.20|passive-aa-nu|(not independently recognized)|0.00|candidate only; listen to confirm
+326|105|277.20|277.62|paarunga.|(not independently recognized)|0.00|candidate only; listen to confirm
+327|106|277.98|278.34|Series|(not independently recognized)|0.00|candidate only; listen to confirm
+328|106|278.34|278.60|loop-la|(not independently recognized)|0.00|candidate only; listen to confirm
+329|106|278.60|279.02|current|(not independently recognized)|0.00|candidate only; listen to confirm
+330|106|279.02|279.32|ellaa|(not independently recognized)|0.00|candidate only; listen to confirm
+331|106|279.32|279.64|idaththulaiyum|(not independently recognized)|0.00|candidate only; listen to confirm
+332|107|280.41|280.86|Value|வேலுமை|0.67|candidate only; listen to confirm
+333|107|280.86|281.20|equals|அனுப்புக்கும்,|0.29|candidate only; listen to confirm
+334|107|281.80|282.38|four,|சுற்று,|0.22|candidate only; listen to confirm
+335|107|282.54|283.26|padhinaaru, into|16் பத்ரு|0.53|candidate only; listen to confirm
+336|107|283.26|284.03|range.|ரேஜ்.|0.50|candidate only; listen to confirm
+337|109|285.94|286.15|steam|(not independently recognized)|0.00|candidate only; listen to confirm
+338|109|286.15|286.36|pressure|(not independently recognized)|0.00|candidate only; listen to confirm
+339|109|286.36|288.90|transmitter, zero to twenty bar, four to twenty|சிறிப்பட்டி|0.33|candidate only; listen to confirm
+340|109|286.54|286.62|(no matching script token)|வித்|0.00|candidate only; listen to confirm
+341|109|288.90|289.68|milliamp.|(not independently recognized)|0.00|candidate only; listen to confirm
+342|110|289.68|290.21|Multimeter|(not independently recognized)|0.00|candidate only; listen to confirm
+343|110|290.21|291.30|loop-la twelve milliamp|தி|0.20|candidate only; listen to confirm
+344|110|291.30|291.65|kaattudhu.|(not independently recognized)|0.00|candidate only; listen to confirm
+345|111|291.89|292.14|Aanaa|(not independently recognized)|0.00|candidate only; listen to confirm
+346|111|292.14|292.60|HMI-la|(not independently recognized)|0.00|candidate only; listen to confirm
+347|111|292.60|292.86|five|(not independently recognized)|0.00|candidate only; listen to confirm
+348|111|292.86|293.12|bar|(not independently recognized)|0.00|candidate only; listen to confirm
+349|111|293.12|293.48|mattum|(not independently recognized)|0.00|candidate only; listen to confirm
+350|111|293.48|293.83|kaattudhu.|(not independently recognized)|0.00|candidate only; listen to confirm
+351|112|294.05|294.56|Neenga|அஜ்ஞ்ணியர்|0.43|candidate only; listen to confirm
+352|112|294.56|295.26|engineer-naa,|என்றால்|0.57|candidate only; listen to confirm
+353|112|295.67|296.34|check pannuveenga?|செய்துவிடுவீர்கள்.|0.52|candidate only; listen to confirm
+354|114|298.08|298.52|useful-aa|யுச்விலா|0.67|candidate only; listen to confirm

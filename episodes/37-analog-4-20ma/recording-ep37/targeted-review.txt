@@ -1,0 +1,28 @@
+Meaning-critical phrase, independent waveform + ASR review (not human playback).
+Exact WAV verified: e9ac17fae20b270c85190057f657d0190c6aa45e. Both full forced alignments give an audible-length negation: mixed 77.40–77.82, phonetic 77.54–77.80. Four unprompted short Tamil decodes include an illa/illai-like ending attached to pressure; full-context English decode explicitly says not zero pressure. Short English decodes are ambiguous/lose negation. The 77.44–77.74 acoustic interval contains non-silent syllabic energy; silence ~77.75–77.85 before Loop, and ~78.50–79.23 before NAMUR. Evidence strongly supports presence of negation, not a confirmed omission. Direct listening was attempted, but current model cannot consume audio blocks; a human final spot-listen is still recommended because safety meaning matters. Caption exactly NOT ZERO PRESSURE — LOOP FAULT.
+CTA: short Tamil decode recognizes like/share and merged subscribe/pannunga; English confirms CTA. Forced alignment and waveform support like 298.72, share 299.02, subscribe 299.30, pannunga 299.64. End ~299.91, trailing 0.07 s. Exact phonetic boundaries approximate.
+No specific real script deviation established by these checks. Independent model errors/omitted technical words are candidates, not confirmed changes. See deviations-long.txt for each low-match candidate.
+
+71.50–80.40 | ta | லூப் வயர் முழுசாகக் கட்டானா கறந்து 0 ஆகும். 4 மில்யாம்கு மிகவும் கீழ கறன்று வந் தா, அது 0 பிரச்சிரல்லை லுப் பாழ்ட.
+
+71.50–80.40 | en | If the loop wire is fully cut, the current will be zero. If the current is very low for 4mA, it is not zero pressure, it's loop fault.
+
+74.00–79.60 | ta | 4 மில்யாம்கு மிகவும் கீழ கரண்டு வந்தால் அது 0 பிரச்சிரல்ல லூப் போட்ட. நாமு…
+
+74.00–79.60 | en | If 4 milliamps have a very low current, that is the loop fault of zero pressure.
+
+75.50–78.90 | ta | மிகவும் கீழக் கரண்டு வந்தால் அது 0 பிரச்சிறில்லைல் லூப் போட்ட.
+
+75.50–78.90 | en | If the current comes from below, it is the loop fault of zero pressure.
+
+75.90–80.20 | ta | வந்தால் அது 0 பிரச்சிறில்ல லூப் போட்ட, நாமூர் ஏன்னி போல்
+
+75.90–80.20 | en | If the current comes, it is a loop fault in zero pressure. Namur any fault
+
+0.00–14.00 | ta | ஒரு நிறுவனத்தில் செய்துகொண்டு இருக்கிறது. சென்றால், செல்லும் பிள்ளையிலிருந்தால் செற்றுகிறீர்கள் என்னுடைய பார்க்கவேண்ணியாக இருப்பார். அதைப் பாற்குச் சேர்ப்படுத் திட்டாலுங்கள். ஒரினால, செழ்ச்சியின் பெரிய சத்ராத்ம். செவ்டி வாழ்த்து திருந்தது டீம் வெளியாடிக்கிறது. ஆனால், கண்டுரல்
+
+0.00–14.00 | en | In a factory, there is steam boiler. Boiler steam pressure should be in 10 bars. Steam pressure transmitter sends the pressure to PLC. That is controlled by PLC burner. One day, a loud noise from the boiler. The steam is coming out of the safety valve. But the control room...
+
+297.50–299.98 | ta | வீடியோ யுச்விலா இருந்தால் லைக் ஷேர் சுப்பிர்ப்பட்டுங்க
+
+297.50–299.98 | en | If the video was useful, like, share and subscribe.

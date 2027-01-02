@@ -1,0 +1,2400 @@
+{
+  "duration": 299.98,
+  "pcm": "24kHz mono PCM16",
+  "audio_sha256": "59fd0bc6ce652b0cf79fff9180a7d98cc29a27ec4297234677ce0bd24d0e1e61",
+  "audio_git_sha": "e9ac17fae20b270c85190057f657d0190c6aa45e",
+  "script_git_sha": "125ff95d5fb4f4188bab85b6dd0dc6b1ce4a6862",
+  "sentences": 115,
+  "paragraphs": 28,
+  "script_words": 761,
+  "recognizer_words": 439,
+  "strong_words": 272,
+  "weak_sentences": [
+    {
+      "sentence": 0,
+      "start": 0.0,
+      "end": 1.33,
+      "strong": 1,
+      "words": 4,
+      "text": "Oru factory-la steam boiler."
+    },
+    {
+      "sentence": 1,
+      "start": 1.49,
+      "end": 3.62,
+      "strong": 0,
+      "words": 6,
+      "text": "Boiler steam pressure ten bar-la irukkanum."
+    },
+    {
+      "sentence": 2,
+      "start": 3.62,
+      "end": 6.13,
+      "strong": 1,
+      "words": 6,
+      "text": "Steam pressure transmitter, pressure-ai PLC-kku anuppudhu."
+    },
+    {
+      "sentence": 3,
+      "start": 6.33,
+      "end": 8.74,
+      "strong": 3,
+      "words": 6,
+      "text": "Adha paarththu PLC burner-ai control pannudhu."
+    },
+    {
+      "sentence": 6,
+      "start": 13.32,
+      "end": 15.9,
+      "strong": 3,
+      "words": 8,
+      "text": "Aanaa control room HMI-la steam pressure zero bar."
+    },
+    {
+      "sentence": 7,
+      "start": 16.14,
+      "end": 19.27,
+      "strong": 2,
+      "words": 8,
+      "text": "PLC pressure illa-nu nenachchu, burner-ai full-aa eriya vechchirukku."
+    },
+    {
+      "sentence": 8,
+      "start": 19.77,
+      "end": 22.54,
+      "strong": 3,
+      "words": 8,
+      "text": "Safety valve correct-aa vela senjadhaala, periya accident aagala."
+    },
+    {
+      "sentence": 9,
+      "start": 22.58,
+      "end": 23.97,
+      "strong": 0,
+      "words": 3,
+      "text": "Transmitter-ai check pannaanga."
+    },
+    {
+      "sentence": 16,
+      "start": 39.03,
+      "end": 43.0,
+      "strong": 5,
+      "words": 11,
+      "text": "Indha plant-oda PLC input-la, wire cut aanaa reading zero volt-kku pogum."
+    },
+    {
+      "sentence": 17,
+      "start": 43.04,
+      "end": 46.07,
+      "strong": 3,
+      "words": 9,
+      "text": "Sila input-la reading float aagi, edhaavadhu oru value kaattum."
+    },
+    {
+      "sentence": 20,
+      "start": 53.98,
+      "end": 56.72,
+      "strong": 3,
+      "words": 7,
+      "text": "Inga transmitter pressure-ai voltage-aa illa, current-aa anuppum."
+    },
+    {
+      "sentence": 21,
+      "start": 57.06,
+      "end": 58.69,
+      "strong": 2,
+      "words": 4,
+      "text": "Zero bar-naa four milliamp."
+    },
+    {
+      "sentence": 22,
+      "start": 58.84,
+      "end": 60.27,
+      "strong": 2,
+      "words": 4,
+      "text": "Twenty bar-naa twenty milliamp."
+    },
+    {
+      "sentence": 25,
+      "start": 63.98,
+      "end": 66.32,
+      "strong": 3,
+      "words": 7,
+      "text": "Zero bar-kku zero milliamp illa, four milliamp."
+    },
+    {
+      "sentence": 26,
+      "start": 66.68,
+      "end": 70.02,
+      "strong": 3,
+      "words": 8,
+      "text": "Boiler-la pressure illaama irundhaalum, four milliamp odikkitte irukkum."
+    },
+    {
+      "sentence": 27,
+      "start": 70.02,
+      "end": 71.64,
+      "strong": 0,
+      "words": 4,
+      "text": "Idhukku live zero-nu peru."
+    },
+    {
+      "sentence": 28,
+      "start": 71.64,
+      "end": 74.06,
+      "strong": 0,
+      "words": 8,
+      "text": "Loop wire muzhusaa cut aanaa, current zero aagum."
+    },
+    {
+      "sentence": 29,
+      "start": 74.34,
+      "end": 77.74,
+      "strong": 0,
+      "words": 10,
+      "text": "Four milliamp-kku romba keezha current vandhaa, adhu zero pressure illa."
+    },
+    {
+      "sentence": 30,
+      "start": 77.87,
+      "end": 78.5,
+      "strong": 0,
+      "words": 2,
+      "text": "Loop fault."
+    },
+    {
+      "sentence": 31,
+      "start": 79.24,
+      "end": 86.8,
+      "strong": 5,
+      "words": 22,
+      "text": "NAMUR N E forty three support panra transmitter-la, fault vandhaa current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela pogum."
+    },
+    {
+      "sentence": 32,
+      "start": 86.8,
+      "end": 90.54,
+      "strong": 7,
+      "words": 11,
+      "text": "Normal reading three point eight-la irundhu twenty point five milliamp-kkulla irukkum."
+    },
+    {
+      "sentence": 33,
+      "start": 90.54,
+      "end": 93.39,
+      "strong": 3,
+      "words": 7,
+      "text": "PLC-la andha limit-ai vechchu fault-ai thaniyaa kandupidikkalaam."
+    },
+    {
+      "sentence": 34,
+      "start": 93.72,
+      "end": 95.43,
+      "strong": 0,
+      "words": 5,
+      "text": "Four milliamp-kku innoru kaaranam-um irukku."
+    },
+    {
+      "sentence": 35,
+      "start": 95.57,
+      "end": 96.75,
+      "strong": 0,
+      "words": 4,
+      "text": "Idhu two wire transmitter."
+    },
+    {
+      "sentence": 36,
+      "start": 96.89,
+      "end": 98.27,
+      "strong": 1,
+      "words": 4,
+      "text": "Thani power cable illa."
+    },
+    {
+      "sentence": 37,
+      "start": 98.27,
+      "end": 101.99,
+      "strong": 5,
+      "words": 10,
+      "text": "Andha rendu wire-la varura current-la dhaan, transmitter thannoda circuit-ai odavaikkum."
+    },
+    {
+      "sentence": 38,
+      "start": 101.99,
+      "end": 107.0,
+      "strong": 3,
+      "words": 12,
+      "text": "Normal-aa current four milliamp-kku keezha pogaadhadhaala, pressure zero-vaa irundhaalum transmitter-kku power kidaikkum."
+    },
+    {
+      "sentence": 39,
+      "start": 107.51,
+      "end": 108.15,
+      "strong": 0,
+      "words": 2,
+      "text": "Ippo wiring."
+    },
+    {
+      "sentence": 40,
+      "start": 108.15,
+      "end": 109.29,
+      "strong": 0,
+      "words": 3,
+      "text": "Transmitter moonu vagai."
+    },
+    {
+      "sentence": 41,
+      "start": 109.42,
+      "end": 111.18,
+      "strong": 0,
+      "words": 6,
+      "text": "Two wire, three wire, four wire."
+    },
+    {
+      "sentence": 43,
+      "start": 112.31,
+      "end": 115.61,
+      "strong": 6,
+      "words": 10,
+      "text": "Panel power supply twenty four volt plus, transmitter plus-kku pogum."
+    },
+    {
+      "sentence": 44,
+      "start": 115.72,
+      "end": 118.74,
+      "strong": 1,
+      "words": 7,
+      "text": "Transmitter minus, PLC analog input plus-kku pogum."
+    },
+    {
+      "sentence": 45,
+      "start": 118.74,
+      "end": 121.58,
+      "strong": 1,
+      "words": 8,
+      "text": "Analog input minus, power supply zero volt-kku thirumbum."
+    },
+    {
+      "sentence": 46,
+      "start": 121.58,
+      "end": 122.67,
+      "strong": 0,
+      "words": 4,
+      "text": "Ellaam oru series loop."
+    },
+    {
+      "sentence": 47,
+      "start": 122.78,
+      "end": 123.73,
+      "strong": 0,
+      "words": 4,
+      "text": "Namma boiler-la idhu dhaan."
+    },
+    {
+      "sentence": 48,
+      "start": 124.11,
+      "end": 125.19,
+      "strong": 0,
+      "words": 3,
+      "text": "Aduththu three wire."
+    },
+    {
+      "sentence": 49,
+      "start": 125.19,
+      "end": 128.37,
+      "strong": 4,
+      "words": 9,
+      "text": "Twenty four volt plus-um zero volt-um transmitter-kku power kudukkum."
+    },
+    {
+      "sentence": 52,
+      "start": 131.5,
+      "end": 133.68,
+      "strong": 3,
+      "words": 7,
+      "text": "Analog input minus, adhe zero volt-kku pogum."
+    },
+    {
+      "sentence": 53,
+      "start": 134.17,
+      "end": 136.51,
+      "strong": 3,
+      "words": 6,
+      "text": "Four wire-la, transmitter-kku thaniyaa power supply."
+    },
+    {
+      "sentence": 54,
+      "start": 136.59,
+      "end": 138.03,
+      "strong": 0,
+      "words": 4,
+      "text": "Signal-kku thaniyaa rendu wire."
+    },
+    {
+      "sentence": 55,
+      "start": 138.28,
+      "end": 140.27,
+      "strong": 0,
+      "words": 5,
+      "text": "Output plus, analog input plus-kku."
+    },
+    {
+      "sentence": 56,
+      "start": 140.27,
+      "end": 142.51,
+      "strong": 0,
+      "words": 5,
+      "text": "Output minus, analog input minus-kku."
+    },
+    {
+      "sentence": 58,
+      "start": 144.42,
+      "end": 146.71,
+      "strong": 4,
+      "words": 8,
+      "text": "Adhanaala loop-la panel twenty four volt-ai serkka koodaadhu."
+    },
+    {
+      "sentence": 59,
+      "start": 147.12,
+      "end": 150.01,
+      "strong": 0,
+      "words": 8,
+      "text": "Wiring-ku munnaadi PLC card manual-la oru vishayam paarunga."
+    },
+    {
+      "sentence": 60,
+      "start": 150.01,
+      "end": 152.01,
+      "strong": 0,
+      "words": 4,
+      "text": "Passive input-aa, active input-aa."
+    },
+    {
+      "sentence": 61,
+      "start": 152.13,
+      "end": 154.75,
+      "strong": 1,
+      "words": 7,
+      "text": "Passive input-naa, loop-kku power veliya irundhu kudukkanum."
+    },
+    {
+      "sentence": 62,
+      "start": 154.89,
+      "end": 157.16,
+      "strong": 0,
+      "words": 6,
+      "text": "Active input-naa, card-e loop power kudukkum."
+    },
+    {
+      "sentence": 64,
+      "start": 159.38,
+      "end": 162.55,
+      "strong": 0,
+      "words": 9,
+      "text": "Aanaa four wire active transmitter-ai active input-la connect pannaadheenga."
+    },
+    {
+      "sentence": 65,
+      "start": 162.7,
+      "end": 164.03,
+      "strong": 0,
+      "words": 4,
+      "text": "Rendu power source modhum."
+    },
+    {
+      "sentence": 66,
+      "start": 164.18,
+      "end": 166.4,
+      "strong": 0,
+      "words": 6,
+      "text": "Reading thappaagum, card kooda damage aagalaam."
+    },
+    {
+      "sentence": 67,
+      "start": 166.85,
+      "end": 169.43,
+      "strong": 0,
+      "words": 7,
+      "text": "Series loop-la current ellaa idaththulaiyum ore alavu."
+    },
+    {
+      "sentence": 68,
+      "start": 169.55,
+      "end": 172.57,
+      "strong": 1,
+      "words": 8,
+      "text": "Cable neelamaa irundhaa, cable resistance-la voltage drop koodum."
+    },
+    {
+      "sentence": 69,
+      "start": 172.7,
+      "end": 175.87,
+      "strong": 1,
+      "words": 8,
+      "text": "Transmitter-kku thevaiyaana minimum voltage kidaikkura varaikkum, current maaraadhu."
+    },
+    {
+      "sentence": 70,
+      "start": 175.87,
+      "end": 178.37,
+      "strong": 0,
+      "words": 6,
+      "text": "Adhanaala supply voltage-la podhumaana headroom irukkanum."
+    },
+    {
+      "sentence": 71,
+      "start": 178.9,
+      "end": 181.8,
+      "strong": 0,
+      "words": 8,
+      "text": "Voltage signal-ai vida, current loop noise-kku nalla thaangum."
+    },
+    {
+      "sentence": 72,
+      "start": 181.8,
+      "end": 187.27,
+      "strong": 7,
+      "words": 15,
+      "text": "Aanaalum burner blower motor cable pakkaththula route pannaama, twisted pair, shield, correct grounding use pannanum."
+    },
+    {
+      "sentence": 73,
+      "start": 187.7,
+      "end": 189.71,
+      "strong": 2,
+      "words": 6,
+      "text": "Sila analog card current-ai neraa alakkum."
+    },
+    {
+      "sentence": 74,
+      "start": 189.9,
+      "end": 191.28,
+      "strong": 0,
+      "words": 4,
+      "text": "Sila card voltage input."
+    },
+    {
+      "sentence": 75,
+      "start": 191.42,
+      "end": 193.98,
+      "strong": 0,
+      "words": 8,
+      "text": "Appo loop-la precision two fifty ohm resistor poduvaanga."
+    },
+    {
+      "sentence": 76,
+      "start": 194.08,
+      "end": 196.46,
+      "strong": 0,
+      "words": 7,
+      "text": "Four milliamp two fifty ohm-la one volt."
+    },
+    {
+      "sentence": 77,
+      "start": 196.52,
+      "end": 198.3,
+      "strong": 1,
+      "words": 4,
+      "text": "Twenty milliamp five volt."
+    },
+    {
+      "sentence": 80,
+      "start": 206.34,
+      "end": 207.8,
+      "strong": 1,
+      "words": 4,
+      "text": "Adha full range-aala perukkanum."
+    },
+    {
+      "sentence": 81,
+      "start": 208.07,
+      "end": 209.1,
+      "strong": 0,
+      "words": 3,
+      "text": "Range twenty bar."
+    },
+    {
+      "sentence": 82,
+      "start": 209.44,
+      "end": 211.91,
+      "strong": 2,
+      "words": 7,
+      "text": "Twelve milliamp vandhaa, twelve minus four, eight."
+    },
+    {
+      "sentence": 85,
+      "start": 216.52,
+      "end": 223.47,
+      "strong": 7,
+      "words": 15,
+      "text": "Loop current-ai check panna, process-ai safe-aa isolate pannittu, multimeter-oda fused milliamp port-la, loop-la series-aa podanum."
+    },
+    {
+      "sentence": 88,
+      "start": 228.53,
+      "end": 233.5,
+      "strong": 8,
+      "words": 14,
+      "text": "Pazhaya voltage transmitter-ai eduththu, four to twenty milliamp two wire steam pressure transmitter pottaanga."
+    },
+    {
+      "sentence": 89,
+      "start": 233.5,
+      "end": 236.16,
+      "strong": 0,
+      "words": 7,
+      "text": "Cable-ai steam pipe soodu illaadha route-la maaththunaanga."
+    },
+    {
+      "sentence": 90,
+      "start": 236.2,
+      "end": 241.9,
+      "strong": 8,
+      "words": 16,
+      "text": "PLC-la, current three point six milliamp-kku keezha, illa twenty one milliamp-kku mela vandhaa, signal fault alarm."
+    },
+    {
+      "sentence": 91,
+      "start": 242.16,
+      "end": 243.66,
+      "strong": 0,
+      "words": 4,
+      "text": "Fault-naa burner off aagum."
+    },
+    {
+      "sentence": 92,
+      "start": 243.93,
+      "end": 249.19,
+      "strong": 5,
+      "words": 15,
+      "text": "Idhu koodave, PLC-ai nambaama burner-ai neraa cut panra high pressure switch-aiyum check panni sari pannaanga."
+    },
+    {
+      "sentence": 93,
+      "start": 249.61,
+      "end": 253.07,
+      "strong": 1,
+      "words": 9,
+      "text": "Adutha thadavai cable damage aanappo, HMI-la zero bar illa."
+    },
+    {
+      "sentence": 95,
+      "start": 254.62,
+      "end": 255.64,
+      "strong": 0,
+      "words": 3,
+      "text": "Burner off aachu."
+    },
+    {
+      "sentence": 96,
+      "start": 255.88,
+      "end": 256.89,
+      "strong": 1,
+      "words": 3,
+      "text": "Safety valve thirakkala."
+    },
+    {
+      "sentence": 99,
+      "start": 260.56,
+      "end": 261.81,
+      "strong": 0,
+      "words": 4,
+      "text": "Four milliamp live zero."
+    },
+    {
+      "sentence": 100,
+      "start": 261.99,
+      "end": 263.4,
+      "strong": 0,
+      "words": 5,
+      "text": "Romba keezha ponaa loop fault."
+    },
+    {
+      "sentence": 101,
+      "start": 263.55,
+      "end": 268.2,
+      "strong": 4,
+      "words": 11,
+      "text": "NAMUR transmitter, fault-la three point six-kku keezha, illa twenty one-kku mela."
+    },
+    {
+      "sentence": 104,
+      "start": 272.69,
+      "end": 274.9,
+      "strong": 1,
+      "words": 6,
+      "text": "Four wire-la power-um signal-um thani thani."
+    },
+    {
+      "sentence": 105,
+      "start": 274.99,
+      "end": 277.62,
+      "strong": 0,
+      "words": 7,
+      "text": "Connect pannradhukku munnaadi, input active-aa passive-aa-nu paarunga."
+    },
+    {
+      "sentence": 106,
+      "start": 277.98,
+      "end": 280.23,
+      "strong": 2,
+      "words": 7,
+      "text": "Series loop-la current ellaa idaththulaiyum ore alavu."
+    },
+    {
+      "sentence": 107,
+      "start": 280.41,
+      "end": 284.03,
+      "strong": 3,
+      "words": 9,
+      "text": "Value equals current minus four, vagu padhinaaru, into range."
+    },
+    {
+      "sentence": 109,
+      "start": 285.63,
+      "end": 289.68,
+      "strong": 1,
+      "words": 12,
+      "text": "Oru steam pressure transmitter, zero to twenty bar, four to twenty milliamp."
+    },
+    {
+      "sentence": 110,
+      "start": 289.68,
+      "end": 291.65,
+      "strong": 0,
+      "words": 5,
+      "text": "Multimeter loop-la twelve milliamp kaattudhu."
+    },
+    {
+      "sentence": 111,
+      "start": 291.89,
+      "end": 293.83,
+      "strong": 0,
+      "words": 6,
+      "text": "Aanaa HMI-la five bar mattum kaattudhu."
+    },
+    {
+      "sentence": 112,
+      "start": 294.05,
+      "end": 296.34,
+      "strong": 2,
+      "words": 6,
+      "text": "Neenga engineer-naa, muthalla enna check pannuveenga?"
+    }
+  ],
+  "flags": 355,
+  "first": 0.0,
+  "last": 299.91,
+  "structural_pass": true,
+  "boundary_review": [],
+  "boundary_corrections": [
+    {
+      "idx": 3,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        1.46,
+        1.46
+      ],
+      "new": [
+        1.33,
+        1.49
+      ]
+    },
+    {
+      "idx": 15,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        6.36,
+        6.36
+      ],
+      "new": [
+        6.13,
+        6.33
+      ]
+    },
+    {
+      "idx": 27,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        11.14,
+        11.14
+      ],
+      "new": [
+        10.84,
+        11.05
+      ]
+    },
+    {
+      "idx": 41,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        15.94,
+        15.98
+      ],
+      "new": [
+        15.9,
+        16.14
+      ]
+    },
+    {
+      "idx": 49,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        19.36,
+        19.36
+      ],
+      "new": [
+        19.27,
+        19.77
+      ]
+    },
+    {
+      "idx": 60,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        24.06,
+        24.06
+      ],
+      "new": [
+        23.97,
+        24.21
+      ]
+    },
+    {
+      "idx": 63,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        25.5,
+        25.5
+      ],
+      "new": [
+        25.22,
+        25.42
+      ]
+    },
+    {
+      "idx": 81,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        32.81,
+        32.81
+      ],
+      "new": [
+        32.27,
+        32.93
+      ]
+    },
+    {
+      "idx": 87,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        35.62,
+        35.62
+      ],
+      "new": [
+        35.35,
+        35.7
+      ]
+    },
+    {
+      "idx": 91,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        37.22,
+        37.22
+      ],
+      "new": [
+        36.91,
+        37.21
+      ]
+    },
+    {
+      "idx": 115,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        46.41,
+        46.41
+      ],
+      "new": [
+        46.07,
+        46.35
+      ]
+    },
+    {
+      "idx": 127,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        51.5,
+        51.5
+      ],
+      "new": [
+        51.41,
+        51.9
+      ]
+    },
+    {
+      "idx": 133,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        53.96,
+        53.96
+      ],
+      "new": [
+        53.79,
+        53.98
+      ]
+    },
+    {
+      "idx": 140,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        57.02,
+        57.02
+      ],
+      "new": [
+        56.72,
+        57.06
+      ]
+    },
+    {
+      "idx": 144,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        58.72,
+        58.72
+      ],
+      "new": [
+        58.69,
+        58.84
+      ]
+    },
+    {
+      "idx": 148,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        60.54,
+        60.6
+      ],
+      "new": [
+        60.27,
+        60.56
+      ]
+    },
+    {
+      "idx": 155,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        63.8,
+        63.8
+      ],
+      "new": [
+        63.15,
+        63.98
+      ]
+    },
+    {
+      "idx": 162,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        66.56,
+        66.56
+      ],
+      "new": [
+        66.32,
+        66.68
+      ]
+    },
+    {
+      "idx": 182,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        74.36,
+        74.36
+      ],
+      "new": [
+        74.06,
+        74.34
+      ]
+    },
+    {
+      "idx": 192,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        77.8,
+        77.82
+      ],
+      "new": [
+        77.75,
+        77.87
+      ]
+    },
+    {
+      "idx": 194,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        79.1,
+        79.1
+      ],
+      "new": [
+        78.52,
+        79.24
+      ]
+    },
+    {
+      "idx": 234,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        93.7,
+        93.7
+      ],
+      "new": [
+        93.39,
+        93.72
+      ]
+    },
+    {
+      "idx": 239,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        95.56,
+        95.56
+      ],
+      "new": [
+        95.43,
+        95.57
+      ]
+    },
+    {
+      "idx": 243,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        96.94,
+        96.95
+      ],
+      "new": [
+        96.75,
+        96.89
+      ]
+    },
+    {
+      "idx": 269,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        107.49,
+        107.49
+      ],
+      "new": [
+        107.0,
+        107.51
+      ]
+    },
+    {
+      "idx": 274,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        109.37,
+        109.37
+      ],
+      "new": [
+        109.29,
+        109.42
+      ]
+    },
+    {
+      "idx": 280,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        111.39,
+        111.39
+      ],
+      "new": [
+        111.18,
+        111.48
+      ]
+    },
+    {
+      "idx": 283,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        112.33,
+        112.37
+      ],
+      "new": [
+        112.14,
+        112.31
+      ]
+    },
+    {
+      "idx": 312,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        122.8,
+        122.8
+      ],
+      "new": [
+        122.67,
+        122.78
+      ]
+    },
+    {
+      "idx": 316,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        124.14,
+        124.14
+      ],
+      "new": [
+        123.73,
+        124.11
+      ]
+    },
+    {
+      "idx": 328,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        128.46,
+        128.46
+      ],
+      "new": [
+        128.37,
+        128.5
+      ]
+    },
+    {
+      "idx": 343,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        134.16,
+        134.16
+      ],
+      "new": [
+        133.68,
+        134.17
+      ]
+    },
+    {
+      "idx": 353,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        138.23,
+        138.27
+      ],
+      "new": [
+        138.03,
+        138.28
+      ]
+    },
+    {
+      "idx": 368,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        144.39,
+        144.39
+      ],
+      "new": [
+        144.14,
+        144.42
+      ]
+    },
+    {
+      "idx": 376,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        146.73,
+        146.75
+      ],
+      "new": [
+        146.71,
+        147.12
+      ]
+    },
+    {
+      "idx": 395,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        154.85,
+        154.85
+      ],
+      "new": [
+        154.75,
+        154.89
+      ]
+    },
+    {
+      "idx": 401,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        157.21,
+        157.21
+      ],
+      "new": [
+        157.16,
+        157.32
+      ]
+    },
+    {
+      "idx": 407,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        159.37,
+        159.37
+      ],
+      "new": [
+        159.27,
+        159.38
+      ]
+    },
+    {
+      "idx": 416,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        162.57,
+        162.57
+      ],
+      "new": [
+        162.55,
+        162.7
+      ]
+    },
+    {
+      "idx": 420,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        164.14,
+        164.16
+      ],
+      "new": [
+        164.03,
+        164.18
+      ]
+    },
+    {
+      "idx": 426,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        166.81,
+        166.81
+      ],
+      "new": [
+        166.4,
+        166.85
+      ]
+    },
+    {
+      "idx": 433,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        169.37,
+        169.37
+      ],
+      "new": [
+        169.43,
+        169.55
+      ]
+    },
+    {
+      "idx": 441,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        172.58,
+        172.58
+      ],
+      "new": [
+        172.57,
+        172.7
+      ]
+    },
+    {
+      "idx": 455,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        178.64,
+        178.64
+      ],
+      "new": [
+        178.37,
+        178.9
+      ]
+    },
+    {
+      "idx": 478,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        187.56,
+        187.62
+      ],
+      "new": [
+        187.27,
+        187.7
+      ]
+    },
+    {
+      "idx": 484,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        189.86,
+        189.86
+      ],
+      "new": [
+        189.71,
+        189.9
+      ]
+    },
+    {
+      "idx": 488,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        191.38,
+        191.38
+      ],
+      "new": [
+        191.28,
+        191.42
+      ]
+    },
+    {
+      "idx": 496,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        194.04,
+        194.14
+      ],
+      "new": [
+        193.98,
+        194.08
+      ]
+    },
+    {
+      "idx": 513,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        201.4,
+        201.4
+      ],
+      "new": [
+        201.33,
+        201.45
+      ]
+    },
+    {
+      "idx": 523,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        206.34,
+        206.34
+      ],
+      "new": [
+        206.11,
+        206.34
+      ]
+    },
+    {
+      "idx": 527,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        207.98,
+        207.98
+      ],
+      "new": [
+        207.8,
+        208.07
+      ]
+    },
+    {
+      "idx": 530,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        209.3,
+        209.4
+      ],
+      "new": [
+        209.1,
+        209.44
+      ]
+    },
+    {
+      "idx": 537,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        212.18,
+        212.18
+      ],
+      "new": [
+        211.91,
+        212.24
+      ]
+    },
+    {
+      "idx": 543,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        214.32,
+        214.32
+      ],
+      "new": [
+        214.13,
+        214.37
+      ]
+    },
+    {
+      "idx": 547,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        216.35,
+        216.35
+      ],
+      "new": [
+        215.85,
+        216.52
+      ]
+    },
+    {
+      "idx": 573,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        227.29,
+        227.32
+      ],
+      "new": [
+        227.24,
+        227.34
+      ]
+    },
+    {
+      "idx": 576,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        228.6,
+        228.6
+      ],
+      "new": [
+        228.38,
+        228.53
+      ]
+    },
+    {
+      "idx": 613,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        242.16,
+        242.27
+      ],
+      "new": [
+        241.9,
+        242.16
+      ]
+    },
+    {
+      "idx": 617,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        244.03,
+        244.03
+      ],
+      "new": [
+        243.66,
+        243.93
+      ]
+    },
+    {
+      "idx": 632,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        249.55,
+        249.55
+      ],
+      "new": [
+        249.19,
+        249.61
+      ]
+    },
+    {
+      "idx": 645,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        254.69,
+        254.73
+      ],
+      "new": [
+        254.49,
+        254.62
+      ]
+    },
+    {
+      "idx": 648,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        255.74,
+        255.74
+      ],
+      "new": [
+        255.64,
+        255.88
+      ]
+    },
+    {
+      "idx": 651,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        257.29,
+        257.29
+      ],
+      "new": [
+        256.89,
+        257.71
+      ]
+    },
+    {
+      "idx": 652,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        258.67,
+        258.67
+      ],
+      "new": [
+        258.17,
+        258.68
+      ]
+    },
+    {
+      "idx": 658,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        260.56,
+        260.56
+      ],
+      "new": [
+        260.34,
+        260.56
+      ]
+    },
+    {
+      "idx": 662,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        262.04,
+        262.04
+      ],
+      "new": [
+        261.81,
+        261.99
+      ]
+    },
+    {
+      "idx": 667,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        263.72,
+        263.72
+      ],
+      "new": [
+        263.4,
+        263.55
+      ]
+    },
+    {
+      "idx": 685,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        270.92,
+        270.92
+      ],
+      "new": [
+        270.64,
+        270.81
+      ]
+    },
+    {
+      "idx": 690,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        272.68,
+        272.68
+      ],
+      "new": [
+        272.54,
+        272.69
+      ]
+    },
+    {
+      "idx": 703,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        277.72,
+        277.72
+      ],
+      "new": [
+        277.62,
+        277.98
+      ]
+    },
+    {
+      "idx": 710,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        280.32,
+        280.36
+      ],
+      "new": [
+        280.23,
+        280.41
+      ]
+    },
+    {
+      "idx": 719,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        284.4,
+        284.4
+      ],
+      "new": [
+        284.03,
+        284.4
+      ]
+    },
+    {
+      "idx": 722,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        285.8,
+        285.8
+      ],
+      "new": [
+        285.53,
+        285.63
+      ]
+    },
+    {
+      "idx": 739,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        291.77,
+        291.77
+      ],
+      "new": [
+        291.65,
+        291.89
+      ]
+    },
+    {
+      "idx": 745,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        294.05,
+        294.05
+      ],
+      "new": [
+        293.83,
+        294.05
+      ]
+    },
+    {
+      "idx": 751,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        296.35,
+        296.35
+      ],
+      "new": [
+        296.34,
+        296.48
+      ]
+    },
+    {
+      "idx": 753,
+      "reason": "measured inter-sentence quiet",
+      "old": [
+        297.5,
+        297.5
+      ],
+      "new": [
+        297.19,
+        297.76
+      ]
+    },
+    {
+      "idx": 7,
+      "reason": "measured end/start quiet",
+      "old": [
+        2.4,
+        2.66
+      ],
+      "new": [
+        2.48,
+        2.66
+      ]
+    },
+    {
+      "idx": 14,
+      "reason": "measured end/start quiet",
+      "old": [
+        5.26,
+        5.84
+      ],
+      "new": [
+        5.35,
+        5.84
+      ]
+    },
+    {
+      "idx": 79,
+      "reason": "measured end/start quiet",
+      "old": [
+        31.26,
+        31.58
+      ],
+      "new": [
+        31.26,
+        31.49
+      ]
+    },
+    {
+      "idx": 84,
+      "reason": "measured end/start quiet",
+      "old": [
+        33.52,
+        34.14
+      ],
+      "new": [
+        33.52,
+        34.06
+      ]
+    },
+    {
+      "idx": 179,
+      "reason": "measured end/start quiet",
+      "old": [
+        72.84,
+        73.24
+      ],
+      "new": [
+        72.84,
+        73.15
+      ]
+    },
+    {
+      "idx": 241,
+      "reason": "measured end/start quiet",
+      "old": [
+        95.86,
+        96.1
+      ],
+      "new": [
+        95.97,
+        96.1
+      ]
+    },
+    {
+      "idx": 349,
+      "reason": "measured end/start quiet",
+      "old": [
+        136.27,
+        136.59
+      ],
+      "new": [
+        136.27,
+        136.51
+      ]
+    },
+    {
+      "idx": 355,
+      "reason": "measured end/start quiet",
+      "old": [
+        138.61,
+        139.09
+      ],
+      "new": [
+        138.69,
+        139.09
+      ]
+    },
+    {
+      "idx": 389,
+      "reason": "measured end/start quiet",
+      "old": [
+        152.03,
+        152.63
+      ],
+      "new": [
+        152.13,
+        152.63
+      ]
+    },
+    {
+      "idx": 397,
+      "reason": "measured end/start quiet",
+      "old": [
+        155.29,
+        155.83
+      ],
+      "new": [
+        155.29,
+        155.75
+      ]
+    },
+    {
+      "idx": 423,
+      "reason": "measured end/start quiet",
+      "old": [
+        165.22,
+        165.68
+      ],
+      "new": [
+        165.34,
+        165.68
+      ]
+    },
+    {
+      "idx": 533,
+      "reason": "measured end/start quiet",
+      "old": [
+        210.0,
+        210.58
+      ],
+      "new": [
+        210.0,
+        210.49
+      ]
+    },
+    {
+      "idx": 536,
+      "reason": "measured end/start quiet",
+      "old": [
+        211.1,
+        211.58
+      ],
+      "new": [
+        211.1,
+        211.48
+      ]
+    },
+    {
+      "idx": 545,
+      "reason": "measured end/start quiet",
+      "old": [
+        214.61,
+        215.13
+      ],
+      "new": [
+        214.61,
+        215.01
+      ]
+    },
+    {
+      "idx": 546,
+      "reason": "measured end/start quiet",
+      "old": [
+        215.13,
+        215.47
+      ],
+      "new": [
+        215.27,
+        215.47
+      ]
+    },
+    {
+      "idx": 697,
+      "reason": "measured end/start quiet",
+      "old": [
+        274.9,
+        275.24
+      ],
+      "new": [
+        274.99,
+        275.24
+      ]
+    },
+    {
+      "idx": 189,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        76.7,
+        76.9
+      ],
+      "new": [
+        76.7,
+        76.9
+      ]
+    },
+    {
+      "idx": 190,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        76.9,
+        77.2
+      ],
+      "new": [
+        76.9,
+        77.17
+      ]
+    },
+    {
+      "idx": 191,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        77.2,
+        77.54
+      ],
+      "new": [
+        77.17,
+        77.44
+      ]
+    },
+    {
+      "idx": 192,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        77.54,
+        77.75
+      ],
+      "new": [
+        77.44,
+        77.74
+      ]
+    },
+    {
+      "idx": 193,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        77.87,
+        78.08
+      ],
+      "new": [
+        77.87,
+        78.12
+      ]
+    },
+    {
+      "idx": 194,
+      "reason": "targeted acoustic/ASR review of meaning-critical negation and Loop fault",
+      "old": [
+        78.08,
+        78.52
+      ],
+      "new": [
+        78.14,
+        78.5
+      ]
+    },
+    {
+      "idx": 756,
+      "reason": "targeted CTA recognizer consensus and waveform; estimated",
+      "old": [
+        298.52,
+        298.68
+      ],
+      "new": [
+        298.52,
+        298.72
+      ]
+    },
+    {
+      "idx": 757,
+      "reason": "targeted CTA recognizer consensus and waveform; estimated",
+      "old": [
+        298.68,
+        299.08
+      ],
+      "new": [
+        298.72,
+        299.02
+      ]
+    },
+    {
+      "idx": 758,
+      "reason": "targeted CTA recognizer consensus and waveform; estimated",
+      "old": [
+        299.08,
+        299.32
+      ],
+      "new": [
+        299.02,
+        299.3
+      ]
+    },
+    {
+      "idx": 759,
+      "reason": "targeted CTA recognizer consensus and waveform; estimated",
+      "old": [
+        299.32,
+        299.68
+      ],
+      "new": [
+        299.3,
+        299.64
+      ]
+    },
+    {
+      "idx": 760,
+      "reason": "targeted CTA recognizer consensus and waveform; estimated",
+      "old": [
+        299.68,
+        299.96
+      ],
+      "new": [
+        299.64,
+        299.91
+      ]
+    }
+  ],
+  "phonetic_variant_sentences": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    25,
+    26,
+    27,
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    47,
+    49,
+    50,
+    53,
+    54,
+    57,
+    58,
+    61,
+    62,
+    63,
+    64,
+    66,
+    69,
+    70,
+    71,
+    73,
+    74,
+    76,
+    80,
+    81,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    94,
+    96,
+    97,
+    99,
+    100,
+    105,
+    106,
+    112,
+    113,
+    114
+  ],
+  "anchors": [
+    {
+      "anchor": "Oru naal",
+      "sentence": 4,
+      "word_idx": 22,
+      "start": 8.86,
+      "end": 9.62,
+      "independent_asr": "ஒரினால்,"
+    },
+    {
+      "anchor": "Safety valve correct-aa",
+      "sentence": 8,
+      "word_idx": 50,
+      "start": 19.77,
+      "end": 20.72,
+      "independent_asr": "செய்து வேலை சென்றால்,"
+    },
+    {
+      "anchor": "Soodaana steam pipe",
+      "sentence": 12,
+      "word_idx": 70,
+      "start": 28.36,
+      "end": 29.42,
+      "independent_asr": "சூடான ச்டீன் பைப்"
+    },
+    {
+      "anchor": "Indha pazhaya transmitter",
+      "sentence": 13,
+      "word_idx": 82,
+      "start": 32.93,
+      "end": 34.06,
+      "independent_asr": "இந்றது பழைய திர்ஸ்மிட்ர,"
+    },
+    {
+      "anchor": "wire cut aanaa",
+      "sentence": 16,
+      "word_idx": 100,
+      "start": 40.6,
+      "end": 41.38,
+      "independent_asr": "வயர் கடடா என்றால்"
+    },
+    {
+      "anchor": "Idhukku dhaan four to twenty",
+      "sentence": 19,
+      "word_idx": 128,
+      "start": 51.9,
+      "end": 52.94,
+      "independent_asr": "இதுகுதான் 4 to 20"
+    },
+    {
+      "anchor": "Inga transmitter pressure-ai",
+      "sentence": 20,
+      "word_idx": 134,
+      "start": 53.98,
+      "end": 55.22,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "Zero bar-naa four",
+      "sentence": 21,
+      "word_idx": 141,
+      "start": 57.06,
+      "end": 58.04,
+      "independent_asr": "0 bar நான் 4mA,"
+    },
+    {
+      "anchor": "Twenty bar-naa twenty",
+      "sentence": 22,
+      "word_idx": 145,
+      "start": 58.84,
+      "end": 59.82,
+      "independent_asr": "20 bar ந்னான், 20mA"
+    },
+    {
+      "anchor": "Ten bar-naa twelve",
+      "sentence": 23,
+      "word_idx": 149,
+      "start": 60.56,
+      "end": 61.32,
+      "independent_asr": "10 bar நடுவில்"
+    },
+    {
+      "anchor": "live zero-nu peru",
+      "sentence": 27,
+      "word_idx": 172,
+      "start": 70.32,
+      "end": 71.64,
+      "independent_asr": "ஏதுகான வாழ்க் குழுவுகள்"
+    },
+    {
+      "anchor": "Loop wire muzhusaa",
+      "sentence": 28,
+      "word_idx": 175,
+      "start": 71.64,
+      "end": 72.62,
+      "independent_asr": "குழுவுகள்"
+    },
+    {
+      "anchor": "NAMUR N E",
+      "sentence": 31,
+      "word_idx": 195,
+      "start": 79.24,
+      "end": 80.02,
+      "independent_asr": "குழுவுகள்"
+    },
+    {
+      "anchor": "Normal reading three point eight",
+      "sentence": 32,
+      "word_idx": 217,
+      "start": 86.8,
+      "end": 88.34,
+      "independent_asr": "நரமல் ரீடிங் 3 .8ல்லந்து"
+    },
+    {
+      "anchor": "Four milliamp-kku innoru",
+      "sentence": 34,
+      "word_idx": 235,
+      "start": 93.72,
+      "end": 94.86,
+      "independent_asr": "பாட்த"
+    },
+    {
+      "anchor": "Ippo wiring",
+      "sentence": 39,
+      "word_idx": 270,
+      "start": 107.51,
+      "end": 108.15,
+      "independent_asr": "பிறகு"
+    },
+    {
+      "anchor": "Muthalla two wire",
+      "sentence": 42,
+      "word_idx": 281,
+      "start": 111.48,
+      "end": 112.14,
+      "independent_asr": "பிறகு வாயர்"
+    },
+    {
+      "anchor": "Transmitter minus, PLC",
+      "sentence": 44,
+      "word_idx": 294,
+      "start": 115.72,
+      "end": 117.22,
+      "independent_asr": "பிரியாத்திற்கு"
+    },
+    {
+      "anchor": "Analog input minus, power supply",
+      "sentence": 45,
+      "word_idx": 301,
+      "start": 118.74,
+      "end": 120.36,
+      "independent_asr": "திறானிலாக மினித்ரு பார்ப்பிலையை"
+    },
+    {
+      "anchor": "Aduththu three wire",
+      "sentence": 48,
+      "word_idx": 317,
+      "start": 124.11,
+      "end": 125.19,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "Moonaavadhu wire",
+      "sentence": 50,
+      "word_idx": 329,
+      "start": 128.5,
+      "end": 129.24,
+      "independent_asr": "மூனாவத் வையர்"
+    },
+    {
+      "anchor": "Four wire-la, transmitter-kku",
+      "sentence": 53,
+      "word_idx": 344,
+      "start": 134.17,
+      "end": 135.59,
+      "independent_asr": "4V 'ல் Transmitters 'கை"
+    },
+    {
+      "anchor": "Output plus",
+      "sentence": 55,
+      "word_idx": 354,
+      "start": 138.28,
+      "end": 139.09,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "Output minus",
+      "sentence": 56,
+      "word_idx": 359,
+      "start": 140.27,
+      "end": 141.19,
+      "independent_asr": "பல்லாது, அனுப்பிட் மின்னால் அன்லோல்"
+    },
+    {
+      "anchor": "Wiring-ku munnaadi",
+      "sentence": 59,
+      "word_idx": 377,
+      "start": 147.12,
+      "end": 147.87,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "Passive input-naa",
+      "sentence": 61,
+      "word_idx": 389,
+      "start": 152.13,
+      "end": 153.21,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "Active input-naa",
+      "sentence": 62,
+      "word_idx": 396,
+      "start": 154.89,
+      "end": 155.75,
+      "independent_asr": "அக்ட்டவினுடைய காட்காடலுப்"
+    },
+    {
+      "anchor": "Aanaa four wire active",
+      "sentence": 64,
+      "word_idx": 408,
+      "start": 159.38,
+      "end": 160.55,
+      "independent_asr": "க"
+    },
+    {
+      "anchor": "Series loop-la current",
+      "sentence": 67,
+      "word_idx": 427,
+      "start": 166.85,
+      "end": 167.82,
+      "independent_asr": "க கேவில்"
+    },
+    {
+      "anchor": "Voltage signal-ai vida",
+      "sentence": 71,
+      "word_idx": 456,
+      "start": 178.9,
+      "end": 179.84,
+      "independent_asr": "வழட்சி கிடைக்"
+    },
+    {
+      "anchor": "Sila analog card",
+      "sentence": 73,
+      "word_idx": 479,
+      "start": 187.7,
+      "end": 188.68,
+      "independent_asr": "சிலா அனலாக் ஹாட்"
+    },
+    {
+      "anchor": "two fifty ohm resistor",
+      "sentence": 75,
+      "word_idx": 492,
+      "start": 192.28,
+      "end": 193.28,
+      "independent_asr": ""
+    },
+    {
+      "anchor": "PLC-la milliamp-ai",
+      "sentence": 78,
+      "word_idx": 508,
+      "start": 198.3,
+      "end": 199.64,
+      "independent_asr": "PLC 'ல மிலியம்ப்பைப்"
+    },
+    {
+      "anchor": "Twelve milliamp vandhaa",
+      "sentence": 82,
+      "word_idx": 531,
+      "start": 209.44,
+      "end": 210.49,
+      "independent_asr": "12"
+    },
+    {
+      "anchor": "Loop current-ai check",
+      "sentence": 85,
+      "word_idx": 548,
+      "start": 216.52,
+      "end": 217.27,
+      "independent_asr": "லூப் கரண்டை செக்கும்"
+    },
+    {
+      "anchor": "clamp meter-ai",
+      "sentence": 86,
+      "word_idx": 567,
+      "start": 224.67,
+      "end": 225.29,
+      "independent_asr": "clamp -meter ஒரு"
+    },
+    {
+      "anchor": "Ippo andha boiler",
+      "sentence": 87,
+      "word_idx": 574,
+      "start": 227.34,
+      "end": 228.38,
+      "independent_asr": "இப்போ அந்த போய்லர்,"
+    },
+    {
+      "anchor": "signal fault alarm",
+      "sentence": 90,
+      "word_idx": 611,
+      "start": 241.1,
+      "end": 241.9,
+      "independent_asr": "சிக்னல் பாட்ட அலோம்"
+    },
+    {
+      "anchor": "high pressure switch-aiyum",
+      "sentence": 92,
+      "word_idx": 626,
+      "start": 246.77,
+      "end": 248.19,
+      "independent_asr": "கட்"
+    },
+    {
+      "anchor": "Adutha thadavai",
+      "sentence": 93,
+      "word_idx": 633,
+      "start": 249.61,
+      "end": 250.39,
+      "independent_asr": "கட்"
+    },
+    {
+      "anchor": "Summary",
+      "sentence": 97,
+      "word_idx": 652,
+      "start": 257.71,
+      "end": 258.17,
+      "independent_asr": "சம்மரி,"
+    },
+    {
+      "anchor": "Ungalukku oru problem",
+      "sentence": 108,
+      "word_idx": 720,
+      "start": 284.4,
+      "end": 285.53,
+      "independent_asr": "உங்களுகு ஒரு பிர்ப் பலம்."
+    },
+    {
+      "anchor": "Neenga engineer-naa",
+      "sentence": 112,
+      "word_idx": 746,
+      "start": 294.05,
+      "end": 295.26,
+      "independent_asr": "தி அஜ்ஞ்ணியர் என்றால்"
+    },
+    {
+      "anchor": "Video useful-aa",
+      "sentence": 114,
+      "word_idx": 754,
+      "start": 297.76,
+      "end": 298.52,
+      "independent_asr": "வீடியோ யுச்விலா"
+    },
+    {
+      "anchor": "like",
+      "sentence": 114,
+      "word_idx": 757,
+      "start": 298.72,
+      "end": 299.02,
+      "independent_asr": "இருந்தால், லைக்"
+    },
+    {
+      "anchor": "share",
+      "sentence": 114,
+      "word_idx": 758,
+      "start": 299.02,
+      "end": 299.3,
+      "independent_asr": "சேர்"
+    },
+    {
+      "anchor": "subscribe",
+      "sentence": 114,
+      "word_idx": 759,
+      "start": 299.3,
+      "end": 299.64,
+      "independent_asr": "சாப்பிர்ப்"
+    }
+  ],
+  "method": "Independent unprompted Tamil small faster-whisper ASR (first three overlapping 14s-core decodes, remaining 19 batched clips); separate forced model cross-attention DTW on mixed Tamil-English and phonetic Tamil technical rendering, waveform quiet trims and targeted TA/EN critical phrase/CTA. No proportional final timings. Candidate differences are not confirmed spoken deviations.",
+  "targeted_critical_phrase": {
+    "script": "adhu zero pressure illa. Loop fault.",
+    "start": 76.7,
+    "negation_start": 77.44,
+    "negation_end": 77.74,
+    "fault_end": 78.5,
+    "evidence": "Four targeted Tamil windows retain an illa-like sound; one full-context English pass explicitly not zero pressure; shorter EN ambiguous. Two acoustic DTW variants and waveform agree. Direct human playback not available.",
+    "verdict": "Negation strongly supported; no confirmed omission."
+  }
+}
