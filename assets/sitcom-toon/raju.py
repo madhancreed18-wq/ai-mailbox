@@ -72,7 +72,7 @@ so=ve.modifiers.new('So','SOLIDIFY');so.thickness=.022;so.offset=1
 # ---- face: long, narrow, worn out
 for n in('head','eyelasshes','eyebrows'):bake(D[n],dict(eyeWide=-.55,browSad=.35,browUp=.10,blink=.34))
 def face(p):
-    w=(1-sm(9.9,10.5,p.z))*sm(9.0,9.3,p.z);return Vector((p.x*(1-.10*w),p.y,p.z-.10*w*(1-sm(9.35,9.9,p.z))))
+    w=(1-sm(9.62,10.02,p.z))*sm(9.0,9.3,p.z);return Vector((p.x*(1-.10*w),p.y,p.z-.10*w*(1-sm(9.35,9.9,p.z))))
 for n in('head','teeth_upper','teeth_lower','tongue'):remap(D[n],face)
 remap(D['eyebrows'],lambda p:Vector((p.x,p.y-.03+.05*sm(.22,.56,abs(p.x)),p.z-.03)))
 TH=tree(H)
@@ -82,7 +82,7 @@ def fs_(x,z,o):h=TH.ray_cast(Vector((x,-4,z)),Vector((0,1,0)));return Vector((x,
 for sx in(1,-1):
     vs=[];fs=[]
     for i in range(15):
-        u=i/14;x=.315+.165*(u*2-1);zt=10.185-.085*math.sin(u*math.pi);th=.050*math.sin(u*math.pi)
+        u=i/14;x=.315+.165*(u*2-1);zt=10.115-.070*math.sin(u*math.pi);th=.040*math.sin(u*math.pi)
         for t in(0,.5,1):vs.append(fs_(sx*x,zt-th*t,.010+.014*math.sin(t*math.pi)*math.sin(u*math.pi)))
     for i in range(14):
         for j in range(2):fs.append((i*3+j,i*3+j+1,(i+1)*3+j+1,(i+1)*3+j))
